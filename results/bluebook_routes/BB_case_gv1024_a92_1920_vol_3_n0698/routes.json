@@ -1,0 +1,674 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_3_n0698",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_3",
+ "title": "Official Automobile Blue Book 1920, vol. 3",
+ "year": 1920,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)",
+ "leaves": [
+  698,
+  699,
+  700,
+  701,
+  702,
+  703
+ ],
+ "extra_leaves": [
+  704,
+  705,
+  706
+ ],
+ "none_found": false,
+ "notes": "Route 642 follows Route 641 to Unity (48.5), then resets odometer; later figures rebased by adding 48.5.",
+ "routes": [
+  {
+   "route": "641a",
+   "origin": "Unity, O.",
+   "destination": "Youngstown, O.",
+   "total_mi": 19.0,
+   "reverse_route": "635",
+   "surface": "Via Petersburg, New Middletown and Poland. First 1.7 miles stone and gravel; then 2.1 miles gravel and dirt to Petersburg; balance brick and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Unity",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 3.9,
+     "page": 1,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "New Middletown",
+     "mi": 7.9,
+     "page": 1,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Poland",
+     "mi": 12.8,
+     "page": 1,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 19.0,
+     "page": 1,
+     "leaf": 698,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "642",
+   "origin": "Pittsburgh, Pa.",
+   "destination": "Cleveland, O.",
+   "total_mi": 145.2,
+   "reverse_route": "637",
+   "surface": "Via Beaver Falls, Unity, Salem, Alliance and Ravenna. Principally macadam and dirt, with some stretches of brick. Route 641 offers a shorter and better option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": 48.5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Columbiana",
+     "mi": 55.9,
+     "printed_mi": 7.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Washingtonville",
+     "mi": 60.1,
+     "printed_mi": 11.6,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 65.2,
+     "printed_mi": 16.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Damascus",
+     "mi": 70.3,
+     "printed_mi": 21.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Beloit",
+     "mi": 73.9,
+     "printed_mi": 25.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Sebring",
+     "mi": 75.3,
+     "printed_mi": 26.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Alliance",
+     "mi": 79.8,
+     "printed_mi": 31.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 87.6,
+     "printed_mi": 39.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "New Baltimore",
+     "mi": 91.8,
+     "printed_mi": 43.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Randolph",
+     "mi": 95.2,
+     "printed_mi": 46.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Rootstown",
+     "mi": 99.9,
+     "printed_mi": 51.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 104.1,
+     "printed_mi": 55.6,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 145.2,
+     "printed_mi": 96.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 699,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "645",
+   "origin": "New Castle, Pa.",
+   "destination": "Conneaut, O.",
+   "total_mi": 76.0,
+   "reverse_route": "625",
+   "surface": "Via New Wilmington, Sharon, Hartford, Kinsman and Pierpont. Dirt roads, with some gravel and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Castle",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "New Wilmington",
+     "mi": 8.8,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "New Bethel",
+     "mi": 14.8,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 22.6,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 31.2,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Burghill",
+     "mi": 34.4,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Vernon",
+     "mi": 36.4,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Kinsman",
+     "mi": 40.7,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsfield",
+     "mi": 47.1,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Andover",
+     "mi": 52.2,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Pierpont",
+     "mi": 62.2,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut",
+     "mi": 76.0,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "646",
+   "origin": "Beaver Falls, Pa.",
+   "destination": "Warren, O.",
+   "total_mi": 54.4,
+   "reverse_route": "639",
+   "surface": "Via Homewood, Mahoningtown, New Castle, New Bedford and Hubbard. Dirt, clay and macadam roads. Thru rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Beaver Falls",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Homewood",
+     "mi": 4.9,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Wampum",
+     "mi": 10.2,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Moravia",
+     "mi": 13.5,
+     "page": 3,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Mahoningtown",
+     "mi": 17.8,
+     "page": 4,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "New Castle",
+     "mi": 20.4,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Marr",
+     "mi": 29.3,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "New Bedford",
+     "mi": 32.3,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 38.9,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Churchill",
+     "mi": 43.9,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 54.4,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "647",
+   "origin": "Warren, O.",
+   "destination": "Oil City, Pa.",
+   "total_mi": 72.1,
+   "reverse_route": "577",
+   "surface": "Via Sharon, Mercer and Franklin. Brick, concrete and macadam to Sharon; macadam to Mercer; dirt and shale to Franklin; balance brick and cinders. Thru rolling farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Warren",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Vienna",
+     "mi": 8.2,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 13.2,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 17.2,
+     "page": 5,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Mercer",
+     "mi": 32.3,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Center",
+     "mi": 38.6,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Perrine",
+     "mi": 44.7,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Polk",
+     "mi": 52.5,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 58.6,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Reno",
+     "mi": 63.6,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Oil City",
+     "mi": 72.1,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "650",
+   "origin": "Pittsburgh",
+   "destination": "Erie, Pa.",
+   "total_mi": 149.0,
+   "reverse_route": "614",
+   "surface": "Via Butler, Slippery Rock, Mercer and Meadville. Brick, macadam and dirt. The best connection between above terminals. Route 663 offers a good option to Mercer.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "East Liberty",
+     "mi": 4.6,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Sharpsburg",
+     "mi": 8.8,
+     "page": 6,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Etna",
+     "mi": 9.6,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Glenshaw",
+     "mi": 12.4,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Allison Park",
+     "mi": 15.2,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Bakerstown",
+     "mi": 22.4,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Glade Mills",
+     "mi": 28.0,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Maharg",
+     "mi": 31.2,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Butler",
+     "mi": 39.5,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Unionville",
+     "mi": 46.4,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Slippery Rock",
+     "mi": 57.0,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Forestville",
+     "mi": 61.5,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisville",
+     "mi": 63.7,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Grove City",
+     "mi": 68.1,
+     "page": 7,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Mercer",
+     "mi": 77.6,
+     "page": 8,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Sheakleyville",
+     "mi": 92.6,
+     "page": 8,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Custards",
+     "mi": 99.7,
+     "page": 8,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Meadville",
+     "mi": 107.9,
+     "page": 9,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Saegertown",
+     "mi": 114.4,
+     "page": 9,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Venango",
+     "mi": 119.0,
+     "page": 9,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge Springs",
+     "mi": 123.0,
+     "page": 9,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 133.6,
+     "page": 9,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 149.0,
+     "page": 9,
+     "leaf": 706,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
