@@ -1,0 +1,268 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1911_v_1_n0516",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1911_v_1",
+ "title": "Official Automobile Blue Book 1911, vol. 1",
+ "year": 1911,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  516,
+  517,
+  518,
+  519,
+  520,
+  521,
+  522
+ ],
+ "extra_leaves": [
+  523,
+  524,
+  525
+ ],
+ "none_found": false,
+ "notes": "Page 3 bottom half ends at mileage 29.6 and page 4 resumes at 39.0, so the entries between are not on the supplied pages. Route 281's header is only on page 8 (EXTRA), so it is not included.",
+ "routes": [
+  {
+   "route": "277",
+   "origin": "Keeseville, N.Y.",
+   "destination": "Saranac Lake, N.Y.",
+   "total_mi": 44.2,
+   "reverse_route": "277 R",
+   "surface": "Descriptive Outline—This is a very popular drive and the most satisfactory connection between Plattsburgh and the Saranac Lake and St. Regis Lakes. Passing thru several small settlements, we enter Bloomingdale, the junction point for routes to Paul Smith's and Loon Lake, and one of the chief railroad stations in the Adirondacks.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Keeseville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 5.9,
+     "page": 1,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Ausable Forks",
+     "mi": 11.8,
+     "page": 1,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Black Brook",
+     "mi": 15.8,
+     "page": 1,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin Falls",
+     "mi": 29.7,
+     "page": 1,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 37.3,
+     "page": 1,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Saranac Lake",
+     "mi": 44.2,
+     "page": 1,
+     "leaf": 516,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "277 R",
+   "origin": "Saranac Lake, N.Y.",
+   "destination": "Keeseville, N.Y.",
+   "total_mi": 44.2,
+   "reverse_route": "277",
+   "surface": "Via Ausable Forks with connection from Paul Smith's in Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saranac Lake",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 6.9,
+     "page": 2,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin Falls",
+     "mi": 14.5,
+     "page": 2,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Black Brook",
+     "mi": 28.3,
+     "page": 2,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Ausable Forks",
+     "mi": 32.4,
+     "page": 2,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 37.8,
+     "page": 2,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 44.2,
+     "page": 2,
+     "leaf": 517,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "279",
+   "origin": "Keeseville, N.Y.",
+   "destination": "Elizabethtown, N.Y.",
+   "total_mi": 40.3,
+   "reverse_route": "279 R",
+   "surface": "Descriptive Outline—This is the route of the new state road, and while in fair condition at present, it is likely to be torn up during the season of 1911. Make careful inquiries before starting from Keeseville. This trip takes us thru Ausable Forks, where we turn left thru Jay and Upper Jay into Keene.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Keeseville",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 5.9,
+     "page": 3,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Ausable Forks",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Jay",
+     "mi": 17.8,
+     "page": 3,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Jay",
+     "mi": 21.5,
+     "page": 3,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 27.6,
+     "page": 3,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Hull Corners",
+     "mi": 29.6,
+     "page": 3,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 40.3,
+     "page": 4,
+     "leaf": 519,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "279 R",
+   "origin": "Elizabethtown, N.Y.",
+   "destination": "Keeseville, N.Y.",
+   "total_mi": 40.3,
+   "reverse_route": "279",
+   "surface": "Via Keene and Ausable Forks. Route of the new State road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elizabethtown",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 12.7,
+     "page": 4,
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Jay",
+     "mi": 18.8,
+     "page": 4,
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Jay",
+     "mi": 22.5,
+     "page": 4,
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Ausable Forks",
+     "mi": 28.5,
+     "page": 4,
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 40.3,
+     "page": 4,
+     "leaf": 519,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
