@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn96061150_18900915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4219,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_iraryan_ver02:data:sn96061150:00200298263:1890091501:0300"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3430,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_iraryan_ver02:data:sn96061150:00200298263:1890091501:0301"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5849,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_iraryan_ver02:data:sn96061150:00200298263:1890091501:0302"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6038,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_iraryan_ver02:data:sn96061150:00200298263:1890091501:0303"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96061150_18900915_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.155,
+    0.833,
+    0.285,
+    0.989
+   ],
+   "ocr_hint": "Groeeries Produce.\nTELEPHONE XO. 7. - P. 0. BOX S90\nMagnus G. Crosby\nHAlfABK, IRON, STEEL;\nIron ripe and fFittings, Stoves, Tin Tinware, -\nHOUSE FURNISHING GOOD",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
