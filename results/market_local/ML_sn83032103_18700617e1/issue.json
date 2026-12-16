@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83032103_18700617e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom of the flagged region (page 2, box 0.823,0,0.946,0.103) could not be fetched; loc.gov returned HTTP 429 on every retry across two attempts (fetch_page_tiles.py printed FAILED). The OCR hint shows a local produce price list (Wheat, Corn, Rye, Oats, Clover Seed, Herd Seed, Potatoes, Butter, Eggs, Ham, Lard, Pork), so a local market report very likely exists. Re-queue the issue; do not count it as having no market report."
+}
