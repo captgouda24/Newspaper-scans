@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_18861217e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.35,
+    0.413,
+    0.51,
+    0.852
+   ],
+   "distant": true,
+   "heading": "DETROIT MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Includes GENERAL PRODUCE and LIVE STOCK subsections; the live stock part (Texas cattle, Drovers' Journal) reads like the Chicago stock yards",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 109.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Flagged region on p2 (0.346-0.506, 0.654-0.845) is the lower part of the DETROIT MARKETS wire report (heading at y~0.417): provisions, poultry, live stock. Alma, Mich. is ~120 miles from Detroit, so recorded as distant with no rows. Extent read from the ALTO line coordinates; zoom fetch from loc.gov stalled and was stopped. No local market report seen in the flagged region."
+}
