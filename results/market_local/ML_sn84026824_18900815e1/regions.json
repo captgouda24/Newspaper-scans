@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84026824_18900815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6636,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767845:1890081501:0543"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7358,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767845:1890081501:0544"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8539,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767845:1890081501:0545"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6797,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767845:1890081501:0546"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026824_18900815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.363,
+    0.197,
+    0.502,
+    0.431
+   ],
+   "ocr_hint": "bearded wheat, lsl SI. 2d 5uc; hull bushel best\nsmooth wheal, lsl Sl,2ddUc; best specimen\nof any variety of sheaf wheat, 5o; hull bushel\nbest old corn, 1st SI, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026824_18900815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.883,
+    0.624,
+    1
+   ],
+   "ocr_hint": "Eggs, per dozen 12 f 13\ni Hums (country), per lb v9 <jff 10\nShoulders, per lb\nSides, per B> t 9\nLard, per lb 8 8\npotatoes, per bashel... 90 50 Corrected weekly ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026824_18900815_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.878,
+    0.788,
+    0.967,
+    0.877
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
