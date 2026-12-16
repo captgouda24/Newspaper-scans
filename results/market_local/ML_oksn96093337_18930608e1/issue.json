@@ -1,0 +1,157 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_oksn96093337_18930608e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.415,
+    0.655,
+    0.48
+   ],
+   "distant": false,
+   "heading": "Marlow's Tuesday Market.",
+   "market_place": "Marlow",
+   "date_text": "Tuesday",
+   "source_text": null,
+   "note": "Also printed without price: \"Hides, dull\", \"Wheat in demand\".",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "8 to 8½ cts",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": null,
+     "price_text": "$1.75 to $2.25",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "10 cts",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bones",
+     "grade_text": null,
+     "price_text": "$7",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "13 to 14 cts",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Irish Potatoes",
+     "grade_text": null,
+     "price_text": "$1 75",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Onions",
+     "grade_text": null,
+     "price_text": "3½ cts",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Marlow",
+    "state": "OK",
+    "lat": 34.6481318,
+    "lon": -97.9580933,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.48,
+    0.655,
+    0.755
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. Kansas City Grain.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "June 6",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 359.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.75,
+    0.655,
+    0.84
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY LIVE STOCK.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "June 6",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 359.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Fetched one extra zoom (0.48-0.66 x 0.40-0.60) because the Kansas City grain report was cut off at the top of zoom1; it also showed the local Marlow's Tuesday Market. The Marlow table also lists \"Hides, dull\" and \"Wheat in demand\" with no price, so those have no rows."
+}
