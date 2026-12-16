@@ -1,0 +1,132 @@
+{
+ "issue": "ML_gasn85027059_18791107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6213,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3719,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4950,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2995,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85027059_18791107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.377,
+    0.669,
+    0.575,
+    0.779
+   ],
+   "ocr_hint": "2 market quotations\nwe learn that all sses of} s will be\nall but",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn85027059_18791107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.697,
+    0.138,
+    0.829,
+    0.296
+   ],
+   "ocr_hint": "Prices Current, MEDICT\n<i\n=\niL.\nHUGGINS,\n50 to 4,50\n14 to 16\n.\n40 to\n25 to 40\nto 1.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85027059",
+  "source_title_id": "sn85027059",
+  "source_title": "The forest news.",
+  "town": "Jefferson",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85027059e1_18791107",
+  "source_shard": "20261216-104651_00250",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_jefferforestnews_ver01%2Fdata%2Fsn85027059%2F11007086%2F1879110701%2F0319.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85027059",
+  "county": "Jackson",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85027059/1879-11-07/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00217,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
