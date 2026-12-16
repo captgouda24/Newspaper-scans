@@ -1,0 +1,130 @@
+{
+ "issue": "ML_gasn82014669_18550503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5306,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4993,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5472,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5867,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82014669_18550503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.268,
+    0,
+    0.4,
+    0.079
+   ],
+   "ocr_hint": "ATHENS PRICES CURRENT.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014669",
+  "source_title_id": "sn82014669",
+  "source_title": "The Southern watchman.",
+  "town": "Athens",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014669e1_18550503",
+  "source_shard": "20261215-211405_00189",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_swm1855_ver01%2Fdata%2Fswm1855_1855-05-03_1%2F0003.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_swm1855_ver01%2Fdata%2Fswm1855_1855-05-03_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014669",
+  "county": "Clarke",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014669/1855-05-03/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00193,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
