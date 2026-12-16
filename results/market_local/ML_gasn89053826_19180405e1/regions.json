@@ -1,0 +1,123 @@
+{
+ "issue": "ML_gasn89053826_19180405e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2969,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3990,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2993,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2573,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053826_19180405_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.362,
+    0.663,
+    0.517,
+    0.767
+   ],
+   "ocr_hint": "Current Prices Country Produce In Clev\u00e9land.\nEggs 25 cents per doz.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053826",
+  "source_title_id": "sn89053826",
+  "source_title": "Cleveland courier.",
+  "town": "Cleveland",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053826e1_19180405",
+  "source_shard": "20261215-122606_00152",
+  "pages": [
+   1,
+   4
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_clevelandcourier01_ver01%2Fdata%2Fsn89053826%2F11004344%2F1918040501%2F0681.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_clevelandcourier01_ver01%2Fdata%2Fsn89053826%2F11004344%2F1918040501%2F0684.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053826",
+  "county": "White",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053826/1918-04-05/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00372,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

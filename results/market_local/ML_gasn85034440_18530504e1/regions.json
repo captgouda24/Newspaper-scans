@@ -1,0 +1,129 @@
+{
+ "issue": "ML_gasn85034440_18530504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11460,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13124,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11768,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10015,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.702,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034440_18530504_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.387,
+    0.916,
+    0.525
+   ],
+   "ocr_hint": "Forelgn Markets\n#1000 for export aed\n4000 \u2018Thureday 20,000 bales.\nof which 3000\nall kinds\nPrices quite ne doar.\nsin\nprowess etre wing",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034440",
+  "source_title_id": "sn85034440",
+  "source_title": "Weekly Georgia constitutionalist and republic.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034440e1_18530504",
+  "source_shard": "20261215-203211_00186",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augweeklygaconstrep02_ver01%2Fdata%2Fsn85034440%2F20194582%2F1853050401%2F0051.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034440",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034440/1853-05-04/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00236,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
