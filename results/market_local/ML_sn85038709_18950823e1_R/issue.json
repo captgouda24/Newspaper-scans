@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_18950823e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: Bash was denied, so no zooms or overview could be fetched (fetch_page_tiles.py). The pages/ directory exists but its files could not be listed. Page 8 was flagged (two regions, haiku saw a local report) and is in pages_without_ocr. Empty reports does not mean the issue has no market report. Re-run with Bash allowed or with the zooms already fetched."
+}

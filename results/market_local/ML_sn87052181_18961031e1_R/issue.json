@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052181_18961031e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions (pages 1, 2, 4 had OCR with 0 candidates). Page 3 has no OCR; its overview fetch failed (loc.gov HTTP 522 on every retry), so page 3 was NOT checked and this issue is unread, not confirmed empty. Needs a retry."
+}
