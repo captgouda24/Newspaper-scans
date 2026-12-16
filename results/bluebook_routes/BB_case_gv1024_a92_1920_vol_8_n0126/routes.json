@@ -1,0 +1,255 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_8_n0126",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_8",
+ "title": "Official Automobile Blue Book 1920, vol. 8",
+ "year": 1920,
+ "volume": "8",
+ "region": "CA, NV, UT, AZ",
+ "leaves": [
+  126,
+  127,
+  128,
+  129,
+  130
+ ],
+ "extra_leaves": [
+  131,
+  132,
+  133
+ ],
+ "none_found": false,
+ "notes": "Route 80 restarts its odometer at Dixon (75.1 m from San Francisco); later figures were rebuilt by adding 75.1. Routes 82 and 84 have headers only on extra pages and are left out.",
+ "routes": [
+  {
+   "route": "74",
+   "origin": "San Jose, Cal.",
+   "destination": "Santa Cruz, Cal.",
+   "total_mi": 36.5,
+   "reverse_route": "405",
+   "surface": "Via Los Gatos and Alma. Concrete to Los Gatos, graded gravel highway over the Santa Cruz mountains and macadam to Santa Cruz. Summary: 7.5 miles concrete; 27.8 miles gravel; 1.2 miles macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Jose",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Los Gatos",
+     "mi": 11.4,
+     "page": 1,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Alma",
+     "mi": 14.4,
+     "page": 1,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Idyllwild",
+     "mi": 15.6,
+     "page": 1,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Edgemont",
+     "mi": 18.9,
+     "page": 1,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Woodwardia",
+     "mi": 19.9,
+     "page": 3,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Glenwood",
+     "mi": 25.1,
+     "page": 3,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "McKearnans",
+     "mi": 26.0,
+     "page": 3,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Santa Cruz",
+     "mi": 36.5,
+     "page": 3,
+     "leaf": 128,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "75",
+   "origin": "San Jose, Cal.",
+   "destination": "Santa Cruz, Cal.",
+   "total_mi": 56.8,
+   "reverse_route": "407",
+   "surface": "Via Saratoga, Governors Camp and Boulder Creek. Concrete paving to Saratoga; balance fair to good gravelly dirt. Summary: 11 miles concrete; 46 miles fair to good gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Jose",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga",
+     "mi": 10.7,
+     "page": 3,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Congress Springs",
+     "mi": 12.2,
+     "page": 3,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Governors Camp",
+     "mi": 33.2,
+     "page": 3,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Boulder Creek",
+     "mi": 43.0,
+     "page": 4,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Brookdale",
+     "mi": 44.7,
+     "page": 4,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Ben Lomond",
+     "mi": 46.6,
+     "page": 4,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Felton",
+     "mi": 49.6,
+     "page": 4,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Santa Cruz",
+     "mi": 56.8,
+     "page": 4,
+     "leaf": 129,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "80",
+   "origin": "San Francisco, Cal.",
+   "destination": "Williams, Cal.",
+   "total_mi": 139.9,
+   "reverse_route": "200",
+   "surface": "Via Oakland, Walnut Creek, Martinez, Benicia, Dixon, Woodland and Arbuckle. Concrete and macadam to Walnut Creek, gravel to Martinez, concrete highway to Woodland, dirt to Dunnigan; balance concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Francisco",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Dixon",
+     "mi": 75.1,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Woodland",
+     "mi": 94.2,
+     "page": 5,
+     "printed_mi": 19.1,
+     "note": "reset",
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Yolo",
+     "mi": 100.0,
+     "page": 5,
+     "printed_mi": 24.9,
+     "note": "reset",
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Blacks",
+     "mi": 108.3,
+     "page": 5,
+     "printed_mi": 33.2,
+     "note": "reset",
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Dunnigan",
+     "mi": 118.9,
+     "page": 5,
+     "printed_mi": 43.8,
+     "note": "reset",
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Arbuckle",
+     "mi": 129.2,
+     "page": 6,
+     "printed_mi": 54.1,
+     "note": "reset",
+     "leaf": 131,
+     "printed_page": null
+    },
+    {
+     "name": "Williams",
+     "mi": 139.9,
+     "page": 6,
+     "printed_mi": 64.8,
+     "note": "reset",
+     "leaf": 131,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
