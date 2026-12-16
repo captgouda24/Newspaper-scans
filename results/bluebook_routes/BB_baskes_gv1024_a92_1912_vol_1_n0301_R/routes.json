@@ -1,0 +1,332 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1912_vol_1_n0301_R",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1912_vol_1",
+ "title": "Official Automobile Blue Book 1912, vol. 1",
+ "year": 1912,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  301,
+  302,
+  303,
+  304,
+  305,
+  306
+ ],
+ "extra_leaves": [
+  307,
+  308,
+  309
+ ],
+ "none_found": false,
+ "notes": "Route 123 header appears only on an extra page and was omitted.",
+ "routes": [
+  {
+   "route": "116",
+   "origin": "New York City",
+   "destination": "Long Beach, L. I.",
+   "total_mi": 27.1,
+   "reverse_route": "116 R",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 301,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 2.6,
+     "page": 1,
+     "leaf": 301,
+     "printed_page": null
+    },
+    {
+     "name": "Winfield",
+     "mi": 5.3,
+     "page": 1,
+     "leaf": 301,
+     "printed_page": null
+    },
+    {
+     "name": "Jamaica",
+     "mi": 11.4,
+     "page": 1,
+     "leaf": 301,
+     "printed_page": null
+    },
+    {
+     "name": "Lynbrook",
+     "mi": 20.0,
+     "page": 1,
+     "leaf": 301,
+     "printed_page": null
+    },
+    {
+     "name": "Long Beach",
+     "mi": 27.1,
+     "page": 1,
+     "leaf": 301,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "116 R",
+   "origin": "Long Beach, L. I.",
+   "destination": "New York City",
+   "total_mi": 27.1,
+   "reverse_route": "116",
+   "surface": "Via Jamaica and Queensboro Bridge. Fine macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Long Beach",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville Center",
+     "mi": 6.0,
+     "page": 2,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Lynbrook",
+     "mi": 7.2,
+     "page": 2,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Valley Stream",
+     "mi": null,
+     "page": 2,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Jamaica",
+     "mi": 15.8,
+     "page": 2,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 27.1,
+     "page": 2,
+     "leaf": 302,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "117",
+   "origin": "New York",
+   "destination": "Long Beach",
+   "total_mi": 29.4,
+   "reverse_route": "117 R",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Lynbrook",
+     "mi": 22.3,
+     "page": 3,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville Center",
+     "mi": 23.5,
+     "page": 3,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Long Beach",
+     "mi": 29.4,
+     "page": 3,
+     "leaf": 303,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "117 R",
+   "origin": "Long Beach",
+   "destination": "New York",
+   "total_mi": 29.4,
+   "reverse_route": "117",
+   "surface": "Via Rockaway Road and Williamsburg Bridge.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Long Beach",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Lynbrook",
+     "mi": 7.1,
+     "page": 3,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 11.7,
+     "page": 3,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "New York",
+     "mi": 29.4,
+     "page": 3,
+     "leaf": 303,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "121",
+   "origin": "New York City",
+   "destination": "Coney Island",
+   "total_mi": 16.6,
+   "reverse_route": "121 R",
+   "surface": "Roads principally asphalt and macadam. Heavy traffic to Bedford Ave., Brooklyn. Mostly clear beyond.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Park",
+     "mi": 9.5,
+     "page": 4,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Coney Island",
+     "mi": 16.6,
+     "page": 4,
+     "leaf": 304,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "121 R",
+   "origin": "Coney Island",
+   "destination": "New York City",
+   "total_mi": 16.6,
+   "reverse_route": "121",
+   "surface": "Via Ocean Parkway, Prospect Park and Williamsburg Bridge. For descriptive outline see Route 121.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coney Island",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Park",
+     "mi": 5.5,
+     "page": 5,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 16.6,
+     "page": 5,
+     "leaf": 305,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "122",
+   "origin": "New York City",
+   "destination": "Coney Island",
+   "total_mi": 19.4,
+   "reverse_route": "122 R",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Coney Island",
+     "mi": 19.4,
+     "page": 6,
+     "leaf": 306,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "122 R",
+   "origin": "Coney Island",
+   "destination": "New York",
+   "total_mi": 19.4,
+   "reverse_route": "122",
+   "surface": "Via Fort Hamilton and Bay Ridge Parkway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coney Island",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 13.5,
+     "page": 6,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "New York",
+     "mi": 19.4,
+     "page": 6,
+     "leaf": 306,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
