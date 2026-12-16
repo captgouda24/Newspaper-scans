@@ -1,0 +1,398 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_6_n0377_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_6",
+ "title": "Official Automobile Blue Book 1920, vol. 6",
+ "year": 1920,
+ "volume": "6",
+ "region": "Southeastern States",
+ "leaves": [
+  377,
+  378,
+  379,
+  380,
+  381,
+  382,
+  383
+ ],
+ "extra_leaves": [
+  384,
+  385,
+  386
+ ],
+ "none_found": false,
+ "notes": "Route 307 mileage resets at Opelika (70.0 added). Header of Route 313 is on an extra page and is ignored.",
+ "routes": [
+  {
+   "route": "306",
+   "origin": "Montgomery, Ala.",
+   "destination": "Columbus, Ga.",
+   "total_mi": 84.1,
+   "reverse_route": "238",
+   "surface": "Via Tuskegee, Society Hill, Marvin and Phenix. Alternating stretches of gravel and sand-clay in varying stages of improvement. There are a number of fords on this route, but all will probably be replaced with culverts by the time this book is published.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Montgomery",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "Tuskegee",
+     "mi": 40.5,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "Society Hill",
+     "mi": 56.8,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "Marvin",
+     "mi": 61.6,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "Crawford",
+     "mi": 71.8,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "Phenix, Ala.",
+     "mi": 83.6,
+     "page": 2,
+     "leaf": 378,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus, Ga.",
+     "mi": 84.1,
+     "page": 2,
+     "leaf": 378,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "307",
+   "origin": "Montgomery, Ala.",
+   "destination": "Oglethorpe, Ga.",
+   "total_mi": 163.6,
+   "reverse_route": "237",
+   "surface": "Via Tuskegee, Opelika and Columbus. Dirt and sand-clay roads in Alabama; balance all sand-clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Montgomery",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 378,
+     "printed_page": null
+    },
+    {
+     "name": "Opelika",
+     "mi": 70.0,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 378,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 80.9,
+     "printed_mi": 10.9,
+     "note": "reset",
+     "page": 2,
+     "leaf": 378,
+     "printed_page": null
+    },
+    {
+     "name": "Phenix, Ala.",
+     "mi": 97.8,
+     "printed_mi": 27.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 378,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus, Ga.",
+     "mi": 98.5,
+     "printed_mi": 28.5,
+     "note": "reset",
+     "page": 2,
+     "leaf": 378,
+     "printed_page": null
+    },
+    {
+     "name": "Buena Vista",
+     "mi": 133.2,
+     "printed_mi": 63.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Ellaville",
+     "mi": 147.5,
+     "printed_mi": 77.5,
+     "note": "reset",
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Oglethorpe",
+     "mi": 163.6,
+     "printed_mi": 93.6,
+     "note": "reset",
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "307a",
+   "origin": "Ellaville",
+   "destination": "Americus, Ga.",
+   "total_mi": 13.8,
+   "reverse_route": "176",
+   "surface": "All sand-clay road. In going to southern points from Columbus this note cuts off 20 miles and is best way to Thomasville from Columbus and Montgomery.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ellaville",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Americus",
+     "mi": 13.8,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "308",
+   "origin": "Oglethorpe",
+   "destination": "Savannah, Ga.",
+   "total_mi": 213.3,
+   "reverse_route": "186",
+   "surface": "Via Hawkinsville, Dublin and Statesboro. Sand-clay roads. Thru rolling farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oglethorpe",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Montezuma",
+     "mi": 2.1,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Edison",
+     "mi": 18.4,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Hawkinsville",
+     "mi": 38.7,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Cochran",
+     "mi": 48.9,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Savannah",
+     "mi": 213.3,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "312",
+   "origin": "Montgomery, Ala.",
+   "destination": "Bainbridge, Ga.",
+   "total_mi": 179.8,
+   "reverse_route": "171",
+   "surface": "Via Troy, Dothan and Donalsonville. First 30 miles gravel; balance clay and dirt, sand-clay and sand and dirt roads. Summary: 90.3 miles sand-clay; 25.8 miles of sand-dirt; 25.4 miles clay and dirt; 30.1 miles gravel. Thru rolling farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Montgomery",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Snowdown",
+     "mi": 10.4,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Ada",
+     "mi": 20.7,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Ramer",
+     "mi": 25.9,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 30.1,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Orion",
+     "mi": 41.9,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 53.6,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Brundidge",
+     "mi": 66.5,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Ariton",
+     "mi": 82.6,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Ozark",
+     "mi": 94.9,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Newton",
+     "mi": 104.8,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Pinckard",
+     "mi": 108.8,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Midland City",
+     "mi": 112.0,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Dothan",
+     "mi": 122.8,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Ashford",
+     "mi": 133.0,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Gordon, Ala.",
+     "mi": 142.6,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Jakin, Ga.",
+     "mi": 151.9,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Donalsonville",
+     "mi": 158.5,
+     "page": 7,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Brinson",
+     "mi": 168.6,
+     "page": 7,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Bainbridge",
+     "mi": 179.8,
+     "page": 7,
+     "leaf": 383,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
