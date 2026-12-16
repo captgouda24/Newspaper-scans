@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033133_18910618e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the only flagged region (page 8, box 0.514,0.202,0.68,0.399) failed twice with HTTP 429 from loc.gov (FAILED after 5 retries). No image was seen, so nothing transcribed. OCR hint suggests a local grain market paragraph ('Oats and rye very weak, we quote oats at 32 to 35c'), likely a market report: re-queue this issue once the image can be fetched."
+}
