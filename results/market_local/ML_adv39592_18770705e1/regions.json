@@ -1,0 +1,121 @@
+{
+ "issue": "ML_adv39592_18770705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9934,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106774257"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6708,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106774258"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9954,
+   "ocr_real_words": 0.709,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.681,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106774259"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14619,
+   "ocr_real_words": 0.596,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.573,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106774260"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv39592_18770705_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.773,
+    0.853,
+    0.989,
+    0.951
+   ],
+   "ocr_hint": "MARKETS.\nGroin Market P r e s id e n t o f I o$i>pnt$y.\ni al 10",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "johnastahlne.advantage-preservation.com",
+  "title_id": "adv39592",
+  "source_title_id": "39592",
+  "source_title": "West Point Republican",
+  "town": "West Point",
+  "state": "Nebraska",
+  "source_issue": "Padv_johnastahlne_39592_187707_18770705",
+  "source_shard": "20261216-053316_00404_69a06d1fbc",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106774259",
+   "4": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106774260"
+  },
+  "county": "Cuming",
+  "in_ca": 0,
+  "gapfill": "1"
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00344,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
