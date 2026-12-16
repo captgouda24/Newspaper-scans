@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn86058541_18610110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8719,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13597,
+   "ocr_real_words": 0.578,
+   "ocr_clean": 0.856,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.505,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10173,
+   "ocr_real_words": 0.617,
+   "ocr_clean": 0.846,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.533,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6056,
+   "ocr_real_words": 0.628,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.572,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86058541_18610110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.416,
+    0.025,
+    0.56,
+    0.184
+   ],
+   "ocr_hint": "WINCHESTER MARKETS,\nCORRECTED f-TTRT IvrtK BT\nJOHN rtoss,\nGROCERIES. C0IIFECT10NS, PROVISIONS\n(,nh ,a,tcornr of .Main and Franklin trt.\nHour ytr birrell\nr iiur ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00205,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
