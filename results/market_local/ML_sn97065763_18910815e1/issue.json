@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn97065763_18910815e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 2, box 0.817,0.703,0.946,0.964) failed twice with HTTP 522 from loc.gov (the image server was unreachable). The OCR hint shows a live-stock report (Hogs light/mixed/heavy, Cattle steers/feeders/stockers, cows) with no place named in the snippet, so it may be a wire report (e.g. Omaha/Chicago) or a regional one. Nothing transcribed, since rows must not come from OCR. This issue needs a re-read once the images can be fetched."
+}
