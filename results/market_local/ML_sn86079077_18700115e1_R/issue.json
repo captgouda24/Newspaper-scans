@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86079077_18700115e1_R",
+ "pages_checked": [
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.58,
+    0.16,
+    0.69,
+    0.18
+   ],
+   "distant": true,
+   "heading": "Cotton.",
+   "market_place": "New York",
+   "date_text": "Jan. 5",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1231.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.27,
+    0.85,
+    0.29
+   ],
+   "distant": true,
+   "heading": "Cotton.",
+   "market_place": "New York",
+   "date_text": "Jan. 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1231.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.58,
+    0.67,
+    0.7,
+    0.7
+   ],
+   "distant": true,
+   "heading": "Cotton.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1231.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only short New York cotton wire items inside \"News of the Week\" on p.2 (the third one, near y 0.68, was read only from the overview, so its bbox is approximate). The p.2 lists with prices are police jury accounts, not markets. Pp.3-4 are legal notices and ads."
+}
