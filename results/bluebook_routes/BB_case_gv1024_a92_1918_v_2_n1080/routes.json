@@ -1,0 +1,805 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_v_2_n1080",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_v_2",
+ "title": "Official Automobile Blue Book 1918, vol. 2",
+ "year": 1918,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  1080,
+  1081,
+  1082,
+  1083,
+  1084,
+  1085
+ ],
+ "extra_leaves": [
+  1086,
+  1087,
+  1088
+ ],
+ "none_found": false,
+ "notes": "Route 927 restarts its odometer at Topsfield (36.7), so later figures are rebased. Route 937 ends on page 7.",
+ "routes": [
+  {
+   "route": "927",
+   "origin": "Calais",
+   "destination": "Houlton, Me.",
+   "total_mi": 91.4,
+   "reverse_route": "811",
+   "surface": "Via Baileyville, Topsfield and Danforth. The best connection between the Maritime Provinces and northwestern Maine. Alternating stretches of gravel and dirt, the greater portion being gravel. For U. S.-Canadian Custom regulations, see back of book.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Calais",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    },
+    {
+     "name": "Topsfield",
+     "mi": 36.7,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    },
+    {
+     "name": "Brookton",
+     "mi": 45.1,
+     "printed_mi": 8.4,
+     "note": "reset",
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    },
+    {
+     "name": "Eaton",
+     "mi": 50.9,
+     "printed_mi": 14.2,
+     "note": "reset",
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    },
+    {
+     "name": "Danforth",
+     "mi": 57.2,
+     "printed_mi": 20.5,
+     "note": "reset",
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    },
+    {
+     "name": "Orient",
+     "mi": 68.7,
+     "printed_mi": 32.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    },
+    {
+     "name": "Amity",
+     "mi": 78.1,
+     "printed_mi": 41.4,
+     "note": "reset",
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    },
+    {
+     "name": "Carey",
+     "mi": 82.0,
+     "printed_mi": 45.3,
+     "note": "reset",
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    },
+    {
+     "name": "Hodgdon Corner",
+     "mi": 85.4,
+     "printed_mi": 48.7,
+     "note": "reset",
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    },
+    {
+     "name": "Houlton",
+     "mi": 91.4,
+     "printed_mi": 54.7,
+     "note": "reset",
+     "page": 1,
+     "leaf": 1080,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "929",
+   "origin": "St. John",
+   "destination": "Fredericton, N. B.",
+   "total_mi": 73.5,
+   "reverse_route": "807",
+   "surface": "Via Fairville, Welsford, Bailey and Tracey. First 11 miles macadam; balance gravel and dirt with some clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. John",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Fairville",
+     "mi": 3.0,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Bay",
+     "mi": 10.8,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield Beach",
+     "mi": 14.9,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Lingley",
+     "mi": 16.0,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Welsford",
+     "mi": 25.1,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Clarendon",
+     "mi": 29.9,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Gaspereau",
+     "mi": 34.1,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Patterson's Settlement",
+     "mi": 36.8,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne",
+     "mi": 41.5,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Bailey",
+     "mi": 44.8,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Tracey",
+     "mi": 51.4,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    },
+    {
+     "name": "Fredericton",
+     "mi": 73.5,
+     "page": 2,
+     "leaf": 1081,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "930",
+   "origin": "St. John",
+   "destination": "Fredericton, N. B.",
+   "total_mi": 90.3,
+   "reverse_route": "808",
+   "surface": "Via Fairville, Morrisdale and Hampstead. An option to Route 929. Dirt and gravel—not recommended when wet.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. John",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Fairville",
+     "mi": 3.0,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Morrisdale P. O.",
+     "mi": 17.0,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Brown's Flat",
+     "mi": 24.5,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwich",
+     "mi": 27.5,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Hampstead",
+     "mi": 39.7,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Queenstown P. O.",
+     "mi": 45.1,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Gagetown",
+     "mi": 55.0,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Gagetown P. O.",
+     "mi": 64.3,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Burton",
+     "mi": 77.2,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Oromocto",
+     "mi": 78.8,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Fredericton",
+     "mi": 90.3,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "931",
+   "origin": "Fredericton",
+   "destination": "St. Stephen, N. B., and Calais, Me.",
+   "total_mi": 70.0,
+   "reverse_route": "817",
+   "surface": "Via Harvey, Brockway, Honeydale and Mooers Mills. Mostly narrow dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fredericton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Harvey",
+     "mi": 26.1,
+     "page": 3,
+     "leaf": 1082,
+     "printed_page": null
+    },
+    {
+     "name": "Brockway",
+     "mi": 42.6,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Honeydale",
+     "mi": 56.9,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Mooers Mills",
+     "mi": 61.8,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "St. Stephen, N. B.",
+     "mi": 69.3,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Calais, Me.",
+     "mi": 70.0,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "932",
+   "origin": "Fredericton, N. B.",
+   "destination": "Houlton, Me.",
+   "total_mi": 84.4,
+   "reverse_route": "805",
+   "surface": "Via the East Side of St. John River, St. Marys, Douglas, Keswick Ridge and Meductic. Dirt with some gravel. For U. S. Customs Regulations governing importation of foreign-built automobiles into the U. S., see back of book.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fredericton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "St. Marys",
+     "mi": 0.7,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Douglas",
+     "mi": 2.5,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Keswick Ridge",
+     "mi": 13.5,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Pokiok",
+     "mi": 42.3,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Hatfield P. O.",
+     "mi": 51.6,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Meductic",
+     "mi": 55.7,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstock",
+     "mi": 68.6,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond Corners, N. B.",
+     "mi": 75.3,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    },
+    {
+     "name": "Houlton, Me.",
+     "mi": 84.4,
+     "page": 4,
+     "leaf": 1083,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "934",
+   "origin": "Woodstock, N. B.",
+   "destination": "Ft. Kent, Me.",
+   "total_mi": 131.0,
+   "reverse_route": "901",
+   "surface": "Via Florenceville, Bath, Upper Kent, Perth, Grand Falls, Van Buren and Lillie, following along St. John River. Alternating stretches of dirt, with some clay—slippery when wet, macadam and gravel. For U. S. Customs Regulations, governing importation of foreign-built automobiles into the U. S., see back of book.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Woodstock",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Victoria",
+     "mi": 9.9,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Hartland",
+     "mi": 12.5,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Stickney",
+     "mi": 18.9,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Riverbank P. O.",
+     "mi": 20.7,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Florenceville",
+     "mi": 23.9,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Bristol",
+     "mi": 26.7,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Bath",
+     "mi": 30.2,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Beechwood",
+     "mi": 34.3,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Kent",
+     "mi": 37.3,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Inman P. O.",
+     "mi": 45.4,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Perth",
+     "mi": 49.9,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Andover",
+     "mi": 50.8,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Aroostook Jct. P. O.",
+     "mi": 55.4,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Four Falls",
+     "mi": 57.3,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Falls, N. B.",
+     "mi": 73.9,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Hamlin (Me.) P. O.",
+     "mi": 78.6,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Van Buren, Me.",
+     "mi": 86.4,
+     "page": 5,
+     "leaf": 1084,
+     "printed_page": null
+    },
+    {
+     "name": "Lillie",
+     "mi": 99.1,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Isle",
+     "mi": 102.0,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Madawaska",
+     "mi": 111.1,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Frenchville",
+     "mi": 119.0,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Kent",
+     "mi": 131.0,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "936",
+   "origin": "Houlton",
+   "destination": "Patten, Me.",
+   "total_mi": 38.3,
+   "reverse_route": "800",
+   "surface": "Via Smyrna Mills & Island Falls. Gravel road most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Houlton",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Smyrna Mills",
+     "mi": 16.8,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Island Falls",
+     "mi": 27.6,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Patten",
+     "mi": 38.3,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "937",
+   "origin": "Houlton",
+   "destination": "Bangor, Me.",
+   "total_mi": 122.9,
+   "reverse_route": "798",
+   "surface": "Via Macwahoc, Lincoln, West Enfield, LaGrange, Alton and Orono. Dirt with some stretches of gravel, except last 25 miles which is macadam. Thru farming country all the way with some excellent views, especially from top of ridge, which road follows from LaGrange to Bangor.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Houlton",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Linneus",
+     "mi": 8.6,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Haynesville P. O.",
+     "mi": 24.6,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Macwahoc",
+     "mi": 44.1,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Moluncus",
+     "mi": 46.4,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Mattawamkeag",
+     "mi": 53.9,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Winn",
+     "mi": 57.6,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln",
+     "mi": 67.6,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "South Lincoln",
+     "mi": 72.8,
+     "page": 6,
+     "leaf": 1085,
+     "printed_page": null
+    },
+    {
+     "name": "West Enfield",
+     "mi": 79.5,
+     "page": 7,
+     "leaf": 1086,
+     "printed_page": null
+    },
+    {
+     "name": "Howland",
+     "mi": 80.8,
+     "page": 7,
+     "leaf": 1086,
+     "printed_page": null
+    },
+    {
+     "name": "LaGrange",
+     "mi": 92.3,
+     "page": 7,
+     "leaf": 1086,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 103.2,
+     "page": 7,
+     "leaf": 1086,
+     "printed_page": null
+    },
+    {
+     "name": "Stillwater",
+     "mi": 113.1,
+     "page": 7,
+     "leaf": 1086,
+     "printed_page": null
+    },
+    {
+     "name": "Orono",
+     "mi": 115.1,
+     "page": 7,
+     "leaf": 1086,
+     "printed_page": null
+    },
+    {
+     "name": "Veazie",
+     "mi": 118.7,
+     "page": 7,
+     "leaf": 1086,
+     "printed_page": null
+    },
+    {
+     "name": "Bangor",
+     "mi": 122.9,
+     "page": 7,
+     "leaf": 1086,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
