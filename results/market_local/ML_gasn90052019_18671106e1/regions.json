@@ -1,0 +1,175 @@
+{
+ "issue": "ML_gasn90052019_18671106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4557,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6721,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7867,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7803,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052019_18671106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.404,
+    0.063,
+    0.712,
+    0.32
+   ],
+   "ocr_hint": "Kellogg, the American has opened after studio 3 $0 TO@I4 10. Wheat active 81 35@1 S134. | Oats\nRevenue of a\npayable abroad, negotiated by endorse: Cotton very d",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn90052019_18671106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052019",
+  "source_title_id": "sn90052019",
+  "source_title": "Tri-weekly constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052019e1_18671106",
+  "source_shard": "20261216-014310_00210",
+  "pages": [
+   2,
+   3,
+   4
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augtricon02_ver01%2Fdata%2Fsn90052019%2F19931984%2F1867110601%2F0018.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augtricon02_ver01%2Fdata%2Fsn90052019%2F19931984%2F1867110601%2F0019.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augtricon02_ver01%2Fdata%2Fsn90052019%2F19931984%2F1867110601%2F0020.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052019",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052019/1867-11-06/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "gasn90052019_18671106_e1_s03",
+    "box": [
+     0.365,
+     0.572,
+     0.583,
+     0.69
+    ],
+    "ocr_hint": "condition of the New York and Liverpool markets, ENED IN A MOMENTS TIME,\nCORN.\u2014Old, $1 40@1 59; new, $1 10@1 widen, 20, 17% while your case is eurable.\n19; \u00a9. R",
+    "distant_cities": [
+     "liverpool",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00438,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
