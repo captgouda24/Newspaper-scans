@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn85042459_18790215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6284,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5617,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5663,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7801,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042459_18790215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.025,
+    0.24,
+    0.155,
+    0.347
+   ],
+   "ocr_hint": "Wheat, broadcast ISi to 2\nWheat, in drills H\nBeans, pole, in hill, 3 1 5,4 8 to 12\nCorn, in hills 8 to 12\nBroom corn, in hills 10 to 12\nMillet, for seed 12",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
