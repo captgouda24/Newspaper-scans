@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057928_19101027e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: both zoom fetches (p1 region 0.352,0.219,0.575,0.313 'PRODUCE RESULTS'; p7 region 0.818,0.102,0.919,0.185 'Quotations for Hallowe'en.') failed after 5 retries with HTTP 522 from the image server, so no image was opened. Empty reports do NOT mean the issue has no market report; needs re-reading. Also: page 2 has 0 OCR words (ocr_band no_ocr) but is not listed in pages_without_ocr, so it was never screened."
+}
