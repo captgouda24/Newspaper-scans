@@ -1,0 +1,139 @@
+{
+ "issue": "ML_gasn82015215_18580601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8532,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10261,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8354,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6349,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82015215_18580601_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.372,
+    0.249,
+    0.611,
+    0.413
+   ],
+   "ocr_hint": "Foreign Markets.\noeae a\navvices tw bend avrem, | IN EVERY STYLE\nof that day reached some 15,00)\nsomewtat imegulac but eten one\nalthough firiy, await ng the effe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn82015215_18580601_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.864,
+    0.048,
+    0.967,
+    0.142
+   ],
+   "ocr_hint": "Markets.\n1 \u2014$ les of Cot\u2018on today 700\nwas irregular and quotations",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82015215",
+  "source_title_id": "sn82015215",
+  "source_title": "Daily chronicle & sentinel.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82015215e1_18580601",
+  "source_shard": "20261215-224332_00195",
+  "pages": [
+   1,
+   2,
+   4
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_augdailychronsen03_ver01%2Fdata%2Fsn82015215%2F10990012%2F1858060101%2F0517.jp2/full/2600,/0/default.jpg",
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_augdailychronsen03_ver01%2Fdata%2Fsn82015215%2F10990012%2F1858060101%2F0518.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_augdailychronsen03_ver01%2Fdata%2Fsn82015215%2F10990012%2F1858060101%2F0520.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82015215",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015215/1858-06-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00585,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
