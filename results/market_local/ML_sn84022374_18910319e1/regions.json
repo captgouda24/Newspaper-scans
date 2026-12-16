@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84022374_18910319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10829,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1891031901:0048"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11169,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1891031901:0049"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11201,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1891031901:0050"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9831,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1891031901:0051"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18910319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.541,
+    0.207,
+    0.661,
+    0.42
+   ],
+   "ocr_hint": "CORRECTED WEEKLY.\nFlour -perbbl\u2014 6 50 Coffee\u2014 perlb .2**40\nSuper, 6 75 Tea\u2014per lb\u2014\nXX. 7.25 Japan, .4oa 60\nChoice. 7 73 Oolong, ,25a.60\nBuckw heat -per lb .05 S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00206,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

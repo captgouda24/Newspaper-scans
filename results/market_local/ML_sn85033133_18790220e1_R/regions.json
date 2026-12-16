@@ -1,0 +1,183 @@
+{
+ "issue": "ML_sn85033133_18790220e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8328,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159191:1879022001:0241"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9047,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159191:1879022001:0242"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7193,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159191:1879022001:0243"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8769,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159191:1879022001:0244"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033133_18790220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.748,
+    0.344,
+    0.87,
+    0.518
+   ],
+   "ocr_hint": "Corrected weekly by Nathan,Schreiner A Co.\n- 60\u00ae75\nFlour, per cwt o 25@2 50\nCorn . 20\n- 15@17\nBarley s5050\nPotatoes 35\nWool, unwashed fl ft 16\u00aeis\nWool fleece wa",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn85033133_18790220_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn85033133_18790220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  3
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85033133_18790220_e1_s02",
+    "box": [
+     0.746,
+     0.279,
+     0.872,
+     0.46
+    ],
+    "ocr_hint": "THE MARKETS.\n. Chicago, Feb. 18.\nWheat 92@92\u2019.c. Corn33%j. Oats 22c. Rye 46c.\nBarley 75@77c. Mew Pork $9.65\u00ae9.70. Hogs *3.65\u00ae\n4.25. Cattl e52.50@5.25 9\nCorrecte",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.748,
+     0.344,
+     0.87,
+     0.518
+    ],
+    "ocr_hint": "Corrected weekly by Nathan,Schreiner A Co.\n- 60\u00ae75\nFlour, per cwt o 25@2 50\nCorn . 20\n- 15@17\nBarley s5050\nPotatoes 35\nWool, unwashed fl ft 16\u00aeis\nWool fleece wa"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 2,
+  "cost_usd": 0.00584,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
