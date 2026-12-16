@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn82014208_18350905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7009,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8149,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8383,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7834,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82014208_18350905_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.805,
+    0.282,
+    0.902,
+    0.367
+   ],
+   "ocr_hint": "Quotations, Upland, 94-0 124",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014208",
+  "source_title_id": "sn82014208",
+  "source_title": "Augusta chronicle.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014208e1_18350905",
+  "source_shard": "20261215-162143_00166",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_tayloraugusta02_ver03%2Fdata%2Fsn82014208%2F20081174%2F1835090501%2F0338.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014208",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014208/1835-09-05/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00197,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
