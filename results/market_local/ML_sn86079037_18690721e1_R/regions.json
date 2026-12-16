@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn86079037_18690721e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10318,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10129,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.598,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7166,
+   "ocr_real_words": 0.71,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18690721_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.435,
+    0.756,
+    0.578,
+    0.877
+   ],
+   "ocr_hint": "McArthur Market.\n''lour, per sack ... $1.75\nCorn ., 75\nOiltB .... CO\nWheat... .... 1.25\nlams.. 20\nSmoked Sides........' ' 18",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00483,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
