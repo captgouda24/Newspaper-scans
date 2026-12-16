@@ -1,0 +1,69 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87075213_19000708e1_R",
+ "pages_checked": [
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.33,
+    0.645,
+    0.455,
+    0.73
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "C. R. Richardson's Report of Yesterday's Market. (New York Stock Exchange, 12 o'clock)",
+   "market_place": "New York",
+   "date_text": "12 o'clock",
+   "source_text": "C. R. Richardson's Report",
+   "note": "Stock market comment and weekly bank statement within Richardson's report; Oil City Exchange crude oil line also in this report",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 403.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.33,
+    0.728,
+    0.455,
+    0.79
+   ],
+   "distant": true,
+   "heading": "C. R. Richardson's Report of Yesterday's Market. (Chicago Board of Trade, 12 o'clock)",
+   "market_place": "Chicago",
+   "date_text": "12 o'clock",
+   "source_text": "C. R. Richardson's Report",
+   "note": "Wheat, corn, oats, pork futures and car lots",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 365.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 2 'Yesterday's Oil Market' (crude oil prices by field: Tiona $1.40, Pennsylvania 1.25, ... ; bbox ~[0.44,0.72,0.72,0.77]) is a petroleum market, not farm produce, so not transcribed. Richardson's report heading at page 4 ~[0.33,0.615,0.455,0.79] also has an Oil City Exchange crude oil line (cash 1.26, credit balance 1.25). Page 2 bank 'Report of the Condition' statement skipped."
+}
