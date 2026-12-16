@@ -1,0 +1,132 @@
+{
+ "issue": "ML_gasn85038491_18661107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7966,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8673,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6117,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7917,
+   "ocr_real_words": 0.647,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.644,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85038491_18661107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.013,
+    0.555,
+    0.203,
+    0.687
+   ],
+   "ocr_hint": "FOREIGN MARKETS. | Robertson\nNov.\nx, 5. Consols 8\nNov. sales,\nMiddling Uplands at 154d. | Jail Burnec\nFOREIGN NEWS. |\nq\ndomip, Nov en of Spain\noffer\nau of\nale t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn85038491_18661107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.369,
+    0.234,
+    0.515
+   ],
+   "ocr_hint": "DOMESTIC MARKETS.\nnil 1093 for 60 days. Cotton firme:\nat\nFIGHT IN KANSAS.\ns Crry, Nov. 5.\u2014A fight recently irregular to- ay, in market was very dull\nBraxton Spr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85038491",
+  "source_title_id": "sn85038491",
+  "source_title": "Georgia journal and messenger.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85038491e1_18661107",
+  "source_shard": "20261216-011908_00208",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_gajournmess02_ver01%2Fdata%2Fsn85038491%2F11007993%2F1866110701%2F0575.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85038491",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85038491/1866-11-07/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0024,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
