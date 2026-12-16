@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98062890_18910219e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the only flagged region (p8, box 0.843,0.538,0.961,0.63) could not be fetched. Two attempts both failed with loc.gov HTTP 429 Too Many Requests (fetch_page_tiles.py printed FAILED), and no image of this issue was opened. The region's OCR hint is prose about Montana metals and railways, so it is probably not a market report, but this was not checked against the image. pages_checked is left empty for that reason. Please re-queue the issue once loc.gov stops rate-limiting."
+}
