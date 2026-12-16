@@ -1,0 +1,145 @@
+{
+ "issue": "ML_gasn86053045_18570505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6526,
+   "ocr_real_words": 0.657,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9546,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7500,
+   "ocr_real_words": 0.691,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.69,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5958,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn86053045_18570505_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.549,
+    0.724,
+    0.716,
+    0.833
+   ],
+   "ocr_hint": "Prices Current, Aprit 2th.\nThe Crops.\u2014Tho New: Otleans Prices Current of Sai-\nfor bringing forward vegetation, and tho hopes of an early heavy.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn86053045_18570505_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.855,
+    0.228,
+    0.922,
+    0.31
+   ],
+   "ocr_hint": "New Markets.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn86053045_18570505_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.653,
+    0.746,
+    0.88,
+    0.877
+   ],
+   "ocr_hint": "TENNESSEE PRODUCE. of the\n7\nundersigned with promptness ook. sosnth By an in\not\nAwcust 99 eget eae Kan, (~ Chet Bgicer\nA VALUABLE FAMILY New York, Mareh",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn86053045",
+  "source_title_id": "sn86053045",
+  "source_title": "The Weekly times & sentinel.",
+  "town": "Columbus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn86053045e1_18570505",
+  "source_shard": "20261215-221632_00193",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_colweeklytimessent_ver01%2Fdata%2Fsn86053045%2F11004519%2F1857050501%2F0280.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_colweeklytimessent_ver01%2Fdata%2Fsn86053045%2F11004519%2F1857050501%2F0281.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn86053045",
+  "county": "Muscogee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn86053045/1857-05-05/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
