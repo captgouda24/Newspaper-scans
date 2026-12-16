@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86071719_18870216e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (p8, box 0.347,0.742,0.509,0.877) failed after 5 retries (loc.gov HTTP 503), so no image was seen. The region's OCR shows a likely local price item in running text (butter 22c/lb, cheese, eggs 20c/doz, potatoes 40c/bu, beef, pork 7c/lb, lamb...); it was not transcribed from OCR. Re-queue this issue for reading once the image can be fetched."
+}
