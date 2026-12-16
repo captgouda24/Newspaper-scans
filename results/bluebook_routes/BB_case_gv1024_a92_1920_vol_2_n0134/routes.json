@@ -1,0 +1,129 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_2_n0134",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_2",
+ "title": "Official Automobile Blue Book 1920, vol. 2",
+ "year": 1920,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  134,
+  135,
+  136,
+  137,
+  138
+ ],
+ "extra_leaves": [
+  139,
+  140,
+  141
+ ],
+ "none_found": false,
+ "notes": "Pages 1-4 contain only the end of Route 16 and ads/maps. Note routes (a), (b), (c) are on page 5; (c) ends on page 6. Route 20's header is on page 6 (extra) so it is excluded.",
+ "routes": [
+  {
+   "route": "16a",
+   "origin": "Amenia, N. Y.",
+   "destination": "Lakeville, Conn.",
+   "total_mi": 11.7,
+   "reverse_route": "391",
+   "surface": "Via Sharon. First 3 miles gravelly dirt; 8.7 miles macadam. Thru a hilly farming section. One mile shorter than regular route, but not as good.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Amenia, N. Y.",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon, Conn.",
+     "mi": 5.1,
+     "page": 5,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeville",
+     "mi": 11.7,
+     "page": 5,
+     "leaf": 138,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "16b",
+   "origin": "Great Barrington",
+   "destination": "Stockbridge, Mass.",
+   "total_mi": 10.7,
+   "reverse_route": "391",
+   "surface": "Via Housatonic and Glendale. Gravel and macadam. This is 3.2 miles longer than regular route, but avoids Monument mountain.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Great Barrington",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Housatonic",
+     "mi": 5.6,
+     "page": 5,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Glendale",
+     "mi": 8.5,
+     "page": 5,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Stockbridge",
+     "mi": 10.7,
+     "page": 5,
+     "leaf": 138,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "16c",
+   "origin": "Stockbridge",
+   "destination": "East Lee, Mass.",
+   "total_mi": 5.9,
+   "reverse_route": "378",
+   "surface": "All macadam. This route connects at East Lee with Route 422 to Springfield.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Stockbridge",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "South Lee",
+     "mi": 1.7,
+     "page": 6,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "East Lee",
+     "mi": 5.9,
+     "page": 6,
+     "leaf": 139,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
