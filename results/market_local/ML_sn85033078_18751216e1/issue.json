@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033078_18751216e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ (second attempt, 2026-12-16): zoom fetch failed again. p4 zoom: loc.gov HTTP 429/503 on all 5 retries, then FAILED. p2 zoom: HTTP 429, and the command was stopped at the 10-minute background limit. No images opened, so nothing transcribed; this file does not mean the issue has no markets. OCR suggests p4 region [0.773,0.19,0.93,0.38] is a local report 'Grand Rapids Wholesale Market, corrected weekly by Stafford, Cole & Co.' (flour, wheat, oats, corn...) and p2 region [0.356,0.379,0.513,0.645] is a wire market report (likely Detroit/Chicago: live stock, breadstuffs). Re-queue this issue for reading once loc.gov stops rate-limiting."
+}
