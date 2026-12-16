@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn85049554_19031015e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6554,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_duesenberg_ver01:data:sn85049554:00416159488:1903101501:0321"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5186,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_duesenberg_ver01:data:sn85049554:00416159488:1903101501:0322"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5461,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_duesenberg_ver01:data:sn85049554:00416159488:1903101501:0323"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5804,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_duesenberg_ver01:data:sn85049554:00416159488:1903101501:0324"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6172,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_duesenberg_ver01:data:sn85049554:00416159488:1903101501:0325"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5104,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_duesenberg_ver01:data:sn85049554:00416159488:1903101501:0326"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4276,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_duesenberg_ver01:data:sn85049554:00416159488:1903101501:0327"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5169,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_duesenberg_ver01:data:sn85049554:00416159488:1903101501:0328"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   7,
+   8
+  ],
+  "failed": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00465,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
