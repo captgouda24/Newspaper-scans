@@ -1,0 +1,362 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_3_n0160",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_3",
+ "title": "Official Automobile Blue Book 1920, vol. 3",
+ "year": 1920,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)",
+ "leaves": [
+  160,
+  161,
+  162,
+  163,
+  164,
+  165
+ ],
+ "extra_leaves": [
+  166,
+  167,
+  168
+ ],
+ "none_found": false,
+ "notes": "Note (a) on Route 55 prints Greenwood Lake at 9.8 (pages 1-2) although its header total is 7.7; kept as printed. Route 62 runs past the last core page and the extra pages hold only hotel ads.",
+ "routes": [
+  {
+   "route": "55a",
+   "origin": "Tuxedo",
+   "destination": "Greenwood Lake, N. Y.",
+   "total_mi": 7.7,
+   "reverse_route": "365",
+   "surface": "Asphalt-macadam all the way. A pretty drive thru timbered hills. This note may be used as a connection to Warwick and Montclair.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tuxedo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood Lake",
+     "mi": 9.8,
+     "page": 2,
+     "note": "book prints 9.8 although header total is 7.7",
+     "leaf": 161,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "58",
+   "origin": "New York City",
+   "destination": "Newburgh, N. Y.",
+   "total_mi": 57.6,
+   "reverse_route": "351",
+   "surface": "Via Dyckman St. Ferry, Englewood, Arcola, Paramus road, Ramsey, Suffern, Tuxedo, Southfield and Central Valley. Asphalt-macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Tuxedo",
+     "mi": 31.5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Southfield",
+     "mi": 35.6,
+     "printed_mi": 4.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 38.0,
+     "printed_mi": 6.5,
+     "note": "reset",
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Harriman",
+     "mi": 40.5,
+     "printed_mi": 9.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Central Valley",
+     "mi": 42.5,
+     "printed_mi": 11.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Mills",
+     "mi": 43.7,
+     "printed_mi": 12.2,
+     "note": "reset",
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Vailsgate",
+     "mi": 52.8,
+     "printed_mi": 21.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Newburgh",
+     "mi": 57.6,
+     "printed_mi": 26.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "59",
+   "origin": "Tuxedo",
+   "destination": "Palisades Park, N. Y.",
+   "total_mi": 18.8,
+   "reverse_route": "356",
+   "surface": "Asphalt macadam all the way. A very attractive drive across Palisade Park. The road goes over the wooded hills along many pretty lakes.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tuxedo",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Palisades Park",
+     "mi": 18.8,
+     "page": 2,
+     "leaf": 161,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "60",
+   "origin": "Tuxedo",
+   "destination": "West Point, N. Y.",
+   "total_mi": 25.1,
+   "reverse_route": "61",
+   "surface": "Via Southfield, Harriman Sta. and Central Valley. Asphalt-macadam practically all the way. A very good connection.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tuxedo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Southfield",
+     "mi": 4.1,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 6.5,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Central Valley",
+     "mi": 11.0,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Falls",
+     "mi": 23.3,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 25.1,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "61",
+   "origin": "West Point",
+   "destination": "Tuxedo, N. Y.",
+   "total_mi": 25.1,
+   "reverse_route": "60",
+   "surface": "Via Central Valley, Harriman Sta. and Southfield. Asphalt-macadam practically all the way. A very good connection.",
+   "complete": true,
+   "places": [
+    {
+     "name": "West Point",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Falls",
+     "mi": 1.8,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Central Valley",
+     "mi": 14.1,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 18.6,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Southfield",
+     "mi": 21.0,
+     "page": 3,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Tuxedo",
+     "mi": 25.1,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "62",
+   "origin": "New York City",
+   "destination": "West Point, N. Y.",
+   "total_mi": 49.7,
+   "reverse_route": "355",
+   "surface": "Via Fort Lee, Leonia, Englewood, Closter, Tappan, Orangeburg, Nyack, edge of Haverstraw and Palisades Park. All asphalt-macadam or macadam roads, except 2 miles entering Highland Falls.",
+   "complete": false,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewater",
+     "mi": 0.1,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Lee",
+     "mi": 2.1,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Leonia",
+     "mi": 3.6,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Englewood",
+     "mi": 5.9,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Tenafly",
+     "mi": 8.7,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Demarest",
+     "mi": 11.0,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Closter",
+     "mi": 12.2,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 14.1,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Tappan",
+     "mi": 15.9,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Orangeburg",
+     "mi": 17.7,
+     "page": 4,
+     "leaf": 163,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
