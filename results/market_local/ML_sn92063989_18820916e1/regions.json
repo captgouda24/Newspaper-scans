@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn92063989_18820916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10699,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_fleshgolem_ver02:data:sn92063989:00514153553:1882091601:0611"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9789,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_fleshgolem_ver02:data:sn92063989:00514153553:1882091601:0612"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5930,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_fleshgolem_ver02:data:sn92063989:00514153553:1882091601:0613"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12047,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_fleshgolem_ver02:data:sn92063989:00514153553:1882091601:0614"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92063989_18820916_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.745,
+    0.254,
+    0.861,
+    0.509
+   ],
+   "ocr_hint": "Hay\u2014Prime Timothy....... 70 @ 95\nStraw\u2014No. 1, Rye........... 0 @ &5\nHops\u2014State, 1851, choice ... 47 @ 48\nPork\u2014Mess, new, forexport 21 70 @2l %0\nLard\u2014City 5team.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
