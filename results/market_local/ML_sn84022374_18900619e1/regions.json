@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84022374_18900619e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11413,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895321:1890061901:0316"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13128,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895321:1890061901:0317"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10766,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895321:1890061901:0318"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7463,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895321:1890061901:0319"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18900619_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.04,
+    0.692,
+    0.157,
+    0.817
+   ],
+   "ocr_hint": "(Yacked Wheat- ; \u2022 r :b '* Hry s-dt. 2.00*3-00\noat Meal\u2014per .t* \"\u25a0> t a.\u2014jwr t. r.\nMeal\u2014per bu >?\"'*, * 75\nCorn\u2014p* r bu '*'25\nBarley\u2014i*er bu 7 . |. .!\u2022 6-V.aT.i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
