@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85042460_18870515e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom of the flagged region on page 7 (box 0.168,0.266,0.309,0.577) could not be fetched. loc.gov returned HTTP 429 on every retry in two attempts, so no image was seen. The OCR hint looks like a grain/feed price list ('Cracked Corn 1 15 asked', 'Ground barley 1.15 asked', 'Rolled Barley 1 10 asked', 'Calcutta spot'), probably the Los Angeles produce market, so it is likely a real market report. Empty reports is NOT a finding of no market: please re-queue this issue."
+}
