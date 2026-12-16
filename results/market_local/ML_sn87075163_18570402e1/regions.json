@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn87075163_18570402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4919,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5046,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6638,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6793,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075163_18570402_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.208,
+    0.463,
+    0.365,
+    0.611
+   ],
+   "ocr_hint": "Oats 7\nPotatoes, l,f0\nPeachm, dried, u no\nfinoked Hums, 1011(15\nShoulders, 8(0-10\nSides, for 10\nSi'inir, ii m.in\nSalt, l sack, i!2\nSoap 4 MS\nTallow, 12\nTea, Y. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075163_18570402_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.21,
+    0.077,
+    0.366,
+    0.2
+   ],
+   "ocr_hint": "COFFEE Cnminon at 11c.\nWHEAT lied at il,05eil.0j White at 1,13\nCOUX No change.\nBYE Firm nl sc.\nBABMEY-Kall barley 0111,55(21,05.\nOATS U-.U.-e.\nHAY KtlcaoluO tun",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00372,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
