@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85067106_18960828e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the only flagged region (page 1, box 0.814,0.394,0.965,0.538) failed twice with HTTP 429 Too Many Requests from loc.gov (fetch_page_tiles.py printed FAILED). No image was opened, so pages_checked is empty. The OCR hint ('Country Produce Bought and sold ... RANDOLPH, KANSAS', 'KANSAS CAFE') suggests a store ad, but this was not checked against the image. Needs a re-read."
+}
