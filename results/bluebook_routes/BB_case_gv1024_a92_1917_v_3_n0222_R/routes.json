@@ -1,0 +1,587 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0222_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  222,
+  223,
+  224,
+  225,
+  226,
+  227
+ ],
+ "extra_leaves": [
+  228,
+  229,
+  230
+ ],
+ "none_found": false,
+ "notes": "Hammonton on Route 220 is passed in text without its own figure and no left-column total, so mi is null.",
+ "routes": [
+  {
+   "route": "214",
+   "origin": "Asbury Park",
+   "destination": "Perth Amboy, N. J.",
+   "total_mi": 38.2,
+   "reverse_route": "56",
+   "surface": "Via Long Branch, Seabright, Highlands, Atlantic Highlands, Keansburg and Keyport. An option to Routes 201 and 213. Macadam and gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Asbury Park",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Allenhurst",
+     "mi": 1.3,
+     "page": 1,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Deal",
+     "mi": 3.3,
+     "page": 1,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "West End",
+     "mi": 4.9,
+     "page": 1,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Long Branch",
+     "mi": 6.4,
+     "page": 1,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Seabright",
+     "mi": 10.8,
+     "page": 2,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Highlands",
+     "mi": 13.3,
+     "page": 2,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Atlantic Highlands",
+     "mi": 17.5,
+     "page": 2,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Keansburg",
+     "mi": 24.5,
+     "page": 2,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Keyport",
+     "mi": 28.4,
+     "page": 2,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "So. Amboy",
+     "mi": 34.8,
+     "page": 2,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Perth Amboy",
+     "mi": 38.2,
+     "page": 2,
+     "leaf": 223,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "215",
+   "origin": "Asbury Park",
+   "destination": "Lakewood, N. J.",
+   "total_mi": 18.0,
+   "reverse_route": "228",
+   "surface": "Connecting route via Farmingdale. Option in Route 216. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Asbury Park",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Farmingdale",
+     "mi": 9.6,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 18.0,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "216",
+   "origin": "Asbury Park",
+   "destination": "Lakewood, N. J.",
+   "total_mi": 20.2,
+   "reverse_route": "229",
+   "surface": "Via Ocean Grove, Bradley Beach, Avon-by-the-Sea, Belmar, Spring Lake, Sea Girt, Manasquan, Point Pleasant and Burrsville. Gravel roads practically all the way. Option in Route 215.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Asbury Park",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean Grove",
+     "mi": 0.8,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Bradley Beach",
+     "mi": 1.5,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Avon-by-the-Sea",
+     "mi": 2.3,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Belmar",
+     "mi": 3.1,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Lake",
+     "mi": 5.0,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Sea Girt",
+     "mi": 7.4,
+     "page": 3,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Manasquan",
+     "mi": 8.1,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Point Pleasant",
+     "mi": 10.6,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "West Point Pleasant",
+     "mi": 11.4,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Burrsville",
+     "mi": 15.0,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 20.2,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "219",
+   "origin": "Lakewood, N. J.",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 57.3,
+   "reverse_route": "288",
+   "surface": "Via New Egypt, Pemberton, Mt. Holly and Moorestown. An option to Route 221. Gravel and macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lakewood",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Cassville",
+     "mi": 10.5,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "New Egypt",
+     "mi": 18.5,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Cookstown",
+     "mi": 21.0,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Wrightstown",
+     "mi": 23.8,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Lewistown",
+     "mi": 26.6,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Pemberton",
+     "mi": 29.7,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Holly",
+     "mi": 36.2,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Masonville",
+     "mi": 40.5,
+     "page": 4,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Moorestown",
+     "mi": 45.0,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Parry",
+     "mi": 48.6,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Morrisville",
+     "mi": 50.5,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Camden",
+     "mi": 55.9,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 57.3,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "220",
+   "origin": "Beach Haven, N. J.",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 78.2,
+   "reverse_route": "289",
+   "surface": "Via Manahawkin, New Gretna, Hammonton, Haddon Heights and Camden. Macadam and gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Beach Haven",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Beach Haven Terrace",
+     "mi": 1.9,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Peahala",
+     "mi": 3.5,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Ship Bottom",
+     "mi": 4.7,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Manahawkin",
+     "mi": 12.6,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Run",
+     "mi": 13.6,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Mayetta",
+     "mi": 14.2,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "West Creek",
+     "mi": 17.1,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Parkertown",
+     "mi": 18.2,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Tuckerton",
+     "mi": 20.6,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "New Gretna",
+     "mi": 26.8,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Wading River",
+     "mi": 30.6,
+     "page": 5,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Green Bank",
+     "mi": 35.7,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Batsto",
+     "mi": 39.9,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Nesco",
+     "mi": 42.9,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Hammonton",
+     "mi": null,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Ancora",
+     "mi": 52.8,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 78.2,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "221",
+   "origin": "Lakewood, N. J.",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 59.0,
+   "reverse_route": "287",
+   "surface": "Via Lakehurst, Browns Mill, Pemberton and Mt. Holly. An option to Route 219. All gravel and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lakewood",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Lakehurst",
+     "mi": 9.4,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Browns Mills",
+     "mi": 26.2,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Pemberton",
+     "mi": 31.4,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 59.0,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "222",
+   "origin": "Lakewood",
+   "destination": "Trenton, N. J.",
+   "total_mi": 37.6,
+   "reverse_route": "172",
+   "surface": "Via New Egypt and Bordentown. Nearly all macadam and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lakewood",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "New Egypt",
+     "mi": 18.5,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Jacobstown",
+     "mi": 21.6,
+     "page": 6,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Bordentown",
+     "mi": 30.5,
+     "page": 7,
+     "leaf": 228,
+     "printed_page": null
+    },
+    {
+     "name": "Trenton",
+     "mi": 37.6,
+     "page": 7,
+     "leaf": 228,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
