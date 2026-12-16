@@ -1,0 +1,131 @@
+{
+ "issue": "ML_gasn89053738_18710201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4182,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5406,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3390,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4346,
+   "ocr_real_words": 0.698,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053738_18710201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.183,
+    0.329,
+    0.406,
+    0.444
+   ],
+   "ocr_hint": "\u201cOuts 65 to 7. Rye $1 20. Barley |G eerre\nBULK MGAT\u2014Cicar sides 13; clear\nFLOUR\u2014Extra $6.50; Super $6 00; Fancy TIO: Adarees,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053738",
+  "source_title_id": "sn89053738",
+  "source_title": "Daily Atlanta intelligencer.",
+  "town": "Atlanta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053738e1_18710201",
+  "source_shard": "20261216-032417_00218",
+  "pages": [
+   1,
+   3,
+   4
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_adi1871_ver01%2Fdata%2Fadi1871_1871-02-01_1%2F0001.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_adi1871_ver01%2Fdata%2Fadi1871_1871-02-01_1%2F0003.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_adi1871_ver01%2Fdata%2Fadi1871_1871-02-01_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053738",
+  "county": "Fulton",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053738/1871-02-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00216,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
