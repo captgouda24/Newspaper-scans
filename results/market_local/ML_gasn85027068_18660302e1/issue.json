@@ -1,0 +1,616 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn85027068_18660302e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.545,
+    0.135,
+    0.568
+   ],
+   "distant": true,
+   "heading": "COMMERCIAL. New York, Feb. 27",
+   "market_place": "New York",
+   "date_text": "Feb. 27",
+   "source_text": null,
+   "note": "cotton and gold wire item",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 847.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.567,
+    0.135,
+    0.586
+   ],
+   "distant": false,
+   "heading": "COMMERCIAL. Nashville, Feb. 25",
+   "market_place": "Nashville",
+   "date_text": "Feb. 25",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "32 to 36 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Nashville",
+    "state": "GA",
+    "lat": 31.2074197,
+    "lon": -83.2501548,
+    "miles": 80.6,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.585,
+    0.135,
+    0.603
+   ],
+   "distant": true,
+   "heading": "COMMERCIAL. Cincinnati, Feb. 24",
+   "market_place": "Cincinnati",
+   "date_text": "Feb. 24",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 506.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.602,
+    0.135,
+    0.614
+   ],
+   "distant": false,
+   "heading": "COMMERCIAL. Mobile, Feb. 24",
+   "market_place": "Mobile",
+   "date_text": "Feb. 24",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "42@43c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mobile",
+    "state": "AL",
+    "lat": 30.6943566,
+    "lon": -88.0430541,
+    "miles": 225.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.615,
+    0.2,
+    0.772
+   ],
+   "distant": false,
+   "heading": "Dawson Prices Current.",
+   "market_place": "Dawson",
+   "date_text": "Corrected Weekly",
+   "source_text": "Corrected Weekly by W. F. ORR.",
+   "note": "left column commodity names partly lost in the binding gutter; bracketed letters are reconstructions",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "[Cott]on",
+     "grade_text": null,
+     "price_text": "28 a 31",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]ver",
+     "grade_text": null,
+     "price_text": "30 a 35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[De]Laines",
+     "grade_text": null,
+     "price_text": "35 a 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Lan]caster",
+     "grade_text": null,
+     "price_text": "40 a 45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Sh]eeting",
+     "grade_text": null,
+     "price_text": "35 a37½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[F]actory Yarns",
+     "grade_text": null,
+     "price_text": "350 a [4]00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[L]ard",
+     "grade_text": null,
+     "price_text": "[2]0 a 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Co]rn",
+     "grade_text": null,
+     "price_text": "1 25a1 35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Ri]ce",
+     "grade_text": null,
+     "price_text": "15 a 18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Su]gar",
+     "grade_text": "Brown",
+     "price_text": "20 a 28",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Co]ffee Sugar",
+     "grade_text": null,
+     "price_text": "30 a 33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Sy]rup",
+     "grade_text": "cane",
+     "price_text": "75 a 80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Sy]rup",
+     "grade_text": "sorghum",
+     "price_text": "40 a 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Ba]gging",
+     "grade_text": "Kent'y",
+     "price_text": "40 a 45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Ba]gging",
+     "grade_text": "Gunny",
+     "price_text": "45 a 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[R]ope",
+     "grade_text": null,
+     "price_text": "25 a 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[C]andles",
+     "grade_text": "Star",
+     "price_text": "35 a 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[T]allow",
+     "grade_text": null,
+     "price_text": "12½a 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[D]ried Fruit",
+     "grade_text": null,
+     "price_text": "10 a 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[T]obacco",
+     "grade_text": null,
+     "price_text": "50 a1 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[S]nuff",
+     "grade_text": null,
+     "price_text": "1 00 a1 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Whiskey",
+     "grade_text": null,
+     "price_text": "3 00 a 3 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[C]opperas",
+     "grade_text": null,
+     "price_text": "10 a 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[S]oda",
+     "grade_text": null,
+     "price_text": "18 a 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[P]utty",
+     "grade_text": null,
+     "price_text": "18 a 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Gold",
+     "grade_text": null,
+     "price_text": "35 a 40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Prints",
+     "grade_text": null,
+     "price_text": "30 a 33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Scotch Ginghms",
+     "grade_text": null,
+     "price_text": "60 a 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coats' Thread",
+     "grade_text": null,
+     "price_text": "125a150",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Osnaburgs",
+     "grade_text": null,
+     "price_text": "34 a 35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": null,
+     "price_text": "20 a 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Ex Fam.",
+     "price_text": "15½ a 18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Superfine",
+     "price_text": "13 a 16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": null,
+     "price_text": "1 50 a2 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": null,
+     "price_text": "38 a 40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Candy",
+     "grade_text": null,
+     "price_text": "50 a 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": null,
+     "price_text": "30 a 40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": null,
+     "price_text": "4 a 4½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mackerel",
+     "grade_text": null,
+     "price_text": "15 a 16",
+     "per_text": "½bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sweet Potatoes",
+     "grade_text": null,
+     "price_text": "60 a 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "30 a 40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "20 a 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beeswax",
+     "grade_text": null,
+     "price_text": "20 a 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Soap, turp'ntine",
+     "grade_text": null,
+     "price_text": "20 a 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Nails",
+     "grade_text": null,
+     "price_text": "13 a 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Shot",
+     "grade_text": null,
+     "price_text": "20 a 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Powder",
+     "grade_text": null,
+     "price_text": "60 a 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lead",
+     "grade_text": null,
+     "price_text": "20 a 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Kerosine",
+     "grade_text": null,
+     "price_text": "150 a 200",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Glass",
+     "grade_text": null,
+     "price_text": "9 a 11",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dawson",
+    "state": "GA",
+    "lat": 31.7735001,
+    "lon": -84.4465827,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Fetched 3 extra zooms of the COMMERCIAL column and Dawson Prices Current. Left-column commodity names of Prices Current are cut by the gutter; reconstructed letters in brackets. Store ads mentioning 'market price' and a wholesale stock list (Solomon) are not market reports."
+}
