@@ -1,0 +1,370 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_9_n0616",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_9",
+ "title": "Official Automobile Blue Book 1920, vol. 9",
+ "year": 1920,
+ "volume": "9",
+ "region": "Pacific Northwest: WA, OR, MT, BC",
+ "leaves": [
+  616,
+  617,
+  618,
+  619,
+  620,
+  621
+ ],
+ "extra_leaves": [
+  622,
+  623,
+  624
+ ],
+ "none_found": false,
+ "notes": "Page 6 and 8 columns partly cut off at right edge. Routes 781 and 784 begin mid-page; 781 and 784 route pages continue past page boundaries. Page numbers in places follow the task's page list; Route 781's directions are partly missing from provided pages.",
+ "routes": [
+  {
+   "route": "776",
+   "origin": "Banff",
+   "destination": "Lake Minnewauka, Alta.",
+   "total_mi": 8.0,
+   "reverse_route": "",
+   "surface": "Via Bankhead. Gravel road all the way. There are some very beautiful views to be had on this trip. Caution should be used on the entire route as there are some very steep grades and sharp turns.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Banff",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Minnewauka",
+     "mi": 8.0,
+     "page": 1,
+     "leaf": 616,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "777",
+   "origin": "Banff",
+   "destination": "Lake Louise, Alberta",
+   "total_mi": 36.3,
+   "reverse_route": "780",
+   "surface": "Via Johnson canyon, Castle and Elden Sta. Gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Banff",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Louise",
+     "mi": 36.3,
+     "page": 4,
+     "leaf": 619,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "780",
+   "origin": "Lake Louise",
+   "destination": "Banff, Alberta",
+   "total_mi": 36.3,
+   "reverse_route": "777",
+   "surface": "Via Elden Sta., Castle Sta. and Johnson canyon. Gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lake Louise",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Banff",
+     "mi": 36.3,
+     "page": 4,
+     "leaf": 619,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "781",
+   "origin": "Banff",
+   "destination": "Calgary, Alberta",
+   "total_mi": 85.9,
+   "reverse_route": "774",
+   "surface": "Via Anthracite, Canmore, Exshaw and Cockrane. First 31 miles gravel; balance graded dirt with some stretches of gravel. Summary: 31 miles gravel; 55 miles graded dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Banff",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Cockrane",
+     "mi": 62.6,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Calgary",
+     "mi": 85.9,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "783",
+   "origin": "Calgary",
+   "destination": "Macleod, Alberta",
+   "total_mi": 117.8,
+   "reverse_route": "731",
+   "surface": "Via Okotoks, High river, Nanton and Claresholm. Gravelly dirt road all the way; bad when wet.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Calgary",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Midnapore",
+     "mi": 8.9,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "De Winton",
+     "mi": 16.4,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Okotoks",
+     "mi": 24.5,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "High River",
+     "mi": 39.3,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Nanton",
+     "mi": 59.7,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Parkland",
+     "mi": 70.6,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Stavely",
+     "mi": 77.7,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Claresholm",
+     "mi": 89.6,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Granum",
+     "mi": 103.2,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Macleod",
+     "mi": 117.8,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "784",
+   "origin": "Macleod, Alberta",
+   "destination": "Lake McDermott, Glacier Nat'l Park, Mont.",
+   "total_mi": 96.8,
+   "reverse_route": "730",
+   "surface": "Graded dirt road to the international boundary line; natural dirt road to Babb P. O., then graded gravel to Lake McDermott.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Macleod",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Cardston",
+     "mi": 46.8,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Aetna",
+     "mi": 54.1,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Kimball",
+     "mi": 59.4,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Babb P. O.",
+     "mi": 84.0,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Lake McDermott",
+     "mi": 96.8,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "787",
+   "origin": "Calgary",
+   "destination": "Lethbridge, Alberta",
+   "total_mi": 147.1,
+   "reverse_route": "769",
+   "surface": "Via Okotoks, High River, Vulcan, Champion, Carmangay, Barons and Noblesford. Gravelly dirt to High River; balance graded dirt. Summary: 108 miles graded dirt; 39.1 miles gravelly dirt. Thru rolling farming country. A section of the Black trail.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Calgary",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Midnapore",
+     "mi": 8.9,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "De Winton",
+     "mi": 16.4,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Okotoks",
+     "mi": 24.5,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Alder-syde",
+     "mi": 32.5,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "High River",
+     "mi": 39.3,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Vulcan",
+     "mi": 78.6,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Champion",
+     "mi": 94.5,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Carmangay",
+     "mi": 104.5,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Barons",
+     "mi": 115.3,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Noblesford",
+     "mi": 123.8,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Lethbridge",
+     "mi": 147.1,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
