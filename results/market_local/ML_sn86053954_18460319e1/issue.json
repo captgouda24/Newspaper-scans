@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86053954_18460319e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: no zoom images were pre-fetched (pages/ holds only screen folders) and the zoom fetch command (fetch_page_tiles.py --zoom) was denied permission in this session, so no region could be viewed. The OCR hints suggest real market reports: p2 box [0.432,0.788,0.819,0.92] a flour/grain prices paragraph (probably Philadelphia or New York; check), p3 [0.428,0.729,0.549,0.819] 'Country Produce.', p3 [0.75,0.039,0.954,0.347] a multi-column price table (clover seed, timothy, barley, oats, flax seed, butter...). Needs re-reading with images."
+}
