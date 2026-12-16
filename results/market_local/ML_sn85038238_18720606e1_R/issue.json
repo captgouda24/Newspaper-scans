@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038238_18720606e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 4, box 0.74,0.045,0.848,0.145) FAILED after 5 retries (HTTP 503 from loc.gov). No image was seen, so pages_checked is empty and reports is empty only because nothing could be checked. The OCR hint ('GOOD MARKETS. / THE NORTHERN PACIFIC RAIL...') suggests a Northern Pacific Railroad bond/land advertisement rather than a market report, but this is unverified. Needs a re-run once the image service is available."
+}
