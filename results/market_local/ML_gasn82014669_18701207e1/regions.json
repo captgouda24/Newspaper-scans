@@ -1,0 +1,147 @@
+{
+ "issue": "ML_gasn82014669_18701207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5074,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5468,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5991,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4888,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82014669_18701207_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.226,
+    0.662,
+    0.981,
+    0.789
+   ],
+   "ocr_hint": "Country Produce, posite. -\nWILEY F. HOOD. way station.\u2019\nthe, publle te may \u2014your voive trembles.\u2019 a scarcely andible| \"om cetiahis range, pitying tacttne my | a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn82014669_18701207_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.72,
+    0.407,
+    0.875,
+    0.494
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn82014669_18701207_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.729,
+    0.964,
+    0.924
+   ],
+   "ocr_hint": "\u2018Too prices paid, ether in goods\nwien i you What sro city af, the\u2019 Novi6\nFRESH NORFOLK OYSTERS! |-\"*si\nHE undetsi; ed\nBOLOGNA SAUSAGES, \u2018Send name and address t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014669",
+  "source_title_id": "sn82014669",
+  "source_title": "The Southern watchman.",
+  "town": "Athens",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014669e1_18701207",
+  "source_shard": "20261216-032417_00218",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_swm1870_ver01%2Fdata%2Fswm1870_1870-12-07_1%2F0001.jp2/full/2600,/0/default.jpg",
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_swm1870_ver01%2Fdata%2Fswm1870_1870-12-07_1%2F0002.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014669",
+  "county": "Clarke",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014669/1870-12-07/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
