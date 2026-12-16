@@ -1,0 +1,187 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_9_n0292",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_9",
+ "title": "Official Automobile Blue Book 1920, vol. 9",
+ "year": 1920,
+ "volume": "9",
+ "region": "Pacific Northwest: WA, OR, MT, BC",
+ "leaves": [
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298
+ ],
+ "extra_leaves": [
+  299,
+  300,
+  301
+ ],
+ "none_found": false,
+ "notes": "Route 325 continues onto page 8 (extra), where it ends at Tacoma; Hylebos P. O. and Ashford (Route 324) have no figure of their own, so Hylebos uses the entry total and Ashford is null.",
+ "routes": [
+  {
+   "route": "322",
+   "origin": "Tacoma",
+   "destination": "Seattle, Wash.",
+   "total_mi": 31.8,
+   "reverse_route": "232",
+   "surface": "Via High Line Road. Gravel and brick practically all the way. A shorter and very good option to Route 321, following closely along Puget sound on a low range of hills.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tacoma",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Hylebos P. O.",
+     "mi": 5.5,
+     "page": 2,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Des Moines",
+     "mi": 16.2,
+     "page": 2,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Seattle",
+     "mi": 31.8,
+     "page": 2,
+     "leaf": 293,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "324",
+   "origin": "Tacoma",
+   "destination": "Mt. Rainier National Park, Wash.",
+   "total_mi": 77.4,
+   "reverse_route": "325",
+   "surface": "Via Elbe and Ashford. First 23 miles macadam and concrete, then gravel to park boundary. Fine state road within park limits.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tacoma",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Spanaway",
+     "mi": 10.1,
+     "page": 2,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 25.8,
+     "page": 2,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "La Grande",
+     "mi": 33.8,
+     "page": 2,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Elbe",
+     "mi": 43.5,
+     "page": 2,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Ashford",
+     "mi": null,
+     "page": 2,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Rainier National Park",
+     "mi": 77.4,
+     "page": 3,
+     "leaf": 294,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "325",
+   "origin": "Mt. Rainier National Park",
+   "destination": "Tacoma, Wash.",
+   "total_mi": 77.4,
+   "reverse_route": "324",
+   "surface": "Via Ashford and Elbe. Fine state road to park limits; gravel road from park boundary; last 23 miles macadam and concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mt. Rainier National Park",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Ashford",
+     "mi": 25.9,
+     "page": 5,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Elbe",
+     "mi": 33.9,
+     "page": 8,
+     "leaf": 299,
+     "printed_page": null
+    },
+    {
+     "name": "La Grande",
+     "mi": 43.6,
+     "page": 8,
+     "leaf": 299,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 51.6,
+     "page": 8,
+     "leaf": 299,
+     "printed_page": null
+    },
+    {
+     "name": "Spanaway",
+     "mi": 67.3,
+     "page": 8,
+     "leaf": 299,
+     "printed_page": null
+    },
+    {
+     "name": "Tacoma",
+     "mi": 77.4,
+     "page": 8,
+     "leaf": 299,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
