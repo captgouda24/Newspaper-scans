@@ -1,0 +1,146 @@
+<title>Ohio motor routes by year</title>
+<meta name="claude:search" content="An interactive map of Ohio showing the town-to-town motor routes printed in the Automobile Blue Book touring guides, one edition year at a time. Click a year, or use the arrow keys, to see links added or dropped since the previous full edition, or switch to colour by the road surface the guide describes. Looks like a survey map with a year selector and a margin legend; a historical road-network time-lapse.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6eef0);--mute:light-dark(#5b6b73,#93a6ad);
+--land:light-dark(#fbfbf2,#10242e);--out:light-dark(#e9efe6,#0a1820);--line:light-dark(#a8551b,#c9874f);
+--road:light-dark(#13242e,#cfdde2);--new:#d6127e;--drop:light-dark(#9aa7ad,#55666d);
+--pv:light-dark(#b0261c,#ff6b5e);--mc:light-dark(#d08a12,#f2b544);--dt:light-dark(#8a7a5c,#a8977a);--un:light-dark(#b8c2c6,#45555c);
+--btn:light-dark(#ffffff,#16303c);--btnb:light-dark(#cfd8d6,#2a4552)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{padding-block:clamp(18px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4.4vw,50px);line-height:1.05;margin:0 0 8px}
+.lede{color:var(--mute);max-width:68ch;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.map{background:var(--out);border-radius:6px;position:relative}
+svg{display:block;width:100%;height:auto}
+.years{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.years button,.seg button,.nav button{font:600 15px Overpass,system-ui,sans-serif;min-height:44px;padding:0 12px;border-radius:6px;border:1px solid var(--btnb);background:var(--btn);color:var(--ink);cursor:pointer}
+.years button{display:flex;flex-direction:column;justify-content:center;line-height:1.1;min-width:58px}
+.years button small{font-weight:400;font-size:12px;color:var(--mute)}
+.years button.part{opacity:.55;border-style:dashed}
+.years button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);opacity:1}
+.years button[aria-pressed=true] small{color:inherit}
+button:focus-visible{outline:3px solid var(--new);outline-offset:2px}
+.panel{display:grid;gap:16px}
+.big{font-weight:800;font-size:44px;line-height:1}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat div span{display:block;color:var(--mute);font-size:13px}
+.stat b{font-size:24px;font-weight:800}
+.seg,.nav{display:flex;gap:6px}.seg button,.nav button{flex:1}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.key{display:grid;gap:6px;font-size:14px}
+.key i{display:inline-block;width:26px;height:0;border-top:3px solid;vertical-align:middle;margin-right:8px}
+.note{font-size:14px;color:var(--mute);border-top:1px solid var(--btnb);padding-top:12px}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:4px 8px;border-radius:4px;white-space:nowrap}
+.bars{display:grid;gap:4px;font-size:13px}
+.bars div{display:grid;grid-template-columns:40px 1fr 44px;gap:8px;align-items:center}
+.bars s{display:block;height:10px;background:var(--road);text-decoration:none;border-radius:2px}
+.bars .part s{background:var(--drop)}
+.status{color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:no-preference){path.e{transition:opacity .25s}}
+</style>
+
+<div class="wrap">
+<h1>Ohio's motor routes, edition by edition</h1>
+<p class="lede">Every town-to-town link printed in the Automobile Blue Book's Ohio routes, as read from the page images and placed on GNIS town locations. Click a year (or use the arrow keys) to see what each edition adds.</p>
+<div class="years" id="years" role="group" aria-label="Edition year"></div>
+<div class="grid">
+  <div class="map" id="mapbox"><svg id="svg" role="img" aria-label="Map of Ohio motor routes"></svg><div class="tip" id="tip" hidden></div><p class="status" id="status" style="padding:12px;margin:0">Loading route data…</p></div>
+  <div class="panel">
+    <div><div class="big" id="yr">1911</div><div class="status" id="vol"></div></div>
+    <div class="stat">
+      <div><span>Town links</span><b id="sLinks">–</b></div>
+      <div><span>Towns</span><b id="sTowns">–</b></div>
+      <div><span>New since last full edition</span><b id="sNew" style="color:var(--new)">–</b></div>
+      <div><span>Not printed again</span><b id="sDrop">–</b></div>
+    </div>
+    <div class="nav"><button id="prev" type="button">&larr; Earlier</button><button id="next" type="button">Later &rarr;</button></div>
+    <div class="seg" role="group" aria-label="Colour by"><button id="mChange" type="button" aria-pressed="true">Changes</button><button id="mSurf" type="button" aria-pressed="false">Surface</button></div>
+    <div class="key" id="key"></div>
+    <div class="bars" id="bars"></div>
+    <p class="note">Full editions are the years with a Middle West volume (vol. 4): 1911–15, 1917 and 1920. Dashed years show only Ohio routes that reach in from other volumes, so the comparison skips them. Growth here is growth of the guide's coverage, which follows motoring and road improvement but is not a census of roads. Surface is read from each route's summary paragraph, so a route that is partly paved counts as paved. Machine transcription, not hand-checked.</p>
+  </div>
+</div>
+</div>
+
+<script>
+{
+const FULL=[1911,1912,1913,1914,1915,1917,1920];
+const VOLNAME={case_gv1024_a92_1911_v_4:0,baskes_gv1024_a92_1911_v_4:0};
+const $=id=>document.getElementById(id);
+const svg=$('svg'),tip=$('tip');
+let D=null,year=1911,mode='change';
+const fmt=n=>n.toLocaleString('en-US');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function prevFull(y){let p=null;for(const f of FULL)if(f<y)p=f;return p}
+function proj(){const[x0,x1,y0,y1]=D.box,k=Math.cos((y0+y1)/2*Math.PI/180),W=1000,H=Math.round(W*(y1-y0)/((x1-x0)*k));
+  return{W,H,f:(lon,lat)=>[((lon-x0)/(x1-x0)*W).toFixed(1),((y1-lat)/(y1-y0)*H).toFixed(1)]}}
+const CITIES=['Cleveland','Columbus','Cincinnati','Toledo','Dayton','Akron','Youngstown','Canton','Zanesville','Lima','Marietta','Sandusky','Mansfield','Portsmouth','Chillicothe','Steubenville'];
+
+function draw(){
+  if(!D)return;
+  const P=proj(),Y=D.years[year]||{edges:[],volumes:{}},pf=prevFull(year),PY=pf?D.years[pf]:null;
+  const cur=new Set(Y.edges.map(e=>e[0]+'-'+e[1])),prev=new Set(PY?PY.edges.map(e=>e[0]+'-'+e[1]):[]);
+  svg.setAttribute('viewBox',`0 0 ${P.W} ${P.H}`);
+  const st=D.states.map(s=>{const d='M'+s.p.map(q=>P.f(q[0],q[1]).join(',')).join('L')+'Z';
+    return `<path d="${d}" fill="${s.n==='Ohio'?'var(--land)':'none'}" stroke="var(--line)" stroke-width="${s.n==='Ohio'?2:1}" stroke-opacity=".7"/>`}).join('');
+  const seg=e=>{const a=D.nodes[e[0]],b=D.nodes[e[1]];const p=P.f(a[0],a[1]),q=P.f(b[0],b[1]);return `M${p}L${q}`};
+  let lines='',dropped=0,added=0;
+  if(PY&&FULL.includes(year)){
+    for(const e of PY.edges){const k=e[0]+'-'+e[1];if(!cur.has(k)){dropped++;if(mode==='change')lines+=`<path class="e" d="${seg(e)}" stroke="var(--drop)" stroke-width="1.4" stroke-dasharray="4 3" data-k="${k}"/>`}}
+  }
+  for(const e of Y.edges){const k=e[0]+'-'+e[1],isNew=PY&&!prev.has(k);if(isNew)added++;
+    const col=mode==='surf'?({p:'var(--pv)',m:'var(--mc)',d:'var(--dt)',u:'var(--un)'}[e[3]]):(isNew&&FULL.includes(year)?'var(--new)':'var(--road)');
+    const w=mode==='change'&&isNew&&FULL.includes(year)?2.6:1.6;
+    lines+=`<path class="e" d="${seg(e)}" stroke="${col}" stroke-width="${w}" data-k="${k}" data-m="${e[2]??''}"/>`}
+  const towns=new Set();Y.edges.forEach(e=>{towns.add(e[0]);towns.add(e[1])});
+  const dots=[...towns].map(i=>{const n=D.nodes[i],p=P.f(n[0],n[1]);return `<circle cx="${p[0]}" cy="${p[1]}" r="1.8" fill="var(--road)"/>`}).join('');
+  const labs=Object.values(D.nodes).filter(n=>CITIES.includes(n[2])).filter((n,i,a)=>a.findIndex(m=>m[2]===n[2])===i).map(n=>{const p=P.f(n[0],n[1]);
+    const R=+p[0]>P.W-120;return `<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="var(--bg)" stroke="var(--road)" stroke-width="1.5"/><text x="${R?+p[0]-7:+p[0]+7}" text-anchor="${R?'end':'start'}" y="${+p[1]-6}" font-size="17" font-weight="600" fill="var(--ink)" paint-order="stroke" stroke="var(--land)" stroke-width="4">${esc(n[2])}</text>`}).join('');
+  svg.innerHTML=st+`<g fill="none" stroke-linecap="round">${lines}</g>`+dots+labs;
+  $('status').hidden=true;
+  $('yr').textContent=year;
+  const vols=Object.keys(Y.volumes);
+  $('vol').textContent=FULL.includes(year)?`Full edition (Middle West volume)${pf?', compared with '+pf:''}`:(vols.length?'Partial: only routes reaching in from other volumes':'No Ohio routes in the volumes read for this year');
+  $('sLinks').textContent=fmt(Y.edges.length);$('sTowns').textContent=fmt(towns.size);
+  const cmp=FULL.includes(year)&&PY;
+  $('sNew').textContent=cmp?fmt(added):'–';$('sDrop').textContent=cmp?fmt(dropped):'–';
+  $('key').innerHTML=mode==='change'?
+    `<div><i style="border-color:var(--road)"></i>Printed this edition</div><div><i style="border-color:var(--new)"></i>New since ${pf??'—'}</div><div><i style="border-color:var(--drop);border-top-style:dashed"></i>In ${pf??'—'}, not printed now</div>`:
+    `<div><i style="border-color:var(--pv)"></i>Route text names brick, concrete or asphalt</div><div><i style="border-color:var(--mc)"></i>Macadam, stone or gravel</div><div><i style="border-color:var(--dt)"></i>Dirt, clay or sand only</div><div><i style="border-color:var(--un)"></i>Surface not stated</div>`;
+  document.querySelectorAll('#years button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.y===year)));
+  try{localStorage.setItem('ohYear',year);localStorage.setItem('ohMode',mode)}catch(e){}
+}
+
+function build(){
+  const ys=Object.keys(D.years).map(Number).filter(y=>D.years[y].edges.length>=10).sort();
+  $('years').innerHTML=ys.map(y=>`<button type="button" data-y="${y}" class="${FULL.includes(y)?'':'part'}" aria-pressed="false">${y}<small>${fmt(D.years[y].edges.length)} links</small></button>`).join('');
+  $('years').onclick=ev=>{const b=ev.target.closest('button');if(b){year=+b.dataset.y;draw()}};
+  const mx=Math.max(...ys.map(y=>D.years[y].edges.length));
+  $('bars').innerHTML=ys.map(y=>`<div class="${FULL.includes(y)?'':'part'}"><span>${y}</span><s style="width:${(D.years[y].edges.length/mx*100).toFixed(1)}%"></s><span>${fmt(D.years[y].edges.length)}</span></div>`).join('');
+  const step=d=>{const i=ys.indexOf(year);const j=Math.min(ys.length-1,Math.max(0,i+d));year=ys[j];draw()};
+  $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+  document.addEventListener('keydown',ev=>{if(ev.key==='ArrowLeft')step(-1);if(ev.key==='ArrowRight')step(1)});
+  try{const y=+localStorage.getItem('ohYear');if(ys.includes(y))year=y;const m=localStorage.getItem('ohMode');if(m==='surf'||m==='change')mode=m}catch(e){}
+  setMode(mode);
+}
+function setMode(m){mode=m;$('mChange').setAttribute('aria-pressed',String(m==='change'));$('mSurf').setAttribute('aria-pressed',String(m==='surf'));draw()}
+$('mChange').onclick=()=>setMode('change');$('mSurf').onclick=()=>setMode('surf');
+
+svg.addEventListener('pointermove',ev=>{const t=ev.target;if(!(t instanceof SVGPathElement)||!t.dataset.k){tip.hidden=true;return}
+  const[a,b]=t.dataset.k.split('-');const A=D.nodes[a],B=D.nodes[b];
+  tip.textContent=`${A[2]} to ${B[2]}${t.dataset.m?', '+t.dataset.m+' mi':''}`;
+  const r=$('mapbox').getBoundingClientRect();tip.style.left=Math.min(ev.clientX-r.left+12,r.width-180)+'px';tip.style.top=(ev.clientY-r.top+12)+'px';tip.hidden=false});
+svg.addEventListener('pointerleave',()=>tip.hidden=true);
+
+fetch('ohio_years.json').then(r=>r.json()).then(j=>{D=j;build()}).catch(()=>{$('status').textContent='Could not load the route data.'});
+}
+</script>

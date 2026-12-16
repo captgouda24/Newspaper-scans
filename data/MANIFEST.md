@@ -1019,6 +1019,7 @@ reduced to a role. Model readings (mostly Sonnet single-shot), not human-checked
 | `data/maps/bluebook_audit/geography_summary.json`, `followups_summary.json`, `match_by_volume.csv`, `unmatched_top_names.csv` | 30K | summary statistics (`03_geography.py`, `04_followups.py`) | main |
 | `data/maps/bluebook_audit/spotcheck_a.csv`, `spotcheck_b.csv` | 10K | 20-task page-image spot-check by Claude agents (not human) | main |
 | `data/maps/bluebook_audit/routes_header_on_extra_page.csv` | 30K | 441 routes whose first place is on an extra page (header outside the core pages) | main |
+| `output/bluebook_audit/demo/ohio_road_atlas.html`, `ohio_years.json` | 0.25M | year-by-year Ohio demo map of Blue Book links (edges from `edges.csv.gz`, state outlines from us-atlas@3.0.1, public domain Census boundaries); `output/bluebook_audit/code/05_demo_ohio.py` | main |
 
 ## Farmers' co-op entry dates and price sources (2026-12-16, main; `notes/coop_sources.md`)
 
