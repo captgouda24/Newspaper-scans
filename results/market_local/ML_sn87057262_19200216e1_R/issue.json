@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057262_19200216e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the one flagged region (page 3, box 0.574,0.072,0.988,0.596) failed twice, loc.gov kept returning HTTP 429 Too Many Requests on every retry. No image was opened, so the empty reports list does NOT mean the issue has no market report. The OCR hint shows a market column (corn futures, steers/cows/heifers/stockers prices; distant_hint true, probably Chicago wire plus maybe local Keokuk markets). Re-queue and read again."
+}
