@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_19050119e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: regions.json has no regions and lists all 8 pages in pages_without_ocr (foreign-language German paper; haiku screen failed, page image not fetched). Rule 4 overview fetches for pages 1 and 5 failed with HTTP 522 from tile.loc.gov after 5 retries each; the other pages were not tried. No page was viewed, so the empty reports list does not mean the issue has no market report. Re-run when the LoC image server is reachable."
+}
