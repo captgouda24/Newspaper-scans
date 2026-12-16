@@ -1,0 +1,132 @@
+{
+ "issue": "ML_gasn82015215_18590201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5331,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8577,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6326,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4190,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82015215_18590201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.055,
+    0.28,
+    0.267,
+    0.368
+   ],
+   "ocr_hint": "Markets. | with tle finally rejected.\nJan\nzeros, 31,1 P.\n;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82015215",
+  "source_title_id": "sn82015215",
+  "source_title": "Daily chronicle & sentinel.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82015215e1_18590201",
+  "source_shard": "20261215-225731_00196",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_augdailychronsen03_ver01%2Fdata%2Fsn82015215%2F11002798%2F1859020101%2F0101.jp2/full/2600,/0/default.jpg",
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_augdailychronsen03_ver01%2Fdata%2Fsn82015215%2F11002798%2F1859020101%2F0102.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82015215",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015215/1859-02-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00404,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
