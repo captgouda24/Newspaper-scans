@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86058542_18620815e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "notes": "NOT READ: all 8 pages had no OCR and no page images (regions.json: loc.gov issue lookup failed; haiku screen failed on every page). The rule-4 overview fetch (fetch_page_tiles.py --overview-only) was blocked because Bash permission was denied in this session, so no page was examined. The empty reports list means not checked, not that there is no market report. Re-queue this issue once loc.gov images can be fetched."
+}
