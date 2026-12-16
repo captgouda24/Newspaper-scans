@@ -1,0 +1,225 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1919_vol_6_n0750",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1919_vol_6",
+ "title": "Official Automobile Blue Book 1919, vol. 6",
+ "year": 1919,
+ "volume": "6",
+ "region": "Southeastern States",
+ "leaves": [
+  750,
+  751,
+  752,
+  753,
+  754,
+  755
+ ],
+ "extra_leaves": [
+  756,
+  757,
+  758
+ ],
+ "none_found": false,
+ "notes": "Route 747 lists Newport News at 0.0 and Norfolk at 10.0 after an odometer reset; rebased by adding 85.6. Route 748 continues onto page 7 (extra).",
+ "routes": [
+  {
+   "route": "745",
+   "origin": "Washington, D. C.",
+   "destination": "Richmond, Va.",
+   "total_mi": 133.5,
+   "reverse_route": "744",
+   "surface": "Via Alexandria, Fredericksburg and Spotsylvania. Macadam, gravel and 14 miles of extremely bad dirt road. This route follows the general line of the Old Telegraph Road thru one of the most historical sections of the South. The country traversed is rolling, and for many miles densely wooded.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Alexandria",
+     "mi": 8.9,
+     "page": 1,
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Accotink",
+     "mi": 19.1,
+     "page": 1,
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Lorton",
+     "mi": 23.2,
+     "page": 1,
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Occoquan",
+     "mi": 26.8,
+     "page": 2,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Dumfries",
+     "mi": 37.9,
+     "page": 2,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Garrisonville",
+     "mi": 48.2,
+     "page": 2,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Mountainview",
+     "mi": 54.8,
+     "page": 2,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Falmouth",
+     "mi": 62.8,
+     "page": 2,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Fredericksburg",
+     "mi": 64.2,
+     "page": 2,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Spotsylvania",
+     "mi": 75.3,
+     "page": 3,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Snell",
+     "mi": 79.3,
+     "page": 3,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Partlow",
+     "mi": 89.9,
+     "page": 3,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Chilesburg",
+     "mi": 93.6,
+     "page": 3,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Coatesville",
+     "mi": 103.8,
+     "page": 3,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 117.4,
+     "page": 3,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 133.5,
+     "page": 3,
+     "leaf": 752,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "747",
+   "origin": "Richmond",
+   "destination": "Norfolk, Va.",
+   "total_mi": 95.6,
+   "reverse_route": "748",
+   "surface": "Via Williamsburg and Newport News. First 3 miles asphalt and macadam; next 11 miles gravel; balance practically all rough dirt, sand and clay. This road below Williamsburg is impassable in wet weather. A better option is Route 761 to Emporia, combined with Route 701 to Norfolk. Thru rolling, farming and wooded country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Richmond",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Newport News",
+     "mi": 85.6,
+     "page": 6,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Norfolk",
+     "mi": 95.6,
+     "page": 6,
+     "printed_mi": 10.0,
+     "note": "reset",
+     "leaf": 755,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "748",
+   "origin": "Norfolk",
+   "destination": "Richmond, Va.",
+   "total_mi": 95.6,
+   "reverse_route": "747",
+   "surface": "Via Newport News. Practically all rough, sandy dirt and clay; impassable in wet weather, except last 14 miles, which is gravel and macadam. A much better option is Route 753 to Emporia, combined with Route 718 to Richmond. Thru rolling and farming country all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Norfolk",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Newport News",
+     "mi": 10.0,
+     "page": 7,
+     "leaf": 756,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 95.6,
+     "page": 7,
+     "leaf": 756,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

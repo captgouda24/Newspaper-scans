@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026593_18440725e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (p3 box 0.64,0.799,0.801,0.972) failed after 5 retries (HTTP 503 Service Unavailable), so no image was seen. OCR hint ('COUNTRY PRODUCE taken in exchange for goods at cash prices... highest market price at all times paid for WHEAT delivered at their mills. NORRIS &') looks like a merchant/mill ad, not a price list, but this is unverified. Re-queue for reading once the image server responds."
+}
