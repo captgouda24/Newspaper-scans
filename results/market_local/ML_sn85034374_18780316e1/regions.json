@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85034374_18780316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3881,
+   "ocr_real_words": 0.579,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.516,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295877996:1878031601:0755"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4607,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295877996:1878031601:0756"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3974,
+   "ocr_real_words": 0.654,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.607,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295877996:1878031601:0757"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3583,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295877996:1878031601:0758"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034374_18780316_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.438,
+    0.24,
+    0.71,
+    0.414
+   ],
+   "ocr_hint": "Dctttuo $1 25 .V.X $1 75, XXX 5 00 said city of Grccuvillo, Mississippi,\nCorn 48o53.\nOats , choice Galena 87c.\nMcal-2 35.\nHay ordinary $12, prime $11,\nLard, re ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
