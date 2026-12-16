@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84022982_18930520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4245,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_hubble_ver01:data:sn84022982:00513688660:1893052001:0883"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7212,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_hubble_ver01:data:sn84022982:00513688660:1893052001:0884"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5792,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_hubble_ver01:data:sn84022982:00513688660:1893052001:0885"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5681,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_hubble_ver01:data:sn84022982:00513688660:1893052001:0886"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022982_18930520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.423,
+    0.566,
+    0.566,
+    0.873
+   ],
+   "ocr_hint": "CATTLE\u2014Native Steers | 4 45 5 40\nCOTTON-Middlftu? 7W 7M\nFLOUR\u2014Winter Wheat 210 s 125\nWHEAT\u2014No. 2 Red 81\nCORN\u2014No. 2 51\nOATS-Western Mixed 85 \u00ae 38\nPORK\u2014New Mess. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022982_18930520_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.62,
+    0.532,
+    0.714,
+    0.636
+   ],
+   "ocr_hint": "PRODUCE.\nOsceola, Ark.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00462,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
