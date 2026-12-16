@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86079080_19061201e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions; regions.json lists pages 1, 3, 4 in pages_without_ocr (Haiku screen failed: page image not fetched), but the overview fetch (rule 4) could not run because Bash was denied in this session and no pre-fetched images were found. No page was read; issue needs re-reading. Page 2 was screened by Haiku only (no market regions)."
+}
