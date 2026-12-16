@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057096_19110803e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT VERIFIED FROM IMAGES: both zoom fetches (p2 and p9) failed with HTTP 503 from loc.gov after 5 retries, so no image was seen. Going by the OCR hints only, neither region looks like a market report: p2 [0.339,0.319,0.503,0.432] reads as a retail straw-hat sale ad, and p9 [0.35,0.835,0.508,0.947] as county crop acreage statistics for 1911. Because of that, pages_checked is left empty. Re-run once the images can be fetched."
+}
