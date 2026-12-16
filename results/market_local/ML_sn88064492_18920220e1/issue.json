@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064492_18920220e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: regions.json has no regions but lists pages 1-4 in pages_without_ocr (haiku screen failed: page image not fetched; keyword screen skipped as foreign-language paper). The rule-4 overview fetch (fetch_page_tiles.py --overview-only) was denied permission in this headless session, and no overview images exist in pages/ (index.json: s01 fetch_failed). No page was examined; issue needs re-reading once images can be fetched."
+}
