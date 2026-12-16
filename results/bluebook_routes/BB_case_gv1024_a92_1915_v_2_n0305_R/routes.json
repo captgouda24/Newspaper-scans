@@ -1,0 +1,278 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1915_v_2_n0305_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1915_v_2",
+ "title": "Official Automobile Blue Book 1915, vol. 2",
+ "year": 1915,
+ "volume": "2",
+ "region": "New England and Eastern Canada",
+ "leaves": [
+  305,
+  306,
+  307,
+  308,
+  309,
+  310
+ ],
+ "extra_leaves": [
+  311,
+  312,
+  313
+ ],
+ "none_found": false,
+ "notes": "Route 224 is a scenic loop that starts and ends at Washington Sq., Newport (0.0 and 16.5; the header gives no separate origin/destination). Note (a) on Route 222 has no header of its own and is not listed separately. Routes 225 and 226 have their headers on EXTRA pages and are left out.",
+ "routes": [
+  {
+   "route": "219",
+   "origin": "Providence, R. I.",
+   "destination": "Newport, R. I.",
+   "total_mi": 38.0,
+   "reverse_route": "222",
+   "surface": "The long route, via Fall River. All macadam, except thru the city. Owing to the fact that the Bristol Ferry only runs from about May 25th to Oct. 1st this is the only available route between the two cities for eight months in the year. For optional route to Fall River, via Barrington and Warren, see Note (a) on Route 215.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Providence",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "East Providence",
+     "mi": 2.6,
+     "page": 1,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Seekonk, Mass.",
+     "mi": 4.5,
+     "page": 1,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Luthers Corners",
+     "mi": 12.8,
+     "page": 1,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Swansea",
+     "mi": 14.9,
+     "page": 1,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Fall River",
+     "mi": 19.5,
+     "page": 1,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Globe Village, Mass.",
+     "mi": 20.9,
+     "page": 2,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Tiverton, R. I.",
+     "mi": 25.8,
+     "page": 2,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 38.0,
+     "page": 2,
+     "leaf": 306,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "221",
+   "origin": "Newport, R. I.",
+   "destination": "Providence, R. I.",
+   "total_mi": 28.6,
+   "reverse_route": "218",
+   "surface": "Via Bristol Ferry, available only in summer. At other seasons use Route 222 via Fall River. Nearly all macadam. Descriptive outline in Route 218.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Bristol",
+     "mi": 12.2,
+     "page": 2,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 16.4,
+     "page": 3,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 28.6,
+     "page": 3,
+     "leaf": 307,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "222",
+   "origin": "Newport, R. I.",
+   "destination": "Providence, R. I.",
+   "total_mi": 38.0,
+   "reverse_route": "219",
+   "surface": "Long route, via Fall River. All good macadam. Owing to the fact that the Bristol Ferry only runs from May 25th to Oct. 1st, this route is the only available connection eight months in the year. For optional route from Fall River to Providence, via Warren and Barrington, see Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Tiverton, R. I.",
+     "mi": 12.2,
+     "page": 4,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Globe Village, Mass.",
+     "mi": 17.1,
+     "page": 4,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Fall River",
+     "mi": 18.5,
+     "page": 4,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Swansea",
+     "mi": 23.1,
+     "page": 4,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Luthers Corners",
+     "mi": 25.2,
+     "page": 4,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Seekonk, Mass.",
+     "mi": 33.5,
+     "page": 4,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "E. Providence, R. I.",
+     "mi": 35.4,
+     "page": 4,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 38.0,
+     "page": 5,
+     "leaf": 309,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "223",
+   "origin": "Newport",
+   "destination": "Narragansett Pier, R. I.",
+   "total_mi": 8.3,
+   "reverse_route": "183",
+   "surface": "Via Jamestown Ferry. Excellent State macadam all the way. Descriptive outline in Route 183.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 0.6,
+     "page": 6,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Saunderstown",
+     "mi": 1.7,
+     "page": 6,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Narragansett Pier",
+     "mi": 8.3,
+     "page": 6,
+     "leaf": 310,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "224",
+   "origin": "Newport",
+   "destination": "Newport",
+   "total_mi": 16.5,
+   "reverse_route": "",
+   "surface": "This trip includes the world-famous Ocean Drive, beyond doubt one of the three or four finest drives known. It skirts the rocky coast of the southern end of the peninsula for about eight miles, winding among the most beautiful residences, set for the most part in gaily colored gardens or deep bosky parks.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 16.5,
+     "page": 7,
+     "leaf": 311,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
