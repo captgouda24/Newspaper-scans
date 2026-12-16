@@ -1,0 +1,142 @@
+{
+ "issue": "ML_gasn90052019_18690203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6831,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6940,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7348,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9940,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052019_18690203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.629,
+    0.849,
+    0.786,
+    0.952
+   ],
+   "ocr_hint": "Markets.\naki\n\u2018Loxpow, Febtuary 1\u2014Noow. : {a error, vs. Charles Mi\n93}",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn90052019_18690203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.698,
+    0.501,
+    0.957,
+    0.636
+   ],
+   "ocr_hint": "BACON\u2014We 20; C. Bidet, 2; 0. R, Sides,\nDry Shoulders, 16; Dry Balt . R. Sides, 19\n19K\n*CORN\u2014White, {1 15@1 2; mixed, $1.10, from, one in his tur has to sing a\nA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052019",
+  "source_title_id": "sn90052019",
+  "source_title": "Tri-weekly constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052019e1_18690203",
+  "source_shard": "20261216-020807_00212",
+  "pages": [
+   1,
+   4
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augtricon02_ver01%2Fdata%2Fsn90052019%2F19931984%2F1869020301%2F0561.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augtricon02_ver01%2Fdata%2Fsn90052019%2F19931984%2F1869020301%2F0564.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052019",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052019/1869-02-03/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00197,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
