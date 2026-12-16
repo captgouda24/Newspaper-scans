@@ -1,0 +1,232 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1919_v_2_n0896",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1919_v_2",
+ "title": "Official Automobile Blue Book 1919, vol. 2",
+ "year": 1919,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  896,
+  897,
+  898,
+  899,
+  900,
+  901
+ ],
+ "extra_leaves": [
+  902,
+  903,
+  904
+ ],
+ "none_found": false,
+ "notes": "Route 665 restarts its odometer at 0.0 at Chazy (16.6 m from Plattsburg), so later figures were shifted by 16.6. Left total column is cut off for Route 664 at Beekmantown and Plattsburg and for the Route 664 note (a) entries, so those figures were rebuilt. Route 671 header is on an EXTRA page and was left out.",
+ "routes": [
+  {
+   "route": "663a",
+   "origin": "St. Albans",
+   "destination": "E. Alburg Ferry",
+   "total_mi": 17.7,
+   "reverse_route": "876",
+   "surface": "Via Shore Road. 1.6 miles longer, but a very scenic trip. All gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Albans",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 896,
+     "printed_page": null
+    },
+    {
+     "name": "E. Alburg Ferry",
+     "mi": 17.7,
+     "page": 1,
+     "leaf": 896,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "664",
+   "origin": "Burlington, Vt.",
+   "destination": "Plattsburg, N. Y.",
+   "total_mi": 68.7,
+   "reverse_route": "881",
+   "surface": "Via Grand Isle, Hero Islands, Isle La Motte and Chazy Landing Ferry. Gravel to Chazy Landing Ferry and macadam balance of way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Burlington",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 896,
+     "printed_page": null
+    },
+    {
+     "name": "Isle La Motte",
+     "mi": 48.2,
+     "page": 1,
+     "leaf": 896,
+     "printed_page": null
+    },
+    {
+     "name": "Chazy, N. Y.",
+     "mi": 52.1,
+     "page": 1,
+     "leaf": 896,
+     "printed_page": null
+    },
+    {
+     "name": "West Chazy",
+     "mi": 58.4,
+     "page": 1,
+     "leaf": 896,
+     "printed_page": null
+    },
+    {
+     "name": "Beekmantown",
+     "mi": 62.1,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 898,
+     "printed_page": null
+    },
+    {
+     "name": "East Beekmantown",
+     "mi": 64.0,
+     "page": 3,
+     "leaf": 898,
+     "printed_page": null
+    },
+    {
+     "name": "Plattsburg",
+     "mi": 68.7,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 898,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "664a",
+   "origin": "Chazy Landing",
+   "destination": "Coopersville, N. Y.",
+   "total_mi": 5.2,
+   "reverse_route": "872",
+   "surface": "A good short-cut in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Isle La Motte-Chazy Landing Ferry",
+     "mi": 0.0,
+     "page": 3,
+     "note": "start point",
+     "leaf": 898,
+     "printed_page": null
+    },
+    {
+     "name": "Coopersville",
+     "mi": 5.2,
+     "page": 3,
+     "printed_mi": 54.3,
+     "note": "rebased",
+     "leaf": 898,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "665",
+   "origin": "Plattsburg, N. Y.",
+   "destination": "Montreal, P. Q.",
+   "total_mi": 72.3,
+   "reverse_route": "872",
+   "surface": "Via Beekmantown, West Chazy, Rouses Point, Lacolle, Napierville, Laprairie. All macadam. Thru rolling farming country, crossing St. Lawrence River via Victoria Bridge. Toll: 15c. car and driver; 5c. each passenger. For Canadian customs regulations, see mileage 9.9.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plattsburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 898,
+     "printed_page": null
+    },
+    {
+     "name": "Chazy",
+     "mi": 16.6,
+     "page": 3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 898,
+     "printed_page": null
+    },
+    {
+     "name": "Coopersville",
+     "mi": 21.5,
+     "page": 3,
+     "printed_mi": 4.9,
+     "note": "reset",
+     "leaf": 898,
+     "printed_page": null
+    },
+    {
+     "name": "Rouses Point, N. Y.",
+     "mi": 26.5,
+     "page": 3,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "leaf": 898,
+     "printed_page": null
+    },
+    {
+     "name": "Lacolle, P. Q.",
+     "mi": 34.4,
+     "page": 3,
+     "printed_mi": 17.8,
+     "note": "reset",
+     "leaf": 898,
+     "printed_page": null
+    },
+    {
+     "name": "Napierville",
+     "mi": 42.8,
+     "page": 3,
+     "printed_mi": 26.2,
+     "note": "reset",
+     "leaf": 898,
+     "printed_page": null
+    },
+    {
+     "name": "St. Phillipi",
+     "mi": 57.0,
+     "page": 4,
+     "printed_mi": 40.4,
+     "note": "reset",
+     "leaf": 899,
+     "printed_page": null
+    },
+    {
+     "name": "Laprairie",
+     "mi": 63.0,
+     "page": 4,
+     "printed_mi": 46.4,
+     "note": "reset",
+     "leaf": 899,
+     "printed_page": null
+    },
+    {
+     "name": "Montreal, P. Q.",
+     "mi": 72.3,
+     "page": 5,
+     "printed_mi": 55.7,
+     "note": "reset",
+     "leaf": 900,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

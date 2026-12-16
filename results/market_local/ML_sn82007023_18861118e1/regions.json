@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82007023_18861118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3436,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hurston_ver02:data:sn82007023:00295867838:1886111801:0011"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3981,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hurston_ver02:data:sn82007023:00295867838:1886111801:0012"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6083,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hurston_ver02:data:sn82007023:00295867838:1886111801:0013"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3709,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hurston_ver02:data:sn82007023:00295867838:1886111801:0014"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82007023_18861118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.29,
+    0.272,
+    0.434,
+    0.428
+   ],
+   "ocr_hint": "kinds of produce.\nSui'-ir Si.ell,, l'eu Sp-ons at r> ck bottom prices\nut Lakes. Engraving free,\nP you went toget tho best Wagon in the\nmarket go to C. I). Flemi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
