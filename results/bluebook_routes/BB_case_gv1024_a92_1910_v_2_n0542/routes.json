@@ -1,0 +1,196 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1910_v_2_n0542",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1910_v_2",
+ "title": "Official Automobile Blue Book 1910, vol. 2",
+ "year": 1910,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  542,
+  543,
+  544,
+  545,
+  546
+ ],
+ "extra_leaves": [
+  547,
+  548,
+  549
+ ],
+ "none_found": false,
+ "notes": "Route 399: the book itself prints a header total of 62.2 m but the running directions end at 55.0 at Worcester (no restart at 0.0; checked against the page). Route 401 header is on an EXTRA page and was ignored.",
+ "routes": [
+  {
+   "route": "398",
+   "origin": "New Bedford",
+   "destination": "Boston, Mass.",
+   "total_mi": 58.3,
+   "reverse_route": "259",
+   "surface": "Via Middleboro and Brockton. One 5-mile stretch of fair dirt road 10 miles out; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Bedford",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Acushnet",
+     "mi": 3.4,
+     "page": 1,
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Long Plain Village",
+     "mi": 8.3,
+     "page": 1,
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeville",
+     "mi": 16.8,
+     "page": 1,
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Middleboro",
+     "mi": 20.7,
+     "page": 1,
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 58.3,
+     "page": 1,
+     "leaf": 542,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "399",
+   "origin": "Taunton",
+   "destination": "Worcester, Mass.",
+   "total_mi": 62.2,
+   "reverse_route": "298",
+   "surface": "Outline route via Mansfield, Wrentham and Upton. Distances approximate.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Taunton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": 3.0,
+     "page": 1,
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Norton",
+     "mi": 8.5,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 13.8,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Foxboro",
+     "mi": 17.0,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "W. Foxboro",
+     "mi": 17.8,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Wrentham",
+     "mi": 21.9,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 26.4,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Unionville",
+     "mi": 28.2,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Bellingham",
+     "mi": 31.0,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 35.8,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Upton",
+     "mi": 41.3,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "West Upton",
+     "mi": 43.2,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Grafton",
+     "mi": 47.1,
+     "page": 2,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Worcester",
+     "mi": 55.0,
+     "page": 2,
+     "note": "book prints 55.0 at the last entry; header says 62.2 m",
+     "leaf": 543,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

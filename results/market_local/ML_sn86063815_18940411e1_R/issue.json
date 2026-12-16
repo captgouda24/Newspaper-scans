@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_18940411e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: all 8 pages listed in pages_without_ocr, no regions. Only the page 1 overview was pre-fetched (pages/sn86063815_18940411_e1_s01/overview.jpg); page 1 has front-page news and ads, no market report. Overviews for pages 2-8 were not on disk and Bash (fetch_page_tiles.py --overview-only) was denied, so pages 2-8 were NOT checked. Page 5 has a high OCR digit share (0.183) and likely carries the markets; re-run with page overviews 2-8 fetched."
+}
