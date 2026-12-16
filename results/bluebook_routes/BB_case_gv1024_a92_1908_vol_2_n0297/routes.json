@@ -1,0 +1,108 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1908_vol_2_n0297",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1908_vol_2",
+ "title": "Official Automobile Blue Book 1908, vol. 2",
+ "year": 1908,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  297,
+  298,
+  299,
+  300,
+  301,
+  302
+ ],
+ "extra_leaves": [
+  303,
+  304,
+  305
+ ],
+ "none_found": false,
+ "notes": "West Roxbury is named in the text with 'through West Roxbury to fork of trolleys (8.4 M)'; the figure printed with it is taken as 8.1 from the preceding RR bridge, which is uncertain. The pages' running directions are split across pages 6, 7 and 9, with page 8 being a map.",
+ "routes": [
+  {
+   "route": "1",
+   "origin": "Boston",
+   "destination": "Providence, R. I.",
+   "total_mi": 45.5,
+   "reverse_route": "",
+   "surface": "Short line via the Park System, Dedham, Norwood, Walpole, Wrentham and North Attleboro, Mass., and Pawtucket, R. I., entering Providence by the Blackstone Boulevard. Route No. 2 is a full alternate via Stoughton and Taunton, but 8½ miles longer. (Good roads and nearly level throughout.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "West Roxbury",
+     "mi": 8.1,
+     "page": 6,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Dedham",
+     "mi": 10.9,
+     "page": 6,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 14.9,
+     "page": 7,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Walpole",
+     "mi": 19.2,
+     "page": 7,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Wrentham",
+     "mi": 26.1,
+     "page": 9,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Plainville",
+     "mi": 30.9,
+     "page": 9,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "North Attleboro",
+     "mi": 32.4,
+     "page": 9,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Pawtucket",
+     "mi": 40.4,
+     "page": 9,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 45.5,
+     "page": 9,
+     "leaf": 305,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
