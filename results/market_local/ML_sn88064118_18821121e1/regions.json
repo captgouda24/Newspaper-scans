@@ -1,0 +1,165 @@
+{
+ "issue": "ML_sn88064118_18821121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2673,
+   "ocr_real_words": 0.341,
+   "ocr_clean": 0.744,
+   "ocr_digits": 0.177,
+   "ocr_q": 0.259,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_karma_ver01:data:sn88064118:00280761783:1882112101:1107"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5016,
+   "ocr_real_words": 0.648,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.632,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_karma_ver01:data:sn88064118:00280761783:1882112101:1108"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3493,
+   "ocr_real_words": 0.565,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.517,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_karma_ver01:data:sn88064118:00280761783:1882112101:1109"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2906,
+   "ocr_real_words": 0.445,
+   "ocr_clean": 0.816,
+   "ocr_digits": 0.225,
+   "ocr_q": 0.371,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_karma_ver01:data:sn88064118:00280761783:1882112101:1110"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4026,
+   "ocr_real_words": 0.437,
+   "ocr_clean": 0.845,
+   "ocr_digits": 0.129,
+   "ocr_q": 0.377,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_karma_ver01:data:sn88064118:00280761783:1882112101:1111"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2653,
+   "ocr_real_words": 0.412,
+   "ocr_clean": 0.823,
+   "ocr_digits": 0.135,
+   "ocr_q": 0.346,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_karma_ver01:data:sn88064118:00280761783:1882112101:1112"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4244,
+   "ocr_real_words": 0.437,
+   "ocr_clean": 0.843,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.376,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_karma_ver01:data:sn88064118:00280761783:1882112101:1113"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4693,
+   "ocr_real_words": 0.443,
+   "ocr_clean": 0.856,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.388,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_karma_ver01:data:sn88064118:00280761783:1882112101:1114"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88064118_18821121_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.684,
+    0.769,
+    0.81,
+    0.863
+   ],
+   "ocr_hint": "Western Produce,\nAg, yat for",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   7,
+   8
+  ],
+  "failed": [
+   1,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00642,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
