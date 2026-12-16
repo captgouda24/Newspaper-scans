@@ -1,0 +1,469 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1910_vol_1_n0479_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1910_vol_1",
+ "title": "Official Automobile Blue Book 1910, vol. 1",
+ "year": 1910,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  479,
+  480,
+  481,
+  482,
+  483,
+  484,
+  485,
+  486
+ ],
+ "extra_leaves": [
+  487,
+  488,
+  489
+ ],
+ "none_found": false,
+ "notes": "Route 261 breaks off at Unadilla, referring to Route 188 for the rest. Route 269 stops at Cooperstown, with the Utica continuation printed as Route 270. Route 270 has no surface paragraph. Route 275's header is on an EXTRA page, so it is not listed.",
+ "routes": [
+  {
+   "route": "261",
+   "origin": "Oneonta, N. Y.",
+   "destination": "Binghamton, N. Y.",
+   "total_mi": 61.4,
+   "reverse_route": "353",
+   "surface": "Via Otego, Wellsbridge, UNADILLA, Bainbridge and Nineveh to Harpursville, thence through Sanitaria Springs and Port Crane; with outline of alternate route Harpursville to Binghampton via Windsor. Mostly good dirt road, with occasional stretches of macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Oneonta",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Otego",
+     "mi": 8.4,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsbridge",
+     "mi": 12.8,
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Unadilla",
+     "mi": 17.6,
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "265",
+   "origin": "Oneonta, N. Y.",
+   "destination": "Catskill, N. Y.",
+   "total_mi": 76.7,
+   "reverse_route": "183",
+   "surface": "Through line (upper route) across the Catskill Mountains via the Davenports, Stamford, Grand Gorge, Windham and Cairo. Mostly good dirt roads throughout; relatively few grades (for mountainous country)—none really difficult; telephone wires nearly all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oneonta",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport Center",
+     "mi": 8.4,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 12.9,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "W. Harpersfield",
+     "mi": null,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Harpersfield",
+     "mi": 20.8,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Stamford",
+     "mi": 27.1,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Gorge",
+     "mi": 34.9,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Prattsville",
+     "mi": 40.0,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Red Falls",
+     "mi": 42.5,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 45.9,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Windham",
+     "mi": 51.0,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "East Windham",
+     "mi": 57.0,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "S. Durham",
+     "mi": 60.4,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Acra",
+     "mi": 64.0,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Cairo",
+     "mi": 67.1,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Leeds",
+     "mi": 73.0,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Catskill",
+     "mi": 76.7,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "267",
+   "origin": "Oneonta, N. Y.",
+   "destination": "Albany, N. Y.",
+   "total_mi": 84.9,
+   "reverse_route": "83",
+   "surface": "Fair to good dirt road to West Berne; balance fine State macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oneonta",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Colliers",
+     "mi": 5.5,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Maryland",
+     "mi": 12.0,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Worcester",
+     "mi": 20.7,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "East Worcester",
+     "mi": 25.3,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Richmondville",
+     "mi": 32.4,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Cobleskill",
+     "mi": 38.0,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Central Bridge",
+     "mi": 46.5,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Gallupville",
+     "mi": 53.8,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "West Berne",
+     "mi": 57.7,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Berne",
+     "mi": 60.4,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "East Berne",
+     "mi": 64.2,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Clarksville",
+     "mi": 72.0,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Delmar",
+     "mi": 80.2,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 84.9,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "269",
+   "origin": "Oneonta",
+   "destination": "Cooperstown (22.4 m), Richfield Springs (39.1 m) and Utica, N. Y.",
+   "total_mi": 71.4,
+   "reverse_route": "256",
+   "surface": "Main route through Milford to COOPERSTOWN, thence along the west side of Otsego Lake to Springfield Center and through RICHFIELD SPRINGS to Bridgewater, where right turn is made up the Sauquoit Valley to Utica. Macadam more than half way, and gradually extending; balance mostly good dirt road.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Oneonta",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Milford Center",
+     "mi": 7.9,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Portlandville",
+     "mi": 9.2,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 13.8,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Hartwick Seminary",
+     "mi": 18.1,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Cooperstown",
+     "mi": 22.4,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "270",
+   "origin": "Cooperstown",
+   "destination": "Richfield Springs (16.7 m) and Utica, N. Y.",
+   "total_mi": 49.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cooperstown",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield Center",
+     "mi": 10.0,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 13.6,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Richfield Springs",
+     "mi": 16.7,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "E. Winfield",
+     "mi": 25.8,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "W. Winfield",
+     "mi": 27.9,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgewater",
+     "mi": 31.1,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "N. Bridgewater",
+     "mi": 34.5,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Cassville",
+     "mi": 36.1,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Clayville",
+     "mi": 38.9,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Sauquoit",
+     "mi": 40.8,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Mills",
+     "mi": 44.3,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 49.0,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
