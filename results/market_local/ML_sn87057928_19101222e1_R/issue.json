@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057928_19101222e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch (fetch_page_tiles.py) was denied (Bash not permitted in this session), and no pre-fetched images were listed, so no image was opened. Both flagged regions are on p.8. Going only by the OCR hints, region 1 [0.188,0.626,0.325,0.775] looks like a news item mentioning New York markets, and region 2 [0.437,0.289,0.575,0.415] looks like crop production statistics (bushels). Neither looks like a market report, but this is not checked against the images. Re-read needed."
+}
