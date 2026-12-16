@@ -1,0 +1,693 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_3_n0136",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_3",
+ "title": "Official Automobile Blue Book 1920, vol. 3",
+ "year": 1920,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)",
+ "leaves": [
+  136,
+  137,
+  138,
+  139,
+  140,
+  141
+ ],
+ "extra_leaves": [
+  142,
+  143,
+  144
+ ],
+ "none_found": false,
+ "notes": "Route 30 'New Village 29.0' and Route 32 'Oak Lane 96.6' are misprints. Routes 30 and 32 follow Route 29 and reset odometer to 0.0 at Schooleys/Morristown; later figures were rebased.",
+ "routes": [
+  {
+   "route": "30",
+   "origin": "New York City, N. Y.",
+   "destination": "Easton, Pa.",
+   "total_mi": 77.4,
+   "reverse_route": "282",
+   "surface": "Via Weehawken, Newark, Springfield, Madison, Morristown, Chester, Schooleys, and Washington. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Schooleys",
+     "mi": 51.4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Beatyestown",
+     "mi": 55.9,
+     "printed_mi": 4.5,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Anderson",
+     "mi": 61.4,
+     "printed_mi": 10.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 64.5,
+     "printed_mi": 13.1,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Broadway",
+     "mi": 68.7,
+     "printed_mi": 17.3,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "New Village",
+     "mi": null,
+     "printed_mi": 29.0,
+     "note": "misprint",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Phillipsburg",
+     "mi": 77.1,
+     "printed_mi": 25.7,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Easton",
+     "mi": 77.4,
+     "printed_mi": 26.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "32",
+   "origin": "New York City, N. Y.",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 108.9,
+   "reverse_route": "223",
+   "surface": "Via Weehawken, Newark, Springfield, Madison, Morristown, Bedminster, Somerville, Flemington, Ringoes and Lambertville. Concrete and macadam roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 31.8,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Bernardsville",
+     "mi": 37.1,
+     "printed_mi": 5.3,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Far Hills",
+     "mi": 41.2,
+     "printed_mi": 9.4,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Bedminster",
+     "mi": 42.0,
+     "printed_mi": 10.2,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Lamington",
+     "mi": 46.4,
+     "printed_mi": 14.6,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "New Germantown",
+     "mi": 47.7,
+     "printed_mi": 15.9,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "White House",
+     "mi": 51.6,
+     "printed_mi": 19.8,
+     "note": "reset",
+     "page": 1,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Flemington",
+     "mi": 61.2,
+     "printed_mi": 29.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Ringoes",
+     "mi": 67.2,
+     "printed_mi": 35.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Airy",
+     "mi": 70.4,
+     "printed_mi": 38.6,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Lambertville",
+     "mi": 73.7,
+     "printed_mi": 41.9,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "New Hope",
+     "mi": 74.1,
+     "printed_mi": 42.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Aquetong",
+     "mi": 77.2,
+     "printed_mi": 45.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Lahaska",
+     "mi": 78.7,
+     "printed_mi": 46.9,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Hollicong",
+     "mi": 80.0,
+     "printed_mi": 48.2,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Buckingham",
+     "mi": 81.1,
+     "printed_mi": 49.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Furlong",
+     "mi": 83.5,
+     "printed_mi": 51.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Bridge Valley",
+     "mi": 84.7,
+     "printed_mi": 52.9,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Jamison",
+     "mi": 86.7,
+     "printed_mi": 54.9,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Hartsville",
+     "mi": 88.5,
+     "printed_mi": 56.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Hatboro",
+     "mi": 92.4,
+     "printed_mi": 60.6,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Willow Grove",
+     "mi": 94.8,
+     "printed_mi": 63.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Abington",
+     "mi": 96.8,
+     "printed_mi": 65.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Jenkintown",
+     "mi": 98.5,
+     "printed_mi": 66.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Ogontz",
+     "mi": 99.8,
+     "printed_mi": 68.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Oak Lane",
+     "mi": null,
+     "printed_mi": 96.6,
+     "note": "misprint",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Branchtown",
+     "mi": 102.3,
+     "printed_mi": 70.5,
+     "note": "reset",
+     "page": 2,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 108.9,
+     "printed_mi": 77.1,
+     "note": "reset",
+     "page": 3,
+     "leaf": 138,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "33",
+   "origin": "Newark, N. J.",
+   "destination": "Morristown, N. J.",
+   "total_mi": 19.9,
+   "reverse_route": "305",
+   "surface": "Via Orange, Livingston and Whippany. Macadam roads all the way. Thru thickly settled area.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newark",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "E. Orange",
+     "mi": 4.0,
+     "page": 3,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Orange",
+     "mi": 4.9,
+     "page": 3,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "McClouds",
+     "mi": 6.4,
+     "page": 3,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Livingston",
+     "mi": 9.8,
+     "page": 3,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 12.5,
+     "page": 3,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Whippany",
+     "mi": 15.2,
+     "page": 3,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 19.9,
+     "page": 3,
+     "leaf": 138,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "35",
+   "origin": "Morristown, N. J.",
+   "destination": "Middletown, N. Y.",
+   "total_mi": 59.2,
+   "reverse_route": "426",
+   "surface": "Via Denville, Dover, Franklin, Hamburg, Sussex and Slate Hill. First 20 miles macadam; balance sandy gravel and dirt with some stretches of macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Morristown",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Morris Plains",
+     "mi": 2.3,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Tabor",
+     "mi": 4.6,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Denville",
+     "mi": 7.1,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Rockaway",
+     "mi": 8.7,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 12.4,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Spicertown",
+     "mi": 14.8,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Berkshire Valley",
+     "mi": 16.3,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Sparta",
+     "mi": 24.7,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Ogdensburg",
+     "mi": 28.8,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 31.0,
+     "page": 4,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Hamburg",
+     "mi": 34.4,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Sussex",
+     "mi": 39.0,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Unionville",
+     "mi": 45.2,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Westown",
+     "mi": 48.1,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Slate Hill",
+     "mi": 53.6,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 59.2,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "37",
+   "origin": "New York City, N. Y.",
+   "destination": "Morristown, N. J.",
+   "total_mi": 34.5,
+   "reverse_route": "309",
+   "surface": "Via Weehawken, Jersey City, Belleville turnpike, Bloomfield, Montclair, Caldwell, Parsippany and Morris Plains. Pavement and macadam roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Weehawken",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "North Bergen",
+     "mi": 1.2,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 5.3,
+     "page": 5,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Belleville",
+     "mi": 11.7,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 14.4,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    },
+    {
+     "name": "Montclair",
+     "mi": 15.9,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    },
+    {
+     "name": "Verona",
+     "mi": 17.8,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    },
+    {
+     "name": "Caldwell",
+     "mi": 19.6,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Brook",
+     "mi": 23.6,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    },
+    {
+     "name": "Parsippany",
+     "mi": 28.0,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Park",
+     "mi": 31.6,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    },
+    {
+     "name": "Morris Plains",
+     "mi": 32.2,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 34.5,
+     "page": 6,
+     "leaf": 141,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
