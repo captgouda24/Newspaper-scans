@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn97065763_18911219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4356,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_daikon_ver02:data:sn97065763:00332899673:1891121901:0577"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11398,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_daikon_ver02:data:sn97065763:00332899673:1891121901:0578"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9345,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_daikon_ver02:data:sn97065763:00332899673:1891121901:0579"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6330,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_daikon_ver02:data:sn97065763:00332899673:1891121901:0580"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn97065763_18911219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.83,
+    0.623,
+    0.996,
+    0.934
+   ],
+   "ocr_hint": "Cattle\u2014 Jsteers, 1,100 to 1,800 emunds,\n18.00(0,4.00; feeders, 93.30Qt3.00; Stockers,\n13.00(3:150; cows, common to good, fI.OOQI\n3.00; yearlings, 92.00(33.35; L",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
