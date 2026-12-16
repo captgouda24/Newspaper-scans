@@ -1,0 +1,311 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_officialautomobi00unse_0_n0501",
+ "type": "bluebook_routes",
+ "archive_id": "officialautomobi00unse_0",
+ "title": "Official Automobile Blue Book 1921, vol. 9",
+ "year": 1921,
+ "volume": "9",
+ "region": "AB, BC, ID, MB, MT, NE, ND, OR, SK, SD, northern UT, WA, WY",
+ "leaves": [
+  501,
+  502,
+  503,
+  504,
+  505,
+  506
+ ],
+ "extra_leaves": [
+  507,
+  508,
+  509
+ ],
+ "none_found": false,
+ "notes": "Route 741 resets odometer at Downey (40.6), so later figures were rebased. Route 743 ends by following Route 604 from mileage 97.9 for 46.5 miles to Boise; Boise's 136.4 is 89.9 + 46.5, not a printed figure.",
+ "routes": [
+  {
+   "route": "741",
+   "origin": "Pocatello, Ida.",
+   "destination": "Tremonton, Utah",
+   "total_mi": 96.6,
+   "reverse_route": "",
+   "surface": "Via McCammon, Downey and Malad. Dirt road most of the way with stretches of gravel highway from Pocatello and Downey.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pocatello",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Downey",
+     "mi": 40.6,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Malad, Ida.",
+     "mi": 62.7,
+     "printed_mi": 22.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Garland",
+     "mi": 94.3,
+     "printed_mi": 53.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Tremonton",
+     "mi": 96.6,
+     "printed_mi": 56.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 502,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "742",
+   "origin": "Idaho Falls",
+   "destination": "Hailey, Ida.",
+   "total_mi": 177.3,
+   "reverse_route": "",
+   "surface": "Via Arco and Bellevue. This road is across the desert as far as Carey (148 miles), with only one place in between (Arco) where supplies may be obtained, so tourists should see that they have plenty of gas, oil and water for the run.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Idaho Falls",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Arco",
+     "mi": 89.2,
+     "page": 4,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Martin P. O.",
+     "mi": 108.7,
+     "page": 4,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Carey",
+     "mi": 149.3,
+     "page": 4,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Picabo",
+     "mi": 156.0,
+     "page": 4,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Gannett",
+     "mi": 164.1,
+     "page": 4,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 172.4,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Hailey",
+     "mi": 177.3,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "743",
+   "origin": "Hailey",
+   "destination": "Boise, Ida.",
+   "total_mi": 136.4,
+   "reverse_route": "",
+   "surface": "Via Soldier, Hill City and Mountain Home. Graded or natural prairie road practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hailey",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Hailey Hot Springs",
+     "mi": null,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Soldier",
+     "mi": 30.2,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Old Corral",
+     "mi": 37.9,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Hill City",
+     "mi": null,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Bennett",
+     "mi": null,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Dixie",
+     "mi": 67.8,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Mountain Home",
+     "mi": 89.9,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Boise",
+     "mi": 136.4,
+     "note": "followed Route 604 balance of way, 46.5 miles from Mountain Home (89.9 + 46.5)",
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "745",
+   "origin": "Pocatello",
+   "destination": "Montpelier, Ida.",
+   "total_mi": 106.4,
+   "reverse_route": "",
+   "surface": "Via McCammon, Lava Hot Springs, Bancroft and Soda Springs. Graded dirt and gravel highway, excepting 15 miles of natural prairie road between Soda Springs and Georgetown. Some parts of this section will be found very rough until improvements, which are now in progress, are completed.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pocatello",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Inkom",
+     "mi": 12.3,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "McCammon",
+     "mi": 23.7,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Lava Hot Springs",
+     "mi": 36.3,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Bancroft",
+     "mi": 54.2,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Lund",
+     "mi": 59.6,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Central",
+     "mi": 64.5,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Soda Springs",
+     "mi": 75.8,
+     "page": 7,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Georgetown",
+     "mi": 95.0,
+     "page": 7,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Bennington",
+     "mi": 101.3,
+     "page": 7,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Montpelier",
+     "mi": 106.4,
+     "page": 7,
+     "leaf": 507,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
