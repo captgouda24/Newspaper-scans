@@ -1,0 +1,161 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1910_v_2_n0645_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1910_v_2",
+ "title": "Official Automobile Blue Book 1910, vol. 2",
+ "year": 1910,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  645,
+  646,
+  647,
+  648,
+  649,
+  650
+ ],
+ "extra_leaves": [
+  651,
+  652,
+  653
+ ],
+ "none_found": false,
+ "notes": "Notes (a) and (b) under Route 465 and Note (a) under Route 466 are side variants without their own route headers and were not transcribed as separate routes.",
+ "routes": [
+  {
+   "route": "465",
+   "origin": "White Mountains",
+   "destination": "Dixville, N. H.",
+   "total_mi": 73.0,
+   "reverse_route": "469",
+   "surface": "Via Lancaster and the Connecticut River. With variant to Lancaster, Note (a) and connection for Connecticut Lakes, Note (b).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bretton Woods",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 645,
+     "printed_page": null
+    },
+    {
+     "name": "Twin Mountain House",
+     "mi": 5.4,
+     "page": 3,
+     "leaf": 647,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 18.0,
+     "page": 3,
+     "leaf": 647,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 25.8,
+     "page": 3,
+     "leaf": 647,
+     "printed_page": null
+    },
+    {
+     "name": "Northumberland",
+     "mi": 32.2,
+     "page": 3,
+     "leaf": 647,
+     "printed_page": null
+    },
+    {
+     "name": "Groveton",
+     "mi": 35.9,
+     "page": 3,
+     "leaf": 647,
+     "printed_page": null
+    },
+    {
+     "name": "Stratford Hollow",
+     "mi": 40.9,
+     "page": 3,
+     "leaf": 647,
+     "printed_page": null
+    },
+    {
+     "name": "North Stratford",
+     "mi": 49.4,
+     "page": 5,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Colebrook",
+     "mi": 62.6,
+     "page": 5,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Kidderville",
+     "mi": 69.3,
+     "page": 5,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Dixville",
+     "mi": 73.0,
+     "page": 5,
+     "leaf": 649,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "466",
+   "origin": "Dixville",
+   "destination": "Gorham, N. H.",
+   "total_mi": 49.0,
+   "reverse_route": "468",
+   "surface": "Via Errol and the Androscoggin Valley, with extension to Jackson.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dixville Notch",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Errol",
+     "mi": 12.1,
+     "page": 6,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 34.4,
+     "page": 6,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 42.6,
+     "page": 6,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Gorham",
+     "mi": 49.0,
+     "page": 6,
+     "leaf": 650,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86064439_18941019e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE, not a confirmed no-market issue. regions.json has no flagged regions (German-language paper; keyword screen skipped; haiku screen found nothing on pages 1 and 3). Pages 2 and 4 are listed in pages_without_ocr and need overviews under rule 4, but Bash was denied in this session, so the overview fetch could not run, and no pre-fetched images were found in pages/. No images were opened. Pages 2 and 4 need a re-read."
+}
