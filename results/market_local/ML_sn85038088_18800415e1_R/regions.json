@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn85038088_18800415e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10447,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880041501:0204"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7123,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880041501:0205"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6441,
+   "ocr_real_words": 0.71,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880041501:0206"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10756,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880041501:0207"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18800415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.171,
+    0.333,
+    0.407,
+    0.455
+   ],
+   "ocr_hint": "Keat cattle estimated weight, $3 to $4\nAll other cattle eieept calves 2 to 3\nSheep, Common, per heed,.. -2.50 lo 3\nHheep, graded per head, - 3 to 5\nHoirs, fat, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18800415_e1_s04",
+    "box": [
+     0.499,
+     0.684,
+     0.628,
+     0.976
+    ],
+    "ocr_hint": "-- The Markets , t\nCINCINNATI. Flonr Winter f trolly, tS S0a\n6 SO; fancy, 58G 75; patent S6 85(88 ; spring S5 50\n& ou; exrra, et vrxo in; aupernne, e uura, ou. ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [
+   1,
+   2
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00424,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
