@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064005_19050415e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json lists no flagged regions (Haiku screen found no market on page 1). Pages 2, 3, 4 are in pages_without_ocr, but their overviews could not be fetched (Bash permission denied in this session), so they were NOT checked. Needs a re-read of pages 2-4 per rule 4; do not treat this issue as having no market report."
+}
