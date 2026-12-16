@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84022374_18910618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11847,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1891061801:0108"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13103,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1891061801:0109"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10521,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1891061801:0110"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7217,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1891061801:0111"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18910618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.445,
+    0.753,
+    0.567,
+    1.0
+   ],
+   "ocr_hint": "Pork\u2014per lb .09*. 10 Fruit\u2014per lb\u2014\nLard\u2014per lb .11*.12 Figs, .15*.20\nPig's Feet\u2014per lb .04 Raisins, .12a.26\nTripe\u2014per lb .08 Prunes, .14a.16\nHams\u2014per lb .12 Tam",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
