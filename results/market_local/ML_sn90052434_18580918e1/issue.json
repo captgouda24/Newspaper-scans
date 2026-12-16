@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn90052434_18580918e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (p2 box 0.521,0.092,0.691,0.246) failed twice with HTTP 429 from loc.gov (one attempt timed out, retry gave FAILED after 5 retries). OCR hint shows a 'Wilmington Market, Sept. 15.' report (turpentine, tar, cotton, bacon, lard), likely a real non-wire market report to transcribe. Empty reports here do NOT mean no market; re-run this issue when the image can be fetched."
+}

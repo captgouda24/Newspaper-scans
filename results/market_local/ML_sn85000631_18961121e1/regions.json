@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn85000631_18961121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2485,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1896112101:1245"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4979,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1896112101:1246"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5052,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1896112101:1247"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4715,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.849,
+   "ocr_digits": 0.549,
+   "ocr_q": 0.618,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1896112101:1248"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85000631_18961121_e1_s02",
+    "box": [
+     0.67,
+     0.504,
+     0.929,
+     0.78
+    ],
+    "ocr_hint": "IuteM QnutntlonH From Grain and\nChicago. Nov. 1*0.-\u2014Wheat Novem November. -\nber. November. .\"Hi 5-Nc: December, 57 l-8c: May,\n0l.'$-Se. Corn\u2014November, 2Sc Decem",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn85000631_18961121_e1_s03",
+    "box": [
+     0.465,
+     0.056,
+     0.693,
+     0.279
+    ],
+    "ocr_hint": "Chicago, Nov. 1!$.\u2014-Flour inchange^.\nWheat\u2014No. 2 spring. 57 l-2c No. a\nspring. 57c No. 2 red, 01c. Corn\u2014No. Mrs. Moll\u2014l.aws,\n2, 28 3-Sc. Oats-No. 2. 18 l-4c No.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
