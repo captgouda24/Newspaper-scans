@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn86079046_18531217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5622,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6552,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6017,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7074,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079046_18531217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.159,
+    0.163,
+    0.302,
+    0.325
+   ],
+   "ocr_hint": "Dried Fruit Apples, Sl.OOj reaches $1,00\nnnpared, $3,50 pared. Active, and much in inquired -\nBeans Sales at l,fi0.\nButter Reinuins as last quoted. Sales at\n12 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86079046_18531217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.452,
+    0.609,
+    0.525,
+    0.693
+   ],
+   "ocr_hint": "Produce Dealers.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00316,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
