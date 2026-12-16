@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038238_18720502e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of page 3 region [0.577,0.245,0.704,0.432] failed (loc.gov HTTP 429 Too Many Requests after 5 retries), so no image was opened. The OCR hint shows a local report ('U. SANDUSKY Market.' / 'GROCERIES AND PROVISIONS.': Butter, Eggs 10c, Lard 6c, Potatoes 50 to 60c, Green Apples...), so this issue does have a local market report. Do not treat the empty reports list as 'no market'; re-queue for reading once the image can be fetched."
+}
