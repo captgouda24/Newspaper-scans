@@ -1,0 +1,87 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063206_18861116e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.33,
+    0.152,
+    0.46,
+    0.169
+   ],
+   "distant": false,
+   "heading": "Ranch and Range (item: fat hogs sold)",
+   "market_place": "Denver",
+   "date_text": null,
+   "source_text": "Evans Journal",
+   "note": "Sale of hogs to a Denver man",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "fat, on foot",
+     "price_text": "3.80",
+     "per_text": "per hundred",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Denver",
+    "state": "CO",
+    "lat": 39.7391536,
+    "lon": -104.9847034,
+    "miles": 178.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.33,
+    0.23,
+    0.46,
+    0.267
+   ],
+   "distant": false,
+   "heading": "Ranch and Range (item: local wheat market)",
+   "market_place": "Fort Collins",
+   "date_text": null,
+   "source_text": "Fort Collins Express",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "best grades",
+     "price_text": "95 cents",
+     "per_text": "a hundred",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Fort Collins",
+    "state": "CO",
+    "lat": 40.5852602,
+    "lon": -105.084423,
+    "miles": 203.6,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only running-text market items found in the Ranch and Range column; no market tables on the page."
+}
