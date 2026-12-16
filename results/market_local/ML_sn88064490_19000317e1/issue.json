@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064490_19000317e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions; pages 1, 2, 4 are in pages_without_ocr (Haiku screen failed: page image not fetched), so rule 4 requires their overviews, but the overview fetch (fetch_page_tiles.py --overview-only) was denied (Bash not permitted in this session) and no pre-fetched images were found in pages/. No page images were viewed; page 3 had 0 OCR candidates (poor OCR). Needs re-reading with image access."
+}
