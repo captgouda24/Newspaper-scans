@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn84026824_18700618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6809,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:0027176778A:1870061801:0103"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7209,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:0027176778A:1870061801:0104"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7127,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:0027176778A:1870061801:0105"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6553,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:0027176778A:1870061801:0106"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026824_18700618_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.7,
+    0.579,
+    0.843,
+    0.733
+   ],
+   "ocr_hint": "Corrected ictckly by I). S. It w tch,\nFAMILY FLOUK - *7 00 750\nEXTKA FLOUK ? ? (> oo 7 00\nSUP Ell KLOUK - - 6 00 (i 50\nHUCK WHEAT, per cwt. 5 00 G 00\nCORN MEAL,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026824_18700618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.692,
+    0.223,
+    0.845,
+    0.385
+   ],
+   "ocr_hint": "MARKETS.\nWhen completed it will connccl the superior\nHARBOR FACILITIES Or INK ChE?APSAKE BaT\nwith reliable navigation on tbe Ohio River, and\nthus w ith the enti",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [
+   3
+  ],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
