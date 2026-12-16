@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn92063989_18830915e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the only flagged region (page 4, box 0.644,0.74,0.759,1.0) failed twice (loc.gov HTTP 429 then 503, FAILED). No image was seen, so no reports were transcribed and this issue must not be counted as having no market report. OCR hint (Flour Ex. St., Wheat No 2 Red, Rye State, Barley Two-rowed State) looks like a New York wire report, but this is unverified. Re-queue once loc.gov is reachable."
+}
