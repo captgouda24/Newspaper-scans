@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038145_18740430e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the only flagged region (page 3, box 0.483,0.889,0.61,1.0; fetched as 0.46,0.70,0.64,1.0) could not be fetched. loc.gov returned HTTP 429 Too Many Requests on every retry across two attempts, and the second attempt was killed at the 10-minute background limit. No image was opened, so no rows were transcribed. The OCR hint reads like a live stock market report ('Common 3J4c; medium to fair ... good 55c. No extra cattle on the market. Feeding steers scarce'), place not yet known, and it may run past the page bottom into the next column. Needs a reread once loc.gov stops rate-limiting."
+}
