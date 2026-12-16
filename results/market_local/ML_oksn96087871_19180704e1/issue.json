@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_oksn96087871_19180704e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.7,
+    0.51,
+    0.81,
+    0.62
+   ],
+   "distant": false,
+   "heading": "JOHNSON PRODUCE COMPANY (advertisement)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Johnson Produce Company, E. M. Jones, Manager",
+   "note": "Buying prices in advertisement text; the start of the ad is cut off or covered, and the item advanced to 25 cents is not named in the visible text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": "19 cents",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Springs",
+     "grade_text": null,
+     "price_text": "27 cents",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mangum",
+    "state": "OK",
+    "lat": 34.8720044,
+    "lon": -99.5042561,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The ad's opening lines are covered by a pasted strip, so the commodity advanced \"to 25 cents\" (probably eggs) is not visible and has no row."
+}
