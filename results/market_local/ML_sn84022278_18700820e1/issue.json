@@ -1,0 +1,132 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022278_18700820e1",
+ "pages_checked": [
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.612,
+    0.146,
+    0.624
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Gold",
+   "market_place": "New York",
+   "date_text": "On the 13th inst.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1370.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.622,
+    0.146,
+    0.634
+   ],
+   "distant": true,
+   "heading": "Cotton",
+   "market_place": "New York",
+   "date_text": "On the 13th inst.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1370.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.627,
+    0.146,
+    0.673
+   ],
+   "distant": false,
+   "heading": "Galveston quotations on the 13th",
+   "market_place": "Galveston",
+   "date_text": "13th inst.",
+   "source_text": null,
+   "note": "Gold 116¼ and cotton (market stagnant, no quotations) given but not priced as rows",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "course",
+     "price_text": "19@21c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "medium",
+     "price_text": "22@24c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "fine, free of burrs",
+     "price_text": "25@2[6]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "Dry flint",
+     "price_text": "14½@15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Galveston",
+    "state": "TX",
+    "lat": 29.3013889,
+    "lon": -94.7977778,
+    "miles": 267.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Gold quote at Galveston (116¼) is a money rate, omitted."
+}
