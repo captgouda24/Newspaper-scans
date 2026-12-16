@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn85025570_18920218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7275,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_allemande_ver01:data:sn85025570:00199919969:1892021801:0435"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6080,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_allemande_ver01:data:sn85025570:00199919969:1892021801:0436"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6851,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.418,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_allemande_ver01:data:sn85025570:00199919969:1892021801:0437"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.2,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_allemande_ver01:data:sn85025570:00199919969:1892021801:0438"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5532,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_allemande_ver01:data:sn85025570:00199919969:1892021801:0439"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5937,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_allemande_ver01:data:sn85025570:00199919969:1892021801:0440"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025570_18920218_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.601,
+    0.336,
+    0.789,
+    0.512
+   ],
+   "ocr_hint": "Wheat, No. 1 75\nOats 23\nBarley 40 ffifS at a\nFlax 75\nCom 30\nBran, per ton 12.00\nShorts 16.00\nGround feed 22.00\nFlour, best patent, per cwt 3.00\nFlohr straight, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85025570_18920218_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.825,
+    0.711,
+    0.951,
+    0.844
+   ],
+   "ocr_hint": "duce produce taken in exchange.\nGoods delivered promptly to any\npart of the City Free of Charge.\nFlour, Corn meal, Graham, Buck Buckwheat. -\nwheat. Buckwheat. S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
