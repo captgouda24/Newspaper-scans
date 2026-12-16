@@ -1,0 +1,139 @@
+{
+ "issue": "ML_gasn84024798_18780301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6763,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3336,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3982,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7249,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn84024798_18780301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.557,
+    0.645,
+    0.801,
+    0.802
+   ],
+   "ocr_hint": "weak\u2014red $112@1 18, Corn firm, 40@4le, Oats Perry House; sold Georgia,\nquiet and steady, 8@8le, fall firm, dia@sie, Cleghorn, adininist\nBarley $10 to prime 36a-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn84024798_18780301_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.558,
+    0.83,
+    0.794,
+    0.973
+   ],
+   "ocr_hint": "Corn inactive April; dlo $1 04@1 bit pee\ninirly dctive and a April, higher, 56e, \u2018Barley Rye of L. F Wheres: Biguers, deceased,\nIn good demand and a shade highe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn84024798",
+  "source_title_id": "sn84024798",
+  "source_title": "Columbus daily enquirer-sun.",
+  "town": "Columbus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn84024798e1_18780301",
+  "source_shard": "20261216-092532_00243",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cde1878_ver01%2Fdata%2Fcde1878_1878-03-01_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn84024798",
+  "county": "Muscogee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn84024798/1878-03-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00195,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
