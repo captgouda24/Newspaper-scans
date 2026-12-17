@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn82015486_18580527e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7292,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6908,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7300,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8215,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015486_18580527_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.011,
+    0.577,
+    0.143,
+    0.735
+   ],
+   "ocr_hint": "WHITE CLOUD MARKETS.\n(it CwrttUi if C F. Jtnainos.)\nFlour, per sack of 96 lbs., $3.00.\nCorn, f biuhel, 30. -\nOats, ' 60.\nPotatoes, \" 2S.\nCom Meal,\" 50.\nWood. $ ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0045,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
