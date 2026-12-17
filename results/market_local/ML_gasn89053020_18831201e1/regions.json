@@ -1,0 +1,140 @@
+{
+ "issue": "ML_gasn89053020_18831201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7709,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2943,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3359,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5735,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053020_18831201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.094,
+    0.725,
+    0.287,
+    0.883
+   ],
+   "ocr_hint": "CORRECTED WEEKLY\n\u2014BY DEMPSEY E\u2014 I recon\nCorto:\nFrour\u2014ch\nCorr\nSugar\u2014per tb\nSonat\n# cE eh\n\u201c s \u00a9 Granulated\n\u201c \u201c Yellow 9@\noper eet\n-\nMraL\u2014 \u201c\nHaas\u2014Sugar cured",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn89053020_18831201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.8,
+    0.695,
+    0.972,
+    0.815
+   ],
+   "ocr_hint": "Can Produce \u2018Thousands of Letter Bory\nLavonatony 77 Aurry Srezer, xe NEW YoU\n--The King of Com Killers. The msst de:\nCorns, Buxioxs, Wants \u00e9o., Spzxprex cured. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053020",
+  "source_title_id": "sn89053020",
+  "source_title": "The Middle Georgia argus.",
+  "town": "Indian Springs",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053020e1_18831201",
+  "source_shard": "20261216-141146_00267",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_middlegaargus_ver01%2Fdata%2Fsn89053020%2F11007049%2F1883120101%2F0554.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053020",
+  "county": "Butts",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053020/1883-12-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0023,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
