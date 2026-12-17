@@ -1,0 +1,154 @@
+{
+ "issue": "ML_gasn87090234_18750501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8380,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7357,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6928,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6646,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn87090234_18750501_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.371,
+    0.52,
+    0.737,
+    0.857
+   ],
+   "ocr_hint": "Oats\u2014Feed Oats, 85 cents. \u00ae Cryormnatt, April 30\u2014Flour\nThe Hay and Stock Feed Market. eteady. and firm at\n\u2018The demand for feedeontinues good with quict . 19%401",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn87090234_18750501_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.381,
+    0.551,
+    0.608,
+    0.673
+   ],
+   "ocr_hint": "Oats\u2014Feed Oats, 85 cents. \u00ae Cryormnatt, April 30\u2014Flour\nThe Hay and Stock Feed Market. eteady. and firm at\n\u2018The demand for feedeontinues good with quict . 19%401",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn87090234_18750501_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.495,
+    0.33,
+    0.726,
+    0.474
+   ],
+   "ocr_hint": "European Produce Markets.\nCorn,\nNew Yorg, April 90\u2014Flour a shadefirm- SPECIAL NOTIC!\nWheat\ner. ic. better. Corn Pork\n$2225. Lard heavy;\nSpirits\nto fi\n$5.80a8.25",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn87090234",
+  "source_title_id": "sn87090234",
+  "source_title": "The daily constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn87090234e1_18750501",
+  "source_shard": "20261216-064836_00232",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailyconst06_ver01%2Fdata%2Fsn87090234%2F11002876%2F1875050101%2F0408.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn87090234",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn87090234/1875-05-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00247,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
