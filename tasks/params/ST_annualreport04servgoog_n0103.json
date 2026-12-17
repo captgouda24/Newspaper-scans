@@ -1,0 +1,19 @@
+{
+ "task_id": "ST_annualreport04servgoog_n0103",
+ "type": "stat_table",
+ "instructions_version": "v1",
+ "replicate_of": null,
+ "source": "stat_tables",
+ "source_id": "mo_surplus_1897",
+ "family": "surplus_mo_block",
+ "state": "MO",
+ "years": "1897",
+ "title": "Missouri BLS 20th Annual Report (1898): Surplus products shipped during 1897, by county",
+ "archive_id": "annualreport04servgoog",
+ "image_url": "https://archive.org/download/annualreport04servgoog/page/n103_w2400.jpg",
+ "image_alt": "",
+ "ocr_url": "https://archive.org/details/annualreport04servgoog/page/n103",
+ "hint": "County blocks 'Surplus products shipped': two-column list commodity/unit/quantity (left column then right), then the county's total value. row_group=county, row_label=commodity as printed, unit from the label, one column c1 'quantity'; total value = a row with unit dollars, is_total 0. Ignore the county descriptions (text). In some volumes (e.g. 1897) the county heading and description come BEFORE the table, so a block at the top of the leaf belongs to the county named on the previous leaf (n-1): look there for the county name, never leave row_group blank. Close the task if no block is on the leaf.",
+ "leaf": 103,
+ "tier": 1
+}
