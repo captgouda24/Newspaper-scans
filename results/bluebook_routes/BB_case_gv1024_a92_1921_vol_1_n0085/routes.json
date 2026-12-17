@@ -1,0 +1,281 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1921_vol_1_n0085",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1921_vol_1",
+ "title": "Official Automobile Blue Book 1921, vol. 1",
+ "year": 1921,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  85,
+  86,
+  87,
+  88,
+  89,
+  90
+ ],
+ "extra_leaves": [
+  91,
+  92,
+  93
+ ],
+ "none_found": false,
+ "notes": "Routes 50 and 52 end by following another route (Route 22 from mileage 40.4, 22.6 m; Route 177 from mileage 24.6, 10.2 m) to Danbury; Danbury is placed at the printed total. Routes 54 and 56 start at Columbus Circle and follow Route 48 to Tarrytown (24.2) and Peekskill (41.8), then reset the odometer to 0.0; later figures have these offsets added. Route 56 ends on page 7.",
+ "routes": [
+  {
+   "route": "50",
+   "origin": "Tarrytown, N. Y.",
+   "destination": "Danbury, Conn.",
+   "total_mi": 40.2,
+   "reverse_route": "",
+   "surface": "Via Pocantico Hills, Pleasantville, Chappaqua, Bedford, Cross River and S. Salem. Tar macadam all the way. Thru hilly farming country, passing a few of the New York City reservoirs, connecting in Ridgefield with routes to Danbury and Stamford.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tarrytown",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Pocantico Hills",
+     "mi": 2.2,
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasantville",
+     "mi": 6.1,
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Chappaqua",
+     "mi": 8.5,
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Kisco",
+     "mi": 12.2,
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 17.6,
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Danbury",
+     "mi": 40.2,
+     "printed_mi": 22.6,
+     "note": "reset",
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "52",
+   "origin": "Peekskill, N. Y.",
+   "destination": "Danbury, Conn.",
+   "total_mi": 33.7,
+   "reverse_route": "",
+   "surface": "Via Yorktown, Somers, Brewster and Mill Plain. Macadam and concrete practically all the way. Thru hilly farming country, passing some of the New York City reservoirs. This is the best route between the above terminals.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peekskill",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Yorktown",
+     "mi": 6.4,
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Somers",
+     "mi": 17.4,
+     "page": 5,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Brewster",
+     "mi": 23.5,
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Danbury",
+     "mi": 33.7,
+     "printed_mi": 10.2,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "54",
+   "origin": "New York City",
+   "destination": "Suffern, N. Y.",
+   "total_mi": 38.7,
+   "reverse_route": "",
+   "surface": "Via Riverside drive, Yonkers, Tarrytown, Nyack and Spring Valley. All macadam roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Tarrytown",
+     "mi": 24.2,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Nyack",
+     "mi": 25.3,
+     "printed_mi": 1.1,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "West Nyack",
+     "mi": 27.8,
+     "printed_mi": 3.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Brookside",
+     "mi": 28.3,
+     "printed_mi": 4.1,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Nanuet",
+     "mi": 30.4,
+     "printed_mi": 6.2,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Valley",
+     "mi": 32.6,
+     "printed_mi": 8.4,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Monsey",
+     "mi": 34.1,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Tallman",
+     "mi": 35.7,
+     "printed_mi": 11.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Suffern",
+     "mi": 38.7,
+     "printed_mi": 14.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "56",
+   "origin": "New York City",
+   "destination": "West Point, N. Y.",
+   "total_mi": 50.3,
+   "reverse_route": "",
+   "surface": "Via Riverside drive, Yonkers, Tarrytown, Peekskill and Garrison. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Peekskill",
+     "mi": 41.8,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 6,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Garrison",
+     "mi": 49.4,
+     "printed_mi": 7.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 50.3,
+     "printed_mi": 8.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 91,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
