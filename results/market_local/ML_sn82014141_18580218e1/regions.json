@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn82014141_18580218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7664,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8639,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9168,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13226,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.834,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.585,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014141_18580218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.22,
+    0.037,
+    0.442,
+    0.412
+   ],
+   "ocr_hint": "St. (.'harks City Market.\n\u2022\u2022xtrn fmnily, fi .wt., 12,25\nmi|Hiliin*, v.. 2.00\nWheat, spring, \"j* bushel, 40 (a 60\nCom, mi the cob, bushel, 20 (t, 20\nshelled. p$,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00592,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
