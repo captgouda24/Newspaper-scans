@@ -1,0 +1,132 @@
+{
+ "issue": "ML_gasn84024799_18880801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9555,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6675,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5919,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6627,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn84024799_18880801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.82,
+    0.036,
+    0.942,
+    0.133
+   ],
+   "ocr_hint": "Closing quotations of the $19,928,000.\n| Als class 1933 N.\nA 2 to 6...\nlass B Be...\na 109",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn84024799_18880801_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.347,
+    0.971,
+    0.497
+   ],
+   "ocr_hint": "white 75c, 67}<c. Oats\u2014mixed 460. Hay\u2014\nChoice timothy #1 (0. Choice 1814, prime 173\nGnoceniss\u2014Coftee\n\u00a9 Louinana yellowextra C 6c. kettle dsc, prime 40c, Markets",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn84024799",
+  "source_title_id": "sn84024799",
+  "source_title": "Columbus enquirer-sun.",
+  "town": "Columbus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn84024799e1_18880801",
+  "source_shard": "20261216-183638_00286",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cde1888_ver01%2Fdata%2Fcde1888_1888-08-01_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn84024799",
+  "county": "Muscogee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn84024799/1888-08-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00231,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
