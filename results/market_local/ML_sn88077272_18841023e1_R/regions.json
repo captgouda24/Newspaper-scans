@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn88077272_18841023e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7373,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884102301:0496"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7587,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.205,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884102301:0497"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4854,
+   "ocr_real_words": 0.505,
+   "ocr_clean": 0.821,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.424,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884102301:0498"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4445,
+   "ocr_real_words": 0.541,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.479,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884102301:0499"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18841023_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.822,
+    0.854,
+    0.946,
+    0.994
+   ],
+   "ocr_hint": "PRODUCE!\ntaken in exchange for Groceries. Give\nme a call.\nEaton, Jan. 3, 1884.\nMoney to Loan.\nONEY TO LOAN on reasonable\nM\nterms, on first mortgage or ponit\nsec",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18841023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.811,
+    0.784,
+    0.937,
+    0.976
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Gher\nme a call, and try my prices aird gooda.\nEaton, Dee. 20, r83-ly\nPAINTING\nWILLIAM HHUBBELL\nWishes to Inform the pub",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18841023_e1_s04",
+    "box": [
+     0.596,
+     0.717,
+     0.727,
+     0.998
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, October 20, 1884.\nLIVE STOCK Cattle Co rnmontl 75 & 2 75\nHOGS Common 3 85 49 4 45\nSHEEP Good to choice 3 60 4 00\nFLO Ult Family 4 25 4 ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00607,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
