@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85054702_18430415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5352,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6117,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6227,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6528,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85054702_18430415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.197,
+    0.733,
+    0.351,
+    0.888
+   ],
+   "ocr_hint": "Corrected weekly by Henry Ynxlhetmer.\nWheat, .... bo\nRte, ...... 6o\nCork, ...... 40\nOats, ...... 25\nPork, ...... 5\nFLAXSEED, ... . )oo\nButter, ..... o\nBiKswtx, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00444,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
