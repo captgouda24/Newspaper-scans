@@ -1,0 +1,528 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1921_vol_1_n0407",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1921_vol_1",
+ "title": "Official Automobile Blue Book 1921, vol. 1",
+ "year": 1921,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  407,
+  408,
+  409,
+  410,
+  411,
+  412
+ ],
+ "extra_leaves": [
+  413,
+  414,
+  415
+ ],
+ "none_found": false,
+ "notes": "Route 470 prints 12.7 before Willsboro 12.6 (apparent misprint in a non-place entry). Route 472 resets odometer at Canton (52.3 from Malone). Routes 476 and 478 end by referring to Route 517 (from Lowville, 59.4 miles to Utica) and Route 447 (from Laprairie, 9.1 miles to Montreal), so their destinations have no entries of their own and they are marked incomplete.",
+ "routes": [
+  {
+   "route": "470",
+   "origin": "Keeseville",
+   "destination": "Westport, N. Y.",
+   "total_mi": 28.3,
+   "reverse_route": "",
+   "surface": "Via Willsboro. First 4 miles macadam; balance dirt roads, slippery when wet. Route follows shore of Lake Champlain. In wet weather take Route 441 to Elizabethtown and 426 to Westport.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Keeseville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Willsboro",
+     "mi": 12.6,
+     "page": 1,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Essex",
+     "mi": 17.5,
+     "page": 1,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Westport",
+     "mi": 28.3,
+     "page": 1,
+     "leaf": 407,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "471",
+   "origin": "Malone",
+   "destination": "Watertown, N. Y.",
+   "total_mi": 116.4,
+   "reverse_route": "",
+   "surface": "Via Potsdam, Canton, Gouverneur, Antwerp and Pamelia. Macadam and concrete thru hilly farming country devoted principally to dairy farming.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Malone",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "North Bangor",
+     "mi": 5.3,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Brushton",
+     "mi": 10.9,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Moira",
+     "mi": 13.1,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrenceville",
+     "mi": 18.6,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Nicholville",
+     "mi": 24.9,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkinton",
+     "mi": 27.2,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Potsdam",
+     "mi": 41.5,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 52.3,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Eddy",
+     "mi": 57.3,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "De Kalb Junction",
+     "mi": 60.4,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "DeKalb",
+     "mi": 64.4,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Richville",
+     "mi": 72.0,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Gouverneur",
+     "mi": 78.5,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 86.1,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Antwerp",
+     "mi": 91.2,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 96.9,
+     "page": 3,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Evans Mills",
+     "mi": 104.4,
+     "page": 4,
+     "leaf": 410,
+     "printed_page": null
+    },
+    {
+     "name": "Pamelia",
+     "mi": 107.7,
+     "page": 4,
+     "leaf": 410,
+     "printed_page": null
+    },
+    {
+     "name": "Watertown",
+     "mi": 116.4,
+     "page": 4,
+     "leaf": 410,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "471a",
+   "origin": "Antwerp",
+   "destination": "Theresa, N. Y.",
+   "total_mi": 11.5,
+   "reverse_route": "",
+   "surface": "Concrete and macadam roads. Very winding and rather hilly thru uninteresting rocky farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Antwerp",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 410,
+     "printed_page": null
+    },
+    {
+     "name": "Theresa",
+     "mi": 11.5,
+     "page": 4,
+     "leaf": 410,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "472",
+   "origin": "Malone",
+   "destination": "Ogdensburg, N. Y.",
+   "total_mi": 70.6,
+   "reverse_route": "",
+   "surface": "Via Moira, Lawrenceville, Nicholville, Hopkinton, Potsdam and Canton. Macadam all the way. Thru rolling farming country. Nine miles shorter than Route 474.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Malone",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 410,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 52.3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 410,
+     "printed_page": null
+    },
+    {
+     "name": "Ogdensburg",
+     "mi": 70.6,
+     "printed_mi": 18.3,
+     "note": "reset",
+     "page": 4,
+     "leaf": 410,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "474",
+   "origin": "Malone",
+   "destination": "Ogdensburg, N. Y.",
+   "total_mi": 79.8,
+   "reverse_route": "",
+   "surface": "Via Moira, Bombay, Massena and Waddington. All macadam. Thru rolling farming country, part of it along the St. Lawrence river, with views of the distant Adirondacks near Malone.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Malone",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 410,
+     "printed_page": null
+    },
+    {
+     "name": "North Bangor",
+     "mi": 5.4,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Brushton",
+     "mi": 11.0,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Moira",
+     "mi": 13.3,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Bombay",
+     "mi": 21.9,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Hogansburg",
+     "mi": 28.3,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Massena",
+     "mi": 41.0,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville Landing",
+     "mi": 47.5,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Waddington",
+     "mi": 59.8,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Ogdensburg",
+     "mi": 79.8,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "476",
+   "origin": "Antwerp",
+   "destination": "Utica, N. Y.",
+   "total_mi": 91.2,
+   "reverse_route": "",
+   "surface": "Via Carthage, Lowville and Barneveld. Twelve miles dirt; balance macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Antwerp",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "North Wilna",
+     "mi": 7.7,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Carthage",
+     "mi": 16.6,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "West Carthage",
+     "mi": 17.6,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Deep River",
+     "mi": 20.5,
+     "page": 5,
+     "leaf": 411,
+     "printed_page": null
+    },
+    {
+     "name": "Denmark",
+     "mi": 22.7,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Lowville",
+     "mi": 31.8,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "478",
+   "origin": "Malone, N. Y.",
+   "destination": "Montreal, P. Q.",
+   "total_mi": 80.3,
+   "reverse_route": "",
+   "surface": "Via Trout River, N. Y., and Laprairie, P. Q. A good way from northern New York to Montreal in dry weather. Roads are principally clay, very slippery when wet, with some stretches of macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Malone",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Constable",
+     "mi": 5.7,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Trout River",
+     "mi": 11.0,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Kensington",
+     "mi": 13.2,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Huntingdon",
+     "mi": 23.2,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Dewittville",
+     "mi": 27.8,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Ormstown",
+     "mi": 32.8,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Bryson",
+     "mi": 36.4,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Howick",
+     "mi": 41.7,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Ste. Martine",
+     "mi": 47.0,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "St. Philomene",
+     "mi": 51.4,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "St. Isidore",
+     "mi": 56.0,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "St. Constant",
+     "mi": 64.3,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    },
+    {
+     "name": "Laprairie",
+     "mi": 71.2,
+     "page": 6,
+     "leaf": 412,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
