@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85033221_18660120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5415,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8115,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8558,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5236,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033221_18660120_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.816,
+    0.157,
+    0.961,
+    0.311
+   ],
+   "ocr_hint": "Grain and Flour-\nWhaat, . - - - \u2022 ffi*92\nOat*V bushel. - \u2022. \u2022 ***\nCorn W bushel. ... 50\nBarley >$ bushe.. - - \u2022 40@n0\nBran cwt., . - - \u2022 \u2022\nShorts cwt., - \u2019\nCorn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0066,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
