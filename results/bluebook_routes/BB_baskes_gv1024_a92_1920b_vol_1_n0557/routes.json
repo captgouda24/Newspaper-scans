@@ -1,0 +1,353 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1920b_vol_1_n0557",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1920b_vol_1",
+ "title": "Official Automobile Blue Book 1920, vol. 1",
+ "year": 1920,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  557,
+  558,
+  559,
+  560,
+  561,
+  562
+ ],
+ "extra_leaves": [
+  563,
+  564,
+  565
+ ],
+ "none_found": false,
+ "notes": "Routes 383 and 384 have a second (returning) leg whose mileage restarts at 0.0; its figures were offset by the end of the first leg. Places repeated on the return leg are listed once.",
+ "routes": [
+  {
+   "route": "381a",
+   "origin": "Mileage 86.5",
+   "destination": "Keene, N. Y.",
+   "total_mi": 14.6,
+   "reverse_route": "441",
+   "surface": "Via Keene Valley. This is a narrow winding, dirt, mountain road to Keene Valley, nearly all downgrade. Extreme caution should be used. A longer but better way to Keene Valley and St. Huberts is via Route 381 to Elizabethtown, combined with Route 438 to Keene and Note (a) on Route 441.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 86.5",
+     "mi": 0.0,
+     "page": 2,
+     "note": "start point",
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "St. Huberts",
+     "mi": 6.2,
+     "page": 2,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "Keene Valley",
+     "mi": 9.4,
+     "page": 2,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "KEENE",
+     "mi": 14.6,
+     "page": 2,
+     "leaf": 558,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "382",
+   "origin": "Saratoga Springs",
+   "destination": "Lake George, N. Y.",
+   "total_mi": 32.3,
+   "reverse_route": "422",
+   "surface": "Via Corinth and Luzerne. Macadam roads all the way. A pretty drive over rolling farming country and thru the Adirondacks. Route 421 offers an excellent option via Glens Falls.",
+   "complete": true,
+   "places": [
+    {
+     "name": "SARATOGA SPRINGS",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield Center",
+     "mi": 5.3,
+     "page": 2,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "S. Corinth",
+     "mi": 10.2,
+     "page": 2,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "Corinth",
+     "mi": 14.4,
+     "page": 3,
+     "leaf": 559,
+     "printed_page": null
+    },
+    {
+     "name": "Hadley",
+     "mi": 20.1,
+     "page": 3,
+     "leaf": 559,
+     "printed_page": null
+    },
+    {
+     "name": "Luzerne",
+     "mi": 20.2,
+     "page": 3,
+     "leaf": 559,
+     "printed_page": null
+    },
+    {
+     "name": "LAKE GEORGE",
+     "mi": 32.3,
+     "page": 4,
+     "leaf": 560,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "383",
+   "origin": "Chestertown",
+   "destination": "Long Lake, Chestertown, N. Y.",
+   "total_mi": 110.3,
+   "reverse_route": "384",
+   "surface": "Going via the upper route. All state macadam to Long Lake; dirt, gravel, and a short stretch of macadam to Chestertown. Some long steep grades between Long Lake and Indian Lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "CHESTERTOWN",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 560,
+     "printed_page": null
+    },
+    {
+     "name": "Riparius",
+     "mi": 5.8,
+     "page": 4,
+     "leaf": 560,
+     "printed_page": null
+    },
+    {
+     "name": "Wevertown",
+     "mi": 9.5,
+     "page": 4,
+     "leaf": 560,
+     "printed_page": null
+    },
+    {
+     "name": "North Creek",
+     "mi": 14.7,
+     "page": 4,
+     "leaf": 560,
+     "printed_page": null
+    },
+    {
+     "name": "Minerva",
+     "mi": 22.2,
+     "page": 5,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Newcomb",
+     "mi": 41.3,
+     "page": 5,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "LONG LAKE",
+     "mi": 55.1,
+     "page": 5,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Deerland",
+     "mi": 58.1,
+     "printed_mi": 3.0,
+     "note": "reset",
+     "page": 5,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Mountain Lake",
+     "mi": 64.8,
+     "printed_mi": 9.7,
+     "note": "reset",
+     "page": 5,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Indian Lake Village",
+     "mi": 77.5,
+     "printed_mi": 22.4,
+     "note": "reset",
+     "page": 5,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "North River",
+     "mi": 90.4,
+     "printed_mi": 35.3,
+     "note": "reset",
+     "page": 5,
+     "leaf": 561,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "383a",
+   "origin": "Indian Lake",
+   "destination": "Speculator, N. Y.",
+   "total_mi": 26.7,
+   "reverse_route": "326",
+   "surface": "Narrow dirt roads winding thru woods. Several short steep grades.",
+   "complete": true,
+   "places": [
+    {
+     "name": "INDIAN LAKE VILLAGE",
+     "mi": 0.0,
+     "printed_mi": 22.4,
+     "note": "start point",
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Sabael P. O.",
+     "mi": 4.2,
+     "printed_mi": 26.6,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "SPECULATOR",
+     "mi": 26.7,
+     "printed_mi": 49.1,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "384",
+   "origin": "Chestertown",
+   "destination": "Long Lake, Chestertown, N. Y.",
+   "total_mi": 110.3,
+   "reverse_route": "383",
+   "surface": "Going via the lower route and returning via the upper. Alternating stretches of macadam, dirt and gravel. The return trip all state macadam. Connecting at Indian Lake Village with cross route to Speculator, making good connection for the south and southwest. (See Route 383, Note a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "CHESTERTOWN",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Riparius",
+     "mi": 5.7,
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Wevertown",
+     "mi": 9.5,
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "North Creek",
+     "mi": 14.7,
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "North River",
+     "mi": 19.9,
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Indian Lake Village",
+     "mi": 32.8,
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Mountain Lake",
+     "mi": 45.5,
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Deerland",
+     "mi": 52.2,
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "LONG LAKE",
+     "mi": 55.2,
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Newcomb",
+     "mi": 69.0,
+     "printed_mi": 13.8,
+     "note": "reset",
+     "page": 6,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Minerva",
+     "mi": 88.1,
+     "printed_mi": 32.9,
+     "note": "reset",
+     "page": 7,
+     "leaf": 563,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
