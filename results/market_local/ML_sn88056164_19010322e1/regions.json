@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn88056164_19010322e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3291,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_fitzgerald_ver02:data:sn88056164:00295869185:1901032201:0401"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5296,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_fitzgerald_ver02:data:sn88056164:00295869185:1901032201:0402"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3839,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_fitzgerald_ver02:data:sn88056164:00295869185:1901032201:0403"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3929,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_fitzgerald_ver02:data:sn88056164:00295869185:1901032201:0404"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88056164_19010322_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.044,
+    0.223,
+    0.202,
+    0.417
+   ],
+   "ocr_hint": "9c per lb. live weight; ducks, $4 per\ndoz.; geese, dressed, 12c per lb; tur turkeys, -\nkeys, turkeys, live, 10@12c; dressed, 12@13c;\neggs, fresh, $5<g)5.50 per ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88056164_19010322_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.044,
+    0.522,
+    0.202,
+    0.612
+   ],
+   "ocr_hint": "Eggs, 12.00 setting of 12. Pekin ducks, $1.50\nsetting 13. Bronze turkeys, $3.00 per 11. Order\neggs now. Toulouse geese, $3 per $.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00501,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
