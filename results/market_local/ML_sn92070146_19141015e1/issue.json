@@ -1,0 +1,222 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn92070146_19141015e1",
+ "pages_checked": [
+  1,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.447,
+    0.074,
+    0.575,
+    0.169
+   ],
+   "distant": true,
+   "heading": "Livestock Markets",
+   "market_place": "Chicago",
+   "date_text": "Oct. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1647.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.447,
+    0.176,
+    0.575,
+    0.247
+   ],
+   "distant": false,
+   "heading": "Barley Market.",
+   "market_place": "San Francisco",
+   "date_text": "Oct. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Barley options, December",
+     "grade_text": "sold",
+     "price_text": "1.11",
+     "per_text": "300 tons",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley options, May",
+     "grade_text": "closed, bid",
+     "price_text": "1.18½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley options, October",
+     "grade_text": "closed, asked",
+     "price_text": "1.11",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley options, November",
+     "grade_text": "closed, asked",
+     "price_text": "1.11",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed barley",
+     "grade_text": "low quote",
+     "price_text": "1.07½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed barley",
+     "grade_text": "high quote",
+     "price_text": "1.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Shipping and brewing barley",
+     "grade_text": "low quote",
+     "price_text": "1.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Shipping and brewing barley",
+     "grade_text": "high quote",
+     "price_text": "1.20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "San Francisco",
+    "state": "CA",
+    "lat": 37.775,
+    "lon": -122.4194444,
+    "miles": 517.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.447,
+    0.254,
+    0.575,
+    0.503
+   ],
+   "distant": false,
+   "heading": "Los Angeles Produce Market.",
+   "market_place": "Los Angeles",
+   "date_text": "Oct. 15",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Fresh local ranch eggs",
+     "grade_text": "case count",
+     "price_text": "54 cents",
+     "per_text": "a dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Celery, fresh northern",
+     "grade_text": "initial shipment, to be placed on sale",
+     "price_text": "3.25",
+     "per_text": "a crate",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Local ranch eggs",
+     "grade_text": "selected",
+     "price_text": "58",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Local ranch eggs",
+     "grade_text": "candled",
+     "price_text": "56",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Local ranch eggs",
+     "grade_text": "case count",
+     "price_text": "54",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "California creamery butter",
+     "grade_text": "fresh firsts",
+     "price_text": "31",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Los Angeles",
+    "state": "CA",
+    "lat": 34.0522342,
+    "lon": -118.2436849,
+    "miles": 177.3,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 has no market reports. The Los Angeles item also gives receipts (eggs, butter, cheese, potatoes, etc.) as quantities, not prices, so no rows were made for them."
+}

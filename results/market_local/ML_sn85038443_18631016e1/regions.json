@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn85038443_18631016e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6062,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7312,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038443_18631016_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.4,
+    0.813,
+    0.546,
+    0.937
+   ],
+   "ocr_hint": "pink eye potatoes 50\nWillie L Wilson, aldcrncy ball calf 1.00\ndo do one sucking colt 1.00\nF P Cornelius, one pr geese 60\nJohn W Cornelius, Ducks 25\ndo do wild d",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038443_18631016_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.404,
+    0.114,
+    0.551,
+    0.216
+   ],
+   "ocr_hint": "Mary J Slifer, best loaf wheat bread 1.00\nAnn Ewiug, best loaf rye bread 75\nW. Hutchison, best 2 sacks flour 1.50\n.Mrs Daniel NVvbart, 2d best loaf of wheat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038443_18631016_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.532,
+    0.414,
+    0.682,
+    0.548
+   ],
+   "ocr_hint": "Wheat, 1,25 Eggs I 15\nRye 90 Tallow . 10\nCorn, old.. ... 80 Lard . 10\nOata CO Clover seed.., ..5,00\nFlaxseed.. 1,75 - Wool 60\n, Dried Apples, f 1,00 Potatoes.. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00208,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
