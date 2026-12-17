@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn83035595_18590527e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11469,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11242,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12879,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.646,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12764,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18590527_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.266,
+    0.361,
+    0.391,
+    0.492
+   ],
+   "ocr_hint": "Corrected weekly by K. E. Jiu.i-S & Sew, Wholesale au.l\nKctail Uroeere, No. Williams Mock.\nOn New 10 fto 80.\nOats \" 45 (i oa.\nWheat \" 1 ,?) (it 1 .3S.\nliar!v 60",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18590527_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00456,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

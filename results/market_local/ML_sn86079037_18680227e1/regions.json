@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn86079037_18680227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6161,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8394,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8306,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7214,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18680227_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.543,
+    0.653,
+    0.688,
+    0.778
+   ],
+   "ocr_hint": "McArthur Market.\nReported by J.K. Will, Dealer in Dry Goods,\nA pples, Green, per bu. 71 Apple\", Dried, 1 oil\nButter, 30 iieerwax,\nnenna, . S,50a2,B7 Coffee,\nCor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86079037_18680227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.426,
+    0.848,
+    0.569,
+    1
+   ],
+   "ocr_hint": "LATEST MARKETS.\nLATEST MARKETS. NEW YORK.\nNEW YORK, Feb. 20.\nGOLD -. .. 4' X\nriAJOtt-Kiipor nateao.l western\nWllIaT-No I , .,.,.. mtt\n- .No J........ '.. ;.. tc",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00792,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
