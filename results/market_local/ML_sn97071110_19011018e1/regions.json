@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn97071110_19011018e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5482,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_diamond_ver01:data:sn97071110:00295868880:1901101801:0025"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6467,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_diamond_ver01:data:sn97071110:00295868880:1901101801:0026"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6664,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_diamond_ver01:data:sn97071110:00295868880:1901101801:0027"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6542,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_diamond_ver01:data:sn97071110:00295868880:1901101801:0028"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn97071110_19011018_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.421,
+    0.605,
+    0.556,
+    0.907
+   ],
+   "ocr_hint": "Flour best grades, $2. 65 3. 50 per\nbarrel ; graham, $2.60.\nOats Old, 90$1 percental.\nBarley Feed, $1515.50; brewing,\n$16.00 per ton.\nMillstuffs--Bran, $17 18; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00652,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
