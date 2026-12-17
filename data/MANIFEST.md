@@ -1070,3 +1070,14 @@ Source: NARA microfilm T947, "Records of Farmers' Marketing and Purchasing Coope
 | `data/maps/bluebook_copies.csv` | small | 252 digitized copies of Blue Books and other route books (archive.org, HathiTrust full view via the 2026-12-01 hathifile, LoC, Google Books ids) with access type; Claude agent search 2026-12-17; Google Books availability unchecked (HTTP 429) | main |
 | `data/maps/bluebook_volumes_census.csv` | small | every Blue Book volume published 1901–1929 (135 rows) + other route-book series (112), with evidence (books' own volume lists in archive.org OCR, catalogue enumcrons); Claude agent census 2026-12-17, not human-checked | main |
 | `data/maps/bluebook_coverage.csv`, `data/maps/bluebook_by_hand.csv` | small | per published volume: read / queued / open download / by hand / not found, best copy, gap score; by-hand list ranked by uncovered state-years (`output/bluebook_audit/code/06_coverage.py`; `notes/bluebook_national_coverage.md`) | main |
+
+## Blue Book national expansion: staged volumes (2026-12-17)
+Public-domain (pre-1929 US) route books downloaded from archive.org (md5-checked against the item's file list) and
+uploaded to the public HF dataset `captgouda24/newspaper-ads-data` under `maps/bluebook/`; identity checked from the title
+page and three middle pages of each PDF. Per-volume record: `data/maps/bluebook_new_volumes.csv`. Not yet sharded or queued.
+| Path | Size | MD5 (prefix) | Source | What it is | Location |
+|---|---|---|---|---|---|
+| `maps/bluebook/automobileblueb01unkngoog.pdf` | 99M | `af5c6941180fc64b` | https://archive.org/download/automobileblueb01unkngoog/automobileblueb01unkngoog.pdf | Automobile Blue Book 1918 vol. 3 (NJ, PA, MD, DC, northern VA, WV); 1011 pp.; page OCR on archive.org: no | HF main |
+| `maps/bluebook/OfficialAutomobileBlueBook_1921-01.pdf` | 146M | `ff1ffff0c31c0a01` | https://archive.org/download/OfficialAutomobileBlueBook/officialautomobilebluebook1921-01.pdf | Automobile Blue Book 1921 vol. 1 (New York State and Adjacent Canada); 933 pp.; page OCR on archive.org: no | HF main |
+| `maps/bluebook/case_gv1024_a92_1918_vol_8.pdf` | 10M | `add7bc20ecb97a9f` | https://archive.org/download/case_gv1024_a92_1918_vol_8/case_gv1024_a92_1918_vol_8.pdf | Automobile Blue Book 1918 vol. 8 (CA, NV, UT, AZ (extensions into OR, NM)); 136 pp.; page OCR on archive.org: no | HF main |
+| `data/maps/bluebook_new_volumes.csv` | small | (in repo) | this staging step | one row per staged volume: series, year, volume, territory, source, HF path, bytes, md5, pages, OCR, checks | main |
