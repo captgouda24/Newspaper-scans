@@ -1,0 +1,39 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058308_18960806e1_R",
+ "pages_checked": [],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.496,
+    0.624,
+    0.599,
+    0.761
+   ],
+   "distant": true,
+   "heading": "Markets by Telegraph",
+   "market_place": "Chicago",
+   "date_text": "Chicago, August 5, 1896",
+   "source_text": "C. E. ... dies, Commission Merchant, over Mahaska County Bank, Oskaloosa, Iowa",
+   "note": "Taken from the OCR hint and region box only; the zoom image could not be fetched (loc.gov HTTP 429), so heading, source and box are unverified.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image NOT read: the zoom fetch for page 5 failed twice (loc.gov HTTP 429 rate limit; the first try was stopped at its time limit, the second ended FAILED after 5 retries). The only flagged region's OCR shows a Chicago 'Markets by Telegraph' wire table (open/high/low/close) from a local commission merchant. It is recorded as a distant stub from the OCR alone. A local Oskaloosa market report next to it or below it cannot be ruled out. This issue needs a re-read once images can be fetched."
+}

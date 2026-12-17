@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058235_19121127e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT VISUALLY VERIFIED: zoom fetch (fetch_page_tiles.py) was denied (Bash not permitted) and no pre-fetched zoom could be located, so no image was opened. Both flagged regions (p7 [0.337,0.173,0.499,0.373] and [0.338,0.702,0.499,0.833]) look from their OCR hints like crop production/value statistics (Corn, Wheat, Oats totals in bushels and dollars), which are not market reports under rule 5; reports left empty on that basis only. Re-read with images recommended."
+}

@@ -1,0 +1,323 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1908_vol_2_n0393",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1908_vol_2",
+ "title": "Official Automobile Blue Book 1908, vol. 2",
+ "year": 1908,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  393,
+  394,
+  395,
+  396,
+  397,
+  398
+ ],
+ "extra_leaves": [
+  399,
+  400,
+  401
+ ],
+ "none_found": false,
+ "notes": "Route 1: West Becket 38 printed before East Lee 33 and Lee 35, treated as misprint. Route 1B: Williamsburg 20.5 follows Florence 21.5, treated as misprint. The Route 1A alternate via North Becket, Hinsdale and Dalton (56.5 mi) is not listed.",
+ "routes": [
+  {
+   "route": "1",
+   "origin": "Springfield, Mass.",
+   "destination": "Pittsfield, Mass.",
+   "total_mi": 55.5,
+   "reverse_route": "",
+   "surface": "Via Westfield, Huntington, Chester, Lee and Lenox, to which routes No. 1 A and No. 1 B are full alternatives. A mountainous trip, ordinarily impracticable November 15th to May 1st.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 10.0,
+     "page": 2,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 15.0,
+     "page": 2,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Russell",
+     "mi": 18.0,
+     "page": 3,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington",
+     "mi": 23.0,
+     "page": 3,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 29.0,
+     "page": 3,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Becket (Center)",
+     "mi": null,
+     "page": 3,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "West Becket",
+     "mi": null,
+     "printed_mi": 38.0,
+     "note": "misprint",
+     "page": 3,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "East Lee",
+     "mi": 33.0,
+     "page": 3,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Lee",
+     "mi": 35.0,
+     "page": 3,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Lenox",
+     "mi": 49.0,
+     "page": 4,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsfield",
+     "mi": 55.5,
+     "page": 4,
+     "leaf": 396,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1A",
+   "origin": "Springfield, Mass.",
+   "destination": "Pittsfield, Mass.",
+   "total_mi": 51.5,
+   "reverse_route": "",
+   "surface": "Via Westfield, Huntington, Chester, Bonnyrigg 4-Corners, and Washington Village. A mountainous trip, ordinarily impracticable November 15th to May 1st. Map on page 399.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 10.0,
+     "page": 4,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 15.0,
+     "page": 4,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Russell",
+     "mi": 18.0,
+     "page": 4,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington",
+     "mi": 23.0,
+     "page": 4,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 29.0,
+     "page": 5,
+     "leaf": 397,
+     "printed_page": null
+    },
+    {
+     "name": "Becket Center",
+     "mi": 34.5,
+     "page": 5,
+     "leaf": 397,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Village",
+     "mi": 42.5,
+     "page": 5,
+     "leaf": 397,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsfield",
+     "mi": 51.5,
+     "page": 5,
+     "leaf": 397,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1B",
+   "origin": "Springfield, Mass.",
+   "destination": "Pittsfield, Mass.",
+   "total_mi": 60.0,
+   "reverse_route": "",
+   "surface": "Via Holyoke, Northampton, Cummington, Windsor and Dalton. A mountainous trip, ordinarily impracticable November 15th to May 1st. Map on page 399.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "West Springfield",
+     "mi": null,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Holyoke",
+     "mi": null,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Tom",
+     "mi": null,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Northampton",
+     "mi": 18.5,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Florence",
+     "mi": 21.5,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Haydenville",
+     "mi": null,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsburg",
+     "mi": null,
+     "printed_mi": 20.5,
+     "note": "misprint",
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 31.5,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Swift River",
+     "mi": 35.5,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Cummington",
+     "mi": 38.0,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "West Cummington",
+     "mi": 43.0,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "East Windsor",
+     "mi": 45.0,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Windsor",
+     "mi": 48.0,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Dalton",
+     "mi": 54.0,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsfield",
+     "mi": 60.0,
+     "page": 6,
+     "leaf": 398,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
