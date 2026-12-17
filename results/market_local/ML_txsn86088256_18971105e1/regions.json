@@ -1,0 +1,159 @@
+{
+ "issue": "ML_txsn86088256_18971105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4515,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth330306/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8104,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth330306/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3634,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth330306/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4309,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth330306/m1/4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7695,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth330306/m1/5"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3724,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth330306/m1/6"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86088256_18971105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.575,
+    0.115,
+    0.797,
+    0.274
+   ],
+   "ocr_hint": "Local Market Eeport. I\nCotton seed $6 to 80.50 per ton.\nShelled corn 45e to 17c.\nBran 70c to 75c per hundred\nnay ciu to ?i per ion.\nPecans 3c to 4c per pound.\nS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088256",
+  "source_title_id": "sn86088256",
+  "source_title": "The Taylor County News",
+  "town": "Abilene",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth330306_18971105",
+  "source_shard": "20261216-023847_00111",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth330306/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088256",
+  "county": "Taylor County",
+  "ark": "metapth330306",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00197,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
