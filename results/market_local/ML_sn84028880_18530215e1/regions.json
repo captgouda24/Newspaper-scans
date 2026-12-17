@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028880_18530215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6055,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_drake_ver01:data:sn84028880:00296027558:1853021501:0030"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6250,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_drake_ver01:data:sn84028880:00296027558:1853021501:0031"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6912,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_drake_ver01:data:sn84028880:00296027558:1853021501:0032"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8014,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_drake_ver01:data:sn84028880:00296027558:1853021501:0033"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028880_18530215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.305,
+    0.053,
+    0.442,
+    0.204
+   ],
+   "ocr_hint": ". , CORRECTED WEEKLY BV\nD. II. CLARK. .\nGRAIN. WH0LZ1ALB. UTAH.'\nWheat pr bush. 64 -\nCora . \" 40s 48 60 s 64\nOats \" 27 83\nFRUITS.\nGreen apples, bbl. 1,78 2,24 8",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028880_18530215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.309,
+    0.227,
+    0.44,
+    0.329
+   ],
+   "ocr_hint": "Tallow do 7\nButler do 16 a 10 18 a 20\nEggs prdoz M 10\nChickens do 1,28 1,60\nWhile beans pr bush. 1,26 a 1,60",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00328,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
