@@ -1,0 +1,147 @@
+{
+ "issue": "ML_sn83021327_18780117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10008,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1878011701:0012"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10394,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1878011701:0013"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 11072,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1878011701:0014"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9202,
+   "ocr_real_words": 0.685,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.647,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1878011701:0015"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83021327_18780117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.226,
+    0.384,
+    0.346,
+    0.684
+   ],
+   "ocr_hint": "market as follows:\nReceipts Beeves and cows, 187;\ncalves and yearlings, 53 ; sheep, 236 ;\nhogs, 107.\nSales Beeves and cows, 2G0 ; calves\nand yearlings, CO; shee",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83021327_18780117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.853,
+    0.044,
+    0.975,
+    0.238
+   ],
+   "ocr_hint": "Butter, 25c Es2,13c New swetr\npotatoes, 50c '\n----- ri 1 t. .,ffc.--.\nDried peaches, Oc\nHides, dry Hint 12 to 14c Wool 23\nto 28.\nGrain. -Corn. \"\"c Oata35c Wheat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83021327_18780117_e1_s03",
+    "box": [
+     0.643,
+     0.749,
+     0.764,
+     0.922
+    ],
+    "ocr_hint": "x' ' ST. LOUIS MARKETS. -\nSt. Long, January 15. Fkrar'-dull;\nsuperfine fall $44.15; extra do. $4.30\n1.50; XX do. WifiM- family $5.50\nS5.W. Wheat dull; No. 3 red",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00564,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

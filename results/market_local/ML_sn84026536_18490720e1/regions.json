@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84026536_18490720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7971,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8812,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9152,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10564,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026536_18490720_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.412,
+    0.857,
+    0.561,
+    0.99
+   ],
+   "ocr_hint": "Quotations, therefore, nominal.\nMolasses None arrived this week. Car Cargo -\ngo Cargo reported in onr last is all sold to about 0\nhhds. See tahJe. ;\nMaval Start",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026536_18490720_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.412,
+    0.168,
+    0.689,
+    0.419
+   ],
+   "ocr_hint": "WHOLESALE PRICES.\nBAC ON Per pound.\nHams, - -88a\nMiddlings, - - 7 J 8\nShoulders. f'h 7\nHog round, 7 8 FLOUR Canal Per barrel, 6 50 a 7 50\nFayetteTille,\nHAY Nort",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.002,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

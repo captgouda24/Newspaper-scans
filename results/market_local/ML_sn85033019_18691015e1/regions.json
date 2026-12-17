@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85033019_18691015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7536,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7092,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5827,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9582,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033019_18691015_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.183,
+    0.223,
+    0.365,
+    0.326
+   ],
+   "ocr_hint": "a blacksmith shop. The market stands, Beckerleg Daniel\nwheat, 95 cents, oats 30 cents, corn 50 Beckius John\ncents, live hogs, cents, beeves, 2J Buckley James\nce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85033019_18691015_e1_s01",
+    "box": [
+     0.793,
+     0.637,
+     0.934,
+     0.983
+    ],
+    "ocr_hint": "BEEF CATTLE\u2014Fair to*l\u2019r:mc *14.50 \u00a9 f 16.00\nIIOGS-Live , *... 10-00 @ 10.75\nSHEEP\u2014Fair to Prime 4.b0 \u00a9 6.(5\nCOTTON \u2014Middling 37%\u00ae .28\nFLOUR\u2014Extra Western 5.90 @",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0066,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

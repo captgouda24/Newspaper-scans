@@ -1,0 +1,147 @@
+{
+ "issue": "ML_sn84022149_18740415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2370,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588149:1874041501:0257"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2539,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588149:1874041501:0258"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4473,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588149:1874041501:0259"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3184,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588149:1874041501:0260"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022149_18740415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.285,
+    0.048,
+    0.43,
+    0.694
+   ],
+   "ocr_hint": "CHEYENNE MARKETS.\nReported by I. C. Whipple.\n[ Corrected Friday of JkcA W4ek*\\\nSKAIN.\nStates Corn, per 100 $ 1 90\u00ae9.00\nOat* *.15\u00ae*.46\naKxxnsrrrrs.\nFloor, State*",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84022149_18740415_e1_s03",
+    "box": [
+     0.284,
+     0.02,
+     0.426,
+     0.232
+    ],
+    "ocr_hint": "Cheese, New York factory, per tb \u2014 13\u00ae*\nCheese, Western, per I$\nBeans, Navy, per $ 9\u00ae t*\nBntter, common l\u00df6st*\nButter, good grades, ranch. 40\u00ae90\nLdrt.f 12Hf17\nB",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.285,
+     0.048,
+     0.43,
+     0.694
+    ],
+    "ocr_hint": "CHEYENNE MARKETS.\nReported by I. C. Whipple.\n[ Corrected Friday of JkcA W4ek*\\\nSKAIN.\nStates Corn, per 100 $ 1 90\u00ae9.00\nOat* *.15\u00ae*.46\naKxxnsrrrrs.\nFloor, State*"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00525,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
