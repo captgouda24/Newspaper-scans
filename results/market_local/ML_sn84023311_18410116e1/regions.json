@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84023311_18410116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6295,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5711,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6416,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7225,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023311_18410116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.471,
+    0.603,
+    0.631,
+    0.711
+   ],
+   "ocr_hint": "BRIGHTON MARKET\u2014Monday, Jan'y 4.\nAt Market,29o Beef Cattle, 60 Stores, 1600\nSheep and 50 Swine.\nPrices\u2014 Beef Cattle \u2014We quote first quality\nat \u00a75 75 a $6 ; seco",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00688,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

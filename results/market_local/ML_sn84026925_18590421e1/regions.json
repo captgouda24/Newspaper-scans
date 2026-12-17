@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84026925_18590421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7837,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9734,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8385,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8336,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026925_18590421_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.827,
+    0.699,
+    0.993,
+    0.89
+   ],
+   "ocr_hint": "Oats.?Quotations nominal 59?56c. bushel.\nWheat Bran.?$1@$1.26 100 lbs.\nBacon.?Country nog round 11}@12; Baltimore\nsides ll@lli; shoulders 8]@9; hams 120\nExcitem",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84026925_18590421_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.175,
+    0.303,
+    0.312,
+    0.392
+   ],
+   "ocr_hint": "PRODUCE MARKET.\n, PRICES FROM WAGONS. ' '",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026925_18590421_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.176,
+    0.571,
+    0.312,
+    0.682
+   ],
+   "ocr_hint": "PRODUCE MARKET.\nSides lb... .' 10} @ 10|\nShoulders, lb .8 ? 8$'\n30 oa/.lr Af innthQ 3 43 /Si 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00534,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

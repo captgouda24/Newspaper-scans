@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn2001063133_18840117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4227,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623240:1884011701:0146"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9000,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623240:1884011701:0147"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8738,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623240:1884011701:0148"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4288,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623240:1884011701:0149"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2001063133_18840117_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.54,
+    0.644,
+    0.717,
+    0.749
+   ],
+   "ocr_hint": "Produce taken in Exchange for Goods\nJERRY MURPHY]",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2001063133_18840117_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.619,
+    0.829,
+    0.726,
+    0.969
+   ],
+   "ocr_hint": "HURLEY MARKETS.\nBagaa.\nNo. 2.....\nNo. 2\nNo. 3\n...18s22",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2001063133_18840117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00604,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
