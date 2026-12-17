@@ -152,9 +152,10 @@ def test_news_gold_scorer(tmp):
 
 def test_feeder_fallback(tmp):
     F = load_feeder(tmp / "feedt")
-    assert F.FALLBACK_TYPES == ("bluebook_routes", "news_items", "stat_table"), F.FALLBACK_TYPES
+    assert F.FALLBACK_TYPES == ("bluebook_routes", "coop_cards", "news_items", "stat_table"), F.FALLBACK_TYPES
     assert F.side_mod("news_items").__name__ == F.side_mod("stat_table").__name__ == "table_tasks"
-    F.calibrate_side = lambda who, t, d: t != "bluebook_routes"               # bluebook not passed: the next type
+    assert F.side_mod("coop_cards").__name__ == "coop_tasks"
+    F.calibrate_side = lambda who, t, d: t not in ("bluebook_routes", "coop_cards")   # not passed: the next type
     calls = []
 
     def q(*args, timeout=600):
@@ -177,7 +178,7 @@ def test_feeder_fallback(tmp):
     assert "START ML_b_19000101e1" in out and "NI_a" not in out, out
     _, out = quiet(F.cmd_next, argparse.Namespace(who="Cy (GPT-6.1 Terra, xhigh)", wait=0, one=True, brief=True, tsv=True))
     assert "START NI_a" in out, out
-    print("ok   feeder: fallback order bluebook_routes, news_items, stat_table; Codex claims once calibrated; side "
+    print("ok   feeder: fallback order bluebook_routes, coop_cards, news_items, stat_table; Codex claims once calibrated; side "
           "tasks never handed to a Codex agent lane")
 
 

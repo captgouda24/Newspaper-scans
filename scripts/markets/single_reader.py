@@ -42,12 +42,14 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "maps"))
 import bluebook_tasks  # noqa: E402  bluebook_routes: road-guide pages, the feeder's fallback work (rail_one)
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "stat_tables"))
 import table_tasks  # noqa: E402  stat_table / news_items: printed-table and GDJ news pages, fallback work (rail_one)
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "coops"))
+import coop_tasks  # noqa: E402  coop_cards: NARA T947 co-op record cards, fallback work (rail_one)
 SIDE = {**{t: rail_tasks for t in rail_tasks.RAIL_TYPES}, **{t: bluebook_tasks for t in bluebook_tasks.TYPES},
-        **{t: table_tasks for t in table_tasks.TYPES}}
+        **{t: table_tasks for t in table_tasks.TYPES}, **{t: coop_tasks for t in coop_tasks.TYPES}}
 
 
 def pages_conf(ttype=None):
-    """(model, effort) for Claude page tasks (bluebook_routes, stat_table, news_items): scripts/reader_settings.json
+    """(model, effort) for Claude page tasks (bluebook_routes, coop_cards, stat_table, news_items): scripts/reader_settings.json
     claude.pages_model / pages_effort (per type: pages_by_type.<type>.model / effort), else sonnet / medium"""
     try:
         c = json.load(open(ROOT / "scripts" / "reader_settings.json", encoding="utf-8")).get("claude") or {}

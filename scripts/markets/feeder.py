@@ -47,13 +47,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "maps"))
 import bluebook_tasks  # noqa: E402  bluebook_routes: road-guide pages from archive.org / HF, the fallback when LoC fails
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "stat_tables"))
 import table_tasks  # noqa: E402  stat_table / news_items: printed-table and GDJ news pages from archive.org / HF (fallback)
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "coops"))
+import coop_tasks  # noqa: E402  coop_cards: NARA T947 co-op record cards from HF (fallback; work/types/coop_cards.md)
 sys.path.append(str(Path(__file__).resolve().parent.parent))     # appended: scripts/queue.py must not shadow `queue`
 import loc_rate  # noqa: E402  LoC health (loc_rate.loc_down): the fallback starts while LoC is failing
 # Side tasks: task types handed to the readers among the issues, each with its own module (prepare, rules,
 # task_block, parse_reply, validate, write, check_out, agent_prompt, OUT_NAME): rail tasks (claimed a few at a time
 # ahead of market_local) and the fallback types (FALLBACK_TYPES, claimed while no market_local issue can be prepared).
 SIDE = {**{t: rail_tasks for t in rail_tasks.RAIL_TYPES}, **{t: bluebook_tasks for t in bluebook_tasks.TYPES},
-        **{t: table_tasks for t in table_tasks.TYPES}}
+        **{t: table_tasks for t in table_tasks.TYPES}, **{t: coop_tasks for t in coop_tasks.TYPES}}
 
 
 def side_mod(kind):
@@ -124,6 +126,8 @@ RAIL_EMPTY_WAIT = 3600      # a rail type with no open task is not asked for aga
 # go on the ready list as before; fallback tasks are appended after them). MARKET_FALLBACK_TYPES="" turns it off.
 # Types, in claim order (owner 2026-12-14): bluebook_routes, news_items (Grain Dealers' Journal pages, source
 # news_items_gdj), stat_table; all read from page images on archive.org / Hugging Face (table_tasks refuses a LoC URL).
+# coop_cards (NARA T947 co-op record cards, images on Hugging Face; owner 2026-12-17: high value, first after
+# bluebook_routes, which is nearly finished).
 # Who: Claude readers, and Codex single-shot lanes (single_reader.py rail_one: `codex exec` with the images attached)
 # once their --who (the lane's model and setting) passed the type's calibration (calibrate_side: the gold pages read
 # with the lane's own reader, recorded by queue.py calibrate-score; queue.py model_gate lets a calibrated non-Claude
@@ -131,7 +135,7 @@ RAIL_EMPTY_WAIT = 3600      # a rail type with no open task is not asked for aga
 # (cmd_next: side tasks go only to readers that ask with --tsv, i.e. single_reader.py, or to Claude). Gemini runs only
 # `feeder.py solo` (no lanes engine), where no fallback work is claimed.
 FALLBACK_TYPES = tuple(t.strip() for t in os.environ.get("MARKET_FALLBACK_TYPES",
-                                                         "bluebook_routes,news_items,stat_table").split(",")
+                                                         "bluebook_routes,coop_cards,news_items,stat_table").split(",")
                        if t.strip() in SIDE and t.strip() not in rail_tasks.RAIL_TYPES)
 FALLBACK_ENGINES = ("claude", "codex")
 FALLBACK_BATCH = int(os.environ.get("MARKET_FALLBACK_BATCH", "4"))

@@ -1880,26 +1880,30 @@ def table_validator():
 
 
 TABLE_TYPES = ("stat_table", "news_items")
-PAGE_TASK_TYPES = ("bluebook_routes",)      # scripts/maps/bluebook_tasks.py (check_out on <results>/routes.json)
-_PAGE_MOD = []
+# page task types read from images with their own module (validate on <results>/<module OUT_NAME>):
+# bluebook_routes (routes.json), coop_cards (cards.json: NARA T947 co-op record cards, work/types/coop_cards.md)
+PAGE_TASK_MODULES = {"bluebook_routes": ("maps", "bluebook_tasks.py"), "coop_cards": ("coops", "coop_tasks.py")}
+PAGE_TASK_TYPES = tuple(PAGE_TASK_MODULES)
+_PAGE_MOD = {}
 
 
-def page_task_module():
-    if not _PAGE_MOD:
+def page_task_module(ttype="bluebook_routes"):
+    if ttype not in _PAGE_MOD:
         import importlib.util
-        spec = importlib.util.spec_from_file_location("bluebook_tasks_q", ROOT / "scripts" / "maps" / "bluebook_tasks.py")
+        sub, fn = PAGE_TASK_MODULES[ttype]
+        spec = importlib.util.spec_from_file_location(f"{fn[:-3]}_q", ROOT / "scripts" / sub / fn)
         m = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(m)
-        _PAGE_MOD.append(m)
-    return _PAGE_MOD[0]
+        _PAGE_MOD[ttype] = m
+    return _PAGE_MOD[ttype]
 
 
 def table_check(ttype, tid, results):
-    """[] if the results of a stat_table / news_items / bluebook_routes task pass the validator (or the type has
+    """[] if the results of a stat_table / news_items / bluebook_routes / coop_cards task pass the validator (or the type has
     none), else the problems to print. The task's own params (tasks/params/<id>.json) give the leaf and states to
     check."""
     if ttype in PAGE_TASK_TYPES:
-        m = page_task_module()
+        m = page_task_module(ttype)
         P = read_json(WT / "tasks" / "params" / f"{tid}.json")
         if not P:
             return []
@@ -3464,7 +3468,7 @@ ON_TRIAL = {"market_local"}   # types a non-Claude model may work on before clea
 # Page types read from page images (archive.org / Hugging Face, never LoC) that a non-Claude --who may claim once it
 # passed the type's calibration (work/gold/<type>/, calibrate-score: recorded per --who, i.e. per model and setting
 # for a Codex lane). scripts/markets/feeder.py claims them as fallback work while LoC fails (FALLBACK_TYPES).
-CALIBRATED_TYPES = ("bluebook_routes", "news_items", "stat_table")
+CALIBRATED_TYPES = ("bluebook_routes", "coop_cards", "news_items", "stat_table")
 CHECK_ALL_FIRST = 40          # every one of a model's first 40 read issues is re-read by Claude, then 1 in CHECK_EVERY
 CHECK_EVERY = 8               # was 4 until 2026-12-09 (owner: check readings half as often; they were 30% of dollars)
 CLAUDE_WORDS = ("claude", "opus", "sonnet", "fable", "haiku")
