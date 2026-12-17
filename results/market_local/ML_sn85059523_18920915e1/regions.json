@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn85059523_18920915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6694,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_oberon_ver01:data:sn85059523:00542867498:1892091501:0145"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6006,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_oberon_ver01:data:sn85059523:00542867498:1892091501:0146"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5015,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.71,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_oberon_ver01:data:sn85059523:00542867498:1892091501:0147"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8367,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_oberon_ver01:data:sn85059523:00542867498:1892091501:0148"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85059523_18920915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.471,
+    0.685,
+    0.601,
+    0.836
+   ],
+   "ocr_hint": "Produce Exchange Building may be seen\nIn daily use a practical illustration of\nthis process. The operation is as simple\nas it is effective. The hat is\u2019 1 slippe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00162,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
