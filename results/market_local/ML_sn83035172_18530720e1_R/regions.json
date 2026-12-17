@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83035172_18530720e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7604,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8256,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7733,
+   "ocr_real_words": 0.658,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.622,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8953,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035172_18530720_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.429,
+    0.382,
+    0.571,
+    0.528
+   ],
+   "ocr_hint": "hits 4.12.a4,18i; fancy $4,3Ua4,44; ex extra -\ntra extra 4,0a5.\nCorn Yellow would sell at 52c, bul\nnone on ihe market.\nFish While nominally 18,25 and $4, $4,-28",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00434,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
