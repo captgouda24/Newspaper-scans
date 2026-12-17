@@ -1,0 +1,151 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19200325e1_R",
+ "pages_checked": [
+  1,
+  6,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.2,
+    0.195,
+    0.325,
+    0.23
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET",
+   "market_place": "Mexico",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "New Corn",
+     "grade_text": null,
+     "price_text": "$1.60, $1.55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "95, 90c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$2.45, $2.50, $2.53, $2.5[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mexico",
+    "state": "MO",
+    "lat": 39.170285,
+    "lon": -91.87336,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.2,
+    0.233,
+    0.325,
+    0.25
+   ],
+   "distant": true,
+   "heading": "Chicago May July",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 288.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.2,
+    0.252,
+    0.325,
+    0.286
+   ],
+   "distant": true,
+   "heading": "St. Louis Cash",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 97.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.2,
+    0.287,
+    0.325,
+    0.32
+   ],
+   "distant": true,
+   "heading": "E. St. Louis Stock Yards",
+   "market_place": "East St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "East Saint Louis",
+    "state": "IL",
+    "lat": 38.6244952,
+    "lon": -90.1509428,
+    "miles": 100.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   7
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 6 article gives state average farm prices (crop reporting statistics), skipped. Pages 7 and 8 show no other market reports."
+}
