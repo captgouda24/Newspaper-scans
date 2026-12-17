@@ -1,0 +1,146 @@
+{
+ "issue": "ML_gasn89053286_18670301e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6533,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4966,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4696,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4640,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053286_18670301_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.075,
+    0.503,
+    0.293,
+    0.671
+   ],
+   "ocr_hint": "Northern markets.\nHappening to t r the Accom- citiz\nmodation wharf when\ngiven for the leaving of tho ferry boat, stituticnal Amendment.\nwe got aboard, and soon ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn89053286_18670301_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.168,
+    0.709,
+    0.33,
+    0.803
+   ],
+   "ocr_hint": "Dawson Prices Current. ely\nCorrected Weekly by W. F. ORR. as",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053286",
+  "source_title_id": "sn89053286",
+  "source_title": "The Dawson journal.",
+  "town": "Dawson",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053286e1_18670301",
+  "source_shard": "20261216-013100_00209",
+  "pages": [
+   2,
+   3,
+   4
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_dawjournal_ver01%2Fdata%2Fsn89053286%2F11005596%2F1867030101%2F0047.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_dawjournal_ver01%2Fdata%2Fsn89053286%2F11005596%2F1867030101%2F0048.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_dawjournal_ver01%2Fdata%2Fsn89053286%2F11005596%2F1867030101%2F0049.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053286",
+  "county": "Terrell",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053286/1867-03-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0039,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
