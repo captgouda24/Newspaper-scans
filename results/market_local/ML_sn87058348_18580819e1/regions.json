@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn87058348_18580819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6273,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6688,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5925,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7929,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058348_18580819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.296,
+    0.621,
+    0.436,
+    0.745
+   ],
+   "ocr_hint": "POTATOES\u201415c. \"p ba.\nHAY\u2014.00 (.7 $^00. |sa.\nWOOD\u2014$1,75. Y cord.\nCOAIj\u2014R. I. $1,50 \"p ton delivered.\nHIDES\u2014Green. 5c dry 1218c.\nWHISKY\u2014Bourbon, 50(g$2,00 Common\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058348_18580819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.302,
+    0.292,
+    0.419,
+    0.444
+   ],
+   "ocr_hint": "FLOUR\u2014iK-r Hundred $3,00.\nWHEAT\u2014V bu. 40@50c.\nCORN\u2014P bu. 20(325.\nOATS\u20142M(\" bu.\nPOTATOES\u2014NEW 25(|30c. ^ba.\nBEANS\u201475c.(2$l,00 bn.\nHAMS\u20147@8c. lio^s hd. 4@5e.\nBEKF\u2014",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00338,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

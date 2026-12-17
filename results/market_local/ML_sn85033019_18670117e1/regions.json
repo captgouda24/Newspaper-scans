@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85033019_18670117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6525,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8648,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9054,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4319,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033019_18670117_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.501,
+    0.807,
+    0.664,
+    0.931
+   ],
+   "ocr_hint": "Flour ft 100 $5 00@5 25 Dried Apples lb 20\nButter, tub !b \u201c22 Dried Currants 20@2f>\nEggs dog 20 Prunes lb 30\nPotatoes fi bit GO(S7S Whitefish, % bbl 10@11\nOnion",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85033019_18670117_e1_s03",
+    "box": [
+     0.676,
+     0.735,
+     0.815,
+     0.937
+    ],
+    "ocr_hint": "FLOCR\u2014Extra Round Hoop Ohio $12.00 el $12.75\nWHEAT\u2014No. 2 Milwaukee Spring 2.13 ft 2.44\nBARLEY 1.1(1 ft 1.20\nCORN\u2014Sound Western Mixed 1.18 ft 1.20\nOATS\u2014New Weste",
+    "distant_cities": [
+     "milwaukee",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00568,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
