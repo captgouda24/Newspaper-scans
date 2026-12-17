@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85000631_18950921e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3316,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1895092101:1030"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5351,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1895092101:1031"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4893,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1895092101:1032"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3708,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1895092101:1033"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85000631_18950921_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.198,
+    0.365,
+    0.355,
+    0.498
+   ],
+   "ocr_hint": "Martin Hanson\u2014Barley 5 acres, 255\nbushels. Oats 10 acres, 358 bushels. Rye\n9 acres 225 bushels. Wheat 30 acres 675\nbushels.\nHenry Carter\u2014Oats 12 aores, 220 bush",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85000631_18950921_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.642,
+    0.468,
+    0.799,
+    0.767
+   ],
+   "ocr_hint": "Latest Quotations From Grain and\nChicago, Sept. 17.\u2014Wheat\u2014Septem 17.\u2014Wheat\u2014September, -\nber, 17.\u2014Wheat\u2014September, 5t$l-Sc October. 561-4e Decem December, -\nber,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00632,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
