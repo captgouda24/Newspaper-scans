@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn95060914_18970115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4674,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_agave_ver01:data:sn95060914:0021110501A:1897011501:0014"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3398,
+   "ocr_real_words": 0.678,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.178,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_agave_ver01:data:sn95060914:0021110501A:1897011501:0015"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3404,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.152,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_agave_ver01:data:sn95060914:0021110501A:1897011501:0016"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2542,
+   "ocr_real_words": 0.656,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.232,
+   "ocr_q": 0.652,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_agave_ver01:data:sn95060914:0021110501A:1897011501:0017"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95060914_18970115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.574,
+    0.425,
+    0.774,
+    0.597
+   ],
+   "ocr_hint": "Tho following aro tho market 24 E -\nvalues of tho products of the soil\nat tho ranch there being ready\nsalo for everything raised in the\nvalloy\nWheat - - 135 por",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00632,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
