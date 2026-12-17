@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83035595_18581126e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10615,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10386,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 15414,
+   "ocr_real_words": 0.605,
+   "ocr_clean": 0.856,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.529,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14458,
+   "ocr_real_words": 0.545,
+   "ocr_clean": 0.817,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.455,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18581126_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.267,
+    0.001,
+    0.395,
+    0.222
+   ],
+   "ocr_hint": "DELAWARE MARKETS.\nCbrneM ttetUt 4v B. S. Hiui A Sox, Wlol\n$aU mud Retail (froeert.JFo.i William Mlock\nCorn Corn-Onus - Kw 45. Old SO\nOnus Corn-Onus Wheat -Barle",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00306,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
