@@ -42,15 +42,17 @@ Source: the census.
 
 ## Status of the 136 published volumes
 
-Updated 2026-12-17 from the queue branch's done tasks (queue-state commit d31d93b3, 5,185 bluebook_routes tasks
-done) as well as `data/maps/bluebook_audit/readings.csv`, which lags the queue:
-`python3 output/bluebook_audit/code/06_coverage.py --queue-done <done/ and claims/ names of queue-state>`.
+Updated 2026-12-17 from the queue branch's done tasks at queue-state commit 1260041c (the push that appended the
+1,211 tier-4 bluebook_routes tasks; n_tasks 5,240 → 6,451; 5,705 done/ and claims/ BB_ names) as well as
+`data/maps/bluebook_audit/readings.csv`, which lags the queue:
+`python3 output/bluebook_audit/code/06_coverage.py --queue-done <done/ and claims/ names of queue-state>` (it now
+reads `bluebook_shards_append.csv` as queued too).
 
 | Status | Volumes | Meaning |
 |---|---|---|
 | read | 37 | in the queue and at least 90% of tasks done (1908 v2 and 1920b v1 are now read) |
-| queued | 1 | 1921 v1 (`case_gv1024_a92_1921_vol_1`): 90 of 107 tasks done |
-| staged on HF | 2 | PDF on the HF dataset, not yet queued: 1918 v3 (`maps/bluebook/automobileblueb01unkngoog.pdf`, verified from its title page); 1918 v8 (`maps/bluebook/case_gv1024_a92_1918_vol_8.pdf`, a 136-leaf fragment, not to be queued) |
+| queued | 2 | 1921 v1 (`case_gv1024_a92_1921_vol_1`): 90 of 107 tasks done; 1918 v3 (`automobileblueb01unkngoog`, 145 tier-4 tasks appended 2026-12-17, pages at `maps/bluebook/pages/automobileblueb01unkngoog/`) |
+| staged on HF | 1 | PDF on the HF dataset, not queued: 1918 v8 (`maps/bluebook/case_gv1024_a92_1918_vol_8.pdf`, a 136-leaf fragment, not to be queued) |
 | open download, not staged | 1 | 1908 v1, Library of Congress `gdc.00340766271` |
 | **by hand** | **40** | HathiTrust full view only (Google Books unchecked) |
 | not found | 55 | no digitized copy anywhere we could search |
@@ -76,8 +78,11 @@ not to be queued (`bluebook_exclude.csv`):
   `case_gv1024_c4425_1909` (Chicago-Milwaukee, a route no other copy has).
 
 The rest are cut into bluebook_routes shards by `scripts/maps/32_bluebook_shards.py --append`, all in tier 4, and
-added to the live queue by `scripts/maps/bluebook_seed_queue.py --append`, which keeps every existing task unchanged
-(branch `claude/bluebook-append`; not yet seeded).
+added to the live queue by `scripts/maps/bluebook_seed_queue.py --append`, which keeps every existing task unchanged.
+**Seeded 2026-12-17** (queue-state commit 1260041c): 1,211 tier-4 tasks from 31 volumes (30 other-series books and
+the 1918 Blue Book vol. 3), every one with `hf_dir`; their page images (7,338 pages, 3.8 GB) are on HF at
+`maps/bluebook/pages/<archive_id>/` (`data/maps/bluebook_hf_pages.csv`). The other-series file now lists 30 books as
+queued, 3 read and 18 staged but not to be queued (the exclusions above).
 
 By year: read or queued volumes are concentrated in 1910–1921. The years before 1910 and from 1922 on are almost
 entirely by-hand or not found. Of the 55 volumes not found, about half are the lettered and Metropolitan volumes and

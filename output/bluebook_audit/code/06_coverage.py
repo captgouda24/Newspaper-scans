@@ -5,7 +5,7 @@ Usage (repo root): python3 output/bluebook_audit/code/06_coverage.py [--queue-do
   git ls-tree -r --name-only <queue-state commit> | grep -E '^(done|claims)/BB_' > FILE
   Done tasks there count as read alongside data/maps/bluebook_audit/readings.csv (which lags the queue).
 Inputs: data/maps/bluebook_volumes_census.csv (every volume published, agent census), data/maps/bluebook_copies.csv
-(every digitized copy found), data/maps/bluebook_shards.csv (queued), data/maps/bluebook_audit/readings.csv (read),
+(every digitized copy found), data/maps/bluebook_shards.csv and bluebook_shards_append.csv (queued), data/maps/bluebook_audit/readings.csv (read),
 data/maps/bluebook_new_volumes.csv if present (newly staged open copies: their PDFs are on HF at hf_path),
 data/maps/bluebook_exclude.csv (volumes staged but not to be queued, and why).
 Status of a volume, best first: read (first readings done) > queued > staged on HF (PDF on the HF dataset, not yet
@@ -23,7 +23,9 @@ C = pd.read_csv(f"{M}/bluebook_volumes_census.csv")
 C = C[C.series.str.contains("Blue Book")].copy()
 K = pd.read_csv(f"{M}/bluebook_copies.csv")
 K = K[K.series.str.contains("Blue Book", na=False)].copy()
-S = pd.read_csv(f"{M}/bluebook_shards.csv")
+SHARDS = [f"{M}/bluebook_shards.csv"] + ([f"{M}/bluebook_shards_append.csv"]   # appended to the live queue
+                                       if os.path.exists(f"{M}/bluebook_shards_append.csv") else [])
+S = pd.concat([pd.read_csv(f) for f in SHARDS], ignore_index=True)
 S = S[S.series.str.contains("Blue Book")]          # Goodrich shards share years and volume numbers
 R = pd.read_csv(f"{M}/bluebook_audit/readings.csv")
 
@@ -121,13 +123,13 @@ V["gap_score"] = score
 V.to_csv(f"{M}/bluebook_coverage.csv", index=False)
 
 # other series: the route books queued (Goodrich) or staged on HF (bluebook_new_volumes.csv)
-S_all = pd.read_csv(f"{M}/bluebook_shards.csv")
+S_all = pd.concat([pd.read_csv(f) for f in SHARDS], ignore_index=True)
 O = []
 for a, g in S_all[~S_all.series.str.contains("Blue Book")].groupby("archive_id"):
     t, d = len(g), int(g.task_id.isin(DONE).sum())
     O.append(dict(series=g.series.iloc[0], year=int(g.year.iloc[0]), volume="", identifier=a,
                   status="read" if d >= 0.9 * t else "queued", where=f"{d}/{t} tasks read", note=""))
-for r in staged[staged.series != "Automobile Blue Book"].itertuples():
+for r in staged[(staged.series != "Automobile Blue Book") & ~staged.identifier.isin(S_all.archive_id)].itertuples():
     O.append(dict(series=r.series, year=r.yr, volume=r.volume if isinstance(r.volume, str) else "",
                   identifier=r.identifier, status="staged on HF", where="HF:" + r.hf_path, note=staged_note(r.identifier)))
 pd.DataFrame(O).sort_values(["year", "series", "identifier"]).to_csv(f"{M}/bluebook_other_coverage.csv", index=False)
