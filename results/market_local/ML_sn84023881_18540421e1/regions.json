@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn84023881_18540421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8350,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_gary_ver01:data:sn84023881:00202191368:1854042101:0142"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8810,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_gary_ver01:data:sn84023881:00202191368:1854042101:0143"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10813,
+   "ocr_real_words": 0.579,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.528,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_gary_ver01:data:sn84023881:00202191368:1854042101:0144"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11091,
+   "ocr_real_words": 0.684,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.64,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_gary_ver01:data:sn84023881:00202191368:1854042101:0145"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023881_18540421_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.27,
+    0.473,
+    0.397,
+    0.726
+   ],
+   "ocr_hint": "Timothy seed 2,50 Clover seed 5.50\nII utter 11 to 13 1 Kl'zs 8\nDried Apples 100 I Salt, Kanawa 40\nPeaches 1C0 to 200 Lakepbar. 2,(33\nOats 45 Nails, tcna, k.4.50",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0072,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

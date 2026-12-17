@@ -1,0 +1,120 @@
+{
+ "issue": "ML_txsn88083239_18990904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3126,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth503135/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2896,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth503135/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2549,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth503135/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2564,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth503135/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn88083239_18990904_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.387,
+    0.446,
+    0.553,
+    0.597
+   ],
+   "ocr_hint": "good market\nHay Per ton \u00a35\nCorn\nOats\nsacked\nIrish potatoes\u2014Retail 75 cents\nSweet potatoes\u2014Retail 1\nper bushel\nButter\u201415 to 20 cents\nChickens\u2014Demand good at 75",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn88083239",
+  "source_title_id": "sn88083239",
+  "source_title": "Denton Evening News",
+  "town": "Denton",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth503135_18990904",
+  "source_shard": "20261216-054659_00113",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth503135/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn88083239",
+  "county": "Denton County",
+  "ark": "metapth503135",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00233,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
