@@ -1,0 +1,147 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19161221e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.0,
+    0.085,
+    0.14,
+    0.125
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "[Wheat]",
+     "grade_text": null,
+     "price_text": "$1.68",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[Corn] (new)",
+     "grade_text": null,
+     "price_text": "78c, 80c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[Oats]",
+     "grade_text": null,
+     "price_text": "48c, 50c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Mexico",
+    "state": "MO",
+    "lat": 39.170285,
+    "lon": -91.87336,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.0,
+    0.126,
+    0.14,
+    0.148
+   ],
+   "distant": true,
+   "heading": "Close—",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Mexico",
+    "state": "MO",
+    "lat": 39.170285,
+    "lon": -91.87336,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.0,
+    0.149,
+    0.14,
+    0.17
+   ],
+   "distant": true,
+   "heading": "Cash—",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Mexico",
+    "state": "MO",
+    "lat": 39.170285,
+    "lon": -91.87336,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.0,
+    0.171,
+    0.14,
+    0.193
+   ],
+   "distant": true,
+   "heading": "Stock Yards—",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Mexico",
+    "state": "MO",
+    "lat": 39.170285,
+    "lon": -91.87336,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The left edge of the Local Market block is lost in the scan shadow, so the commodity names are bracketed guesses (wheat, new corn, oats) and the first line before the dots is unreadable. The Close, Cash and Stock Yards lists have cut-off headings and no town named. They look like wire reports of a big exchange and are noted only."
+}
