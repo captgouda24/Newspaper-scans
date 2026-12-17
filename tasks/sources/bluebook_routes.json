@@ -7,7 +7,7 @@
  "status": "ready",
  "replicate_every": 10,
  "instructions_version": "v2",
- "n_tasks": 5240,
+ "n_tasks": 6451,
  "description": "Automobile Blue Book / Goodrich route-book pages, 5-8 pages a task: every route's total miles, surface and running miles. Images from archive.org (never LoC): the feeder's fallback work when LoC fails. work/types/bluebook_routes.md; notes/bluebook_focus_plan.md.",
  "tiers": {
   "1": {
@@ -23,9 +23,10 @@
    "tasks": 3370
   },
   "4": {
-   "what": "Goodrich route books (New York 1916, California 1915) and volumes without a per-page OCR index",
-   "tasks": 327
+   "what": "Goodrich and other route books (Scarborough, Photo-Auto, White, Red Book, King's, regional guides) and volumes without a per-page OCR index",
+   "tasks": 1538
   }
  },
- "built_from": "data/maps/bluebook_shards.csv (scripts/maps/32_bluebook_shards.py)"
+ "built_from": "data/maps/bluebook_shards.csv (scripts/maps/32_bluebook_shards.py)",
+ "appended_from": "data/maps/bluebook_shards_append.csv (scripts/maps/32_bluebook_shards.py --append)"
 }
