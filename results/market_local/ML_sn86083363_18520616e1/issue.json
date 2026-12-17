@@ -1,0 +1,149 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86083363_18520616e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.27,
+    0.24,
+    0.4,
+    0.36
+   ],
+   "distant": false,
+   "heading": "DUBUQUE PRICES.",
+   "market_place": "Dubuque",
+   "date_text": "June 5, 1852",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "fall",
+     "price_text": "60a65c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "15a16c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "30a33c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Ex. Family",
+     "price_text": "$4a4 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Superfine",
+     "price_text": "$3 50a4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "7a8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Beans",
+     "grade_text": null,
+     "price_text": "$2a2 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "15a20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Candles",
+     "grade_text": "Sperm",
+     "price_text": "40a70c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.27,
+    0.36,
+    0.39,
+    0.52
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS MARKET.",
+   "market_place": "St. Louis",
+   "date_text": "May 27, 1852",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 269.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Dubuque table is small print and only partly legible, so only the rows I could read with some confidence are listed. The St. Louis report below it is a wire-style report of a big exchange, so it is noted only. The Land Warrants exchange table at the top is skipped."
+}

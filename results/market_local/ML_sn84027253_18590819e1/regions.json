@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn84027253_18590819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9419,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn84027253:00279528517:1859081901:0336"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9873,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn84027253:00279528517:1859081901:0337"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10398,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn84027253:00279528517:1859081901:0338"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6973,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn84027253:00279528517:1859081901:0339"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027253_18590819_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.839,
+    0.618,
+    0.973,
+    0.903
+   ],
+   "ocr_hint": "Flour $4.25@$4.55 for common to good\nextra western Whea' dull and declining.\nSales old white''.Michigan at $1,03, and\ncommon new red southern at $1.10. Corn\n77@",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84027253_18590819_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.843,
+    0.43,
+    0.975,
+    0.607
+   ],
+   "ocr_hint": "We append our usual quotations\nWheat\u2014New Spring, 55@60c,\nFlour, $4@M 50\nCorn, in the ear, 40@50c.\nOats\u201425c.\nBarley, 35@40o.\nRye, 4' @4 3c.\nBeans. 7JCa-$l ,00\nPo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00564,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
