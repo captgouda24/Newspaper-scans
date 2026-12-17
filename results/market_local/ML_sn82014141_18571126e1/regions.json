@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn82014141_18571126e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7812,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9098,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9503,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12636,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014141_18571126_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.651,
+    0.69,
+    0.852,
+    0.805
+   ],
+   "ocr_hint": "Butter. Ih 22 (jj, 25\nBeans, ft bush 1,50 (s, 2,00\n'bl'ee. ltio, f*, ft., 13 (ff 14\nCandles, mould, tl., 14 15\ncheese, 1!) 11 (g, 12 Groceries.\nCoru, 'f* bush.,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82014141_18571126_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.652,
+    0.358,
+    0.772,
+    0.485
+   ],
+   "ocr_hint": "St. Chiirlos l'ii\\ Market.\n\\VkiiNh$UAi, .Nuv. 'Mt, IS-'iT.\nFlour, extra family, ewt.,\nHUpcrtine, ^.60\nWheat, spring, bushel, $0,60 (a, 0,io\nCom, cm the cub, fJ ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82014141_18571126_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.652,
+    0.525,
+    0.846,
+    0.641
+   ],
+   "ocr_hint": "Flour, Superline, bbl .4\u00a3Q(/ 4 12\nDouble I'\\tra 4 60ft 5 00\nFruit, Apples, dr'd, IjtJ hiuh. 2'2 lb .... 2 00\nl'e iches, do unpaired 1 \u2022A- lit.' 11 4US JuvmMc.O\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0032,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
