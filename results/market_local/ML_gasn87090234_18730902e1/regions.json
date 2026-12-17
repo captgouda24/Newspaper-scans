@@ -1,0 +1,149 @@
+{
+ "issue": "ML_gasn87090234_18730902e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5016,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6588,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6512,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5070,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn87090234_18730902_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.499,
+    0.193,
+    0.665,
+    0.329
+   ],
+   "ocr_hint": "Produce.\nion for selling Cotton, 81 per bale.\nCHL | \u00a5.B, PHINIZY,\nPHINIZY,\nC,H. PHINIZY & CO, OUNTY\nCOTTON FACTORS,\nAUGUSTA, GA,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn87090234_18730902_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.519,
+    0.682,
+    0.769
+   ],
+   "ocr_hint": "market to-ay was quiet and unchanged\n\u2018Theactual stock on hand Sst of August was\non hand home\nAND TI Bagging, domestic,\nBUTTER. Goshen, 40@45 ; Country, 5@ Ts th",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn87090234",
+  "source_title_id": "sn87090234",
+  "source_title": "The daily constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn87090234e1_18730902",
+  "source_shard": "20261216-052552_00227",
+  "pages": [
+   1,
+   3,
+   4
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailyconst06_ver01%2Fdata%2Fsn87090234%2F11002873%2F1873090201%2F0101.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailyconst06_ver01%2Fdata%2Fsn87090234%2F11002873%2F1873090201%2F0103.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailyconst06_ver01%2Fdata%2Fsn87090234%2F11002873%2F1873090201%2F0104.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn87090234",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn87090234/1873-09-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00672,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
