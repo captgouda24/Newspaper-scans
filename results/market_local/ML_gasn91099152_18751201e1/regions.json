@@ -1,0 +1,130 @@
+{
+ "issue": "ML_gasn91099152_18751201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9623,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9063,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7456,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9017,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn91099152_18751201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.869,
+    0.481,
+    0.947,
+    0.579
+   ],
+   "ocr_hint": "The Markets,\nMerchant and Life and Fire",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn91099152",
+  "source_title_id": "sn91099152",
+  "source_title": "Southern Christian advocate.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn91099152e1_18751201",
+  "source_shard": "20261216-073425_00235",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_southchristadv02_ver01%2Fdata%2Fsn91099152%2F19910456%2F1875120101%2F0319.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_southchristadv02_ver01%2Fdata%2Fsn91099152%2F19910456%2F1875120101%2F0320.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn91099152",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn91099152/1875-12-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0021,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   8
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
