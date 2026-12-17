@@ -1,0 +1,956 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82007023_18970618e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.39,
+    0.39,
+    0.45
+   ],
+   "distant": true,
+   "heading": "Chicago Grain",
+   "market_place": "Chicago",
+   "date_text": "June 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1481.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.455,
+    0.39,
+    0.515
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock",
+   "market_place": "Chicago",
+   "date_text": "June 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1481.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.525,
+    0.39,
+    0.545
+   ],
+   "distant": true,
+   "heading": "Packing House Products",
+   "market_place": "Chicago",
+   "date_text": "June 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1481.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.545,
+    0.39,
+    0.566
+   ],
+   "distant": true,
+   "heading": "Metal Quotations",
+   "market_place": "New York",
+   "date_text": "June 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 2161.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.567,
+    0.39,
+    0.579
+   ],
+   "distant": false,
+   "heading": "Portland Wheat",
+   "market_place": "Portland",
+   "date_text": "June 14",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Walla Walla",
+     "price_text": "74@75c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Valley",
+     "price_text": "76c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Portland",
+    "state": "OR",
+    "lat": 45.5234515,
+    "lon": -122.6762071,
+    "miles": 278.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.579,
+    0.39,
+    0.612
+   ],
+   "distant": false,
+   "heading": "San Francisco Grain",
+   "market_place": "San Francisco",
+   "date_text": "June 14",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Shipping",
+     "price_text": "$1.22½@1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "milling",
+     "price_text": "$1.30@1.35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": "Feed",
+     "price_text": "67½@71¼c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": "choice bright",
+     "price_text": "72½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": "do new",
+     "price_text": "67½@70c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": "brewing",
+     "price_text": "85@90c",
+     "per_text": "old",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "Common white",
+     "price_text": "95c@$1.07½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "good to choice",
+     "price_text": "$1.10@1.20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "fancy feed",
+     "price_text": "$1.25@1.30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "San Francisco",
+    "state": "CA",
+    "lat": 37.775,
+    "lon": -122.4194444,
+    "miles": 657.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.21,
+    0.613,
+    0.39,
+    0.742
+   ],
+   "distant": false,
+   "heading": "Spokane Quotations",
+   "market_place": "Spokane",
+   "date_text": "June 15",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "String beans",
+     "grade_text": null,
+     "price_text": "10 cents",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 1 club, bulk",
+     "price_text": "52c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 1 club, sacked",
+     "price_text": "54c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "bluestem, bulk",
+     "price_text": "55c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "bluestem, sacked",
+     "price_text": "57c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Bran and shorts",
+     "grade_text": null,
+     "price_text": "$12",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Clear shorts",
+     "grade_text": null,
+     "price_text": "$13",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Straight bran",
+     "grade_text": null,
+     "price_text": "$11",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Chopped barley",
+     "grade_text": null,
+     "price_text": "$20",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Oil meal",
+     "grade_text": null,
+     "price_text": "$3",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Oats",
+     "grade_text": "No. 1 feed",
+     "price_text": "$23@24",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Oats",
+     "grade_text": "No. 1 milling",
+     "price_text": "$24@25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Chicken feed",
+     "grade_text": null,
+     "price_text": "$25",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Timothy hay",
+     "grade_text": null,
+     "price_text": "$16@16.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Grain hay",
+     "grade_text": null,
+     "price_text": "$12@13",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Whole corn",
+     "grade_text": null,
+     "price_text": "$20",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed",
+     "commodity_text": "Chopped",
+     "grade_text": null,
+     "price_text": "$21",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Oranges",
+     "grade_text": "Havana seedlings",
+     "price_text": "$3.75@4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "California lemons",
+     "grade_text": "choice",
+     "price_text": "$3.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "California lemons",
+     "grade_text": "fancy",
+     "price_text": "$4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Apples",
+     "grade_text": "eating",
+     "price_text": "$1@1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Apples",
+     "grade_text": "cooking",
+     "price_text": "85@90c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Hood river strawberries",
+     "grade_text": null,
+     "price_text": "$1.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Walla Walla strawberries",
+     "grade_text": null,
+     "price_text": "$1.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Strawberries",
+     "grade_text": "home",
+     "price_text": "$1.50@1.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "California figs",
+     "grade_text": "10-lb boxes",
+     "price_text": "80c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "California figs",
+     "grade_text": "10 1-lb bricks",
+     "price_text": "$1",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Figs",
+     "grade_text": "imported",
+     "price_text": "15@16c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Dates",
+     "grade_text": "15-lb boxes",
+     "price_text": "$1.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Persian dates",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Bananas",
+     "grade_text": null,
+     "price_text": "$2.25@2.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Snake river cherries",
+     "grade_text": null,
+     "price_text": "50c@$1",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Gooseberries",
+     "grade_text": null,
+     "price_text": "$1.50",
+     "per_text": "crate",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "California apricots",
+     "grade_text": null,
+     "price_text": "$1.50",
+     "per_text": "crate",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "40@50c",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Beets",
+     "grade_text": null,
+     "price_text": "65c",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Turnips",
+     "grade_text": null,
+     "price_text": "6c",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Carrots",
+     "grade_text": null,
+     "price_text": "60c",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "California dry onions",
+     "grade_text": null,
+     "price_text": "2½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Creamery butter",
+     "grade_text": "40-lb tubs",
+     "price_text": "17c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Creamery butter",
+     "grade_text": "5, 10 and 20-lb tubs and prints",
+     "price_text": "18c",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Dairy butter",
+     "grade_text": null,
+     "price_text": "12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Cheese",
+     "grade_text": "full cream",
+     "price_text": "12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Cheese",
+     "grade_text": "California",
+     "price_text": "12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Yakima comb honey",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "California honey",
+     "grade_text": null,
+     "price_text": "16c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Ranch eggs",
+     "grade_text": null,
+     "price_text": "$3.75@4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Medium hams",
+     "grade_text": null,
+     "price_text": "11½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Heavy hams",
+     "grade_text": null,
+     "price_text": "11¼c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Breakfast bacon",
+     "grade_text": null,
+     "price_text": "9c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Dry sides bacon",
+     "grade_text": null,
+     "price_text": "6½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Leanbacks",
+     "grade_text": null,
+     "price_text": "8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Boneless hams",
+     "grade_text": null,
+     "price_text": "7c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Smoked shoulder",
+     "grade_text": null,
+     "price_text": "6½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Picnic hams",
+     "grade_text": null,
+     "price_text": "7c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Lard",
+     "grade_text": "5 and 10-lb pails",
+     "price_text": "7c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Cottolene",
+     "grade_text": "5-lb",
+     "price_text": "7c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Provisions",
+     "commodity_text": "Cottolene",
+     "grade_text": "10-lb",
+     "price_text": "7c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Meats",
+     "commodity_text": "Steers",
+     "grade_text": "live weight",
+     "price_text": "$3.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Meats",
+     "commodity_text": "Steers",
+     "grade_text": "dressed",
+     "price_text": "$6.50@7",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Meats",
+     "commodity_text": "Mutton",
+     "grade_text": "carcass, dressed",
+     "price_text": "6@6½c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Meats",
+     "commodity_text": "Hogs",
+     "grade_text": "live",
+     "price_text": "4@4½c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Meats",
+     "commodity_text": "Hogs",
+     "grade_text": "dressed",
+     "price_text": "5¼c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Meats",
+     "commodity_text": "Veal",
+     "grade_text": "carcass, dressed",
+     "price_text": "5@6c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Meats: Retail",
+     "commodity_text": "Beef",
+     "grade_text": "choice cuts",
+     "price_text": "15@18c",
+     "per_text": "per lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Meats: Retail",
+     "commodity_text": "Mutton",
+     "grade_text": null,
+     "price_text": "12½@15c",
+     "per_text": "lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Meats: Retail",
+     "commodity_text": "Veal",
+     "grade_text": null,
+     "price_text": "12½@15c",
+     "per_text": "lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Meats: Retail",
+     "commodity_text": "Pork",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Meats: Retail",
+     "commodity_text": "Spring lamb",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": "lb",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Old chickens",
+     "grade_text": "live weight",
+     "price_text": "8@9c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Spring chickens",
+     "grade_text": null,
+     "price_text": "$3@3.50",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Turkeys",
+     "grade_text": "out of season, live weight",
+     "price_text": "10@12c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": "$2.25@6",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Spokane",
+    "state": "WA",
+    "lat": 47.6587803,
+    "lon": -117.4260466,
+    "miles": 87.8,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Chicago, New York and Spokane items are part of the \"General Market Quotations\" column. The Spokane report text begins at the bottom of image 1. The Chicago grain, live stock and packing house text gives prices in running text and is noted only."
+}
