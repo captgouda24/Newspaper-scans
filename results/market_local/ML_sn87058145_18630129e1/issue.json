@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058145_18630129e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: every image fetch failed with loc.gov HTTP 429 Too Many Requests (page 3 overview, and the zoom on the flagged region p3 [0.44,0.44,1.0,1.0], tried twice). No image was opened, so the empty reports list means unread, not 'no market'. Re-run this issue once the rate limit clears."
+}
