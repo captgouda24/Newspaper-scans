@@ -88,6 +88,35 @@ def on_hf(api):
     return have
 
 
+def finish(api, a, reel, res, outdir, pdf, t0):
+    """upload one rendered reel, log its images, delete the local files (runs while the next reel renders)"""
+    t1 = time.time()
+    for tries in range(6):
+        try:
+            api.upload_folder(folder_path=a.work, path_in_repo=HF_DIR, repo_id=REPO, repo_type="dataset",
+                              allow_patterns=[f"reel{reel:02d}/*.jpg"],
+                              commit_message=f"coops/t947: reel {reel}, {len(res)} card images (NARA T947, public domain)")
+            break
+        except Exception as e:
+            print(f"reel {reel}: upload failed: {repr(e)[:300]}", flush=True)
+            time.sleep(60 * (tries + 1))
+    else:
+        sys.exit(f"reel {reel}: upload failed repeatedly; stopping (images kept in {outdir})")
+    new_log = not os.path.exists(a.log)
+    with open(a.log, "a", newline="") as g:
+        w = csv.writer(g)
+        if new_log:
+            w.writerow(["reel", "frame", "id", "hf_path", "w", "h", "jpg_bytes", "crop_box_110dpi"])
+        for fr, wd, ht, nb, box in sorted(res):
+            fid = f"T947-{reel:04d}-{fr:05d}"
+            w.writerow([reel, fr, fid, f"{HF_DIR}/reel{reel:02d}/{fid}.jpg", wd, ht, nb, " ".join(map(str, box))])
+    mb = sum(x[3] for x in res) / 1e6
+    shutil.rmtree(outdir, ignore_errors=True)
+    os.remove(pdf)
+    print(f"reel {reel}: {len(res)} images, {mb:.0f} MB, download+render {t1 - t0:.0f} s, upload {time.time() - t1:.0f} s",
+          flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("fileunits")
@@ -108,7 +137,8 @@ def main():
                                if d["objectFilename"].endswith(".pdf")), 0)
     have = on_hf(api)
     os.makedirs(a.work, exist_ok=True)
-    new_log = not os.path.exists(a.log)
+    up = cf.ThreadPoolExecutor(1)
+    pending = None
     for reel in [int(x) for x in a.reels.split(",") if x]:
         if have.get(reel, 0) >= frames[reel]:
             print(f"reel {reel}: {have[reel]} images on HF already", flush=True)
@@ -144,32 +174,11 @@ def main():
                 res += render_range(pdf, p, p, outdir, reel)
         if len({x[0] for x in res}) != n:
             sys.exit(f"reel {reel}: {len(res)} of {n} pages rendered; stopping (nothing uploaded)")
-        t1 = time.time()
-        for tries in range(6):
-            try:
-                api.upload_folder(folder_path=a.work, path_in_repo=HF_DIR, repo_id=REPO, repo_type="dataset",
-                                  allow_patterns=[f"reel{reel:02d}/*.jpg"],
-                                  commit_message=f"coops/t947: reel {reel}, {len(res)} card images (NARA T947, public domain)")
-                break
-            except Exception as e:
-                print(f"reel {reel}: upload failed: {repr(e)[:300]}", flush=True)
-                time.sleep(60 * (tries + 1))
-        else:
-            sys.exit(f"reel {reel}: upload failed repeatedly; stopping (images kept in {outdir})")
-        with open(a.log, "a", newline="") as g:
-            w = csv.writer(g)
-            if new_log:
-                w.writerow(["reel", "frame", "id", "hf_path", "w", "h", "jpg_bytes", "crop_box_110dpi"])
-                new_log = False
-            for fr, wd, ht, nb, box in sorted(res):
-                fid = f"T947-{reel:04d}-{fr:05d}"
-                w.writerow([reel, fr, fid, f"{HF_DIR}/reel{reel:02d}/{fid}.jpg", wd, ht, nb, " ".join(map(str, box))])
-        mb = sum(x[3] for x in res) / 1e6
-        shutil.rmtree(outdir, ignore_errors=True)
-        os.remove(pdf)
-        print(f"reel {reel}: {len(res)} images, {mb:.0f} MB, render {t1 - t0:.0f} s, upload {time.time() - t1:.0f} s",
-              flush=True)
-        time.sleep(5)
+        if pending is not None:
+            pending.result()
+        pending = up.submit(finish, api, a, reel, res, outdir, pdf, t0)
+    if pending is not None:
+        pending.result()
     print("DONE", flush=True)
 
 
