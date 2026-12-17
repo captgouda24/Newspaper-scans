@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn84027329_18691118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10146,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8850,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11107,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6880,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6889,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18691118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.627,
+    0.873,
+    0.738,
+    0.981
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nOR TAKEN IN EXCHANGE\nFOR GOODS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18691118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.568,
+    0.641,
+    0.685,
+    0.829
+   ],
+   "ocr_hint": "Corn Meal \u201c \u201e 65<&M)\nBean* per \u201c 2 00 Gg>Z 50\nButter per 0> ... 25 \u00a3430\nPotatoes per bushel, - \u2022 - 20Jfc30\nCandle* per lb mould, - * 15 i\nCracker* \u201c \u201c - - \u2022 10@",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.00754,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   11,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

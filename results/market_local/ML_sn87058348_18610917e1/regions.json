@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn87058348_18610917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5559,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6407,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5308,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6189,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058348_18610917_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.698,
+    0.137,
+    0.843,
+    0.249
+   ],
+   "ocr_hint": "Best 5 gee 8*, $1,00\n21 best do 50\nBest ducks, 1,00\n21 best., 50\n.Best e turkeys, 1,00\n2d best do 50\nBest 5 chickens j' (-it.- 1,00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058348_18610917_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.701,
+    0.298,
+    0.949,
+    0.411
+   ],
+   "ocr_hint": "Best 5 acres of wluat, $ 1,01\n2d best do do 2,00\nBest 5 acres of corn, 3,00\n2.1 best do do 2,00 I'lon in^ jlatcli.\nBest ucrcs of oats, 3.00\n2d best do do 2,00\nB",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00486,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
