@@ -1,0 +1,86 @@
+<title>Blue Book download list</title>
+<meta name="claude:search" content="A checklist of Automobile Blue Book volumes (1901–1928) that can only be downloaded by hand from HathiTrust or Google Books, ranked by how much new state-year coverage each adds. Each row links to the library record and a Google Books search and gives the exact file name and Hugging Face folder to upload to. Rows can be ticked off as done.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1626);--ink:light-dark(#0f1a2e,#e8ecf4);--mut:light-dark(#4a5672,#a7b2c8);--cloth:#1d3a6e;--gold:#d4a72c;--line:light-dark(#dde3ee,#26324a);--zone:light-dark(#eef2f9,#152038);--ok:light-dark(#1f7a4a,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1100px;margin:0 auto}
+header{background:var(--cloth);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem)}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:800;margin:0 0 .4em;color:var(--gold)}
+header p{max-width:68ch;margin:.4em 0;color:#dfe6f3}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:22px}
+.step{background:rgba(255,255,255,.08);border-radius:10px;padding:14px 16px}
+.step b{display:block;color:var(--gold);font-size:15px;margin-bottom:4px}
+.step p{margin:0;font-size:15px;color:#e8edf7}
+code{font-size:.9em;overflow-wrap:anywhere;background:var(--zone);color:var(--ink);padding:1px 5px;border-radius:4px}
+header code{background:rgba(255,255,255,.14);color:#fff}
+a{color:inherit}
+.dest{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;background:var(--gold);color:#13213d;font-weight:600;text-decoration:none}
+.prog{display:flex;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.pbar{flex:1 1 200px;height:10px;background:var(--zone);border-radius:5px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--ok);width:0}
+.item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.item.done{opacity:.5}
+.item input{width:24px;height:24px;margin:6px 0 0 8px;accent-color:var(--cloth)}
+.top{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.rk{font-weight:800;color:var(--mut);font-size:14px}
+.nm{font-weight:800;font-size:18px}
+.terr{color:var(--mut)}
+.bar{height:6px;border-radius:3px;background:var(--gold);margin:8px 0 6px}
+.meta{font-size:14px;color:var(--mut)}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:6px;font-size:15px}
+.links a{font-weight:600}
+.fn{margin-top:6px;font-size:14px}
+.tag{font-size:13px;padding:1px 8px;border-radius:10px;background:var(--zone);color:var(--mut)}
+h2{font-size:24px;margin:28px 0 6px}
+.note{color:var(--mut);max-width:70ch}
+button.copy{min-height:32px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:0 10px;font:inherit;font-size:13px;cursor:pointer;margin-left:6px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+<header class="band"><div class="in">
+<h1>Blue Book volumes to fetch by hand</h1>
+<p>40 Automobile Blue Book volumes have no open download. Each exists only as a HathiTrust full-view scan (all pre-1929, public domain). Ranked by how many state-years each adds that nothing else covers, so the top of the list matters most. Getting the first ten covers most of the gain.</p>
+<div class="steps">
+<div class="step"><b>1. Get the PDF</b><p>Try the Google Books link first: if the scan is there, use “Download PDF”. Otherwise open the HathiTrust record and use “Download → Whole item” (this needs a member-institution login). One copy per volume is enough.</p></div>
+<div class="step"><b>2. Name it</b><p>Rename the file to the name shown on its row, e.g. <code>wu.89100381169.pdf</code> (the HathiTrust id; drop any <code>$</code>). Use that name even if the PDF came from Google.</p></div>
+<div class="step"><b>3. Upload it</b><p>Upload to the Hugging Face dataset <code>captgouda24/newspaper-ads-data</code>, folder <code>maps/bluebook/</code>. Then tell me, and I’ll split it into tasks.</p></div>
+</div>
+<div class="dest"><a class="btn" href="https://huggingface.co/datasets/captgouda24/newspaper-ads-data/upload/main/maps/bluebook">Open the upload page</a><span>The dataset is public; these scans are public domain, so that’s fine.</span></div>
+</div></header>
+<main class="band"><div class="in">
+<div class="prog"><strong id="cnt">0 of 40 done</strong><div class="pbar"><i id="pb"></i></div></div>
+<p class="note">Ticks are saved in this browser only.</p>
+<div id="list"></div>
+<h2>Lower priority</h2>
+<p class="note">Rows with a gap score of 0 add no new state-years on their own (they duplicate coverage we have, or their contents are unknown). The 1927–1928 editions replace running directions with maps, so they need a different task type before they’re useful.</p>
+</div></main>
+<script>
+{
+const R=[{"y": 1923, "v": "4", "t": "Western and Transcontinental", "s": "CA, OR, WA, ID, NV, UT, AZ, NM, CO, WY, MT, ND, SD, NE, KS, OK, TX, LA, AR, MB, AB, SK, BC", "g": 33.0, "ids": ["wu.89100381169"], "cat": "https://catalog.hathitrust.org/Record/007561451", "c": "high"}, {"y": 1916, "v": "5", "t": "Mississippi River to the Pacific Coast (transcontinental routes + intervening states)", "s": "IA, MN, MO, NE, KS, SD, ND, CO, WY, UT, NV, OK, TX, NM, AZ, MT, ID", "g": 24.0, "ids": ["umn.31951002210684l"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1922, "v": "4", "t": "Western and Transcontinental", "s": "CA, OR, WA, ID, NV, UT, AZ, NM, CO, WY, MT, ND, SD, NE, KS, OK, TX, LA, AR", "g": 24.0, "ids": ["pst.000052908637"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}, {"y": 1906, "v": "1", "t": "Eastern, Northern and Middle States (one-volume edition, first AAA-endorsed)", "s": "NY, NJ, PA, MA, CT, RI, VT, NH, ME, DE, MD, DC", "g": 18.0, "ids": ["pst.000052908491"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1912, "v": "3", "t": "Pennsylvania, New Jersey and the South Atlantic States", "s": "NJ, PA, DE, MD, DC, VA, WV, NC, SC, GA, FL", "g": 16.5, "ids": ["uva.x004286827"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1923, "v": "1", "t": "New York and New England (+ QC, ON, Maritime Provinces)", "s": "NY, ON, QC, ME, NH, VT, MA, RI, CT, NB, NS", "g": 16.5, "ids": ["wu.89091842419"], "cat": "https://catalog.hathitrust.org/Record/007561451", "c": "high"}, {"y": 1922, "v": "1", "t": "New York and New England (+ eastern Canada)", "s": "NY, ON, QC, ME, NH, VT, MA, RI, CT, NB, NS", "g": 15.0, "ids": ["hvd.32044103130662", "hvd.32044132050386", "uiug.30112118413639"], "cat": "https://catalog.hathitrust.org/Record/100340834", "c": "high"}, {"y": 1922, "v": "2", "t": "Middle Atlantic and Southeastern", "s": "PA, NJ, DE, MD, DC, VA, WV, TN, NC, SC, MS, AL, GA, FL, LA", "g": 15.0, "ids": ["uiug.30112118413647", "wu.89065713182"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}, {"y": 1901, "v": "1", "t": "Northeastern US: routes among Boston, New York, Philadelphia, Baltimore, Washington (62 routes)", "s": "MA, CT, RI, NY, NJ, PA, DE, MD, DC", "g": 13.5, "ids": ["hvd.32044056217144", "nnc1.cu04538889"], "cat": "https://catalog.hathitrust.org/Record/100340834", "c": "high"}, {"y": 1909, "v": "4", "t": "Middle West (first year of vol 4)", "s": "OH, IN, MI, IL, WI, IA, MN, MO, KY", "g": 13.5, "ids": ["wu.89065713174"], "cat": "https://catalog.hathitrust.org/Record/008904411", "c": "high"}, {"y": 1922, "v": "3", "t": "Middle Western", "s": "MI, OH, IN, KY, IL, WI, MN, IA, MO", "g": 13.5, "ids": ["pst.000052908620", "uiug.30112118413654"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}, {"y": 1910, "v": "4", "t": "Middle West: OH, IN, MI, IL, WI, IA, MN, eastern NE, eastern KS, MO, KY (through lines to Omaha, Kansas City)", "s": "OH, IN, MI, IL, WI, IA, MN, MO, KY, NE, KS", "g": 11.5, "ids": ["wu.89065712978"], "cat": "https://catalog.hathitrust.org/Record/008904411", "c": "high"}, {"y": 1914, "v": "3", "t": "New Jersey, Pennsylvania and Southeast", "s": "NJ, PA, DE, MD, DC, VA, WV, NC, SC, GA, FL", "g": 11.0, "ids": ["pst.000052908446"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1907, "v": "2", "t": "New England", "s": "ME, NH, VT, MA, RI, CT, QC, NB, NS", "g": 9.0, "ids": ["mdp.39015069273707"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}, {"y": 1909, "v": "2", "t": "New England", "s": "ME, NH, VT, MA, RI, CT, QC, NB, NS", "g": 9.0, "ids": ["mdp.39015070321503"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1911, "v": "2", "t": "New England and Eastern Provinces of Canada", "s": "ME, NH, VT, MA, RI, CT, QC, NB, NS", "g": 8.0, "ids": ["mdp.39015069273699", "njp.32101057605550"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1919, "v": "7", "t": "CO, NE, KS, TX, NM, AZ, OK, AR, LA", "s": "CO, NE, KS, TX, NM, AZ, OK, AR, LA", "g": 8.0, "ids": ["pst.000052908552"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1921, "v": "6", "t": "FL, GA, AL, NC, SC, MS, TN, eastern LA", "s": "FL, GA, AL, NC, SC, MS, TN, LA", "g": 8.0, "ids": ["umn.31951002210689b"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1908, "v": "3", "t": "New Jersey, Pennsylvania and South (probable)", "s": "NJ, PA, DE, MD, DC", "g": 7.5, "ids": ["pst.000067505968"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}, {"y": 1918, "v": "9", "t": "Pacific Northwest (OR, WA, ID, MT, BC)", "s": "OR, WA, ID, MT, BC", "g": 7.5, "ids": ["uc1.$b729437"], "cat": "https://catalog.hathitrust.org/Record/008296423", "c": "medium"}, {"y": 1921, "v": "10", "t": "WI, MN, Upper Peninsula of MI, northern IA, northern IL", "s": "WI, MN, MI, IA, IL", "g": 7.0, "ids": ["mdp.39015069273939", "wu.89065713158"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1921, "v": "3", "t": "PA, NJ, DE, MD, VA, WV, DC", "s": "NJ, PA, DE, MD, DC, VA, WV", "g": 7.0, "ids": ["pst.000052908590"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1915, "v": "6", "t": "California, Oregon, Washington (ext. to British Columbia)", "s": "CA, OR, WA, BC", "g": 6.0, "ids": ["mdp.39015031259826"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1916, "v": "4", "t": "Middle West: IL, IN, OH, MI, WI, KY", "s": "IL, IN, OH, MI, WI, KY", "g": 6.0, "ids": ["pst.000052908477"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1918, "v": "5", "t": "IL, WI, MN, IA, MO", "s": "IL, WI, MN, IA, MO", "g": 5.0, "ids": ["hvd.32044103130399"], "cat": "https://catalog.hathitrust.org/Record/100340834", "c": "high"}, {"y": 1919, "v": "9", "t": "Pacific Northwest", "s": "OR, WA, ID, MT, BC", "g": 5.0, "ids": ["hvd.32044103130514", "pst.000052908576"], "cat": "https://catalog.hathitrust.org/Record/100340834", "c": "high"}, {"y": 1918, "v": "4", "t": "IN, KY, MI, OH", "s": "IN, KY, MI, OH", "g": 4.0, "ids": ["hvd.32044103130563"], "cat": "https://catalog.hathitrust.org/Record/100340834", "c": "high"}, {"y": 1919, "v": "8", "t": "California, Nevada, Utah, Arizona", "s": "CA, NV, UT, AZ", "g": 4.0, "ids": ["hvd.32044103130670", "pst.000052908569"], "cat": "https://catalog.hathitrust.org/Record/100340834", "c": "high"}, {"y": 1921, "v": "4", "t": "OH, IN, KY, Lower Peninsula of MI", "s": "OH, IN, KY, MI", "g": 4.0, "ids": ["mdp.39015069273947"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1907, "v": "1", "t": "New York State (and adjacent Canada)", "s": "NY, ON, QC", "g": 3.0, "ids": ["hvd.32044103130423"], "cat": "https://catalog.hathitrust.org/Record/100340834", "c": "medium"}, {"y": 1915, "v": "1", "t": "New York State and adjacent Canada (incl. Long Island)", "s": "NY, ON, QC", "g": 2.0, "ids": ["pst.000052908521"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1917, "v": "1", "t": "New York State and adjacent Canada", "s": "NY, ON, QC", "g": 2.0, "ids": ["mdp.39015069273673", "njp.32101057600528"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "high"}, {"y": 1919, "v": "1", "t": "New York State and adjacent Canada", "s": "NY, ON, QC", "g": 2.0, "ids": ["hvd.32044103130548"], "cat": "https://catalog.hathitrust.org/Record/100340834", "c": "high"}, {"y": 1917, "v": "C", "t": "Chicago territory (100-mile radius)", "s": "IL, IN, WI", "g": 0.0, "ids": ["hvd.32044103130555"], "cat": "https://catalog.hathitrust.org/Record/100340834", "c": "high"}, {"y": 1923, "v": "C", "t": "unknown (enumcron 'v.c'; possibly a Chicago volume C)", "s": "", "g": 0.0, "ids": ["mdp.39015069273921"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "low"}, {"y": 1924, "v": "3", "t": "Middle Western", "s": "", "g": 0.0, "ids": ["uiug.30112040368943"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}, {"y": 1926, "v": "1", "t": "New York and New England", "s": "", "g": 0.0, "ids": ["mdp.39015067967110"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}, {"y": 1927, "v": "2", "t": "unknown (1927 reformatted edition, maps replace running directions)", "s": "", "g": 0.0, "ids": ["mdp.39015067967128"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}, {"y": 1927, "v": "3", "t": "unknown (1927 reformatted edition, maps replace running directions)", "s": "", "g": 0.0, "ids": ["mdp.39015067967136"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}, {"y": 1928, "v": "3", "t": "unknown (1927 reformatted edition, maps replace running directions)", "s": "", "g": 0.0, "ids": ["uva.x004286799"], "cat": "https://catalog.hathitrust.org/Record/000048992", "c": "medium"}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+let done={};try{done=JSON.parse(localStorage.getItem('bbdone')||'{}')}catch(e){}
+const max=Math.max(...R.map(r=>r.g));
+const key=r=>r.y+'-'+r.v;
+function fname(id){return id.replace(/\$/g,'')+'.pdf'}
+function row(r,i){
+ const k=key(r),id=r.ids[0];
+ const gq=encodeURIComponent('"Automobile Blue Book" '+r.y+(/^\d+$/.test(r.v)?' volume '+r.v:''));
+ const ht=r.ids.map((x,j)=>`<a href="https://babel.hathitrust.org/cgi/pt?id=${encodeURIComponent(x)}">HathiTrust scan${r.ids.length>1?' '+(j+1):''}</a>`).join('');
+ return `<div class="item${done[k]?' done':''}" id="r${i}"><input type="checkbox" id="c${i}" data-k="${esc(k)}" ${done[k]?'checked':''} aria-label="Done: ${r.y} volume ${esc(r.v)}">
+ <div><div class="top"><span class="rk">#${i+1}</span><span class="nm">${r.y}, vol. ${esc(r.v)}</span><span class="terr">${esc(r.t)}</span>${r.c==='high'?'':`<span class="tag">${esc(r.c)} confidence</span>`}</div>
+ <div class="bar" style="width:${max?Math.max(2,r.g/max*100):2}%"></div>
+ <div class="meta">Adds ${r.g} gap points${r.s?' · '+esc(r.s):''}</div>
+ <div class="links"><a href="https://www.google.com/search?tbm=bks&q=${gq}">Google Books search</a>${ht}<a href="${esc(r.cat)}">Catalog record</a></div>
+ <div class="fn">Save as <code>${esc(fname(id))}</code><button class="copy" data-f="${esc(fname(id))}">Copy</button>${r.ids.length>1?' <span class="meta">(other copies: '+r.ids.slice(1).map(esc).join(', ')+'; any one will do)</span>':''}</div></div></div>`}
+const L=document.getElementById('list');
+L.innerHTML=R.map(row).join('');
+function prog(){const n=R.filter(r=>done[key(r)]).length;document.getElementById('cnt').textContent=n+' of '+R.length+' done';document.getElementById('pb').style.width=(n/R.length*100)+'%'}
+L.addEventListener('change',e=>{const c=e.target;if(!c.dataset.k)return;done[c.dataset.k]=c.checked;c.closest('.item').classList.toggle('done',c.checked);try{localStorage.setItem('bbdone',JSON.stringify(done))}catch(_){}prog()});
+L.addEventListener('click',async e=>{const b=e.target.closest('button.copy');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.f);b.textContent='Copied'}catch(_){b.textContent='Select the name to copy'}setTimeout(()=>b.textContent='Copy',1500)});
+prog();
+}
+</script>
