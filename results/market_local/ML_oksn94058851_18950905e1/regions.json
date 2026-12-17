@@ -1,0 +1,127 @@
+{
+ "issue": "ML_oksn94058851_18950905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7118,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2358314/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4086,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2358314/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3605,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2358314/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6925,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2358314/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn94058851_18950905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.17,
+    0.185,
+    0.305,
+    0.27
+   ],
+   "ocr_hint": "Corrected weekly by Iba I\u2019urrrll Mill",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn94058851",
+  "source_title_id": "sn94058851",
+  "source_title": "The Purcell Enquirer",
+  "town": "Purcell",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc2358314_18950905",
+  "source_shard": "20261216-164040_00115",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2358314/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn94058851",
+  "county": "McClain County",
+  "ark": "metadc2358314",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00174,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
