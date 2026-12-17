@@ -1,0 +1,189 @@
+{
+ "issue": "ML_sn85033221_18680717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6391,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4418,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5806,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5634,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12254,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11231,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8960,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10055,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033221_18680717_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.424,
+    0.446,
+    0.566,
+    0.634
+   ],
+   "ocr_hint": "~FKESOOTT MARKET.\nWholesale and' Retail Dealer in Groceries.\nPrescott, Wisconsin, July 17,1868.\nWHEAT, .... $|.60@1.75\nFLOUR. .... 9,00(gl0,00\nCORN, .... 90\nOAT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn85033221_18680717_e1_s07",
+    "box": [
+     0.3,
+     0.559,
+     0.445,
+     0.819
+    ],
+    "ocr_hint": "MILWAUKEE MARKET.\nMilwaukee, July 9.\u2014Floub\u2014Quiet but firmly\nheld. Wheat\u2014Advanced 1 Jia2$- \u2014closing steady at \u2019\n$1,89 for No. 1 and SI,BO for No. 2. No. 3 sold a",
+    "distant_cities": [
+     "chicago",
+     "cincinnati",
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00656,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
