@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn86053065_18901106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4832,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5211,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5015,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2720,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn86053065_18901106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.053,
+    0.144,
+    0.269,
+    0.28
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY +\nE. LASTUN. OBITURARY.\nw,\nMrppiine,\nGoop Mivpins, day of Noy,, 1890, aged 18\nGoods at byitom prices the home-of his uncle,\nOctober \u20189th, 18",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn86053065",
+  "source_title_id": "sn86053065",
+  "source_title": "The News and farmer.",
+  "town": "Louisville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn86053065e1_18901106",
+  "source_shard": "20261216-210531_00296",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_louisvillenewsfarm01_ver01%2Fdata%2Fsn86053065%2F11007917%2F1890110601%2F0089.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn86053065",
+  "county": "Jefferson",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn86053065/1890-11-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00164,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
