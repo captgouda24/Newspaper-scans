@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn96077142_19130517e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1460,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_kalkaska_ver01:data:sn96077142:00271764364:1913051701:0463"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1350,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_kalkaska_ver01:data:sn96077142:00271764364:1913051701:0464"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00805,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
