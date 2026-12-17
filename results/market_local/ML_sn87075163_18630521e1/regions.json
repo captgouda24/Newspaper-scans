@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn87075163_18630521e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4301,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5550,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3702,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.647,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4535,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075163_18630521_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.626,
+    0.741,
+    0.779,
+    0.89
+   ],
+   "ocr_hint": "PRODUCE\nReceived in exchange, at the highest\nmarKei.price8. ii you want to\nsave money and select ou\nDAVIS & FELTOIV'S,\nOctober 23rd, 11)62 lyr.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0068,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
