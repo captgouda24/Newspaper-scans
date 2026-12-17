@@ -1,0 +1,114 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85059513_18960917e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.38,
+    0.85,
+    0.57
+   ],
+   "distant": false,
+   "heading": "PRODUCE REPORT.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Corrected weekly by S. A. Moore.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".10",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".12",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "for ten days only",
+     "price_text": ".25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": ".60",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": ".45",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Young Chickens",
+     "grade_text": null,
+     "price_text": ".06",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Old Hens",
+     "grade_text": null,
+     "price_text": ".05",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Onions",
+     "grade_text": null,
+     "price_text": ".35",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Philippi",
+    "state": "WV",
+    "lat": 39.153409,
+    "lon": -80.041128,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Read from the pre-fetched screen quadrant images (q_r1c2, q_r2c2), which were clear. The zoom fetch hit the 120 s timeout and was moved to the background, so it was not used. bbox is estimated from the region box."
+}
