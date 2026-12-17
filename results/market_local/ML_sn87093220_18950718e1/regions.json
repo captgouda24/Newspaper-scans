@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn87093220_18950718e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5986,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_green_ver01:data:sn87093220:00200290318:1895071801:0368"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7216,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_green_ver01:data:sn87093220:00200290318:1895071801:0369"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3792,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_green_ver01:data:sn87093220:00200290318:1895071801:0370"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 5645,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_green_ver01:data:sn87093220:00200290318:1895071801:0371"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87093220_18950718_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.609,
+    0.543,
+    0.751,
+    0.875
+   ],
+   "ocr_hint": "|ier <I<iz. ; chickens, $4.00 per doss.; geese,\n$7.00(5$8.00 i>er do/..; turkeys, l'_\" a c per 10c; cooking, 10c.\nskim, 10c; California, 8(5? 10c.\nlb.; ducks 11",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87093220_18950718_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.615,
+    0.41,
+    0.751,
+    0.541
+   ],
+   "ocr_hint": "Corrected In K. H. Tannkii.\nFmu'R\u2014Washington, $2.25(i<!53.50; Cal California, -\nWheat\u2014Bsc per hundred.\nOats\u2014White, side oats, 50@55c; com common, -\nChop\u2014slo.oo(",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
