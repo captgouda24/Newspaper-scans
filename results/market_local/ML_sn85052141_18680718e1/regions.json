@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85052141_18680718e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7688,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8867,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5838,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6094,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.734,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85052141_18680718_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.378,
+    0.506,
+    0.47,
+    0.615
+   ],
+   "ocr_hint": "HAY, f ton il!'Ja25.\nHIDES, green, 0i:.\n\" dry 12al7c.\nIiOPkPE S110ZS V tr 0?.\nLARD OIL, '? g.illon, 1 50. \"\nLARD. V lb 10c.\nLEAD, 'p !b 17a00c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00453,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
