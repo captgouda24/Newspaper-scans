@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069452_18950119e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions on pages 1-4 (OCR and haiku screen found no market candidates). Pages 5 and 6 have no OCR and their overviews were NOT checked: the earlier fetch failed (pages/index.json: s05 fetch_failed; haiku screen also could not fetch them) and running the overview fetch command was denied in this session. Pages 5-6 still need an overview check; the empty report list does not cover them."
+}
