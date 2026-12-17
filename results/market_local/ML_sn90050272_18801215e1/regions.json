@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn90050272_18801215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6336,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1880121501:0800"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3723,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1880121501:0801"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3714,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1880121501:0802"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7376,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1880121501:0803"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90050272_18801215_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.184,
+    0.878,
+    0.326,
+    0.994
+   ],
+   "ocr_hint": "Country Produce\nTaken in exchange for goods and wares.\nGive me a call when you come to town, and\nsee if I don\u2019t offer better bargains than else*\nwhere. y \u25a0 <\nor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90050272_18801215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.551,
+    0.341,
+    0.693,
+    0.487
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nwe pay the highest cash price.\nCALI. AT OVRSTOHE\n(Opposite Butler & Neills law\nfct?\u201dln the rear room you can find\nthe best of\nWHISKIES.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90050272_18801215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.564,
+    0.371,
+    0.706,
+    0.666
+   ],
+   "ocr_hint": "CATTLE\u2014 Native Steers fT 50 s 11 25\nCOTTON\u2014Middling s 11 #\nFLOUR \u2014Good to Choice 550 to 6 75\nWHEAT\u2014 No. 2 Red 122 to 1 22^\nCORN\u2014No. 2 58 s\nOATS\u2014Western Mixed 43",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

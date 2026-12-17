@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn90050272_18801215e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no zoom images could be fetched (no pre-fetched images in pages/; fetch_page_tiles.py --zoom for p4 failed after 5 retries with HTTP 429 from loc.gov). No region was viewed, so reports are empty. This is not a finding of no market report. Region p4 [0.564,0.371,0.706,0.666] (OCR: CATTLE, COTTON, FLOUR, WHEAT No. 2 Red, CORN, OATS; distant_hint) looks like a market report, probably St. Louis wire. Regions p1 and p3 ('Country Produce' taken in exchange / we pay highest cash price) look like store ads. Re-run this issue once images can be fetched."
+}
