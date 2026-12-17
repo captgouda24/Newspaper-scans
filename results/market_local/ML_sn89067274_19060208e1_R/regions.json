@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn89067274_19060208e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6939,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_garfield_ver01:data:sn88059319:00415622879:1903042401:0208"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4988,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_garfield_ver01:data:sn88059319:00415622879:1903042401:0209"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4561,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_garfield_ver01:data:sn88059319:00415622879:1903042801:0210"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5497,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_garfield_ver01:data:sn88059319:00415622879:1903042801:0212"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89067274_19060208_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.26,
+    0.693,
+    0.71,
+    0.814
+   ],
+   "ocr_hint": "And you don't kno what on earth et eggs that cam's to IW 44 and family of Paul and James St Vraln, ontsldo viewing the conflagration or\nto do. her butter brouch",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
