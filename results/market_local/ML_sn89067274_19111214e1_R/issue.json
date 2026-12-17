@@ -1,0 +1,139 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19111214e1_R",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.45,
+    0.06,
+    0.58,
+    0.12
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET.",
+   "market_place": null,
+   "date_text": "Mexico",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "85c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Old Corn",
+     "grade_text": null,
+     "price_text": "70 and 71c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "New Corn",
+     "grade_text": null,
+     "price_text": "60 and 61c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "41 and 42c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Straw",
+     "grade_text": null,
+     "price_text": "$6.00",
+     "per_text": "a ton",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mexico",
+    "state": "MO",
+    "lat": 39.170285,
+    "lon": -91.87336,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.45,
+    0.15,
+    0.58,
+    0.28
+   ],
+   "distant": true,
+   "heading": "Chicago Close",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 288.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.45,
+    0.15,
+    0.58,
+    0.28
+   ],
+   "distant": true,
+   "heading": "Chicago Close (cattle, sheep)",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 288.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Chicago close item (wheat, corn, oats, pork, lard, ribs, cattle, sheep) is one block; listed twice above as a single distant report would be correct. Treat as one wire report."
+}
