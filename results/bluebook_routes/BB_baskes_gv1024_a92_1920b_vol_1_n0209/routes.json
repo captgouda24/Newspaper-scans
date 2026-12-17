@@ -1,0 +1,59 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1920b_vol_1_n0209",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1920b_vol_1",
+ "title": "Official Automobile Blue Book 1920, vol. 1",
+ "year": 1920,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  209,
+  210,
+  211,
+  212,
+  213,
+  214
+ ],
+ "extra_leaves": [
+  215,
+  216,
+  217
+ ],
+ "none_found": false,
+ "notes": "Route 38 header precedes page 1 and Route 39 and Route 40 headers appear on pages 7 and 9 (extra pages); only Note (a) Route 38 has its header on a core page.",
+ "routes": [
+  {
+   "route": "38a",
+   "origin": "Amenia, N. Y.",
+   "destination": "Lakeville, Conn.",
+   "total_mi": 11.7,
+   "reverse_route": "363",
+   "surface": "Via Sharon. 3 miles gravelly dirt; 8.7 miles macadam. Thru a hilly farming section. One mile shorter than regular route, but not as good.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Amenia",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 5.1,
+     "page": 5,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeville",
+     "mi": 11.7,
+     "page": 5,
+     "leaf": 213,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
