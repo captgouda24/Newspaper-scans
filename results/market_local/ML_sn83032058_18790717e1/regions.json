@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn83032058_18790717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12328,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1879071701:0406"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11504,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1879071701:0407"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9515,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1879071701:0408"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13470,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1879071701:0409"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032058_18790717_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.433,
+    0.333,
+    0.522,
+    0.433
+   ],
+   "ocr_hint": "Spring Mills Market.\nWheat $1.05\nRye, 46c.\nCorn, ears, per bu. new, .40c\nOats, 26c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn83032058_18790717_e1_s04",
+    "box": [
+     0.638,
+     0.85,
+     0.754,
+     0.993
+    ],
+    "ocr_hint": "Butter\u2014 Creamery Kvtra.l6 .4 16\\\nOhooae \u2014Sew York Factory is.' < M\npet rol uui\u2014Crude 09 <4 06 Bollux d 06\nFlour \u2014City Oround. So. 1 Spring. . 8 38 (4 6 T5\nWheat",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0027,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
