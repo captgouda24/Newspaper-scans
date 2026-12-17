@@ -17,6 +17,7 @@ C = C[C.series.str.contains("Blue Book")].copy()
 K = pd.read_csv(f"{M}/bluebook_copies.csv")
 K = K[K.series.str.contains("Blue Book", na=False)].copy()
 S = pd.read_csv(f"{M}/bluebook_shards.csv")
+S = S[S.series.str.contains("Blue Book")]          # Goodrich shards share years and volume numbers
 R = pd.read_csv(f"{M}/bluebook_audit/readings.csv")
 
 

@@ -39,10 +39,10 @@ Source: the census.
 
 | Status | Volumes | Meaning |
 |---|---|---|
-| read | 34 | in the queue and at least 90% of tasks read |
-| queued | 5 | in the queue: 1908 v2, 1920b v1, 1921 v1, 1915 and 1916 (tier 4 or unfinished) |
+| read | 35 | in the queue and at least 90% of tasks read |
+| queued | 3 | in the queue: 1908 v2, 1920b v1, 1921 v1 (tier 4 or unfinished) |
 | open download, not yet queued | 3 | being staged to HF now (`bluebook_new_volumes.csv`) |
-| **by hand** | **39** | HathiTrust full view only (Google Books unchecked) |
+| **by hand** | **40** | HathiTrust full view only (Google Books unchecked) |
 | not found | 55 | no digitized copy anywhere we could search |
 
 By year: read or queued volumes are concentrated in 1910–1921. The years before 1910 and from 1922 on are almost
@@ -72,7 +72,7 @@ The top 12:
 | 11 | 1922 | 3 | Middle West | pst.000052908620 |
 | 12 | 1910 | 4 | Middle West | wu.89065712978 |
 
-The full list of 39 is in `bluebook_by_hand.csv`, with catalogue URLs.
+The full list of 40 is in `bluebook_by_hand.csv`, with catalogue URLs.
 
 **Getting a by-hand volume.**
 1. Search Google Books for the HathiTrust id's Google scan. If there is a "Download PDF" button, use it.
