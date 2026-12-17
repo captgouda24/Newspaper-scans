@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19070815e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 image not fetched: zoom request returned HTTP 404 from loc.gov (info.json), so no image was read. The only flagged region (p3, 0.427-0.548 x 0.57-0.701) is, per its OCR hint, a table of Missouri surplus live stock shipped in 1906 (Commodity / Quantity / Value). That is crop/livestock statistics, not a market report, so it would be skipped anyway. Needs a re-read if images become available."
+}
