@@ -1,0 +1,119 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058308_18920121e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.412,
+    0.572,
+    0.517,
+    0.681
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. Grain, Provisions, Etc. CHICAGO, Jan. 19.",
+   "market_place": "Chicago",
+   "date_text": "Jan. 19",
+   "source_text": null,
+   "note": "wire report",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.412,
+    0.68,
+    0.517,
+    0.726
+   ],
+   "distant": true,
+   "heading": "NEW YORK, Jan. 19.",
+   "market_place": "New York",
+   "date_text": "Jan. 19",
+   "source_text": null,
+   "note": "wire report",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 970.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.412,
+    0.725,
+    0.517,
+    0.739
+   ],
+   "distant": true,
+   "heading": "CLEVELAND, Jan. 19.",
+   "market_place": "Cleveland",
+   "date_text": "Jan. 19",
+   "source_text": null,
+   "note": "wire report (petroleum)",
+   "rows": [],
+   "place": {
+    "place": "Cleveland",
+    "state": "OH",
+    "lat": 41.4994954,
+    "lon": -81.6954088,
+    "miles": 567.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.412,
+    0.739,
+    0.517,
+    0.781
+   ],
+   "distant": true,
+   "heading": "Live Stock. CHICAGO, Jan. 19.",
+   "market_place": "Chicago",
+   "date_text": "Jan. 19",
+   "source_text": null,
+   "note": "wire report (stock yards)",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 261.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market column on p3 is a wire report 'THE MARKETS' (Chicago grain, New York, Cleveland petroleum, Chicago live stock); no local Oskaloosa market in the flagged regions. Zoom fetch hit repeated HTTP 429 before succeeding."
+}
