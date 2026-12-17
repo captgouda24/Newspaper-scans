@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn86079046_18540819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7269,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6289,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8353,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7484,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079046_18540819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.024,
+    0.233,
+    0.168,
+    0.326
+   ],
+   "ocr_hint": "Grain New southern mixed wheat Sl.fi!i,\nRed Lour Island do. at $1,02. Rye at $1,20.\nCorn at 75a77c for uns jimd, 73 for western.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86079046_18540819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.534,
+    0.411,
+    0.678,
+    0.518
+   ],
+   "ocr_hint": "Produce taken in txeheinge fur Goods.\nSl&Ordersfor Books not kept by us promptly\nattended to,ahoall orders f m Country Merchants\nand others. (Juue 10) A. P. U H",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
