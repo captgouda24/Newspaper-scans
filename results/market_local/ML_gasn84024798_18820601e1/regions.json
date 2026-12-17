@@ -1,0 +1,129 @@
+{
+ "issue": "ML_gasn84024798_18820601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9080,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5142,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4233,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7892,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn84024798_18820601_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.499,
+    0.685,
+    0.747,
+    0.791
+   ],
+   "ocr_hint": "CORRECTED BY JOHN BLACKMAS, BROKES\nBOOTED Meseeeesseemreeserrenmererneed Asked 0),\nGeorgia 6a,\nGeorgia 8a, due 1888100 12 108. ordinary 10%; net low middlings 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn84024798",
+  "source_title_id": "sn84024798",
+  "source_title": "Columbus daily enquirer-sun.",
+  "town": "Columbus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn84024798e1_18820601",
+  "source_shard": "20261216-124718_00260",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cde1882_ver01%2Fdata%2Fcde1882_1882-06-01_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn84024798",
+  "county": "Muscogee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn84024798/1882-06-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00195,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
