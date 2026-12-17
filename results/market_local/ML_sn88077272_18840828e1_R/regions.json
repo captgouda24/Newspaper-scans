@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn88077272_18840828e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4753,
+   "ocr_real_words": 0.73,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884082801:0463"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5895,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884082801:0464"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8325,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884082801:0465"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6034,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884082801:0466"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18840828_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.497,
+    0.818,
+    0.623,
+    0.973
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for Groceries. Give\nrac a call.\nEaton, .Tan. 3, 1884.\nweek at home, ftfc.00 outfit frpe. Fay\n$66 s absolutely ure. No risk. Capital no",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840828_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.498,
+    0.352,
+    0.624,
+    0.539
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\nme a call, and try my prices and goodB.\nEaton, Dec. 20, '83-1?\nPIANOS\" AND ORGANS.\nCheckering, I At prices where. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00588,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
