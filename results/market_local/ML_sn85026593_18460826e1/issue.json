@@ -1,0 +1,76 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026593_18460826e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.56,
+    0.18,
+    0.77,
+    0.226
+   ],
+   "distant": false,
+   "heading": "MARKETS.",
+   "market_place": "Ypsilanti",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "56 cents",
+     "per_text": "per bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ypsilanti",
+    "state": "MI",
+    "lat": 42.2398061,
+    "lon": -83.6145427,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.19,
+    0.97,
+    0.37
+   ],
+   "distant": true,
+   "heading": "Foreign grain, flour and cotton market (from Caledonia news)",
+   "market_place": "Liverpool",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Markets item runs across images 1 and 2. The last report is an unheaded foreign-news paragraph on cotton, flour, corn and wheat prices in shillings, and it is noted only."
+}

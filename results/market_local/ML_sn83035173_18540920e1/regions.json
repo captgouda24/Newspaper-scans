@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn83035173_18540920e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8774,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8154,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10823,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10648,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035173_18540920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.387,
+    0.126,
+    0.609,
+    0.224
+   ],
+   "ocr_hint": "Corn Held at 97a68c which is. the nominal From . to\nquotation. -\nOats Firm at 40c with sale of 600 bu. do do do do Green ......\nPotatoes 75aS7j c with, sales.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035173_18540920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.501,
+    0.417,
+    0.631,
+    0.563
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,-\nWool, and any thing the Farmer has to sell, will\nbe taken in exchange tor goods. :\nicy- Don't forget tne place the old BrxcK.\nCorner , Jiast o",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00338,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
