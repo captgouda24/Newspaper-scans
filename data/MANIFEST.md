@@ -1050,3 +1050,20 @@ reduced to a role. Model readings (mostly Sonnet single-shot), not human-checked
 | File | Size | Content | Branch |
 |---|---|---|---|
 | `data/vehicle_registrations/sources_candidates.csv` | small | 26 candidate scanned tables of motor-vehicle registrations by county (archive.org ids, leaves, what is counted, verified-by-image flag), found by a Claude agent from archive.org metadata/OCR; ~35 leaves, 6 confirmed on the image. See `notes/vehicle_registrations_existing.md` for already-digitized data | main |
+
+## NARA T947 co-op record cards: images, task list, coop_cards gold set, entry table (2026-12-17, main)
+Source: NARA microfilm T947, "Records of Farmers' Marketing and Purchasing Cooperatives" (RG 103, series NAID 688989625), 38 reels, 57,271 frames; US government records, public domain. Retrieved from the catalog API (https://catalog.archives.gov/proxy/records/search?ancestorNaId=688989625) with the project User-Agent. One card side per frame; fronts and backs alternate. Reels 1-16: co-ops alive in 1943 (by commodity, state); reels 17-38: out of business before 1943 (by state, town). Task type: `work/types/coop_cards.md`.
+
+| File | Size | SHA-256 (prefix) | What / how made |
+|---|---|---|---|
+| `data/coops/t947_frames.csv.gz` | 1.5M | `60003978a1fad113` | one row per frame (57,271): reel, frame, NARA object id, file unit, kind (front 30,549 / back 23,671 / other), commodity code and line, state / name / town / county from NARA's OCR; `data/coops/tools/t947_frames.py` |
+| `data/coops/t947_tasks.csv` | 1.5M | `db753e7d83648075` | coop_cards task list: 2,656 tasks of 12 card groups (front + following frames) by tier (1 core lines in IA KS NE OH MI MN ND SD: 556; 2 core lines in WI IL IN MO: 239; 3 other lines, focus states: 471; 4 other lines, WI IL IN MO: 350; 5 other states: 1,040); `data/coops/tools/t947_tasks.py`; tiers 1-4 seeded to queue-state by `scripts/coops/coop_seed_queue.py` |
+| `work/gold/coop_cards/params.json`, `answers/CC_0021_00917.json`, `CC_0009_01177.json`, `CC_0023_00030.json` | 3K, 11K, 9K, 11K | `644cc07465168b16`, `54f58c6d918bca19`, `304005e47a340a05`, `51741517f755add4` | calibration set: 3 tasks, 33 cards (IA pre-1943, NE 1943 grain, KS pre-1943; both card stocks, fronts, backs, continuation cards) HAND-READ from the images; doubtful fields listed in each card's `unsure`; score_cmd.txt runs `scripts/coops/coop_tasks.py score` |
+| `data/coops/coop_entry.csv` | 1.8M | `d5c8454b75f068d9` (2026-12-17 build: regex parse + GDJ only, no card readings yet) | one row per co-op card (12 states) plus GDJ-only towns: town, county, state, name, line, year organized / ceased, source flags, confidence, GNIS place, paper town. Re-runnable: `python3 -I data/coops/tools/coop_entry.py --results <dir with coop_cards results>` (merges model readings, NARA-OCR regex parse `t947_cards.csv.gz` and GDJ "organized" items; GNIS + census places + paper towns) |
+| `data/coops/tools/t947_images.py` | small | n/a | image harvester: per reel the NARA whole-reel PDF (T947-00NN.pdf, 14.7 GB for all 38; page n = frame n) rendered with pdftoppm at 110 dpi gray, cropped to the card, JPEG q82, uploaded to HF, local files deleted |
+
+### HF `coops/t947/` (https://huggingface.co/datasets/captgouda24/newspaper-ads-data, public; public domain)
+| Path | Size | Source | Date |
+|---|---|---|---|
+| `coops/t947/images/reelNN/T947-00NN-FFFFF.jpg` | ~70 KB a card side (about 4 GB for all 57k frames) | one JPEG per frame (one card side), grayscale, card cropped, at most 1500 px wide; from the reel PDFs above by `data/coops/tools/t947_images.py`; per-image list in `data/coops/t947_images.csv.gz` | 2026-12-17 |
+| `coops/t947/ocr/<fileunit naId>.jsonl.gz` (38), `fileunits.json.gz` | 14 MB | NARA's extracted OCR per frame (`/proxy/extractedText/<naId>`) and the 38 file-unit catalog records | 2026-12-17 |

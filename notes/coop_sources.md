@@ -95,7 +95,7 @@ Beatrice 1921-22: the co-op's posted wheat bid is usually 4-10 cents below the o
 
 ## 6. Next steps
 
-1. **T947 model read**: queue the ~57k images (front and back pairs) as a small extraction task: name, town, county, enterprise, organized, incorporated, out-of-business year, and members and sales by year. Harvest the remaining 14 reels if non-grain co-ops matter. Regex output is in `t947_cards.csv.gz` (12,630 cards).
+1. **T947 model read** (under way since 2026-12-17): all 38 reels' frames are on HF `coops/t947/images/` (from NARA's whole-reel PDFs), and the `coop_cards` queue type (`work/types/coop_cards.md`, 3-task 33-card hand-read gold set) reads them 12 card groups a task; tiers 1-4 (1,616 tasks: grain/store/purchasing in the focus states first) are seeded. `data/coops/tools/coop_entry.py` merges the readings, the regex parse and GDJ into `data/coops/coop_entry.csv`. Earlier plan: queue the ~57k images (front and back pairs) as a small extraction task: name, town, county, enterprise, organized, incorporated, out-of-business year, and members and sales by year. Harvest the remaining 14 reels if non-grain co-ops matter. Regex output is in `t947_cards.csv.gz` (12,630 cards).
 2. **Entry panel**: build town × first-co-op year from T947, with GDJ as a check. Match to paper towns via `paper_town`.
 3. **Co-op quotes**: tag reports whose source line names a farmers' or equity elevator (the scan in `tools/readset_coop_scan.py`) as a dealer-type variable. Read Julesburg and Crestline in full for more same-paper comparisons.
 4. Hand-download Ohio SoS 1900-22 and one Kansas biennial (section 5) to see whether charter lists add dates T947 lacks.
