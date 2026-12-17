@@ -1,0 +1,120 @@
+{
+ "issue": "ML_txsn86089057_19060601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5083,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1121816/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5773,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1121816/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5250,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1121816/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4931,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1121816/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089057_19060601_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.847,
+    0.81,
+    0.935,
+    0.904
+   ],
+   "ocr_hint": "Country Produce\nJehtoemie May ML",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089057",
+  "source_title_id": "sn86089057",
+  "source_title": "The Weekly Hesperian",
+  "town": "Gainesville",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1121816_19060601",
+  "source_shard": "20261217-010557_00128",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1121816/m1/1/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089057",
+  "county": "Cooke County",
+  "ark": "metapth1121816",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00161,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
