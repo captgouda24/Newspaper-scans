@@ -1,0 +1,88 @@
+{
+ "issue": "ML_gasn89053095_19021204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2066,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2234,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053095_19021204_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.58,
+    0.309,
+    0.774,
+    0.412
+   ],
+   "ocr_hint": "Texas produce twenty-five million\nin",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053095",
+  "source_title_id": "sn89053095",
+  "source_title": "The Clayton tribune.",
+  "town": "Clayton",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053095e1_19021204",
+  "source_shard": "20261217-143108_00356",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_ctb1902_ver01%2Fdata%2Fctb1902_1902-12-04_1%2F0001.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053095",
+  "county": "Rabun",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053095/1902-12-04/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
