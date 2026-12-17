@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn85034106_18730307e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4960,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6196,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3784,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2997,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034106_18730307_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.145,
+    0.499,
+    0.475,
+    0.737
+   ],
+   "ocr_hint": "Corrected every PY canenan af C\nM.A.EVANS & ae DEALERS EN\nBacox\u2014C.R. Sides, perIb........ a 4\ni\" shoulders.\n6\"\nExtra per bbl...\nParers per yard PRODUCE; MARKET.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034106",
+  "source_title_id": "sn85034106",
+  "source_title": "The Sandersville herald.",
+  "town": "Sandersville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034106e1_18730307",
+  "source_shard": "20261216-045404_00225",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_svh1873_ver01%2Fdata%2Fsvh1873_1873-03-07_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034106",
+  "county": "Washington",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034106/1873-03-07/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00196,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

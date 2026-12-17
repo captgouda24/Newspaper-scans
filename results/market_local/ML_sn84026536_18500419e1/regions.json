@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84026536_18500419e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10339,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8410,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10223,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9919,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026536_18500419_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.232,
+    0.822,
+    0.493
+   ],
+   "ocr_hint": "Wholesale Prices Current.\n,WILMINGTONJ. N. C; THURSDAY', April 18. 1850.\nliams, $ o a $ Turpentine, per bbl. 20 lbs\nMiddlings...... 6J a n Yellow Din,.l 90 a 2 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00221,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
