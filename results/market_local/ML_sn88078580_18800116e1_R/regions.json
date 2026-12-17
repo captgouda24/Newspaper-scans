@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn88078580_18800116e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8683,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775216:1880011601:0320"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7326,
+   "ocr_real_words": 0.586,
+   "ocr_clean": 0.825,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.494,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775216:1880011601:0321"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8583,
+   "ocr_real_words": 0.633,
+   "ocr_clean": 0.829,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.536,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775216:1880011601:0322"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6751,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775216:1880011601:0323"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18800116_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.58,
+    0.49,
+    0.706,
+    0.67
+   ],
+   "ocr_hint": "maraei prices paid lor oat.\nFISK & SILLIMAN,\nNovember 14, 1879. 1569-71\nHie universal public\nwant, in Life Assurance\nT 1 . - .\na roiicn that wiLL he\ncertainly p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18800116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn88078580_18800116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00656,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
