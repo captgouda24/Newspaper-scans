@@ -1,0 +1,597 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_txsn86071252_19030201e1",
+ "pages_checked": [
+  30,
+  31
+ ],
+ "reports": [
+  {
+   "page_seq": 30,
+   "bbox": [
+    0.8,
+    0.41,
+    0.92,
+    0.68
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN AND PROVISIONS",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1050.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 30,
+   "bbox": [
+    0.8,
+    0.67,
+    0.92,
+    0.81
+   ],
+   "distant": true,
+   "heading": "St. Louis Produce.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 792.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 30,
+   "bbox": [
+    0.8,
+    0.81,
+    0.92,
+    0.88
+   ],
+   "distant": true,
+   "heading": "Kansas City Grain.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 704.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 30,
+   "bbox": [
+    0.8,
+    0.885,
+    0.92,
+    0.94
+   ],
+   "distant": true,
+   "heading": "BUTTER AND EGGS",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1581.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 31,
+   "bbox": [
+    0.07,
+    0.06,
+    0.2,
+    0.7
+   ],
+   "distant": false,
+   "heading": "SAN ANTONIO WHOLESALE MARKET PRICES",
+   "market_place": "San Antonio",
+   "date_text": "Sunday, Feb. 1, 1903",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Fruits",
+     "commodity_text": "Bananas",
+     "grade_text": null,
+     "price_text": "$1.50@$2.25",
+     "per_text": "per bunch",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Lemons",
+     "grade_text": "Messinas",
+     "price_text": "$3.50",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Lemons",
+     "grade_text": "California",
+     "price_text": "$2.50@2.75",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Oranges",
+     "grade_text": "California navel",
+     "price_text": "$2.75",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Oranges",
+     "grade_text": "California seedling",
+     "price_text": "$2.25",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Cranberries",
+     "grade_text": null,
+     "price_text": "$3.50",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Cranberries",
+     "grade_text": null,
+     "price_text": "$12.50",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Grapes",
+     "grade_text": "Malaga, heavy weight",
+     "price_text": "$7.50",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Apples",
+     "grade_text": "Ben Davis",
+     "price_text": "$4.00",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Apples",
+     "grade_text": "Winesap",
+     "price_text": "$4.25",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Apples",
+     "grade_text": "Baldwins",
+     "price_text": "$3.50@4.00",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Apples",
+     "grade_text": "Missouri Pippin",
+     "price_text": "$4.00",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Pineapples",
+     "grade_text": null,
+     "price_text": "$1.75",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Fruits",
+     "commodity_text": "Figs",
+     "grade_text": "California",
+     "price_text": "$1.25",
+     "per_text": "per 25-lb carton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Garlic",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Potatoes",
+     "grade_text": "California",
+     "price_text": "$1.50@1.65",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Potatoes",
+     "grade_text": "Colorado",
+     "price_text": "$1.35@1.40",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Potatoes",
+     "grade_text": "seed, Blue Triumphs",
+     "price_text": "$1.15",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Potatoes",
+     "grade_text": "seed, New York Early Rose",
+     "price_text": "$1.00",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Sweet potatoes",
+     "grade_text": null,
+     "price_text": "50@60c",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Onions",
+     "grade_text": "Yellow Oregon",
+     "price_text": "$1.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Onions",
+     "grade_text": "Colorado yellow",
+     "price_text": "$1.65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Onions",
+     "grade_text": "Texas",
+     "price_text": "$1.50@1.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Cabbage",
+     "grade_text": null,
+     "price_text": "$1.00@1.25",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Sauer kraut",
+     "grade_text": null,
+     "price_text": "$3.25",
+     "per_text": "per half bbl",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Okra",
+     "grade_text": "Texas",
+     "price_text": "$1.00",
+     "per_text": "per 1-3 bu box",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Lettuce",
+     "grade_text": "Home grown",
+     "price_text": "40c",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Green peppers",
+     "grade_text": "Mexican",
+     "price_text": "$1.00@1.75",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Vegetables",
+     "commodity_text": "Egg plant",
+     "grade_text": null,
+     "price_text": "$1.50@1.75",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Butter, Cheese and Eggs",
+     "commodity_text": "Eggs",
+     "grade_text": "Texas",
+     "price_text": "16@18c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Butter, Cheese and Eggs",
+     "commodity_text": "Cheese",
+     "grade_text": "Badger State",
+     "price_text": "16½@17c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Butter, Cheese and Eggs",
+     "commodity_text": "Cheese",
+     "grade_text": "Green Tip",
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Butter, Cheese and Eggs",
+     "commodity_text": "Butter",
+     "grade_text": "fancy Elgin creamery, tubs",
+     "price_text": "26@27c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Butter, Cheese and Eggs",
+     "commodity_text": "Butter",
+     "grade_text": "Texas country",
+     "price_text": "16@18c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Butter, Cheese and Eggs",
+     "commodity_text": "Butterine",
+     "grade_text": "30 or 60 lb firkins",
+     "price_text": "13c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Butter, Cheese and Eggs",
+     "commodity_text": "Butterine",
+     "grade_text": "1-lb bricks",
+     "price_text": "14c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Chickens",
+     "grade_text": "Hens",
+     "price_text": "$4.00@4.25",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Chickens",
+     "grade_text": "fryers",
+     "price_text": "$3.75@4.00",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Chickens",
+     "grade_text": "broilers",
+     "price_text": "$2.25@2.75",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Turkeys",
+     "grade_text": "Hens",
+     "price_text": "$12.00@13.00",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Turkeys",
+     "grade_text": "gobblers",
+     "price_text": "$13.00@14.00",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": "$2.25",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Geese",
+     "grade_text": null,
+     "price_text": "$9.00@10.00",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Nuts",
+     "commodity_text": "Peanuts",
+     "grade_text": "Extra large Alamo brand",
+     "price_text": "7½c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Nuts",
+     "commodity_text": "Cocoanuts",
+     "grade_text": null,
+     "price_text": "$4.25",
+     "per_text": "per 100",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Nuts",
+     "commodity_text": "Almonds",
+     "grade_text": "California fancy",
+     "price_text": "15c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Nuts",
+     "commodity_text": "Almonds",
+     "grade_text": "imported",
+     "price_text": "20c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Nuts",
+     "commodity_text": "Pecans",
+     "grade_text": null,
+     "price_text": "9½c and up",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Sugar, Coffee and Molasses",
+     "commodity_text": "Sugar",
+     "grade_text": "Fine granulated",
+     "price_text": "5¼c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Sugar, Coffee and Molasses",
+     "commodity_text": "Coffee",
+     "grade_text": "Choice Peaberry",
+     "price_text": "11¼@12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "San Antonio",
+    "state": "TX",
+    "lat": 29.4241219,
+    "lon": -98.4936282,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 8,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only the left column of the San Antonio market could be transcribed; many readings are faint. The right column was cut off at the image edges."
+}
