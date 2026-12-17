@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn82014129_18670418e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6414,
+   "ocr_real_words": 0.573,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.526,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue has 6 pages on loc.gov"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5855,
+   "ocr_real_words": 0.519,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.469,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6698,
+   "ocr_real_words": 0.462,
+   "ocr_clean": 0.855,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.404,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5885,
+   "ocr_real_words": 0.479,
+   "ocr_clean": 0.87,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.425,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5222,
+   "ocr_real_words": 0.443,
+   "ocr_clean": 0.776,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.352,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014129_18670418_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2,
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00187,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
