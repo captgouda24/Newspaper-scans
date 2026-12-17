@@ -1,0 +1,353 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_goodroute00unse_n0028",
+ "type": "bluebook_routes",
+ "archive_id": "goodroute00unse",
+ "title": "Goodrich Route Book 1915",
+ "year": 1915,
+ "volume": "",
+ "region": "Northern California",
+ "leaves": [
+  28,
+  29,
+  30,
+  31,
+  32,
+  33
+ ],
+ "extra_leaves": [
+  34,
+  35,
+  36
+ ],
+ "none_found": false,
+ "notes": "Routes 22 and 25 print both directions side by side (listed as two entries each). Header totals are not printed. Names printed as stations (Grenada, Thrall, Hilt Station, Ager Station in Routes 23 and 24) were left out.",
+ "routes": [
+  {
+   "route": "22",
+   "origin": "Gazelle",
+   "destination": "Yreka and Ager",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gazelle",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Yreka",
+     "mi": 20.3,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Ager Station",
+     "mi": 35.5,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "22",
+   "origin": "Ager",
+   "destination": "Yreka and Gazelle",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ager",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Yreka",
+     "mi": 15.2,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Gazelle",
+     "mi": 35.5,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "23",
+   "origin": "Gazelle",
+   "destination": "Cole",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gazelle",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Montague",
+     "mi": 16.3,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Klamathon",
+     "mi": 31.7,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Hornbrook",
+     "mi": 34.8,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Cole",
+     "mi": 43.7,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "24",
+   "origin": "Cole",
+   "destination": "Gazelle",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cole",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Hilt",
+     "mi": 0.8,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Hornbrook",
+     "mi": 8.9,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Montague",
+     "mi": 27.4,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Gazelle",
+     "mi": 43.7,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "25",
+   "origin": "Ager, Cal.",
+   "destination": "Klamath Falls, Oregon",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ager",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Klamath Hot Springs",
+     "mi": 21.1,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Topsy",
+     "mi": 30.2,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Keno",
+     "mi": 45.4,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Klamath Falls",
+     "mi": 57.6,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "25",
+   "origin": "Klamath Falls, Ore.",
+   "destination": "Ager, Cal.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Klamath Falls",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Keno",
+     "mi": 12.2,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Topsy",
+     "mi": 27.4,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Klamath Hot Springs",
+     "mi": 36.5,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Ager",
+     "mi": 57.6,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "26",
+   "origin": "Klamath Falls",
+   "destination": "Crater Lake",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Klamath Falls",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Klamath",
+     "mi": 42.4,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Lower Camp",
+     "mi": 60.0,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Crater Lake Lodge",
+     "mi": 65.1,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "27",
+   "origin": "Crater Lake",
+   "destination": "Klamath Falls",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Crater Lake",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Lower Camp",
+     "mi": 5.1,
+     "page": 6,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Klamath",
+     "mi": 22.7,
+     "page": 6,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Klamath Falls",
+     "mi": 65.1,
+     "page": 6,
+     "leaf": 33,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
