@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84038328_18791017e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5903,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6509,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7075,
+   "ocr_real_words": 0.715,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.68,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6613,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.635,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038328_18791017_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.473,
+    0.753,
+    0.602,
+    0.869
+   ],
+   "ocr_hint": "$20 to $23; 2.year-old aleera, $31.50; year yearling -\nling yearling steers, $21.50; yearling heifer, $15;\nsteer caltea, $15.25; horses from $50 to $05;\nan old ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038328_18791017_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.618,
+    0.599,
+    0.747,
+    0.79
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nTakrn In rirbanga tr (Iwkla, al Ik blt-bral Mar Mar-krl -\nkrl Mar-krl ralr llrina mm jraur lmtlrf, I ratbrr. Ia,\nllutlrr, Wl, Ubl llatu. MrJ, Il",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00438,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
