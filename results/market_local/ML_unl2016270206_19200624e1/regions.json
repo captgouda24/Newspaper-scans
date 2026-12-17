@@ -1,0 +1,160 @@
+{
+ "issue": "ML_unl2016270206_19200624e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4267,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000034%2F1920062401%2F0594.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2406,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000034%2F1920062401%2F0595.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4141,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000034%2F1920062401%2F0596.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4602,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000034%2F1920062401%2F0597.jp2"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3186,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000034%2F1920062401%2F0598.jp2"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2930,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000034%2F1920062401%2F0599.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270206_19200624_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.057,
+    0.839,
+    0.198,
+    0.951
+   ],
+   "ocr_hint": "Hens, per lb 28c\nSprings, per lb 33c\nOld roosters, per lb. \"il 13c\nDucks, per lb 20c\nTurkeys, per lb , 25c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270206",
+  "source_title_id": "2016270206",
+  "source_title": "The Plattsmouth journal",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270206_19200624e1",
+  "source_shard": "s20261214-063026_00057",
+  "pages": [
+   6
+  ],
+  "page_urls": {
+   "6": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000034%2F1920062401%2F0599.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00181,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   12
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
