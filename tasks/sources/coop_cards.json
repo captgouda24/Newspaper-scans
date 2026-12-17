@@ -1,0 +1,31 @@
+{
+ "type": "coop_cards",
+ "kind": "pages",
+ "index": "tasks/sources/index_coop_cards.tsv.gz",
+ "id_prefix": "CC",
+ "priority": 7,
+ "status": "ready",
+ "replicate_every": 10,
+ "instructions_version": "v1",
+ "n_tasks": 1616,
+ "description": "NARA T947 farmers' co-operative record cards (RG 103), 12 cards a task: name, town, county, state, line, year organized / incorporated / out of business and cause, members and sales by year. Images on Hugging Face (never LoC): the feeder's fallback work. work/types/coop_cards.md; notes/coop_sources.md.",
+ "tiers": {
+  "1": {
+   "what": "grain, store and farm-supply co-ops in IA, KS, NE, OH, MI, MN, ND, SD (state and line from NARA's OCR)",
+   "tasks": 556
+  },
+  "2": {
+   "what": "grain, store and farm-supply co-ops in WI, IL, IN, MO",
+   "tasks": 239
+  },
+  "3": {
+   "what": "other co-ops (livestock shipping, creameries ...) in the 8 focus states",
+   "tasks": 471
+  },
+  "4": {
+   "what": "other co-ops in WI, IL, IN, MO",
+   "tasks": 350
+  }
+ },
+ "built_from": "data/coops/t947_tasks.csv (data/coops/tools/t947_tasks.py)"
+}
