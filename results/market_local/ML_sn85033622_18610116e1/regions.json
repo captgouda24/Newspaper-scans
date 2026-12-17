@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85033622_18610116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5042,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5756,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4529,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3874,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033622_18610116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.797,
+    0.034,
+    0.957,
+    0.19
+   ],
+   "ocr_hint": "GRAND HAVEN MARKETS.\nI\"\"':r,-,'.1\n'. Corrocted Weekly for the \" Kiwi,\"\nBy: Messrs. Cutlkr,Wart & Stkdomak.\nJloor, 1 bbl., 5 25(3)\nCorn, bush., 80j 45\nOats, H.us",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00489,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
