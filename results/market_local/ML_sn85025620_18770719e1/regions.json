@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85025620_18770719e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7564,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479317:1877071901:0083"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7703,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.145,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479317:1877071901:0084"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6233,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479317:1877071901:0085"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7532,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479317:1877071901:0086"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025620_18770719_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.696,
+    0.354,
+    0.809,
+    0.475
+   ],
+   "ocr_hint": "WHEAT, l.'25@1.30.\nFLOUll bbl. 7 Oi) 11 00.\nCOUX shelled $1 bushel, 5o@G0c.\nOATS ^p bushel, 4(@ 15c.\nAlt LEY, No. 2,60c.\nFLAX, 1 00.\nBUTTER. 10c@l2^c.\nEGGS doz.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85025620_18770719_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.802,
+    0.652,
+    0.944,
+    0.764
+   ],
+   "ocr_hint": "Farm Produce Taken in\nExchange for Goods.\nCorner 10th St., and 3d Avenue.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00644,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
