@@ -87,6 +87,8 @@ One record per co-op card:
  "skipped": [], "notes": null}
 ```
 - `images`: the task's image numbers for this card, front first. Every image is in exactly one card or in `skipped`.
+  A continuation front of the same co-op (often marked "Card 2" or "Card #2") goes in that co-op's record, even
+  when the task lists it as a group of its own.
   - Two co-ops' fronts in one group: two records.
   - A back whose front is in another task: `"front": false`, name "".
 - `state`: the two-letter postal code. `business`: one or more of grain, livestock, dairy, store, purchasing,
