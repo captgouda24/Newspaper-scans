@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn87058351_18670419e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7396,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7204,
+   "ocr_real_words": 0.68,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.606,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5753,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.867,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.619,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5633,
+   "ocr_real_words": 0.658,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.601,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058351_18670419_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.269,
+    0.568,
+    0.48,
+    0.671
+   ],
+   "ocr_hint": "Wheat per bnahel $1 00(o,$2 50\nFlour per ewt $o 00\nFork, Live $4 50^ 5 00\nCorn, per $iM{ 19t)^ 1.20 Ever kept in thU MarkcL\nWood ... $i :s(a. 00\nBarley, ...,...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00183,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
