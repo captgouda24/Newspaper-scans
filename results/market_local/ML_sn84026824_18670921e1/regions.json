@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84026824_18670921e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7052,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7800,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6363,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5598,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026824_18670921_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.843,
+    0.532,
+    0.982,
+    0.711
+   ],
+   "ocr_hint": "Shepherdstowu Market.\nFLOUR, - - $11,00 a 12,00\nWIIKAT, (Kid) - 12,10 ? 2,15\n[ORIS, - 100 s 100\nOATS, 50 a 50\nWOOL. - - 28 a 30\nBUTTER, . - 20 a 2.1\nEGOS. - - 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026824_18670921_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.434,
+    0.806,
+    0.581,
+    0.93
+   ],
+   "ocr_hint": "Country Produce Generally.\nXo. 341 IV. Baltimore Street,\nJanuary 19, 1867. ly\n\"GREAT REDUCTION",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

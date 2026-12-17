@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026824_18670921e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: no zoom images were pre-fetched (pages/*/screen empty; haiku screen also failed: page image not fetched) and the zoom fetch command was denied in this session, so no image was opened. Do not treat as 'no market'. OCR of region p2 [0.843,0.532,0.982,0.711] shows a 'Shepherdstown Market.' report (flour, wheat, corn, oats, wool, butter, eggs) that must be transcribed from the image; p4 region [0.434,0.806,0.581,0.93] looks like a Baltimore ad ('Country Produce Generally'). Re-queue for reading."
+}
