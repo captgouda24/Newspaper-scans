@@ -1,0 +1,361 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_goodroute00unse_n0040",
+ "type": "bluebook_routes",
+ "archive_id": "goodroute00unse",
+ "title": "Goodrich Route Book 1915",
+ "year": 1915,
+ "volume": "",
+ "region": "Northern California",
+ "leaves": [
+  40,
+  41,
+  42,
+  43,
+  44
+ ],
+ "extra_leaves": [
+  45,
+  46,
+  47
+ ],
+ "none_found": false,
+ "notes": "Header totals and road-surface paragraphs are not printed. Routes 36 and 37 restart the mileage at 0.0 at State Line Post (58.0 and 59.8 respectively); later figures were rebased by adding the pre-reset total.",
+ "routes": [
+  {
+   "route": "34",
+   "origin": "Sacramento",
+   "destination": "Placerville",
+   "total_mi": null,
+   "reverse_route": "35",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sacramento",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Folsom",
+     "mi": 21.5,
+     "page": 1,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Placerville",
+     "mi": 47.8,
+     "page": 1,
+     "leaf": 40,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "35",
+   "origin": "Placerville",
+   "destination": "Sacramento, California",
+   "total_mi": null,
+   "reverse_route": "34",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Placerville",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 41,
+     "printed_page": null
+    },
+    {
+     "name": "Folsom",
+     "mi": 26.1,
+     "page": 2,
+     "leaf": 41,
+     "printed_page": null
+    },
+    {
+     "name": "Sacramento",
+     "mi": 47.8,
+     "page": 2,
+     "leaf": 41,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "36",
+   "origin": "Reno",
+   "destination": "Placerville, Cal.",
+   "total_mi": null,
+   "reverse_route": "37",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Reno",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Steamboat Springs",
+     "mi": 11.5,
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Carson City",
+     "mi": 32.2,
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewood",
+     "mi": 57.1,
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Al Tahoe",
+     "mi": 60.4,
+     "printed_mi": 2.4,
+     "note": "reset",
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Meyers Station",
+     "mi": 67.7,
+     "printed_mi": 9.7,
+     "note": "reset",
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Phillips Station",
+     "mi": 73.6,
+     "printed_mi": 15.6,
+     "note": "reset",
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Strawberry",
+     "mi": 78.4,
+     "printed_mi": 20.4,
+     "note": "reset",
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Kyburz",
+     "mi": 88.6,
+     "printed_mi": 30.6,
+     "note": "reset",
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Riverton",
+     "mi": 98.3,
+     "printed_mi": 40.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Pacific",
+     "mi": 102.8,
+     "printed_mi": 44.8,
+     "note": "reset",
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Camino",
+     "mi": 110.8,
+     "printed_mi": 52.8,
+     "note": "reset",
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    },
+    {
+     "name": "Placerville",
+     "mi": 117.8,
+     "printed_mi": 59.8,
+     "note": "reset",
+     "page": 3,
+     "leaf": 42,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "37",
+   "origin": "Placerville",
+   "destination": "Reno",
+   "total_mi": null,
+   "reverse_route": "36",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Placerville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Camino",
+     "mi": 7.0,
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Pacific",
+     "mi": 15.0,
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Riverton",
+     "mi": 19.5,
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Kyburz",
+     "mi": 29.2,
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Strawberry",
+     "mi": 39.4,
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Phillips Station",
+     "mi": 44.2,
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Meyers Station",
+     "mi": 50.1,
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Al Tahoe",
+     "mi": 57.4,
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewood",
+     "mi": 60.7,
+     "printed_mi": 0.9,
+     "note": "reset",
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Carson City",
+     "mi": 85.6,
+     "printed_mi": 25.8,
+     "note": "reset",
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    },
+    {
+     "name": "Reno",
+     "mi": 117.8,
+     "printed_mi": 58.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 43,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "38",
+   "origin": "Auburn",
+   "destination": "Grass Valley",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Auburn",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Grass Valley",
+     "mi": 24.9,
+     "page": 5,
+     "leaf": 44,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "38",
+   "origin": "Grass Valley",
+   "destination": "Auburn",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grass Valley",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 24.9,
+     "page": 5,
+     "leaf": 44,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
