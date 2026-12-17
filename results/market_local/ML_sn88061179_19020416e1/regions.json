@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn88061179_19020416e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5246,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_delius_ver02:data:sn88061179:00206530984:1902041601:0267"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4718,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_delius_ver02:data:sn88061179:00206530984:1902041601:0268"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3139,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_delius_ver02:data:sn88061179:00206530984:1902041601:0269"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3210,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_delius_ver02:data:sn88061179:00206530984:1902041601:0270"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88061179_19020416_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.818,
+    0.65,
+    0.971,
+    0.789
+   ],
+   "ocr_hint": "CATTLE~Common . 300 @ 4 \u00a7\n6 50\n{ p steers sss 8.30 40\nCALVES \u2014 Extra .s 600\nw 5 25\nHOGS\u2014-Ch. packers . 6 95 @\nMixed packers THN @\nwo av\nSHEEP \u2014Extra ..... S40 @",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
