@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84028822_18630129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7215,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8261,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7809,
+   "ocr_real_words": 0.641,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.582,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8358,
+   "ocr_real_words": 0.659,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.609,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028822_18630129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.055,
+    0.645,
+    0.2,
+    0.751
+   ],
+   "ocr_hint": "Oats 3(l10c\nClovor Seed IP bus $r,0\nTimothy Seed $1,50\nDried Apples b).e\nDried Peaches 3-2,11(1\nButter 121!2u",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028822_18630129_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.419,
+    0.858,
+    0.572,
+    1
+   ],
+   "ocr_hint": "Produce,\nAt the Corner Iloom, Opposite the Court House,\nOct. 21, U0l,-u3i). UKOI.Ut: t-N'Olt.\nfor\nGOOD ADVICE.\nTHE MAN'WHO SOLD I.E0EIPTS\nJ- tu skin eels, advis",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
