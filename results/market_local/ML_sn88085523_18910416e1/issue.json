@@ -1,0 +1,51 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88085523_18910416e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.2,
+    0.403,
+    0.31,
+    0.437
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": "Local Brevities item: 'Wheat is worth 65 and 70 cents delivered at the mill. Mr. Alex Miller purchased 3000 bushels of Williams & McGuire, of Ellensburgh, at these figures, on Monday.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "delivered at the mill",
+     "price_text": "65 and 70 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Yakima",
+    "state": "WA",
+    "lat": 46.602234,
+    "lon": -120.506093,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 3 given. No formal market table; two short price items in Local Brevities. 'Eggs for Hatching' seller ad near top of page (x~0.7) is an advertisement, not transcribed. | Removed report p3 bbox [0.2, 0.852, 0.31, 0.887] (Local Brevities): potatoes \"thirty cents per bushel\" delivered on the cars; price printed only in words, which the pipeline drops."
+}
