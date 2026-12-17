@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069452_18930715e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions: the OCR screen found no market candidates on pages 1-4, and no page images were opened. Pages 5 and 6 have no OCR and were NOT checked: no overview was pre-fetched (their screen folders are empty, and the earlier screen could not fetch the page images), and the Bash call to fetch the overviews (rule 4) was denied in this session. Pages 5-6 still need an overview check."
+}
