@@ -1,0 +1,133 @@
+{
+ "issue": "ML_txsn86064217_19041201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3635,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth729766/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5835,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth729766/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4582,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth729766/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5584,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth729766/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86064217_19041201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.6,
+    0.061,
+    0.82,
+    0.288
+   ],
+   "ocr_hint": "Turkeys per lb 08\nHens     20c each or per lb 05\nFrying chickens per doz 2 00 to 2 75\nButter according to quality 8 l 3to l5 Peaches per peck 25 to 35\nLemons pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86064217",
+  "source_title_id": "sn86064217",
+  "source_title": "The Jacksboro Gazette",
+  "town": "Jacksboro",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth729766_19041201",
+  "source_shard": "20261216-194624_00124",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth729766/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86064217",
+  "county": "Jack County",
+  "ark": "metapth729766",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00166,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   6,
+   8,
+   10,
+   14
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
