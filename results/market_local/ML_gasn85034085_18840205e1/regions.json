@@ -1,0 +1,141 @@
+{
+ "issue": "ML_gasn85034085_18840205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5163,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4711,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6245,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5733,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034085_18840205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.626,
+    0.871,
+    0.8,
+    0.955
+   ],
+   "ocr_hint": "COUNTRY PRODUCE. Isasure a speedy",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn85034085_18840205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.627,
+    0.606,
+    0.827,
+    0.738
+   ],
+   "ocr_hint": "Corrected Weekly. Spavin Cure hax don\nHams, 16 cents\nLard, 1\u00a3 cents\n1c per barrel $8.50 knowles <ige, for beast as well as\nFamily per barrel All dru tu\nExtra\nFa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034085",
+  "source_title_id": "sn85034085",
+  "source_title": "The Newnan herald.",
+  "town": "Newnan",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034085e1_18840205",
+  "source_shard": "20261216-141146_00267",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_nhd1884_ver01%2Fdata%2Fnhd1884_1884-02-05_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034085",
+  "county": "Coweta",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034085/1884-02-05/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
