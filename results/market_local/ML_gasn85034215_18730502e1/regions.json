@@ -1,0 +1,108 @@
+{
+ "issue": "ML_gasn85034215_18730502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6139,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7283,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5344,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9290,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034215",
+  "source_title_id": "sn85034215",
+  "source_title": "The Atlanta daily herald.",
+  "town": "Atlanta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034215e1_18730502",
+  "source_shard": "20261216-050948_00226",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_adh1873_ver01%2Fdata%2Fadh1873_1873-05-02_1%2F0001.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_adh1873_ver01%2Fdata%2Fadh1873_1873-05-02_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034215",
+  "county": "Fulton",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034215/1873-05-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.0031,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
