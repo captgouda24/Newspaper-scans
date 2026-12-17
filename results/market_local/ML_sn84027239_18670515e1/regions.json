@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn84027239_18670515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8345,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8034,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6826,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5566,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027239_18670515_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.257,
+    0.903,
+    0.388,
+    1
+   ],
+   "ocr_hint": "slight depression. Flour here is $14\nWheat $2,10 Oats'80 to 85 Corn \u00a71,25 to\n\u00a31,30. Eggs about 10 Butter 10 to 20 de depending -\npending depending on quality Wo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00326,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

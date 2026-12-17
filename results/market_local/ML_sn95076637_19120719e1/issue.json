@@ -1,0 +1,165 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn95076637_19120719e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.38,
+    0.739,
+    0.52,
+    0.765
+   ],
+   "distant": true,
+   "heading": "Twin City Markets (Minneapolis)",
+   "market_place": "Minneapolis",
+   "date_text": "July 11",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 381.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.38,
+    0.765,
+    0.52,
+    0.78
+   ],
+   "distant": true,
+   "heading": "Twin City Markets (Duluth)",
+   "market_place": "Duluth",
+   "date_text": "July 11",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Duluth",
+    "state": "MN",
+    "lat": 46.7832731,
+    "lon": -92.1065787,
+    "miles": 439.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.38,
+    0.78,
+    0.52,
+    0.792
+   ],
+   "distant": false,
+   "heading": "Twin City Markets (South St. Paul)",
+   "market_place": "South St. Paul",
+   "date_text": "July 11",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "Steers",
+     "price_text": "$5.25@6",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "cows",
+     "price_text": "$2.50@5.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Calves",
+     "grade_text": null,
+     "price_text": "$3.50@7.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$7.25@7.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep and lambs",
+     "grade_text": null,
+     "price_text": "$4@7.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "South Saint Paul",
+    "state": "MN",
+    "lat": 44.8927439,
+    "lon": -93.034938,
+    "miles": 393.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.38,
+    0.795,
+    0.52,
+    0.842
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock",
+   "market_place": "Chicago",
+   "date_text": "July 11",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 714.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Twin City Markets is one block with three towns, split into three records; the bboxes are estimated."
+}
