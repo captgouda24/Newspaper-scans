@@ -144,6 +144,31 @@ def gdj():
     return first, n
 
 
+def _nname(s):
+    s = re.sub(r"\b(the|co|company|assn|association|inc|incorporated|ltd)\b\.?", " ", (s or "").lower().replace("&", " and "))
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"\b(coop|co-op|cooperative|co-operative)\b", "cooperative", s))
+
+
+def merge_continuations(rows):
+    """a co-op's second card ("Card 2", more years of sales) is its own front: fold it into the card filmed just
+    before it (same state, town and name, within 6 frames of the same reel), keeping the first card's years and taking
+    a ceased year only the second has"""
+    out = []
+    for r in rows:
+        p = out[-1] if out else None
+        if (p is not None and r["frame"] and p["frame"] and r["reel"] == p["reel"] and r["state"] == p["state"]
+                and tnorm(r["town"]) == tnorm(p["town"]) and _nname(r["coop_name"]) == _nname(p["coop_name"])
+                and 0 < int(r["frame"][-5:]) - int(p["frame"][-5:]) <= 6):
+            for k in ("year_organized", "year_ceased", "ceased_between", "cause", "business"):
+                if not p[k] and r[k]:
+                    p[k] = r[k]
+            if "continuation" not in p["source_flags"]:
+                p["source_flags"] += ";continuation"
+            continue
+        out.append(r)
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", nargs="*", default=[])
@@ -204,6 +229,7 @@ def main(argv=None):
                      "n_local": pt["n_local"] if pt else "", "frame": fr if fr.startswith("T947") else "",
                      "reel": int(fr[5:9]) if fr.startswith("T947") else "",
                      "gdj_first_organized": g or "", "n_gdj_items": gn.get(k, 0)})
+    rows = merge_continuations(rows)
     for k, y in sorted(gfirst.items()):          # GDJ towns with an "organized" item and no card
         if k in seen_towns:
             continue
