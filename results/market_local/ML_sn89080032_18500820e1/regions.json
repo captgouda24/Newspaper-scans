@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn89080032_18500820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8052,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9010,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8162,
+   "ocr_real_words": 0.677,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.617,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9236,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89080032_18500820_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.423,
+    0.213,
+    0.568,
+    0.363
+   ],
+   "ocr_hint": "Wool lh. 7311 1312 919\nButter \" 304.33 5733 T333\nCheeae \" 14310 2353 770\nMaple sugar \" 17o'32 6070 3135\nHay ton .1334 434 257\nal. of firms 177833 i3a263 $13670\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00324,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
