@@ -1,0 +1,168 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1908_vol_2_n0501",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1908_vol_2",
+ "title": "Official Automobile Blue Book 1908, vol. 2",
+ "year": 1908,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  501,
+  502,
+  503,
+  504,
+  505,
+  506
+ ],
+ "extra_leaves": [
+  507,
+  508,
+  509
+ ],
+ "none_found": false,
+ "notes": "Route 4 header is not on the core pages (it begins before them), so it is omitted. The Route 7 header is on an extra page, so it is omitted too. Route 5 gives general directions only, with approximate distances.",
+ "routes": [
+  {
+   "route": "5",
+   "origin": "Lowell, Mass.",
+   "destination": "Worcester, Mass.",
+   "total_mi": 47.5,
+   "reverse_route": "",
+   "surface": "Via Chelmsford, Littleton, Harvard and Clinton; general directions and approximate distances only.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lowell",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Chelmsford",
+     "mi": 4.0,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton",
+     "mi": 18.0,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Harvard",
+     "mi": 25.0,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Still River",
+     "mi": 28.0,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Old Lancaster Common",
+     "mi": 32.5,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 34.5,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Boylston Center",
+     "mi": 40.5,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Worcester",
+     "mi": 47.5,
+     "page": 5,
+     "leaf": 505,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6",
+   "origin": "Lowell, Mass.",
+   "destination": "Newburyport, Mass.",
+   "total_mi": 34.3,
+   "reverse_route": "",
+   "surface": "(Roads mostly good—State macadam gradually extending—a few short stretches of dirt road, 1907.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lowell",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "W. Andover",
+     "mi": 8.0,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Frye Village",
+     "mi": 9.1,
+     "page": 6,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 11.5,
+     "page": 7,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Haverhill",
+     "mi": 21.0,
+     "page": 7,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Groveland",
+     "mi": 23.7,
+     "page": 7,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "West Newbury",
+     "mi": 26.8,
+     "page": 7,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Newburyport",
+     "mi": 34.3,
+     "page": 7,
+     "leaf": 507,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
