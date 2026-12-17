@@ -1,0 +1,271 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1921_vol_1_n0522",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1921_vol_1",
+ "title": "Official Automobile Blue Book 1921, vol. 1",
+ "year": 1921,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  522,
+  523,
+  524,
+  525,
+  526,
+  527
+ ],
+ "extra_leaves": [
+  528,
+  529,
+  530
+ ],
+ "none_found": false,
+ "notes": "Route 642: the header total (71.9) differs from the final printed mileage (73.3, Auburn); the running totals (Owasco 64.7 + 8.2 = 72.9, + 0.4 = 73.3) are consistent, so the discrepancy is in the book. Route 641 continues on page 6 under the Route 642 page heading.",
+ "routes": [
+  {
+   "route": "635",
+   "origin": "Oneonta, N. Y.",
+   "destination": "Delhi, N. Y.",
+   "total_mi": 18.8,
+   "reverse_route": "",
+   "surface": "Via Meridale. First 3 miles macadam and brick, then 8 miles dirt and gravel; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oneonta",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Meridale",
+     "mi": 11.1,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Delhi",
+     "mi": 18.8,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "641",
+   "origin": "Binghamton, N. Y.",
+   "destination": "Elmira, N. Y.",
+   "total_mi": 59.5,
+   "reverse_route": "",
+   "surface": "Via Johnson City, Union, Owego and Waverly. Macadam roads all the way with the exception of a few stretches of concrete. This route follows the Susquehanna valley to Waverly, then the Chemung valley to Elmira; thru rolling farming country. A section of the Liberty highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Binghamton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Johnson City",
+     "mi": 2.6,
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Endicott",
+     "mi": 6.3,
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Union",
+     "mi": 8.5,
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Vestal",
+     "mi": 9.3,
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Apalachin",
+     "mi": 15.5,
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Owego",
+     "mi": 22.8,
+     "page": 5,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Tioga Center",
+     "mi": 28.6,
+     "page": 5,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Smithboro",
+     "mi": 32.7,
+     "page": 5,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Barton",
+     "mi": 35.4,
+     "page": 5,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 42.2,
+     "page": 5,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Chemung",
+     "mi": 47.0,
+     "page": 5,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Lowman",
+     "mi": 52.9,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Elmira",
+     "mi": 59.5,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "642",
+   "origin": "Owego, N. Y.",
+   "destination": "Auburn, N. Y.",
+   "total_mi": 71.9,
+   "reverse_route": "",
+   "surface": "Via Newark Valley, Dryden, Freeville, Groton, Locke, Moravia and Owasco. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Owego",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Flemingsville",
+     "mi": 4.6,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Newark Valley",
+     "mi": 10.0,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Berkshire",
+     "mi": 15.6,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Richford",
+     "mi": 19.5,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Harford",
+     "mi": 25.1,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Dryden",
+     "mi": 31.3,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Freeville",
+     "mi": 35.0,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Groton",
+     "mi": 41.0,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Locke",
+     "mi": 47.0,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Moravia",
+     "mi": 50.9,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Owasco",
+     "mi": 64.7,
+     "page": 6,
+     "leaf": 527,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 73.3,
+     "page": 7,
+     "note": "book prints 73.3 although header total is 71.9",
+     "leaf": 528,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
