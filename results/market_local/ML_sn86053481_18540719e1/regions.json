@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn86053481_18540719e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5970,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6851,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6980,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7554,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86053481_18540719_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.055,
+    0.16,
+    0.214,
+    0.262
+   ],
+   "ocr_hint": ".Ern 1 01 2J J Wheat, T3 bush. lOOfoillj\nCABBAGES 3ai4,Coi-n d C0(.iO0\ndozen.... (a 8i;Osts, ...... do . 30(ri35\nFLOUR: Rye do 4jfi;50\nS. F. f cirL $ 350 Q 3 25",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86053481_18540719_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.342,
+    0.835,
+    0.496,
+    0.969
+   ],
+   "ocr_hint": "WESTERN PRODUCE AND GROCERIES\njpt- Warehouse on Commerce and Tennessee\nStreets.\nRefer to Jno. Frain A Co., Charleston, S. C. Dr\nAntignae A Evans, Angutta Ga.; R",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn86053481_18540719_e1_s04",
+    "box": [
+     0.379,
+     0.623,
+     0.533,
+     0.763
+    ],
+    "ocr_hint": "Produce X Commission Merchant,, and\nGENERAL COMMERCIAL AGENT;\nNo. 12 Broadway New York.\nEXECUTES orders in a prompt and business-like\nmanner for DRY GOODS, READ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00166,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
