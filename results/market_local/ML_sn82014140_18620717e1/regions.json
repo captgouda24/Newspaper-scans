@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn82014140_18620717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7884,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8201,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7280,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13173,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014140_18620717_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.658,
+    0.446,
+    0.854,
+    0.566
+   ],
+   "ocr_hint": "Charles City Retail Market.\nflour,extra family. cwi.} $1,60 At their Store in\nsuperfine\nWheat, spring, ^bushel,. ...40(i 45\nCorn, on the cob, bushel, ,s.4.. 26 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00314,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
