@@ -1,0 +1,62 @@
+{
+ "task_id": "AF_garfieldcountylibrary_b79e36766d",
+ "type": "adv_fetch",
+ "who": "GitHub Actions (adv_fetch)",
+ "claimed_at": "2026-12-17T21:29:39.399975+00:00",
+ "done_at": "2026-12-17T21:35:26.494482+00:00",
+ "session": "unknown",
+ "machine": "m-400a33f3ed81",
+ "main_commit": "b4c8031bd6afabac9ccb9ca637c1186abb828923",
+ "code_changes": [],
+ "items": 6,
+ "tokens": 0,
+ "notes": "shards: 20261217-213446_00428_b79e36766d",
+ "limits": null,
+ "shards": [
+  "20261217-213446_00428_b79e36766d"
+ ],
+ "host": "garfieldcountylibrary.advantage-preservation.com",
+ "uploads": [
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/pages/20261217-213446_00428_b79e36766d.tar",
+   "sha256": "ade6b378c5fbdb1a495987772bb063cb33d499182363f384693e3f40c99c3c86",
+   "bytes": 1177600
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/pages/20261217-213446_00428_b79e36766d.manifest.jsonl",
+   "sha256": "d1a28d5ecf281c7a43469633187f33b793c9fdd538e368838fc862120b6bdfb4",
+   "bytes": 3408
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/ocr/20261217-213446_00428_b79e36766d.jsonl.gz",
+   "sha256": "fd3efc46b3061827d84bfa4fedc67371278cf4d7e7e4c3d2055a7d56d249b815",
+   "bytes": 1489475
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/regions/20261217-213446_00428_b79e36766d.jsonl.gz",
+   "sha256": "f314b8d01a86d491fe3104b9c8358e8db385eb4fd85fef8f3fafdcf56d3ca2b0",
+   "bytes": 1100
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/done/20261217-213446_00428_b79e36766d.txt",
+   "sha256": "e76c12ef9c11f959189c1d5dfd74b49d37b1d88b0df9f759d5d9db4b4b755029",
+   "bytes": 1638
+  }
+ ],
+ "shard_repo": "captgouda24/newspaper-ads-data",
+ "claim_cap": {
+  "hits": 1,
+  "since": "2026-12-17T21:32:36.295740+00:00",
+  "last": "2026-12-17T21:32:36.295740+00:00",
+  "scope": "adv_pause",
+  "cap": 5,
+  "held": 0,
+  "person_cap": 5,
+  "person_held": 0
+ }
+}
