@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19090429e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no page images available. regions.json lists all 4 pages in pages_without_ocr with no regions; pages/index.json says s01 fetch_failed and the page dirs are empty; the overview fetch (rule 4) was denied (Bash not permitted in this session). No image was opened, so pages_checked is empty and no reports were recorded. Unverified OCR hint (distant_filter dropped): page 3 box ~[0.207,0.209,0.325,0.448] 'ST. LOUIS LIVE STOCK MARKET. Ledger Special.' would be a distant St. Louis stub (no rows). Needs a re-read once images can be fetched."
+}
