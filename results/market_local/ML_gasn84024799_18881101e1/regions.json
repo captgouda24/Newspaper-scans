@@ -1,0 +1,141 @@
+{
+ "issue": "ML_gasn84024799_18881101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9756,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6626,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7502,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5905,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn84024799_18881101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.261,
+    0.926,
+    0.357
+   ],
+   "ocr_hint": "MARKETS. dings.\n| gaiverton easy\n| Baltimore steady",
+   "distant_hint": true
+  },
+  {
+   "page_id": "gasn84024799_18881101_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.429,
+    0.97,
+    0.561
+   ],
+   "ocr_hint": "31.\u2014Uneh quotations sas follows: Flour\u2014\nPent at $6 7507 00, Bakers #4 7545 26 Choice\n$ 005 25, winter wueat oatente $5 5005 7.\nWheat\u2014No. 2 spring, @1 175 @1 17!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn84024799",
+  "source_title_id": "sn84024799",
+  "source_title": "Columbus enquirer-sun.",
+  "town": "Columbus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn84024799e1_18881101",
+  "source_shard": "20261216-185025_00287",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cde1888_ver01%2Fdata%2Fcde1888_1888-11-01_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn84024799",
+  "county": "Muscogee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn84024799/1888-11-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00256,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

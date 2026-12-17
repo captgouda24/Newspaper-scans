@@ -1,0 +1,140 @@
+{
+ "issue": "ML_gasn91099152_18750303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9796,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9725,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8249,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9093,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn91099152_18750303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.706,
+    0.482,
+    0.766,
+    0.568
+   ],
+   "ocr_hint": "PRODUCE,\nPROVISIONS,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn91099152_18750303_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.84,
+    0.471,
+    0.937,
+    0.578
+   ],
+   "ocr_hint": "The Markets.\nMACON MARKET.\n9 Merchant, and Life (nsurance Agc\n\u2018Svond Street, Bacon, Ga.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn91099152",
+  "source_title_id": "sn91099152",
+  "source_title": "Southern Christian advocate.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn91099152e1_18750303",
+  "source_shard": "20261216-064836_00232",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_southchristadv02_ver01%2Fdata%2Fsn91099152%2F19910456%2F1875030301%2F0195.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn91099152",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn91099152/1875-03-03/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00224,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
