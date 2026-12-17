@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn93067980_18520615e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.43,
+    0.37,
+    0.57,
+    0.4
+   ],
+   "distant": false,
+   "heading": "Our Market.",
+   "market_place": "Camden",
+   "date_text": "TUESDAY EVENING JUNE 15, 1852",
+   "source_text": null,
+   "note": "The Cotton market has been quiet since our last",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "7 1-2 to 9 8-4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Camden",
+    "state": "SC",
+    "lat": 34.251612,
+    "lon": -80.607592,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.43,
+    0.395,
+    0.57,
+    0.41
+   ],
+   "distant": false,
+   "heading": "Our Market.",
+   "market_place": "Charleston",
+   "date_text": "TUESDAY EVENING JUNE 15, 1852",
+   "source_text": null,
+   "note": "Charleston quotations",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "7 1-2 to 10 1-2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 109.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Cotton quotations in the Our Market paragraph; the first price \"9 8-4\" is printed so (likely 9 3-4). Camden is assumed as the paper's own market though no town is printed; market_place for the first report should be empty strictly."
+}

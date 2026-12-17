@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076863_18670530e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8288,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7578,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6918,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5602,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076863_18670530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.36,
+    0.537,
+    0.489,
+    0.697
+   ],
+   "ocr_hint": "Flour (Extra),. . ......... .16 001700\nWhkat (.White), - 40\nCOUN ..... SIOC\nBarley,.. 90c\nFlax Seed...... 1 77\nHay ( f tun), . . , 12 00\nPotatoes,........ 110\nO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076863_18670530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.47,
+    0.053,
+    0.597,
+    0.256
+   ],
+   "ocr_hint": "Grain Wlieat dull, heavy and nom nominally -\ninally nominally l2c lower, with, sales of No. 2\nSpring at $2 532 G5, and No. 1 at S2 S2-802 -\n802 S2-802 85. . Ity",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00465,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
