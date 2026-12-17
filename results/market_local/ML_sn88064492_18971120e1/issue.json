@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064492_18971120e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no flagged regions; all 4 pages are in pages_without_ocr, so rule 4 needs page overviews, but none were pre-fetched and the Bash call to fetch them was denied (don't-ask mode). Empty reports does NOT mean no market report. Re-queue this issue."
+}
