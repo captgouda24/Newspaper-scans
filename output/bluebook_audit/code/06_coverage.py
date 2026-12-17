@@ -1,14 +1,21 @@
 """Year x volume coverage of the Automobile Blue Book, and the by-hand list.
 
-Usage (repo root): python3 output/bluebook_audit/code/06_coverage.py
+Usage (repo root): python3 output/bluebook_audit/code/06_coverage.py [--queue-done FILE]
+  FILE: the queue branch's done/ (and claims/) names, e.g. from a blobless clone of queue-state:
+  git ls-tree -r --name-only <queue-state commit> | grep -E '^(done|claims)/BB_' > FILE
+  Done tasks there count as read alongside data/maps/bluebook_audit/readings.csv (which lags the queue).
 Inputs: data/maps/bluebook_volumes_census.csv (every volume published, agent census), data/maps/bluebook_copies.csv
 (every digitized copy found), data/maps/bluebook_shards.csv (queued), data/maps/bluebook_audit/readings.csv (read),
-data/maps/bluebook_new_volumes.csv if present (newly staged open copies).
-Status of a volume, best first: read (first readings done) > queued > open download (not yet queued) > by hand
-(HathiTrust full view / Google Books only) > search only > not found.
+data/maps/bluebook_new_volumes.csv if present (newly staged open copies: their PDFs are on HF at hf_path),
+data/maps/bluebook_exclude.csv (volumes staged but not to be queued, and why).
+Status of a volume, best first: read (first readings done) > queued > staged on HF (PDF on the HF dataset, not yet
+queued; best_copy gives the path) > open download (downloadable, not staged) > by hand (HathiTrust full view / Google
+Books only) > search only > not found.
+Also writes data/maps/bluebook_other_coverage.csv: the same status for every other-series route book that is queued
+or staged (Goodrich, Scarborough, Photo-Auto, White, Red Book, King's, regional guides).
 By-hand ranking: the number of (state, year) cells the volume would add that no read/queued/open volume covers,
 plus half a point for each such state also uncovered in the year before and after (a longer gap)."""
-import os, re
+import os, re, sys
 import pandas as pd
 
 M = "data/maps"
@@ -36,16 +43,42 @@ K = K[K.year.notna()]
 K["year"] = K.year.astype(int)
 S["v"] = S.volume.map(vnorm)
 read_ids = set(R[R.replicate == 0].archive_id)
+DONE = set(R.base_id)
+if "--queue-done" in sys.argv:
+    for ln in open(sys.argv[sys.argv.index("--queue-done") + 1], encoding="utf-8"):
+        ln = ln.strip()
+        if ln.startswith("done/") and ln.endswith(".json") and not ln.endswith("_R.json"):
+            DONE.add(ln[5:-5])
 q = S.groupby(["year", "v"]).agg(ids=("archive_id", lambda x: ";".join(sorted(set(x)))), tasks=("task_id", "size"))
-done = S[S.task_id.isin(set(R.base_id))].groupby(["year", "v"]).task_id.size()
-staged = pd.read_csv(f"{M}/bluebook_new_volumes.csv") if os.path.exists(f"{M}/bluebook_new_volumes.csv") else None
+done = S[S.task_id.isin(DONE)].groupby(["year", "v"]).task_id.size()
+staged = pd.read_csv(f"{M}/bluebook_new_volumes.csv", dtype=str) if os.path.exists(f"{M}/bluebook_new_volumes.csv") \
+    else pd.DataFrame(columns=["series", "year", "volume", "identifier", "hf_path"])
+EX = pd.read_csv(f"{M}/bluebook_exclude.csv", dtype=str).fillna("") if os.path.exists(f"{M}/bluebook_exclude.csv") \
+    else pd.DataFrame(columns=["archive_id", "leaves", "reason"])
+ex_vol = {r.archive_id: r.reason for r in EX.itertuples() if not r.leaves}
+ex_part = {r.archive_id: r.reason for r in EX.itertuples() if r.leaves}
+staged["v"] = staged.volume.map(vnorm)
+staged["yr"] = staged.year.astype(int)
+SB = staged[staged.series == "Automobile Blue Book"]
 
-rank = {"read": 0, "queued": 1, "open download": 2, "by hand": 3, "search only": 4, "not found": 5}
+
+def staged_note(i):
+    if i in ex_vol:
+        return f"{i}: not queued ({ex_vol[i]})"
+    if i in ex_part:
+        return f"{i}: some leaves left out ({ex_part[i]})"
+    return ""
+
+
+rank = {"read": 0, "queued": 1, "staged on HF": 2, "open download": 3, "by hand": 4, "search only": 5, "not found": 6}
 rows = []
 for r in C.itertuples():
     key = (r.year, r.v)
     cps = K[(K.year == r.year) & (K.v == r.v)]
-    status, best = "not found", ""
+    status, best, note = "not found", "", ""
+    sb = SB[(SB.yr == r.year) & (SB.v == r.v)]
+    if len(sb):
+        note = "; ".join(x for x in map(staged_note, sb.identifier) if x)
     if key in q.index:
         t = int(q.loc[key, "tasks"]); d = int(done.get(key, 0))
         status = "read" if d >= 0.9 * t else "queued"
@@ -54,7 +87,9 @@ for r in C.itertuples():
         op = cps[cps.access == "open download"]
         hv = cps[cps.access.str.startswith("full view")]
         so = cps[cps.access == "search only"]
-        if len(op):
+        if len(sb):
+            status, best = "staged on HF", ";".join("HF:" + sb.hf_path)
+        elif len(op):
             status, best = "open download", ";".join(op.host + ":" + op.identifier.astype(str))
         elif len(hv):
             status, best = "by hand", ";".join(hv.host + ":" + hv.identifier.astype(str))
@@ -65,12 +100,12 @@ for r in C.itertuples():
                      census_confidence=r.confidence, status=status, best_copy=best, n_copies=len(cps),
                      hathitrust=";".join(hand[hand.host == "HathiTrust"].identifier.astype(str)),
                      hathitrust_url=";".join(hand[hand.host == "HathiTrust"].url.astype(str)),
-                     google_books=";".join(cps[cps.host == "Google Books"].identifier.astype(str))))
+                     google_books=";".join(cps[cps.host == "Google Books"].identifier.astype(str)), note=note))
 V = pd.DataFrame(rows).sort_values(["year", "volume"])
 
 # (state, year) cells covered by read / queued / open volumes
 cov = set()
-for r in V[V.status.isin(["read", "queued", "open download"])].itertuples():
+for r in V[V.status.isin(["read", "queued", "staged on HF", "open download"])].itertuples():
     for s in str(r.states).split(";"):
         if s:
             cov.add((s, r.year))
@@ -84,6 +119,18 @@ for r in V.itertuples():
     score.append(len(new) + longer)
 V["gap_score"] = score
 V.to_csv(f"{M}/bluebook_coverage.csv", index=False)
+
+# other series: the route books queued (Goodrich) or staged on HF (bluebook_new_volumes.csv)
+S_all = pd.read_csv(f"{M}/bluebook_shards.csv")
+O = []
+for a, g in S_all[~S_all.series.str.contains("Blue Book")].groupby("archive_id"):
+    t, d = len(g), int(g.task_id.isin(DONE).sum())
+    O.append(dict(series=g.series.iloc[0], year=int(g.year.iloc[0]), volume="", identifier=a,
+                  status="read" if d >= 0.9 * t else "queued", where=f"{d}/{t} tasks read", note=""))
+for r in staged[staged.series != "Automobile Blue Book"].itertuples():
+    O.append(dict(series=r.series, year=r.yr, volume=r.volume if isinstance(r.volume, str) else "",
+                  identifier=r.identifier, status="staged on HF", where="HF:" + r.hf_path, note=staged_note(r.identifier)))
+pd.DataFrame(O).sort_values(["year", "series", "identifier"]).to_csv(f"{M}/bluebook_other_coverage.csv", index=False)
 
 H = V[V.status == "by hand"].sort_values(["gap_score", "year"], ascending=[False, True])
 H[["year", "volume", "territory", "states", "gap_score", "hathitrust", "hathitrust_url", "google_books",

@@ -13,7 +13,12 @@ not checked them.
   - It lists 252 copies: archive.org, HathiTrust (from the 2026-12-01 hathifile), the Library of Congress and Google
     Books identifiers.
   - Google Books could not be checked: it returned HTTP 429 on the first request.
-- `data/maps/bluebook_coverage.csv`: one row per published Blue Book volume, with its status and best copy.
+- `data/maps/bluebook_coverage.csv`: one row per published Blue Book volume, with its status and best copy (for a
+  volume staged on HF, the HF path; `note` says when a staged copy is not to be queued, and why).
+- `data/maps/bluebook_other_coverage.csv`: the same status for every other route book we hold (Goodrich, Scarborough,
+  Photo-Auto, White, Red Book, King's and the regional guides).
+- `data/maps/bluebook_exclude.csv`: staged volumes that are not to be queued, with the reason (read by
+  `scripts/maps/32_bluebook_shards.py --append`).
 - `data/maps/bluebook_by_hand.csv`: the volumes reachable only page by page, ranked by the gaps they fill.
 
 ## Volumes published
@@ -37,13 +42,42 @@ Source: the census.
 
 ## Status of the 136 published volumes
 
+Updated 2026-12-17 from the queue branch's done tasks (queue-state commit d31d93b3, 5,185 bluebook_routes tasks
+done) as well as `data/maps/bluebook_audit/readings.csv`, which lags the queue:
+`python3 output/bluebook_audit/code/06_coverage.py --queue-done <done/ and claims/ names of queue-state>`.
+
 | Status | Volumes | Meaning |
 |---|---|---|
-| read | 35 | in the queue and at least 90% of tasks read |
-| queued | 3 | in the queue: 1908 v2, 1920b v1, 1921 v1 (tier 4 or unfinished) |
-| open download, not yet queued | 3 | being staged to HF now (`bluebook_new_volumes.csv`) |
+| read | 37 | in the queue and at least 90% of tasks done (1908 v2 and 1920b v1 are now read) |
+| queued | 1 | 1921 v1 (`case_gv1024_a92_1921_vol_1`): 90 of 107 tasks done |
+| staged on HF | 2 | PDF on the HF dataset, not yet queued: 1918 v3 (`maps/bluebook/automobileblueb01unkngoog.pdf`, verified from its title page); 1918 v8 (`maps/bluebook/case_gv1024_a92_1918_vol_8.pdf`, a 136-leaf fragment, not to be queued) |
+| open download, not staged | 1 | 1908 v1, Library of Congress `gdc.00340766271` |
 | **by hand** | **40** | HathiTrust full view only (Google Books unchecked) |
 | not found | 55 | no digitized copy anywhere we could search |
+
+The 1921 v1 copy staged on HF (`maps/bluebook/OfficialAutomobileBlueBook_1921-01.pdf`) is a second copy of the
+queued 1921 v1, so it is not queued.
+
+## Other route books
+
+`data/maps/bluebook_other_coverage.csv` lists 51 other-series books: the three Goodrich books (read) and the 48
+staged on HF on 2026-12-17 (`bluebook_new_volumes.csv`, each at `maps/bluebook/<file>.pdf`). Of the 48, these are
+not to be queued (`bluebook_exclude.csv`):
+- **Not route text:** Red Road Book 1914 (a road-map atlas); the Fireman's Fund California tour book 1914, the
+  Western North Carolina tour book 1916 and the Yellowstone Highway route book 1916 (strip maps with mileage notes).
+- **Duplicate Photo-Auto copies.** The Photo-Auto books print one running header per page ("PHOTO-AUTO MAPS—TOLEDO TO
+  SOUTH BEND. No. 582"). Read from the archive.org OCR, every section of the eleven Library of Congress 1909 items
+  (`photoautomapspho01unse`–`pho11unse`) is also in the Newberry 1909 guide `case_gv1024_n49_1909`; `pho01` is the
+  same book. The LoC 1907 Chicago-South Bend book (`photoautomapssou00unse`) and the Newberry 1907 New York-Chicago
+  guide (`case_gv1024_n49_1907`, no OCR; the same photo numbers, checked on page images) are parts of the 1907 guide
+  `case_gv1024_n49_1907b`; the 1909 Chicago-Cleveland guide (`case_gv1024_c375_1909`, the same plates and photo
+  series, checked on page images) is part of `case_gv1024_n49_1909`.
+  The Photo-Auto books queued are `case_gv1024_n49_1907b` (1907), `case_gv1024_n49_1909` (1909) and
+  `case_gv1024_c4425_1909` (Chicago-Milwaukee, a route no other copy has).
+
+The rest are cut into bluebook_routes shards by `scripts/maps/32_bluebook_shards.py --append`, all in tier 4, and
+added to the live queue by `scripts/maps/bluebook_seed_queue.py --append`, which keeps every existing task unchanged
+(branch `claude/bluebook-append`; not yet seeded).
 
 By year: read or queued volumes are concentrated in 1910–1921. The years before 1910 and from 1922 on are almost
 entirely by-hand or not found. Of the 55 volumes not found, about half are the lettered and Metropolitan volumes and
