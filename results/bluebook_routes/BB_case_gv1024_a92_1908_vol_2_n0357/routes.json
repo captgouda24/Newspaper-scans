@@ -1,0 +1,298 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1908_vol_2_n0357",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1908_vol_2",
+ "title": "Official Automobile Blue Book 1908, vol. 2",
+ "year": 1908,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  357,
+  358,
+  359,
+  360,
+  361,
+  362
+ ],
+ "extra_leaves": [
+  363,
+  364,
+  365
+ ],
+ "none_found": false,
+ "notes": "The Boston-Plymouth round trip (93.3 m) prints only the outbound leg (0 to 42.9 at Plymouth) under its own header; the return leg is printed as a separate header (Plymouth to Boston, 50.4 m), so the round trip is marked incomplete. N. Pembroke and Duxbury have no figure of their own.",
+ "routes": [
+  {
+   "route": "16",
+   "origin": "Plymouth, Mass.",
+   "destination": "Boston, Mass.",
+   "total_mi": 42.9,
+   "reverse_route": "",
+   "surface": "Via Kingston, Hanover, Weymouth and Quincy, to which the return portion of Route No. 16A, pages 366-369, is a full alternate via Kingston Marshfield, Scituate, Cohasset, Nantasket, Quincy and Milton Lower Mills. Map of both routes, page 359.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plymouth",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 4.6,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "W. Duxbury",
+     "mi": 9.8,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "N. Pembroke",
+     "mi": 12.5,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 14.7,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Assinippi",
+     "mi": 18.6,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Accord",
+     "mi": 20.8,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Porter",
+     "mi": 23.6,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Weymouth",
+     "mi": 26.2,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 29.3,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Milton Lower Mills",
+     "mi": 33.4,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 42.9,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "16A",
+   "origin": "Boston, Mass.",
+   "destination": "Plymouth, Mass.",
+   "total_mi": 93.3,
+   "reverse_route": "16",
+   "surface": "Via Milton Lower Mills, Quincy, Weymouth, Hanover and Kingston (\"Inland Route\"); returning via Kingston, Marshfield, Scituate, Cohasset, Nantasket, Hingham, Quincy and Milton Lower Mills. Reversed in No. 16. Map on page 359.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Milton Lower Mills",
+     "mi": 9.5,
+     "page": 4,
+     "leaf": 360,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 13.6,
+     "page": 4,
+     "leaf": 360,
+     "printed_page": null
+    },
+    {
+     "name": "Weymouth",
+     "mi": 16.7,
+     "page": 4,
+     "leaf": 360,
+     "printed_page": null
+    },
+    {
+     "name": "Porter",
+     "mi": 19.3,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "Accord",
+     "mi": 22.1,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "Assinippi",
+     "mi": 24.3,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 28.2,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "N. Pembroke",
+     "mi": null,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "W. Duxbury",
+     "mi": 33.1,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 42.9,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "16A",
+   "origin": "Plymouth, Mass.",
+   "destination": "Boston, Mass.",
+   "total_mi": 50.4,
+   "reverse_route": "",
+   "surface": "Via Kingston, Marshfield, Scituate, Cohasset, Nantasket and Quincy, to which the return portion of Route No. 16, pages 362-364, is a full alternate via Kingston, Hanover, Weymouth and Quincy. Map of both routes page 359.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plymouth",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 4.6,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "Duxbury",
+     "mi": null,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "Marshfield",
+     "mi": 12.7,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "Greenbush",
+     "mi": 20.4,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "Scituate Center",
+     "mi": 22.6,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "Cohasset",
+     "mi": 26.1,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "Hingham",
+     "mi": 32.7,
+     "page": 7,
+     "leaf": 363,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 38.9,
+     "page": 7,
+     "leaf": 363,
+     "printed_page": null
+    },
+    {
+     "name": "Milton Lower Mills",
+     "mi": 43.0,
+     "page": 7,
+     "leaf": 363,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 50.4,
+     "page": 8,
+     "leaf": 364,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
