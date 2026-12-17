@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19070214e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no page images available. regions.json lists all 4 pages in pages_without_ocr with no regions; pages/index.json shows fetch_failed for s01 and the page dirs are empty (earlier fetches failed on Hugging Face and loc.gov). My attempt to fetch overviews (rule 4) was blocked: Bash permission denied in don't-ask mode. Empty reports does NOT mean the issue has no market report; release/retry this issue once images can be fetched."
+}

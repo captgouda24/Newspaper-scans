@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84028820_18590120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6273,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.871,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.611,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7403,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8792,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.71,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5684,
+   "ocr_real_words": 0.69,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.624,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028820_18590120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.172,
+    0.123,
+    0.316,
+    0.241
+   ],
+   "ocr_hint": "Flour $4$5i0 Cloversced $537\nBuckwheat flour $1,50 Flaxseed $100\nItvetlour cwt.t.uu timoydo ij\nWheat. ..S1.003U0 Green Apples 53\nCont\"...V...505i1 Dried Apples ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
