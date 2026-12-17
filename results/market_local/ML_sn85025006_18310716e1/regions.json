@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85025006_18310716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4490,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_isotopes_ver01:data:sn85025006:00414216444:1831071601:0659"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4979,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_isotopes_ver01:data:sn85025006:00414216444:1831071601:0660"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5084,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_isotopes_ver01:data:sn85025006:00414216444:1831071601:0661"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5532,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_isotopes_ver01:data:sn85025006:00414216444:1831071601:0662"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025006_18310716_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.192,
+    0.009,
+    0.385,
+    0.185
+   ],
+   "ocr_hint": "Price of Produce in Alexandria yesterday\nFlour, superfine,. 84 50 a O 00\nWheat, . 0 80 a 0 90\nCom, . 0 59 a 0 60\nRve, . 0 55 a 0 624\nOats, (from wagons,). 0 37\\",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

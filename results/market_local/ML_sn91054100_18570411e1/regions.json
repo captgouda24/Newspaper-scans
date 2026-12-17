@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn91054100_18570411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5062,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5285,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5237,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5101,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91054100_18570411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.032,
+    0.615,
+    0.188,
+    0.79
+   ],
+   "ocr_hint": "COMMERCIAL*\nWeekly Review of GrayviUe Makets\nRIVER\u2014stationary with soant water for\nhavigation.\nBUSINESS\u2014etceedingly brisk.\nFLOUR\u2014Family $6,50 superfine $6, Fine",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00306,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
