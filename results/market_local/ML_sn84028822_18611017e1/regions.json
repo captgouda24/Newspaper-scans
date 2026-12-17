@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84028822_18611017e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6815,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7854,
+   "ocr_real_words": 0.647,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.603,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7122,
+   "ocr_real_words": 0.641,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.586,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7927,
+   "ocr_real_words": 0.505,
+   "ocr_clean": 0.861,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.444,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028822_18611017_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.195,
+    0.311,
+    0.341,
+    0.455
+   ],
+   "ocr_hint": "Millersburg Market.\nWheat V bushel 0(?flO\nKe.. -We\nCorn :t.r)\nBailer 40e\nOats I , 18c\nClover Seed p bushel. . . . 3,ft()\nTimothy Seed. . . ., 1 SO 200\nDried App",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00632,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

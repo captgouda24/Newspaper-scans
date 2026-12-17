@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn93060356_19140101e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE, NOT READ: no flagged regions on pages 1-2 (Finnish-language paper; keyword screen skipped, haiku screen found none). Pages 3 and 4 have no OCR and need overviews under rule 4, but the fetch command was denied (Bash not permitted in this session) and no pre-fetched overview images were found in pages/. Pages 3-4 were not examined, so the empty reports list does not mean the issue has no market report. Re-run with image fetching available."
+}
