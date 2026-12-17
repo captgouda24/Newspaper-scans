@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn84027238_18630520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8408,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8948,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4544,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6254,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027238_18630520_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.762,
+    0.478,
+    0.833,
+    0.561
+   ],
+   "ocr_hint": "PRODUCE ?q",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84027238_18630520_e1_s04",
+    "box": [
+     0.262,
+     0.032,
+     0.483,
+     0.277
+    ],
+    "ocr_hint": "GENERAL PRODUCE AGENTS,\nNo. 104 fouth Water Mreet, CHICAGO, ILL\nManufacturers and Wholesale Dealers la\nBENZOLE, MACHINERY OIL,\nAXU GREASE FLINT CHIMNEYS,\nOval a",
+    "distant_cities": [
+     "chicago",
+     "milwaukee"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn84027238_18630520_e1_s04",
+    "box": [
+     0.493,
+     0.026,
+     0.626,
+     0.176
+    ],
+    "ocr_hint": "PRODUCE COMMISSION MERCHANTS,\nBlrehards' Block, Corner of Fprinf nnd West Wa Water -\nter Water streets, MILWAUKEE, WIS.\n*9\" Liberal advances made on consignment",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00501,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
