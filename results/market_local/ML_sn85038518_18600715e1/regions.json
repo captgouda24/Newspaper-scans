@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85038518_18600715e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11611,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_dolly_ver01:data:sn85038518:00200293307:1860071501:0051"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15312,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_dolly_ver01:data:sn85038518:00200293307:1860071501:0052"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12999,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_dolly_ver01:data:sn85038518:00200293307:1860071501:0053"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13736,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_dolly_ver01:data:sn85038518:00200293307:1860071501:0054"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038518_18600715_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.277,
+    0.312,
+    0.406,
+    0.528
+   ],
+   "ocr_hint": "bales. Quotations nominal. Ff)rquietl(5 62iS75. Corn\ndull, C075c. Provision quiet but firm. Tobacco firm, Lugs\n2;3;, Pine Leaf 77 Other articles unchanged.\nCixc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00224,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

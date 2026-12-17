@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85038518_18580115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15446,
+   "ocr_real_words": 0.543,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.486,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_dolly_ver01:data:sn85038518:00200293253:1858011501:0050"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13263,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_dolly_ver01:data:sn85038518:00200293253:1858011501:0051"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11642,
+   "ocr_real_words": 0.644,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.589,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_dolly_ver01:data:sn85038518:00200293253:1858011501:0052"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11286,
+   "ocr_real_words": 0.604,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.556,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_dolly_ver01:data:sn85038518:00200293253:1858011501:0053"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038518_18580115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.248,
+    0.162,
+    0.378,
+    0.253
+   ],
+   "ocr_hint": "red 768o. Oats 38. Corn 80a85. Whisky 1\nHogs 8 85a4 i!a. Previsions active. Lard 7J. Mess\npirn ll WJ. Sugar 5iaM. Jlolasses \"la20. Cof",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00213,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

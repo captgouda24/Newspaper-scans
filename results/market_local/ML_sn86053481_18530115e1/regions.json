@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn86053481_18530115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6864,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6785,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6880,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7861,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86053481_18530115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.472,
+    0.854,
+    0.625,
+    0.962
+   ],
+   "ocr_hint": "the Car load of 16,000 lbs. per ton $11.50.\nLive Stock, per Car load of 16,000 lbs. 113.00.\nWheat, per bushel, 25 cts. Flour per barrel $1.75.\nFlour per Car loa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86053481_18530115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.61,
+    0.141,
+    0.764,
+    0.373
+   ],
+   "ocr_hint": "AUGUSTA PRICES CTJRKEHT.\nArfielr Tint talc. I! ctrn l. .\nBACON. Hams.- per lb. S 13J 15\nShoulders \" 10 (i 11\nSides \" 11 (3) 121 little, with which our quotation",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86053481_18530115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.621,
+    0.415,
+    0.757,
+    0.507
+   ],
+   "ocr_hint": "Wheat, \" SO (3 100\nOats, \" 37 Q'j - . 50\nRye \" 75 (& 85",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00195,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
