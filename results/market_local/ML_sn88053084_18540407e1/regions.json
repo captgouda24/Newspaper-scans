@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn88053084_18540407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6885,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7496,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7180,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7379,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88053084_18540407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.45,
+    0.512,
+    0.55,
+    0.602
+   ],
+   "ocr_hint": "MARKETS.\nNew Y , April 5th., 1854.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88053084_18540407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.54,
+    0.035,
+    0.682,
+    0.176
+   ],
+   "ocr_hint": "Wheat, white $ 1.70. Red, $1.60.\nCorn, yellow GO eta., white, 02 for 56 lb\nOats, .. 40. I\nSuperior-Family Flour, from Mil Mil. -\n. Mil. ford and Haven Mills, pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
