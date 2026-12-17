@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85035524_18870115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8118,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:njr:batch_njr_irene_ver02:data:sn85035524:00332897093:1887011501:0808"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5820,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:njr:batch_njr_irene_ver02:data:sn85035524:00332897093:1887011501:0809"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7231,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:njr:batch_njr_irene_ver02:data:sn85035524:00332897093:1887011501:0810"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7835,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:njr:batch_njr_irene_ver02:data:sn85035524:00332897093:1887011501:0811"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85035524_18870115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.815,
+    0.805,
+    0.937,
+    0.91
+   ],
+   "ocr_hint": "Lard Western bis.. ..... 8 6*> # 6 6*\nLard loose. Hi #6 *5\nl'LOl'K\u2014\nWest, and Ta. sup...2 *0 0 2 .5\nPa. Family. 3 73 \u00a9 3 90\nMinn clear. 4 23 #4 40\nPat. Wot Wit ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

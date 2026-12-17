@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn95079484_18460115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3871,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4375,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5077,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5621,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95079484_18460115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.033,
+    0.227,
+    0.165,
+    0.429
+   ],
+   "ocr_hint": "Flour (superfine) $1 60 a 4 75\nWheal 0 83 a 0 90\nCorn 0 65 a 0 75\nKye 0 55 a 0 60\nOats 0 36 a 0 40\nBacon 6 U a 7 00\nLard G 0 a 7 0\nPlaister 4 50 a 5 0\nHerring,N",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95079484_18460115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.457,
+    0.513,
+    0.62,
+    0.678
+   ],
+   "ocr_hint": "Country produce taken in exchange for\nGoods as usual.\nNovember 6, 1545.\nNew Goods Jlgain!\nrStUP. subscriber is receiving Ins Fall &\n-BL Winter supply' of Goads ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00474,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069452_18930715e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions (OCR screen of pages 1-4 found no candidates). Pages 5 and 6 have no OCR and their overviews were not pre-fetched (pages/*/screen empty; haiku screen also failed to fetch them); fetching the overviews was denied (Bash permission), so pages 5-6 were NOT checked. Re-run needed for pages 5-6."
+}
