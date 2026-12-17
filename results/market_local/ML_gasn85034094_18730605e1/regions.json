@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn85034094_18730605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3610,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4560,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2790,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3380,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034094_18730605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.854,
+    0.434,
+    0.953,
+    0.548
+   ],
+   "ocr_hint": "Produce, such 8\nhighest market price.\nthe Howse; and\nCourt\n_",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034094",
+  "source_title_id": "sn85034094",
+  "source_title": "The Quitman banner.",
+  "town": "Quitman",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034094e1_18730605",
+  "source_shard": "20261216-050948_00226",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_quitmanbanner_ver01%2Fdata%2Fsn85034094%2F11009137%2F1873060501%2F0607.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034094",
+  "county": "Brooks",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034094/1873-06-05/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0023,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "issue": "ML_oksn83025132_18960801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5728,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc285779/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6874,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc285779/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6160,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc285779/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5588,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.69,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc285779/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn83025132_18960801_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.059,
+    0.22,
+    0.283,
+    0.378
+   ],
+   "ocr_hint": "MILIUM MARKETS provisions is at Walters\nFurnished eech Thursday l$y A\nDONAIIOK IIHON Mark s icecream parlor\nAll kinds of iniln 4 altlu nud Hogs\nTIn ill iniln Co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn83025132",
+  "source_title_id": "sn83025132",
+  "source_title": "The Mulhall Enterprise",
+  "town": "Mulhall",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc285779_18960801",
+  "source_shard": "20261216-175655_00116",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://gateway.okhistory.org/iiif/ark:/67531/metadc285779/m1/3/full/max/0/default.jpg",
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc285779/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn83025132",
+  "county": "Logan County",
+  "ark": "metadc285779",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00178,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   8
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
