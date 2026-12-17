@@ -1,0 +1,332 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1908_vol_2_n0429",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1908_vol_2",
+ "title": "Official Automobile Blue Book 1908, vol. 2",
+ "year": 1908,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  429,
+  430,
+  431,
+  432,
+  433,
+  434
+ ],
+ "extra_leaves": [
+  435,
+  436,
+  437
+ ],
+ "none_found": false,
+ "notes": "Route 4 prints two alternative lines (via Great Barrington; via Lenox and Chatham) under one header, with distances restarting at Pittsfield; the second alternative's figures are kept as printed_mi with mi null so running miles do not decrease. Header total not printed.",
+ "routes": [
+  {
+   "route": "4",
+   "origin": "Pittsfield",
+   "destination": "Hudson, N. Y.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Routes connecting the Pittsfield-Poughkeepsie line with Hudson via (1) Great Barrington and (2) via Lenox and Chatham.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Great Barrington",
+     "mi": 19.5,
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "South Egremont",
+     "mi": 24.5,
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsdale",
+     "mi": 32.0,
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Craryville",
+     "mi": null,
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Martindale",
+     "mi": 40.0,
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowville",
+     "mi": null,
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Claverack",
+     "mi": 46.0,
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 50.0,
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Lenox",
+     "mi": null,
+     "printed_mi": 6.5,
+     "note": "misprint",
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "West Stockbridge",
+     "mi": null,
+     "printed_mi": 12.5,
+     "note": "misprint",
+     "page": 1,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Canaan Center",
+     "mi": null,
+     "page": 2,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Canaan",
+     "mi": null,
+     "page": 2,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "New Concord",
+     "mi": null,
+     "printed_mi": 24.0,
+     "note": "misprint",
+     "page": 2,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Chatham",
+     "mi": null,
+     "printed_mi": 28.0,
+     "note": "misprint",
+     "page": 2,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Ghent",
+     "mi": null,
+     "page": 2,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Mellenville",
+     "mi": null,
+     "printed_mi": 35.0,
+     "note": "misprint",
+     "page": 2,
+     "leaf": 430,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "5",
+   "origin": "Pittsfield",
+   "destination": "Waterbury, Conn.",
+   "total_mi": 80.0,
+   "reverse_route": "",
+   "surface": "(State macadam, alternating with good dirt road practically throughout.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Lenox",
+     "mi": 6.5,
+     "page": 2,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Stockbridge",
+     "mi": 12.5,
+     "page": 3,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Great Barrington",
+     "mi": 19.5,
+     "page": 3,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 25.5,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Ashley Falls",
+     "mi": 28.5,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Canaan",
+     "mi": 31.5,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "East Canaan",
+     "mi": 33.75,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "West Norfolk",
+     "mi": null,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Norfolk",
+     "mi": 39.5,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "West Winsted",
+     "mi": null,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Winsted",
+     "mi": 49.5,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Burrville",
+     "mi": 54.0,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Daytonville",
+     "mi": null,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Torrington",
+     "mi": 60.0,
+     "page": 4,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "East Litchfield",
+     "mi": 63.0,
+     "page": 6,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Campville",
+     "mi": null,
+     "page": 6,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Fluteville",
+     "mi": 67.5,
+     "page": 6,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Thomaston",
+     "mi": 70.5,
+     "page": 6,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Reynold's Bridge",
+     "mi": 72.5,
+     "page": 6,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Waterville",
+     "mi": 77.0,
+     "page": 6,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Waterbury",
+     "mi": 80.0,
+     "page": 6,
+     "leaf": 434,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

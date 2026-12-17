@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn83035595_18600217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10625,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10097,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12949,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.712,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12790,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18600217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.158,
+    0.77,
+    0.285,
+    0.916
+   ],
+   "ocr_hint": "Corrected weekly by R. E. Hiixs & Sow, Wholesale and\nCorn . . . 43(oi 4ft.\nOats 3;.&t. S5.\nWheat . . 1 .-.( fm 1 .i5.\nBarley iiiYt e&.\nCorn-Meal . 4l)(A 50.\nBuc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00588,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
