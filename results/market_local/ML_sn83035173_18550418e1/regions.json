@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83035173_18550418e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7108,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8531,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10648,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10748,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035173_18550418_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.711,
+    0.402,
+    0.836,
+    0.605
+   ],
+   "ocr_hint": "Oats 35a 40c\nCork 7S\nTimothy ..1,00 B. 2,50\nBetter fresh in roll 15e\nEfiQI .... IOC\nLard ... .... 9e Alexandria 9 31 a 6.50\nKy Hlu- 6 25 a 7.371\nCorn Meal 4.31,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00322,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
