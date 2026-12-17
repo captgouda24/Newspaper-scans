@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85033019_18720419e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7129,
+   "ocr_real_words": 0.969,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:00414215531:1872041901:0269"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6672,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:00414215531:1872041901:0270"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5179,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:00414215531:1872041901:0271"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8448,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:00414215531:1872041901:0272"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033019_18720419_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.412,
+    0.727,
+    0.554,
+    0.879
+   ],
+   "ocr_hint": "THE MARKETS.\nFlour 375 Dried Currants 12^\nButter, roll IB ft lUa Dried Apples IB ft\nKggsfldoz s Va Raisins JB ft\nPotatoes Ht bn 40@5U Prunes 11 ft \u201e'\u00ae\nOnions ft",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033019_18720419_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 1,
+  "cost_usd": 0.0058,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
