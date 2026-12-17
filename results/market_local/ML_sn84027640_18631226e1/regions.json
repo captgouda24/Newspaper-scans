@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84027640_18631226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3502,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4855,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4821,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.268,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1910,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027640_18631226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.158,
+    0.163,
+    0.357,
+    0.348
+   ],
+   "ocr_hint": ", Marysville Market.\nCorn, 33 40\nOats, 49\nBarley, 80\nWheat Fall, 1.00\ndo Spring, t o\nFlour Fall Wheat, . 'C .\" 4.50\ndo Spring Wheat, 3.50\nCorn Meal, - Co\nButter",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0036,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

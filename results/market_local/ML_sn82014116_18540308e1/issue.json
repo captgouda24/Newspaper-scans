@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014116_18540308e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.253,
+    0.424,
+    0.33,
+    0.449
+   ],
+   "distant": true,
+   "heading": "Flour was selling at New York",
+   "market_place": "New York",
+   "date_text": "on the 1st of the month",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 912.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.253,
+    0.443,
+    0.33,
+    0.462
+   ],
+   "distant": false,
+   "heading": "The Muscatine Journal of the 3d instant quotes",
+   "market_place": "Muscatine",
+   "date_text": "3d instant",
+   "source_text": "Muscatine Journal",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$7,00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "75@95",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$3,75@$4,00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Muscatine",
+    "state": "IA",
+    "lat": 41.424473,
+    "lon": -91.0432051,
+    "miles": 30.0,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The New York item (flour $8 to $8 31, wheat, etc.) and the Muscatine quotation form one running paragraph; the Muscatine part is split out as its own report. Muscatine units are not printed. The right edge of the paragraph is cut off in the images; the bbox is approximate."
+}
