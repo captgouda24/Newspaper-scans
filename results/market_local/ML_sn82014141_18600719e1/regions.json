@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn82014141_18600719e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7491,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8936,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7589,
+   "ocr_real_words": 0.715,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13470,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.627,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014141_18600719_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.114,
+    0.538,
+    0.337,
+    0.651
+   ],
+   "ocr_hint": "Flour, extra family, cwt., S2.25 ANO Ac.i k.\u2014For this sconrire of the\nWlu-ut, ttpriut fl bushel 63 (a tin\nCorn, 011 tin* cob, ^bushel, l'o\nsl.,-11.1. bushel,\nOa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
