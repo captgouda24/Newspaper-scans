@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076872_19100210e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: regions.json has no regions and lists all 8 pages in pages_without_ocr (German-language paper; haiku screen failed: page image not fetched). Rule 4 requires fetching overviews, but Bash was denied in this session, and no overview images were present in pages/. No page was viewed. Empty reports do not mean the issue has no market report; it needs re-reading with overview fetch allowed."
+}
