@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85035610_18600718e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6893,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7447,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8753,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8775,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85035610_18600718_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.731,
+    0.056,
+    0.855,
+    0.174
+   ],
+   "ocr_hint": "Beat Wheat Flour, ^ cwt, Cash. 25 A\nCommon Flour, ^ ewt. \" 2^C\nRye Flour, cwt. o ? j\nWheat, %: bashsi, i r.)\nBuckwheat Flour, ^ ewv. 2 50\nCorn ileal, 5^ bushel,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85035610_18600718_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.503,
+    0.558,
+    0.61,
+    0.693
+   ],
+   "ocr_hint": "RETAIL. PRICES,\nEx. Family'tTour, 100 lbs, $3.50\nComdu do do do do \u2022 2.50\nRye do do do do 2.50\nBuckwheat do do do do 2.60\nFine Corn Meal, do do do I.GO\nFeed do ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85035610_18600718_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.721,
+    0.756,
+    0.848,
+    0.848
+   ],
+   "ocr_hint": "Country Produce and Fruits.\nCALVES,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85035610_18600718_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00584,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "issue": "ML_adv39592_18910403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3275,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779504"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5309,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779505"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3644,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779506"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2989,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779507"
+  },
+  {
+   "page_seq": 5,
+   "ocr": false,
+   "note": "no text layer",
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779508"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4637,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779509"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4349,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779510"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3514,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779511"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv39592_18910403_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.595,
+    0.245,
+    1,
+    0.354
+   ],
+   "ocr_hint": "port corrected this morning.\nCorn..................... 50 Wheat.......... 70 to 78 ypur sister?\u2019\u2019 Bobby\u2014\u201c Mr. Wilkins\nO ats ...................... 40 Hogs....4.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "johnastahlne.advantage-preservation.com",
+  "title_id": "adv39592",
+  "source_title_id": "39592",
+  "source_title": "West Point Republican",
+  "town": "West Point",
+  "state": "Nebraska",
+  "source_issue": "Padv_johnastahlne_39592_189104_18910403",
+  "source_shard": "20261217-135449_00423_3a233d7dc2",
+  "pages": [
+   1,
+   7
+  ],
+  "page_urls": {
+   "1": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779504",
+   "7": "https://johnastahlne.advantage-preservation.com/viewer/GetPdfFile?106779510"
+  },
+  "county": "Cuming",
+  "in_ca": 0,
+  "gapfill": "1"
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0021,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
