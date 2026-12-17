@@ -1,0 +1,154 @@
+{
+ "issue": "ML_sn83025161_18610419e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8276,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9294,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4475,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5851,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025161_18610419_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.304,
+    0.22,
+    0.537,
+    0.373
+   ],
+   "ocr_hint": "CEDAR FALLS MARKET.\nntTKWHEAT FLOUR, 1? cwt 2,00 ALWAYS U^V$.\nRKANS, l\" 40@C0et$.\nBUTTER, Fresh Roll, \u2022... ... 10\nCHEESE, lb ....r:....i..Mai2\nCOFFEE. (Rio) B. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025161_18610419_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.306,
+    0.446,
+    0.563,
+    0.51
+   ],
+   "ocr_hint": "CASH PAID FOR\nDibpqi'k, April !8, 18flt.\nwnR AT- Verv CholceClah,TM Mo. 1, Mb No.s,s$c\notTS\u2014isfi*ne.\nCO|!V\u2014Shelled 18c.\nDrop in and See Us.\nFI.OI'r\u2014'Winter wh. ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83025161_18610419_e1_s03",
+    "box": [
+     0.3,
+     0.459,
+     0.503,
+     0.626
+    ],
+    "ocr_hint": "tf CHICAGO MARKETS CEDAIt FALLS, Maro\nij. CmrAim A (M-M7,1841.\nWIWAT\u20141, Spring,S$|c No. 2, i\nOATS\u20141$T$. 14c.\nCIMIN\nO U\nChoice Farm Stock!\nUNDEBMONED {LAS NOW FO",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.306,
+     0.446,
+     0.563,
+     0.51
+    ],
+    "ocr_hint": "CASH PAID FOR\nDibpqi'k, April !8, 18flt.\nwnR AT- Verv CholceClah,TM Mo. 1, Mb No.s,s$c\notTS\u2014isfi*ne.\nCO|!V\u2014Shelled 18c.\nDrop in and See Us.\nFI.OI'r\u2014'Winter wh. "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00501,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
