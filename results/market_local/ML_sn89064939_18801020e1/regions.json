@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn89064939_18801020e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7309,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quiring_ver01:data:sn89064939:00206537929:1880102001:0395"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6964,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quiring_ver01:data:sn89064939:00206537929:1880102001:0396"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7320,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quiring_ver01:data:sn89064939:00206537929:1880102001:0397"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6827,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quiring_ver01:data:sn89064939:00206537929:1880102001:0398"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89064939_18801020_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.499,
+    0.736,
+    0.742,
+    0.89
+   ],
+   "ocr_hint": "Corrected weekly by R. PFJCMERLT, and for the* onnty of Brown in the State of Minne Minnesota, -\nWheat No. 1 83 No. 2 80 in tbe afternoon, in Book \"H\" of mortga",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00531,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
