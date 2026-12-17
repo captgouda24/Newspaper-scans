@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84027096_18640116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4404,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4662,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5693,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4298,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027096_18640116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.473,
+    0.427,
+    0.736,
+    0.848
+   ],
+   "ocr_hint": "Flour\u2014Market active, sales of Choice\nwhite winter at 7 50 red winter 5 50\nspring extra 5 CO choice spring extra J^ISTTD\n5 50 fair spring extra 5 35.\nWheat\u2014r|alc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
