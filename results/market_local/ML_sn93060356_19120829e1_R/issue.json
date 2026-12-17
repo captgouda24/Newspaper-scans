@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn93060356_19120829e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: regions.json flags no regions (pages 1-2 OCR-screened, none found). Pages 3 and 4 have no OCR, so rule 4 calls for overviews of them. Fetching those overviews was blocked because Bash permission was denied, and no pre-fetched images were found under pages/. Pages 3-4 still need to be checked; this file has no report data for them."
+}
