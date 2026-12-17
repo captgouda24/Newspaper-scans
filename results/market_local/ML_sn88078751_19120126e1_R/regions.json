@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn88078751_19120126e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1912012601:0735"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1912012601:0736"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1912012601:0737"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1912012601:0738"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1912012601:0739"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1912012601:0740"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1912012601:0741"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1912012601:0742"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078751_19120126_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  8
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn88078751_19120126_e1_s01",
+    "box": [
+     0.56,
+     0.458,
+     0.702,
+     0.829
+    ],
+    "ocr_hint": "CHICAGO Cattle: Receipts, 14,000\nhead; beeves, $4 768 35; Texas\nsteers. Si -I05 75; western steers,\n$4 757 10; stockers and feeders,\nS3 G05 SO; cows and heifers",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 1,
+    "page_id": "sn88078751_19120126_e1_s01",
+    "box": [
+     0.56,
+     0.8,
+     0.701,
+     0.889
+    ],
+    "ocr_hint": "TOLEDO Wheat, 99c; corn,\nCGVic; oats, 52c; cloverseed, $13 95.",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 1,
+  "cost_usd": 0.01176,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
