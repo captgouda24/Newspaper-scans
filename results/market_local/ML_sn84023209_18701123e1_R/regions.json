@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn84023209_18701123e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11093,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197590:1870112301:0113"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11632,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197590:1870112301:0114"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10264,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197590:1870112301:0115"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9873,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197590:1870112301:0116"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023209_18701123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.838,
+    0.509,
+    0.971,
+    0.69
+   ],
+   "ocr_hint": "Beans I -No. 1. 1-J 1\nPea, 0 00 0 00 Rlressed Poo 1 1 15\nMedium, prime. n l0 0 00 ! Turkeys, 00 00\nUirrow, \" otH) 0 00 j t hickens. 00 On\nKidney. \" 0 00 0 00 Du",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84023209_18701123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.84,
+    0.291,
+    0.974,
+    0.401
+   ],
+   "ocr_hint": "Sriii Vea.-lm;a to 10 25 , two reare old $1A lo\n40 ; three years old, $tx to 00.\nVeal Calves 4 to I IS per head .\nrtheep 4 to 7c ; eltra 00 to Otlrte. perlb.\nSh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84023209_18701123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
