@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn83025725_18600716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8163,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10624,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10668,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8059,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025725_18600716_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.501,
+    0.372,
+    0.627,
+    0.436
+   ],
+   "ocr_hint": "Raisins Layer $3a3 25 per box; W. R.\n$2 50a2 75.\nSOAP Turpentine $2 25a2 75 per box.\nBRAN. SI 50 per cwt.\nHAY $2C per ton.\nBEESWAX 2Ca27c per lb.\nCHEESE Western",
+   "distant_hint": false,
+   "narrowed_from": [
+    0.499,
+    0.386,
+    0.629,
+    0.528
+   ]
+  },
+  {
+   "page_id": "sn83025725_18600716_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.092,
+    0.63,
+    0.216
+   ],
+   "ocr_hint": "FLOUR. We quote superfine at $6$6\n50 ; extra $77 50 bbl. Ia sacks $3 50\nfor extra, wholesale. \" -\" \" ' ' \"\nGRAIN White Corn 75 per bushel; mixed\nC5a70c. ' Oats ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "local_override": [],
+  "narrowed": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.499,
+     0.386,
+     0.629,
+     0.528
+    ],
+    "crops": [
+     [
+      0.501,
+      0.372,
+      0.627,
+      0.436
+     ]
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00265,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

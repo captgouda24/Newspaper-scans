@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn87091069_18520415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6251,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6432,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6532,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6815,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87091069_18520415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.611,
+    0.236,
+    0.887,
+    0.407
+   ],
+   "ocr_hint": "Corrected every Tuesday Evening, by\n. lomniliilon Herthniid,\n..' ,, , . ( 8T. LOUIS, MO\". .\n. Prime \" i I4J l.r4\nRnmp, - -- 12 Mi 12 50\n' Jacon Sides. cter, \" p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00326,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
