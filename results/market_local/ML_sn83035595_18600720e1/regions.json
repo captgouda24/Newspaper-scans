@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035595_18600720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10973,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10844,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11871,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10095,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18600720_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.381,
+    0.294,
+    0.51,
+    0.449
+   ],
+   "ocr_hint": "Corrected weekly by R. t. Hilis at Sox, Wholesale and\nRetail Grocers, No. 4 WilliainB Ulock. ,\nCorn 30(g) o3.\nOuts ...30\nWheat . . l-,oos$ i. oo.\nBarley , ... 0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
