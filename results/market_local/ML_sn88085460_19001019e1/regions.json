@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn88085460_19001019e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4257,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_alder_ver01:data:sn88085460:00211108216:1900101901:0031"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3699,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_alder_ver01:data:sn88085460:00211108216:1900101901:0032"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6238,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_alder_ver01:data:sn88085460:00211108216:1900101901:0033"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4603,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.131,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_alder_ver01:data:sn88085460:00211108216:1900101901:0034"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88085460_19001019_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.348,
+    0.05,
+    0.497,
+    0.152
+   ],
+   "ocr_hint": "Grain\u2014Wheat, Club, per bu, sacked, 40c\nin warehouse, 41 Ja on board.\nblu>9tem. 3sc. Oat 3, per cwt, Bf>c. Barley,\nper cwt, 57^0.\nHay\u2014Timothy, baled, per ton, $1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
