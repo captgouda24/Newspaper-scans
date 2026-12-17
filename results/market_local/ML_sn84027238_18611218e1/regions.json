@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn84027238_18611218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8994,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7751,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3888,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.636,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6060,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027238_18611218_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.029,
+    0.617,
+    0.268,
+    0.808
+   ],
+   "ocr_hint": "Produce bought aitd Hold. ii*.)\nDaaler la (Iroeeries. Pr.iiisu and General Merelui*\ndiae. In the llri'k Mtirt-, sspp.$i$e Kerry l.aiidlng.\nBatter in Lam^r Shing",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027238_18611218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.38,
+    0.563,
+    0.592,
+    0.698
+   ],
+   "ocr_hint": "cGtregor Whoioaale Market.\nWhole$ale (Iroeer- and Druggist*.] Glass,\nWheat. No. 1 451o*0 'Wheat No 40to44\nflour, (3,00 Oats, nominal 15 Putty,\nCorn, sliellad, n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027238_18611218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00426,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

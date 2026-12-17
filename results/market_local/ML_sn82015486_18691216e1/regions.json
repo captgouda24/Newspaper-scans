@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn82015486_18691216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6670,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7046,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4841,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5312,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015486_18691216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.68,
+    0.281,
+    0.818,
+    0.458
+   ],
+   "ocr_hint": "Wheat, 5080 5090 92105\nCorn, 35 40(350 74S8\nOats, 25030 3549 5256\nBarley, 63QS0 751.00 651.42\nPotatoes. 20 2530 3240\nFlour, ?100 22303.00 25003 00 2 0002 60\nBac",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015486_18691216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.531,
+    0.437,
+    0.668,
+    0.594
+   ],
+   "ocr_hint": "Produce, and Farming Implements,\nDONIPHAN k IOWA POINT, KANS.,\nWILL pay the highest narket price for all\nkino's of Produce, and keep on hand a\nlarge assortment ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00608,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
