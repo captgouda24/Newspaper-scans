@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84020109_18680618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6164,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_lee_ver01:data:sn84020109:00212470661:1868061801:0274"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7996,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_lee_ver01:data:sn84020109:00212470661:1868061801:0275"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4873,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_lee_ver01:data:sn84020109:00212470661:1868061801:0276"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5230,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_lee_ver01:data:sn84020109:00212470661:1868061801:0277"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18680618_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.695,
+    0.764,
+    0.838,
+    0.886
+   ],
+   "ocr_hint": "yield a3 follows: wheat 25 bushels to\n80 cents; barley, 40 bushels, at 85;\ncorn, 4 bushels, at SI ; potatoes, 100\nbushels, at 82; peas, 30 bushed, at 83\nper bus",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18680618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.292,
+    0.112,
+    0.438,
+    0.376
+   ],
+   "ocr_hint": "BROWNVIIXE MARKETS.\nFlour Winter $ sack . ....$7 00$7-50\nr Bprtng y sack 1 75\nr Buckwheat $ 3b 7\nCorn $ bushel . 60 CI\nMeal bushel 80 90\nBacon Hams f)E '. 15 17",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
