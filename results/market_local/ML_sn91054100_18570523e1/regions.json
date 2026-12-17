@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn91054100_18570523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4981,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5316,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4175,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4930,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91054100_18570523_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.794,
+    0.248,
+    0.95,
+    0.375
+   ],
+   "ocr_hint": "LARD\u201410 |-2ull\nBUTTER.\u2014Fresh made finds quick sale\nat 20c.\nEGGS\u2014per doz. 8c.\nRAGS--per lb 3c.\nTALLOW\u2014per lb 121-2.\nBEESWAX\u2014per lb 25.\nMACKERH.\u2014per bbl no. 1 $18",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00324,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

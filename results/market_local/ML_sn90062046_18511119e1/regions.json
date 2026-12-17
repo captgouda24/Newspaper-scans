@@ -1,0 +1,205 @@
+{
+ "issue": "ML_sn90062046_18511119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2844,
+   "ocr_real_words": 0.973,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.988,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3208,
+   "ocr_real_words": 0.97,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.985,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3233,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.986,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3011,
+   "ocr_real_words": 0.975,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.001,
+   "ocr_q": 0.992,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3198,
+   "ocr_real_words": 0.97,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.989,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2663,
+   "ocr_real_words": 0.975,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.991,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3696,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3008,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.972,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90062046_18511119_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.474,
+    0.641,
+    0.707,
+    0.847
+   ],
+   "ocr_hint": "Apples, per bbl., - - - - 1,50 @ 2,00\nBeef, per Ib., 4^5%\nBeans, per bush., - - . . 1,50 @ 2,00\nButter, per Ib., ------ 15 @l7\nCabbages, per doz., ----- 25 @SO\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90062046_18511119_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.693,
+    0.088,
+    0.929,
+    0.326
+   ],
+   "ocr_hint": "BRIGHTON CATTLE MARKET,\nAt market 1650 Beef Cattle, 1600 Stores, 26 pairs\nWorking Oxen, 177 Cows and Calves, 4500 Sheep and\nLambs, and 2000 Swine.\nPrices \u2014 Beef",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90062046_18511119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn90062046_18511119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   7
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00775,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
