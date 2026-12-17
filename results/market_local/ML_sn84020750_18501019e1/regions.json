@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84020750_18501019e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5755,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5903,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6777,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5573,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18501019_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.781,
+    0.582,
+    0.945,
+    0.713
+   ],
+   "ocr_hint": "Mour. bll 5 75 to 6 60 I do fperta 43 to 47\nFlaxseed bushel $1 to 120 iCopperas. Btl\nKodder, 100 ! 0 tt 1 (V d'i extra ki.cs r-u to o\nHides, green . lb 4 do Ktl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

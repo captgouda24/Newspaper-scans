@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn00065129_18871001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4074,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_banana_ver02:data:sn00065129:00279522850:1887100101:1005"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9555,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_banana_ver02:data:sn00065129:00279522850:1887100101:1006"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9733,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_banana_ver02:data:sn00065129:00279522850:1887100101:1007"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5338,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_banana_ver02:data:sn00065129:00279522850:1887100101:1008"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn00065129_18871001_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn00065129_18871001_e1_s03",
+    "box": [
+     0.471,
+     0.567,
+     0.599,
+     0.733
+    ],
+    "ocr_hint": "Chicago:\u2014'Wheat., No. 2, spring. GB T jC; No. fl,\nspring. 07'yC; No. 2, mi. ?<$'/\u2022. Corn, No. 2,41 c.\nOats, No. 2,25 c. Rye, No 2. 47c. barley, No.\n2,76 c. Flax",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 1,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
