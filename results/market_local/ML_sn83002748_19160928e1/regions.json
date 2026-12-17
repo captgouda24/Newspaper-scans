@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn83002748_19160928e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2476,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_etna_ver03:data:sn83002748:00514150199:1916092801:0497"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2472,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_etna_ver03:data:sn83002748:00514150199:1916092801:0498"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3910,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_etna_ver03:data:sn83002748:00514150199:1916092801:0499"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3147,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_etna_ver03:data:sn83002748:00514150199:1916092801:0500"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn83002748_19160928_e1_s04",
+    "box": [
+     0.518,
+     0.018,
+     0.683,
+     0.134
+    ],
+    "ocr_hint": "LIVE STOCK PRICES\nAT SOUTH OMAHA",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00608,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
