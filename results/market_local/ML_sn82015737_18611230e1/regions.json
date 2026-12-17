@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn82015737_18611230e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6523,
+   "ocr_real_words": 0.676,
+   "ocr_clean": 0.845,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.584,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529121:1861123001:0443"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5952,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529121:1861123001:0444"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9573,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529121:1861123001:0445"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10008,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529121:1861123001:0446"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015737_18611230_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.431,
+    0.26,
+    0.576,
+    0.423
+   ],
+   "ocr_hint": "THE MARKETS.\nCry:~K or thk Ij^ho'-bat and Nbwb I\nRecalptJ are better to-day and piices without\nchange, except Wheat, which is a little easier.\nHogs a.e firm.\nFl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82015737_18611230_e1_s02",
+    "box": [
+     0.297,
+     0.419,
+     0.478,
+     0.556
+    ],
+    "ocr_hint": "figures show the total amount of grain\nthat has been shippel from the port of\nChicago, from the opening to tbo final\nclosing of navigation\nFlour 516,900 bbls\nWh",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0036,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
