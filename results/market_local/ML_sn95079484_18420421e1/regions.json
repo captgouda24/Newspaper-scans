@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn95079484_18420421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5006,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4904,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5429,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5435,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5910,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5789,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95079484_18420421_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.183,
+    0.361,
+    0.335,
+    0.519
+   ],
+   "ocr_hint": "1'lOL ?5 25 a $6 00\nWhe 1 00 a 1 04\nit,\nRye, 0 75 a 0 80\nmeal (per 100 lbs.) 0 80 a 0 00\nOats, 0 37 a 0 40\nLard 5 50 a 6 00\nSalt, (per bush) 0 70 a 0 75\nG. A.\nm",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

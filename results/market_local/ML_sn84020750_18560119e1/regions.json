@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020750_18560119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6457,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7629,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7266,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6972,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.11,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18560119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.789,
+    0.454,
+    0.958,
+    0.635
+   ],
+   "ocr_hint": "Corrected weekly for the North Carolinian,\nBACON', per lb. i:v fry 14\nBEESWAX, per lb 'Z fV DO\nCOFFEE, per lb lb-Rio, -\nCOTTON', per lb. bi (e. i-l\nCOTTON BAOOI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020750_18560119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.797,
+    0.736,
+    0.955,
+    0.85
+   ],
+   "ocr_hint": "TALLOW, p r lb. 1 1 (n) 1 2\nBEEF, on the hoof. pfr lb 4 $ 0t; 5\nBEEF, by the ouarler or f-idc. lief ff. f. 5 Or, 0\nDORIC, per lb. ! S' (a, it\nMUTTON, per lb. H ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00167,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

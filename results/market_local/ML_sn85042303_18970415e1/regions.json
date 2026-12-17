@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85042303_18970415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1705,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_avocado_ver01:data:sn85042303:00200295341:1897041501:0351"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2570,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_avocado_ver01:data:sn85042303:00200295341:1897041501:0352"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2220,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_avocado_ver01:data:sn85042303:00200295341:1897041501:0353"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3456,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_avocado_ver01:data:sn85042303:00200295341:1897041501:0354"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042303_18970415_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.374,
+    0.007,
+    0.53,
+    0.167
+   ],
+   "ocr_hint": "The following prices are paid In Ard\nButter, 10 and 15c per lb.\nChickens, 11.25 to 11.50 per doi.\nErrs, 10c per das.\nSweet potatoes, 65 and 7\"c p?r hu.\nIrish po",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
