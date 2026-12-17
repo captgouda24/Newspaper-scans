@@ -1,0 +1,89 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn92056106_18770530e1_R",
+ "pages_checked": [
+  1,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.8,
+    0.43,
+    0.87
+   ],
+   "distant": false,
+   "heading": "Ottumwa Grocery Market. Retail Prices.",
+   "market_place": "Ottumwa",
+   "date_text": "Ottumwa, May 29, 1877",
+   "source_text": null,
+   "note": "Cut off at left and bottom",
+   "rows": [
+    {
+     "section": "Retail prices",
+     "commodity_text": "Flour",
+     "grade_text": "Spring, per sack, 50 lbs",
+     "price_text": "?",
+     "per_text": "sack",
+     "side": "selling",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Ottumwa",
+    "state": "IA",
+    "lat": 41.0232527,
+    "lon": -92.4132637,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.34,
+    0.87,
+    0.43,
+    0.93
+   ],
+   "distant": false,
+   "heading": "Ottumwa Produce Market",
+   "market_place": "Ottumwa",
+   "date_text": null,
+   "source_text": null,
+   "note": "Heading seen only in the overview; cut off at left",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Ottumwa",
+    "state": "IA",
+    "lat": 41.0232527,
+    "lon": -92.4132637,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "A \"Markets\" paragraph at about x 0.34-0.43, y 0.76-0.79 on page 3 is running comment and gives no prices. The Moriarty & McLaughlin ad on page 4 (butter 15c, eggs 10c) is a store ad and is skipped. The two Ottumwa reports lie left of and below the supplied images, so their rows are placeholders until the enlarged view."
+}
