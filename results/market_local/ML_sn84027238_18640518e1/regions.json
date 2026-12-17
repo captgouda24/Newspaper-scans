@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84027238_18640518e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8226,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9280,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3827,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7475,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027238_18640518_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.722,
+    0.474,
+    0.952,
+    0.665
+   ],
+   "ocr_hint": "Rio ootfs(^ 49 Salt, coarse,\nCrackers, (JtoS 1-2 Fine salt, new, $3 00 3 25\nSalseratuH, bulk, 0 l-'J Dairy salt t5 50\nBabbitt's saUcratas, 9 Kerosene oil, per b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
