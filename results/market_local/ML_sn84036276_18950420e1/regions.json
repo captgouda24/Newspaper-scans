@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84036276_18950420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9979,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_moose_ver01:data:sn84036276:00212477126:1895042001:0461"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5768,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_moose_ver01:data:sn84036276:00212477126:1895042001:0462"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4910,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_moose_ver01:data:sn84036276:00212477126:1895042001:0463"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9602,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_moose_ver01:data:sn84036276:00212477126:1895042001:0464"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84036276_18950420_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.373,
+    0.266,
+    0.508,
+    0.464
+   ],
+   "ocr_hint": "tr- HAY AND GRAIN.\nOats. per cwt....................... .\n)n Minnesota best flour, per cwt....\nGranulated sugar, per owt.......\ne Dakota flour. per cwt... .....",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn92070143_19040423e1",
+ "pages_checked": [
+  9,
+  10
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: pages 1-8 have no OCR, and rule 4 says to fetch their overviews, but this session was not allowed to run Bash (permission denied), so no overview was fetched and no pre-fetched image was found in pages/. Pages 1-8 were NOT read. Pages 9-10 had OCR with 0 candidate regions, so no market report was flagged there. Do not count this issue as having no market report until pages 1-8 have been read."
+}
