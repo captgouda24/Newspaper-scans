@@ -1,0 +1,118 @@
+{
+ "issue": "ML_gasn86053071_18471102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6642,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11377,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7025,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9328,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn86053071_18471102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.16,
+    0.623,
+    0.255,
+    0.706
+   ],
+   "ocr_hint": "PRICES CURRENT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn86053071",
+  "source_title_id": "sn86053071",
+  "source_title": "The federal union.",
+  "town": "Milledgeville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn86053071e1_18471102",
+  "source_shard": "20261215-191005_00180",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_fuw1847_ver01%2Fdata%2Ffuw1847_1847-11-02_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn86053071",
+  "county": "Baldwin",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn86053071/1847-11-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00179,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
