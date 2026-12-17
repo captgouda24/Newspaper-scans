@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn91099152_18780205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10016,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10257,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5910,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.71,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7788,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn91099152_18780205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.814,
+    0.73,
+    0.93,
+    0.918
+   ],
+   "ocr_hint": "MARKETS.\nTHE\nMACON MARKET.\n\u2018No, 61 SECOND FIRE INSURANCE AGENTS,\ny cash, \u00a350 00, Whitelock\u2019\nmarket quiet ine 0% Gra\nGo Balk Clear Sides Shae\nFeira, miata t 5.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn91099152",
+  "source_title_id": "sn91099152",
+  "source_title": "Southern Christian advocate.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn91099152e1_18780205",
+  "source_shard": "20261216-092532_00243",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_southchristadv_ver01%2Fdata%2Fsn91099152%2F11008045%2F1878020501%2F0057.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn91099152",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn91099152/1878-02-05/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

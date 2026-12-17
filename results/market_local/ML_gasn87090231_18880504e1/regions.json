@@ -1,0 +1,133 @@
+{
+ "issue": "ML_gasn87090231_18880504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5946,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4492,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5501,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5889,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn87090231_18880504_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.557,
+    0.251,
+    0.767,
+    0.355
+   ],
+   "ocr_hint": "COUNTRY PRODUCE ARMER*S\nwill be taken at the highest market price | Wishing money\nCall and see our goods when in town, \u2018\n:",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn87090231_18880504_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.751,
+    0.056,
+    0.903,
+    0.143
+   ],
+   "ocr_hint": "Country Produce of all hinds",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn87090231",
+  "source_title_id": "sn87090231",
+  "source_title": "The Cherokee advance.",
+  "town": "Canton",
+  "state": "Georgia",
+  "source_issue": "Pga_sn87090231e1_18880504",
+  "source_shard": "20261216-182229_00285",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cka1888_ver01%2Fdata%2Fcka1888_1888-05-04_1%2F0002.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cka1888_ver01%2Fdata%2Fcka1888_1888-05-04_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn87090231",
+  "county": "Cherokee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn87090231/1888-05-04/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00326,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
