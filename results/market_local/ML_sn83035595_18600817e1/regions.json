@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83035595_18600817e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10736,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10071,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11641,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11332,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.677,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18600817_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.169,
+    0.636,
+    0.292,
+    0.743
+   ],
+   "ocr_hint": "Potatoes 25 ... T\nBeans Navy ..... 76 .... t,0\nApples per bus 2S .... 80\n3ntter 8\" 1\nLard 10 .... 1\nEgg\"-. 8 ... 10\nCheese New . 8H ... 10\nSugar New Orleans ...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0032,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
