@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89066695_18930126e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: both pages (1, 2) lack OCR and need overviews (rule 4), but the overview fetch command was denied (Bash not permitted in this session) and no pre-fetched images exist in pages/. Empty reports do NOT mean the issue has no market report; re-run with image fetch allowed."
+}
