@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn86063567_18821015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4787,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_ferret_ver01:data:sn86063567:00296025239:1882101501:0065"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4653,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_ferret_ver01:data:sn86063567:00296025239:1882101501:0066"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5704,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_ferret_ver01:data:sn86063567:00296025239:1882101501:0067"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6184,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_ferret_ver01:data:sn86063567:00296025239:1882101501:0068"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86063567_18821015_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.41,
+    0.141,
+    0.615,
+    1
+   ],
+   "ocr_hint": "RETAIL PRICES.\nU .. 16V4 to collections.-\nShipping steers .S3O\"740\ntows . 25'50\nSlu'i-p, native . Kui 1 50\nSpring calves, native. . .K.ji 5 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00188,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

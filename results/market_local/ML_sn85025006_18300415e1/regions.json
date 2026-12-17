@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn85025006_18300415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4156,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_isotopes_ver01:data:sn85025006:00414216420:1830041501:0663"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5336,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_isotopes_ver01:data:sn85025006:00414216420:1830041501:0664"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4940,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_isotopes_ver01:data:sn85025006:00414216420:1830041501:0665"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4868,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_isotopes_ver01:data:sn85025006:00414216420:1830041501:0666"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025006_18300415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.384,
+    0.48,
+    0.575,
+    0.671
+   ],
+   "ocr_hint": "Price of Produce in Alexandria yesterday.\nFlour, (Superfine).Li a 0 t-0\nW heat, (good red;. 0 75 a 0 80\n-.best white). s> 80 a o 82\nCorn, . 0 33 s 0 35\nCorn Mea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85025006_18300415_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00616,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
