@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn82014141_18590203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8578,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9608,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10332,
+   "ocr_real_words": 0.612,
+   "ocr_clean": 0.819,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.512,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13656,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.865,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.641,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014141_18590203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.41,
+    0.301,
+    0.637,
+    0.443
+   ],
+   "ocr_hint": "or produce. K. ti. c. wuioiir.\n10\n12\nOATS\nket market price liv\nSMOKEDPotutoes,\nPork. Wheat, Flour Ac. con constiuitly -\nstiuitly constiuitly on hiuid and sale b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00326,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
