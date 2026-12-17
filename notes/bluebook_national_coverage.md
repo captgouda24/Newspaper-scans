@@ -1,0 +1,93 @@
+# Automobile Blue Book: national coverage, 1901–1929 (2026-12-17)
+
+The goal is every volume of every year. This note says what was published, what we hold, what is downloadable, and
+what only a person can get.
+
+**Files.** All of these were built by Claude agents and by `output/bluebook_audit/code/06_coverage.py`. A person has
+not checked them.
+- `data/maps/bluebook_volumes_census.csv`: every volume published, as far as the evidence goes.
+  - It holds 135 Blue Book rows and 112 rows for other series.
+  - Its main evidence is the volume lists printed in the books themselves, read from the archive.org OCR of 49
+    volumes. Catalogue enumerations and Wikipedia (citing Bauer 2009) fill in the rest.
+- `data/maps/bluebook_copies.csv`: every digitized copy found.
+  - It lists 252 copies: archive.org, HathiTrust (from the 2026-12-01 hathifile), the Library of Congress and Google
+    Books identifiers.
+  - Google Books could not be checked: it returned HTTP 429 on the first request.
+- `data/maps/bluebook_coverage.csv`: one row per published Blue Book volume, with its status and best copy.
+- `data/maps/bluebook_by_hand.csv`: the volumes reachable only page by page, ranked by the gaps they fill.
+
+## Volumes published
+
+Source: the census.
+
+| Years | Volumes a year | Change |
+|---|---|---|
+| 1901–1906 | 1 | 1902–1905 are unconfirmed as separate editions: no copy found |
+| 1907–1908 | 3 | |
+| 1909–1911 | 4 | vol. 4, Middle West, first appears in 1909 |
+| 1912–1914 | 5 | vol. 5, Mississippi River to the Pacific |
+| 1915 | 6 | |
+| 1916 | 8 | |
+| 1917 | 10 | Middle West split into vol. 4 (OH, MI, IN, KY) and vol. 5 (IL, WI, MN, IA, MO); lettered vols. A and C |
+| 1918–1919 | 11 | |
+| 1920 | 13 | |
+| 1921 | 12 | |
+| 1922–1923 | 4 | consolidated |
+| 1924–1929 | ? | known only from catalogue entries; from 1927 maps replace running directions |
+
+## Status of the 136 published volumes
+
+| Status | Volumes | Meaning |
+|---|---|---|
+| read | 34 | in the queue and at least 90% of tasks read |
+| queued | 5 | in the queue: 1908 v2, 1920b v1, 1921 v1, 1915 and 1916 (tier 4 or unfinished) |
+| open download, not yet queued | 3 | being staged to HF now (`bluebook_new_volumes.csv`) |
+| **by hand** | **39** | HathiTrust full view only (Google Books unchecked) |
+| not found | 55 | no digitized copy anywhere we could search |
+
+By year: read or queued volumes are concentrated in 1910–1921. The years before 1910 and from 1922 on are almost
+entirely by-hand or not found. Of the 55 volumes not found, about half are the lettered and Metropolitan volumes and
+the uncertain years 1902–1905 and 1924–1929.
+
+## By-hand list (ranked)
+
+Each volume is ranked by how many state-year cells it adds that no read, queued or open volume covers. A state also
+missing in the neighbouring years counts extra. Volumes whose territory has no state list score 0: 1924 v3, 1926 v1,
+1927–28, and the lettered volumes. Rank those by hand.
+
+The top 12:
+
+| # | Year | Vol. | Territory | HathiTrust id |
+|---|---|---|---|---|
+| 1 | 1923 | 4 | Western and Transcontinental | wu.89100381169 |
+| 2 | 1916 | 5 | Mississippi River to the Pacific | umn.31951002210684l |
+| 3 | 1922 | 4 | Western and Transcontinental | pst.000052908637 |
+| 4 | 1906 | 1 | Eastern, Northern and Middle States | pst.000052908491 |
+| 5 | 1912 | 3 | PA, NJ and South Atlantic | uva.x004286827 |
+| 6 | 1923 | 1 | New York and New England | wu.89091842419 |
+| 7 | 1922 | 1 | New York and New England | hvd.32044103130662 |
+| 8 | 1922 | 2 | Middle Atlantic and Southeast | uiug.30112118413647 |
+| 9 | 1901 | 1 | Northeast (first edition) | hvd.32044056217144 |
+| 10 | 1909 | 4 | Middle West (first vol. 4) | wu.89065713174 |
+| 11 | 1922 | 3 | Middle West | pst.000052908620 |
+| 12 | 1910 | 4 | Middle West | wu.89065712978 |
+
+The full list of 39 is in `bluebook_by_hand.csv`, with catalogue URLs.
+
+**Getting a by-hand volume.**
+1. Search Google Books for the HathiTrust id's Google scan. If there is a "Download PDF" button, use it.
+2. Otherwise, a person with HathiTrust member login can download the full PDF.
+3. Put the PDF on HF under `maps/bluebook/<htid>.pdf`. Sharding then needs a per-page OCR index, or the plain tier-4
+   six-page chunks.
+
+## Caveats
+
+- **The census is model-made.** Its weakest years are 1902–1905, 1907–1909 (vol. 3), 1913 (vol. 6?), 1917 vol. A,
+  1919 vol. C, 1920 vols. 5 and 11, and 1922–1929. Ads in contemporary periodicals were not searched.
+- **Some sites could not be reached.** Detroit Public Library, Minnesota Reflections and the Biodiversity Heritage
+  Library refused access. WorldCat and DPLA put up bot challenges, and the Smithsonian failed to connect. A person
+  could check them.
+- **The two archive.org Scarborough books** (`scarboroughsoff00assogoog`, `scarboroughsoff01assogoog`) are New York
+  and the East, 1916 and 1918. The inventory lists them wrongly as Midwest.
+- **The 1927–1928 volumes replace running directions with maps,** so they need a different task type from
+  `bluebook_routes`.
