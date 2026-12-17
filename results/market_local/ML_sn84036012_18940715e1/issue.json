@@ -1,0 +1,96 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84036012_18940715e1",
+ "pages_checked": [
+  6,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.354,
+    0.065,
+    0.5,
+    0.187
+   ],
+   "distant": true,
+   "heading": "THE MARKETS (Chicago wheat, cattle, hogs, sheep)",
+   "market_place": "Chicago",
+   "date_text": "July 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1285.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.354,
+    0.222,
+    0.5,
+    0.347
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "CLOSING STOCKS",
+   "market_place": "New York",
+   "date_text": "July 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1969.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.354,
+    0.352,
+    0.5,
+    0.425
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Mining Stock Report",
+   "market_place": "Butte City, Montana",
+   "date_text": "week ending July 14, 1894",
+   "source_text": "Reported by W. H. Nichols & Brother of Butte City, Montana",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Butte",
+    "state": "MT",
+    "lat": 46.0038153,
+    "lon": -112.5347447,
+    "miles": 21.3,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Metal Market (pig iron, copper, silver, lead, tin) on page 7 is not a farm produce report and was skipped. The page 6 images contain no market reports."
+}

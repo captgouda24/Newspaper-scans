@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85025620_18760720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5171,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479305:1876072001:0389"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5842,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.124,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479305:1876072001:0390"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6495,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479305:1876072001:0391"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7023,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479305:1876072001:0392"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025620_18760720_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.423,
+    0.089,
+    0.658,
+    0.198
+   ],
+   "ocr_hint": "about 12, when dinner was announced, CORN ft bushel, S4c\nand all were invited to sit down to a OATS bushel, 21c.\nsplendid dinner prepared'by the ladies BARLEY, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85025620_18760720_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.424,
+    0.522,
+    0.57,
+    0.732
+   ],
+   "ocr_hint": "No. of acres sown\u2014wheat, 712 oats,\n180^ corn, 385 barley, 24 buckwheat,\n2i potatoes, 2H beans, 27 flax, 95\nother products, 2i. Total, 1,425.\nBushels produced\u2014w ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

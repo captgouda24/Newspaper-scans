@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn84028820_18610124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8926,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7450,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8205,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6369,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028820_18610124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.307,
+    0.901,
+    0.448,
+    1
+   ],
+   "ocr_hint": "Corn..... 30 Dried Ajltn 75\nOnls 20 Dried i'eneues...$l,75\nRye ........ 50 Sinokod Hnma..ti!)\nHurley 405U Hiuoked Shoulders. .. 6\nJiutler V2 Smoked Sides 7\nEggs",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028820_18610124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.433,
+    0.22,
+    0.574,
+    0.322
+   ],
+   "ocr_hint": "OATS In moderate request at 3738c for\nwestern . and Canada; 3738c for state.\nHOGS Market firmer at 5J.7?4'c corn fed\ndressed. 60 for live.\nBUTTER Selling at 101",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028820_18610124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.434,
+    0.004,
+    0.576,
+    0.129
+   ],
+   "ocr_hint": "FLOUR Steady at quotations. No sales of\nconneqaence reported.\nWHEAT In moderate demand to supply\nlocal millers. Sales 1 car white, somewhat mix mixed -\ned mixed",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00326,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
