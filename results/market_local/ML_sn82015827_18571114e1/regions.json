@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015827_18571114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7414,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7319,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7328,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7812,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015827_18571114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.559,
+    0.334,
+    0.658,
+    0.476
+   ],
+   "ocr_hint": "Dried Apples. 10C. per id..\nDried Peaches, 16 jc.\nButter. 20c. p?r lb.\nEggs, 20c. per doz.\nCheese, 22c. per lb.\nPotatoes, 70c. p;r be 31.\nBacon Sides, 17c.\nShou",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00179,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
