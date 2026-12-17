@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn99068116_18860415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5442,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_leek_ver02:data:sn99068116:00340581192:1886041501:0516"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12778,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_leek_ver02:data:sn99068116:00340581192:1886041501:0517"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11440,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_leek_ver02:data:sn99068116:00340581192:1886041501:0518"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3756,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_leek_ver02:data:sn99068116:00340581192:1886041501:0519"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
