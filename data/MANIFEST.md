@@ -1067,3 +1067,4 @@ Source: NARA microfilm T947, "Records of Farmers' Marketing and Purchasing Coope
 |---|---|---|---|
 | `coops/t947/images/reelNN/T947-00NN-FFFFF.jpg` | ~70 KB a card side (about 4 GB for all 57k frames) | one JPEG per frame (one card side), grayscale, card cropped, at most 1500 px wide; from the reel PDFs above by `data/coops/tools/t947_images.py`; per-image list in `data/coops/t947_images.csv.gz` | 2026-12-17 |
 | `coops/t947/ocr/<fileunit naId>.jsonl.gz` (38), `fileunits.json.gz` | 14 MB | NARA's extracted OCR per frame (`/proxy/extractedText/<naId>`) and the 38 file-unit catalog records | 2026-12-17 |
+| `data/maps/bluebook_copies.csv` | small | 252 digitized copies of Blue Books and other route books (archive.org, HathiTrust full view via the 2026-12-01 hathifile, LoC, Google Books ids) with access type; Claude agent search 2026-12-17; Google Books availability unchecked (HTTP 429) | main |
