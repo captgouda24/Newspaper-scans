@@ -52,7 +52,8 @@ Entries are typed, stamped or handwritten; the card printing differs a little be
 The task lists the images in CARD GROUPS: each group starts with what should be a card's front, followed by the \
 frames filmed after it (normally its back). Read EVERY image. Then write ONE RECORD PER CO-OP CARD:
 - images: the image numbers of this card (front first, then its back and any continuation card of the SAME co-op, \
-e.g. a second front with more years of members and sales). Every image number must be in exactly one record or in \
+e.g. a second front with more years of members and sales, often marked "Card 2" or "Card #2": it belongs to the \
+record of its co-op even when the task lists it as a group of its own). Every image number must be in exactly one record or in \
 "skipped". If a group holds the fronts of two different co-ops, write two records. A back with no front before it \
 (its front is in another task): a record with "front": false, the back's fields, name "" (and the rest null).
 - skipped: image numbers that are not a card side (a reel title, a target, a blank frame, a frame filmed twice: say \
@@ -351,7 +352,8 @@ def finalize(P, d):
     fr = {n: fid for n, g, fid in frames_of(P)}
     out = {"schema": "coop_cards/v1", "task_id": P["task_id"], "type": P.get("type", TYPES[0]), "reel": P.get("reel"),
            "fileunit_title": P.get("fileunit_title"), "notes": d.get("notes"),
-           "skipped": [fr.get(x) for x in d.get("skipped") or []], "cards": []}
+           "skipped": list(d.get("skipped") or []), "skipped_frames": [fr.get(x) for x in d.get("skipped") or []],
+           "cards": []}
     for c in d.get("cards") or []:
         c = dict(c)
         c["frames"] = [fr.get(x) for x in c.get("images") or []]
@@ -410,10 +412,14 @@ def score(gold, got):
     """per-field agreement of one reading with the gold cards (matched by their first frame). Text fields count as
     agreeing at a similarity of 0.85 or more (case, punctuation and Co./Company-type words ignored); years must be
     equal (null = null counts: a year read where the card has none is an error); business agrees when the read and
-    gold lines of business share one. A gold card may list fields in "unsure" (not scored: the card itself is
+    gold lines of business share one. A continuation card of a gold card read as a record of its own is counted
+    (cards_split) but not as an extra card: the entry table folds it back (data/coops/tools/coop_entry.py). A gold card
+    may list fields in "unsure" (not scored: the card itself is
     doubtful there) and acceptable alternatives in "alt" ({field: [values]})."""
     G, R = _cards_by_front(gold), _cards_by_front(got)
-    s = {"cards_gold": len(G), "cards_read": len(R), "cards_matched": 0}
+    inner = {f for g in G.values() for f in (g.get("frames") or [])[1:]}
+    split = [f for f in R if f not in G and f in inner]       # a gold card's continuation read as its own record
+    s = {"cards_gold": len(G), "cards_read": len(R) - len(split), "cards_matched": 0, "cards_split": len(split)}
     for k in FIELDS:
         s[k + "_ok"] = s[k + "_n"] = 0
     for f, g in G.items():

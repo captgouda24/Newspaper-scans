@@ -88,6 +88,11 @@ def test_score():
                     "business": ["purchasing", "grain"], "organized_year": 1910, "ceased_year": 1920}]}
     s = CT.score(g, r)
     assert s["name_ok"] == s["business_ok"] == s["organized_year_ok"] == 1 and s["ceased_year_n"] == 0, s
+    g2 = {"cards": [{"frames": ["a", "b", "c"], "name": "X", "state": "IA", "business": ["grain"]}]}
+    r2 = {"cards": [{"frames": ["a", "b"], "name": "X", "state": "IA", "business": ["grain"]},
+                    {"frames": ["c"], "name": "X", "state": "IA", "business": ["grain"]}]}
+    s = CT.score(g2, r2)
+    assert s["cards_read"] == 1 and s["cards_split"] == 1, s                  # a "Card 2" split is not an extra card
     assert (GOLD / "score_cmd.txt").read_text().strip().startswith("python3 scripts/coops/coop_tasks.py score")
     n = sum(len(json.load(open(GOLD / "answers" / f"{P['task_id']}.json"))["cards"]) for P in GP)
     assert len(GP) >= 3 and n >= 30, n
@@ -109,7 +114,15 @@ def test_finalize_and_check(tmp):
     assert d["task_id"] == P1["task_id"] and d["cards"][0]["frames"] == A1["cards"][0]["frames"]
     assert all(f.startswith("T947-") for c in d["cards"] for f in c["frames"])
     assert CT.check_out(str(pf), str(tmp / "nowhere"))[0]
-    print("ok   write/check_out: frame ids added to every card; missing file refused")
+    sk = cp(raw)                                                       # a skipped frame (a state's title target)
+    last = sk["cards"].pop()
+    sk["skipped"] = last["images"]
+    CT.write(str(W), P1, sk)
+    errs, n = CT.check_out(str(pf), str(W / "out"))
+    d = json.load(open(W / "out" / "cards.json"))
+    assert errs == [] and d["skipped"] == last["images"] and d["skipped_frames"] == A1["cards"][-1]["frames"], errs
+    print("ok   write/check_out: frame ids added to every card and skipped image; the written file passes check_out; "
+          "missing file refused")
 
 
 def test_prepare(tmp):
