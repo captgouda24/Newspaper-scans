@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057934_19210106e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the only flagged region (p4 box 0.652,0.582,0.928,0.713) could not be fetched. loc.gov returned HTTP 429 Too Many Requests on every retry and the fetch was killed at the 10-min background limit. No image was viewed, so this does not mean 'no market report'. Re-queue when loc.gov allows access. The OCR hint looks like a farm sale listing (corn in crib, timothy hay), not a market report, but this was not checked. Page 3 OCR is poor (304 words, ocr_q 0.206)."
+}
