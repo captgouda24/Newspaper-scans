@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn84026925_18560117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7890,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10059,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8906,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8641,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026925_18560117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0,
+    0.406,
+    0.31,
+    0.553
+   ],
+   "ocr_hint": "from $8 to $8.25. New York, which he will take pleasure in exhibit- an:\nGrain.?The demand for all kinds of grain is\nbuoyant at the following rates: Wheat $1.50;",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84026925_18560117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.219,
+    0.704,
+    0.388
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nsuch as Linsey, Hides, Tallow, Beeswax, Butter,\nEggs, &o. &c.\nHaving just undertaken to establish his store\nin Yorkville, ho will offer the bes",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026925_18560117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.693,
+    0.607,
+    0.862,
+    0.783
+   ],
+   "ocr_hint": "Country Produce, Flour, Grain &c.\nEast Bay and Cumberland-Sts.,\nCaldwell, Blakely & Co., 1\nJames Pagan, v Charleston, S. C.\nBrawley & Alexander. J\nNov 8 44 ly\nJ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00483,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
