@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19030910e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: page images unavailable. fetch_page_tiles.py --zoom returned HTTP 404 on info.json for both flagged regions (p2 and p3). The iiif_base in params.json looks wrong for this issue: it points to LCCN sn88059319, reel dates 1901092701/1901100101, not sn89067274 1903-09-10. No rows were transcribed from OCR. Region p3 [0.413,0.111,0.532,0.22] OCR hint looks like a live stock market report ('Cattle, 7,000; hogs, 5,100; sheep... Beef and butcher steers sold from 13.00 to 14.50'), so it is probably a stock-yard report and should be re-read once the right image URL is fixed. Region p2 looks like a public sale notice ('31 HEAD OF LIVE STOCK'), not a market report."
+}
