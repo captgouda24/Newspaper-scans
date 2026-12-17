@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85049908_18580323e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10489,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049908:00415668892:1858032301:0150"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10864,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049908:00415668892:1858032301:0151"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11490,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049908:00415668892:1858032301:0152"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8511,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049908:00415668892:1858032301:0153"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049908_18580323_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.354,
+    0.248,
+    0.574,
+    0.527
+   ],
+   "ocr_hint": "$2,7Sa8,00. Corn Meal\u2014we quote atfllal2 pr\nton. Buckwheat flour 50a74o prpMk- \\r,:\nWheat\u2014Firm at 60^a61c.\nCorn\u201480a88c.\nOats\u201424a2fic.\nRye\u201460c.\nBarley\u2014Firm at 30a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85049908_18580323_e1_s02",
+    "box": [
+     0.871,
+     0.458,
+     0.994,
+     0.594
+    ],
+    "ocr_hint": "Markets continue dull.\nLiverpool, fiih.\u2014Breadatnffli gratnl]?\nIndian corn rather better (lour nominal\ntern, 20i 6da22s Ohio, 24sa2r,s for C|IH\nwheat, red, rathe",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00199,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
