@@ -1,0 +1,73 @@
+{
+ "issue": "ML_sn85038443_18630717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6544,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7693,
+   "ocr_real_words": 0.629,
+   "ocr_clean": 0.871,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.559,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038443_18630717_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.531,
+    0.854,
+    0.68,
+    0.99
+   ],
+   "ocr_hint": "Rye 90 Tallow 10\nCorn, old 80 LitTd 10\nOats.... 65 Clover seed 4,00 i\nFlaxseed 150 Wool...... 50 j\nn.: .j a lVJti 'nn i. ....... 4il\nDried Apples. 1 1,00 P\"9\"\"\"",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
