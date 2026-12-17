@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn87096040_19160817e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4428,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_beryllium_ver01:data:sn87096040:00199917997:1916081701:0742"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2570,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_beryllium_ver01:data:sn87096040:00199917997:1916081701:0743"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2731,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_beryllium_ver01:data:sn87096040:00199917997:1916081701:0744"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5348,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_beryllium_ver01:data:sn87096040:00199917997:1916081701:0745"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87096040_19160817_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.064,
+    0.289,
+    0.203,
+    0.471
+   ],
+   "ocr_hint": "LINTON MARKETS.\nWheat, No. 1 Northern $1 3G\nDurum 1 21\nFlax .... 1 9G\nBarley 68\nRye 98 LINTON MARKETS.\nWheat, No. 1 Northern $1 3G\nDurum 1 21\nFlax .... 1 9G\nBar",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00584,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
