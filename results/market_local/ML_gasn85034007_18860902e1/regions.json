@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn85034007_18860902e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4649,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3523,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4191,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3955,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034007_18860902_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.813,
+    0.347,
+    0.968,
+    0.535
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\njepeveie .Country, 25e per 1b; Goshen, 40,\n-15(@20\u00a2 each,\n~ MONROE\nFemale College,\nForsyth, Georgia.\n\u2018This, \u201cone of the best institutions for t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034007",
+  "source_title_id": "sn85034007",
+  "source_title": "Early County news.",
+  "town": "Blakely",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034007e1_18860902",
+  "source_shard": "20261216-164520_00278",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_earlycountynews01_ver01%2Fdata%2Fsn85034007%2F11003075%2F1886090201%2F0444.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034007",
+  "county": "Early",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034007/1886-09-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00183,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
