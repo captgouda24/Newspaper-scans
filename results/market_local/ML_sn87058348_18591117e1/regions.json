@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn87058348_18591117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5790,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5314,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7529,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058348_18591117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.174,
+    0.772,
+    0.319,
+    0.89
+   ],
+   "ocr_hint": "Ear corn is worth 33(\u00a345 cents. Oats\nare aotire, and are selling at 29 ($ 30\ncents.\nIn St. Louis* Wheat is quoted at 92\n@95 cents for spring. New Corn at 57\ncen",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87058348_18591117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.304,
+    0.257,
+    0.448,
+    0.402
+   ],
+   "ocr_hint": "CORRECTED WEEKLY, or p. n. wiLCox\nFLOUR\u2014perHundred $1,50(31,75\nWHEAT\u2014\"}9 bu.\nO N u 2 0 0 2 5\nO A S 2 2 u\nPOTATOES\u2014New 20c. ho.\nPORK\u2014Fresh, 3?4 4c, fc.\nHAMS\u201410c ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00432,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
