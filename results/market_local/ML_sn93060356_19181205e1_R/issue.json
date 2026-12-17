@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn93060356_19181205e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions (Finnish-language paper; Haiku screen of pages 1-2 found no market pages). Pages 3 and 4 have no OCR and no images on disk (pages/*/screen empty; earlier fetch failed). The rule 4 overview fetch (fetch_page_tiles.py --overview-only) was denied permission in this session, so pages 3-4 were NOT examined. Needs a re-read with the overviews of pages 3 and 4."
+}
