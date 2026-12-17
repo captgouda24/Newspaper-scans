@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn88061099_18831206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5968,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5425,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6262,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5345,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn88061099_18831206_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.688,
+    0.233,
+    0.955,
+    0.435
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY ROBERTS & COLLINS,\nEGGS\u2014Per dozen, 18 to 20 cents.\nBUTTER\u2014Per pound, 20 to 25 cents,\nBEESWAX\u2014Per pound, 18 to 22 cents.\nDRIED APPLES\u2014+ to 5 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn88061099",
+  "source_title_id": "sn88061099",
+  "source_title": "The free press.",
+  "town": "Cartersville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn88061099e1_18831206",
+  "source_shard": "20261216-141146_00267",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_cartfreepress_ver01%2Fdata%2Fsn88061099%2F11003770%2F1883120601%2F0650.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn88061099",
+  "county": "Bartow",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn88061099/1883-12-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00172,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
