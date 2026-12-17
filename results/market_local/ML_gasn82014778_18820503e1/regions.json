@@ -1,0 +1,129 @@
+{
+ "issue": "ML_gasn82014778_18820503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13376,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13579,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6411,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.111,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6651,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82014778_18820503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.223,
+    0.181,
+    0.64,
+    0.339
+   ],
+   "ocr_hint": "All of our quotations are wholesale prices, pet steam, 5-32ai\u00a24.; wheat, persteam, 3d\nse rates, which are a Sides, higher Dry Salt | $1 dal Winter\u201d red, $1 43al",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014778",
+  "source_title_id": "sn82014778",
+  "source_title": "The Weekly chronicle & constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014778e1_18820503",
+  "source_shard": "20261216-123408_00259",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augweeklychroncon02_ver01%2Fdata%2Fsn82014778%2F11002905%2F1882050301%2F0178.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014778",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014778/1882-05-03/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00204,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
