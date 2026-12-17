@@ -1,0 +1,141 @@
+{
+ "issue": "ML_ga2019233478_18731203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4916,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5493,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5367,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5244,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "ga2019233478_18731203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.173,
+    0.522,
+    0.433,
+    0.702
+   ],
+   "ocr_hint": "Artastay December'2, 1873. i The Gorden place, with 50 acres of wood-\nFlowr\u2014Fancy $10 50a11;. extra family | ith yen\nfamily $8 50a9; extra $9a14; super- | house",
+   "distant_hint": false
+  },
+  {
+   "page_id": "ga2019233478_18731203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.452,
+    0.427,
+    0.683,
+    0.536
+   ],
+   "ocr_hint": "Atlanta Prices Current: the\nAgricultural and New BOOKS \u201cNow ready IN THE Biber,\nPoli\nal,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "ga2019233478",
+  "source_title_id": "2019233478",
+  "source_title": "The Norcross advance.",
+  "town": "Norcross",
+  "state": "Georgia",
+  "source_issue": "Pga_2019233478e1_18731203",
+  "source_shard": "20261216-054148_00228",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_norcrossadvance01_ver01%2Fdata%2F2019233478%2F20194534%2F1873120301%2F0061.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_norcrossadvance01_ver01%2Fdata%2F2019233478%2F20194534%2F1873120301%2F0063.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "2019233478",
+  "county": "Gwinnett",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/2019233478/1873-12-03/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00207,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
