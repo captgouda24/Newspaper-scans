@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn87076863_18670307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7092,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5967,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6778,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5312,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076863_18670307_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.86,
+    0.85,
+    0.953,
+    0.935
+   ],
+   "ocr_hint": "Country Produce. .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076863_18670307_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.734,
+    0.818,
+    0.824,
+    0.903
+   ],
+   "ocr_hint": "ighest Market Prices paid'",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076863_18670307_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn87076863_18670307_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00712,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
