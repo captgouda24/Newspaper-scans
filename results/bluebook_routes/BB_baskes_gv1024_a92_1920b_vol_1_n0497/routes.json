@@ -1,0 +1,746 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1920b_vol_1_n0497",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1920b_vol_1",
+ "title": "Official Automobile Blue Book 1920, vol. 1",
+ "year": 1920,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  497,
+  498,
+  499,
+  500,
+  501,
+  502
+ ],
+ "extra_leaves": [
+  503,
+  504,
+  505
+ ],
+ "none_found": false,
+ "notes": "Route 327: the book prints the last entry (Lake George) at 36.5 against a header total of 36.7; the total column is continuous, so this is printed so. Luzerne printed 24.3 after Hadley 24.5 (misprint). Route 333 restarts odometer at Gloversville (42.4 via Route 332).",
+ "routes": [
+  {
+   "route": "327",
+   "origin": "Northville",
+   "destination": "Lake George, N. Y.",
+   "total_mi": 36.7,
+   "reverse_route": "424",
+   "surface": "Via Edinburg, Day and Luzerne. Gravel and dirt road to Luzerne; balance macadam. Thru a hilly farming and wooded country, following Sacandaga river to Luzerne, then thru a hilly wooded section to Lake George.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Northville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 4.7,
+     "page": 1,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "West Day",
+     "mi": 9.7,
+     "page": 1,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Day",
+     "mi": 12.3,
+     "page": 1,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Conklingville",
+     "mi": 17.6,
+     "page": 1,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Hadley",
+     "mi": 24.5,
+     "page": 1,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Luzerne",
+     "mi": null,
+     "printed_mi": 24.3,
+     "note": "misprint",
+     "page": 1,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Lake George",
+     "mi": 36.5,
+     "note": "printed so; header total is 36.7",
+     "page": 1,
+     "leaf": 497,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "328",
+   "origin": "Fonda",
+   "destination": "Speculator and Lake Pleasant, N. Y.",
+   "total_mi": 52.8,
+   "reverse_route": "338",
+   "surface": "Via Johnstown, Green Lake and Rudeston. State macadam to Green Lake, then gravel to Rudeston; balance state macadam. A picturesque trip thru wooded country, passing numerous lakes. Route 326 offers a good option via Sacandaga.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fonda",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Johnstown",
+     "mi": 4.3,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Newkirk",
+     "mi": 15.7,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Garoga Lake",
+     "mi": 18.4,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Wheelerville",
+     "mi": 19.5,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Green Lake",
+     "mi": 21.4,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Lake",
+     "mi": 23.3,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Arietta",
+     "mi": 27.9,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Outlet",
+     "mi": 39.8,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Spy Lake",
+     "mi": 41.5,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Rudeston",
+     "mi": 44.0,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Pleasant",
+     "mi": 49.5,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Speculator",
+     "mi": 52.8,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "330",
+   "origin": "Speculator",
+   "destination": "Utica, N. Y.",
+   "total_mi": 66.5,
+   "reverse_route": "583",
+   "surface": "Via Lake Pleasant, Noblesboro, Prospect, Barneveld and Deerfield. About one-half macadam roads; balance dirt and gravel. Thru a sparsely settled wooded country to Barneveld, then thru a hilly farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Speculator",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Pleasant",
+     "mi": 3.3,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Piseco",
+     "mi": 11.1,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Hoffmeister",
+     "mi": 23.2,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Morehouseville",
+     "mi": 26.3,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Noblesboro",
+     "mi": 31.0,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect",
+     "mi": 49.5,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Barneveld",
+     "mi": 52.9,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "South Trenton",
+     "mi": 57.0,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 65.1,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 66.5,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "331",
+   "origin": "Speculator",
+   "destination": "Herkimer, N. Y.",
+   "total_mi": 66.3,
+   "reverse_route": "588",
+   "surface": "Via Noblesboro, Poland, Newport and Middleville. One-half macadam roads; balance sandy dirt. Road will be under construction in 1920, during which time Route 332 to Fonda, combined with Route 324 to Herkimer, will form the best way between the above points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Speculator",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Pleasant",
+     "mi": 3.3,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Piseco",
+     "mi": 11.1,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Hoffmeister",
+     "mi": 23.3,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Morehouseville",
+     "mi": 26.3,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Noblesboro",
+     "mi": 31.0,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Cold Brook",
+     "mi": 48.0,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Poland",
+     "mi": 49.7,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 53.5,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Middleville",
+     "mi": 57.7,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Herkimer",
+     "mi": 66.3,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "332",
+   "origin": "Speculator",
+   "destination": "Fonda, N. Y.",
+   "total_mi": 50.3,
+   "reverse_route": "326",
+   "surface": "Via Northville, Sacandaga Park, Gloversville and Johnstown. First 41 miles macadam; balance gravel. A beautiful trip, with fine views of mountains and lakes. Route 338 offers a good option via Green Lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Speculator",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Alvord",
+     "mi": 6.0,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Wells",
+     "mi": 9.6,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Hope",
+     "mi": 18.2,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Hope Valley",
+     "mi": 22.7,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Northville",
+     "mi": 25.4,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Sacandaga Park",
+     "mi": 26.6,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Cranberry Lake",
+     "mi": 31.3,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Mayfield",
+     "mi": 36.1,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Raceville",
+     "mi": 36.8,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Gloversville",
+     "mi": 42.4,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Johnstown",
+     "mi": 46.0,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Fonda",
+     "mi": 50.3,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "333",
+   "origin": "Speculator",
+   "destination": "Amsterdam, N. Y.",
+   "total_mi": 56.4,
+   "reverse_route": "325",
+   "surface": "Via Northville, Sacandaga Park, Gloversville and Tribes Hill. Dirt and gravel to Wells; balance macadam. Thru a hilly, wooded, sparsely settled country to Wells; then following a valley thru a hilly farming country to Amsterdam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Speculator",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Gloversville",
+     "mi": 42.4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Tribes Hill",
+     "mi": 51.2,
+     "printed_mi": 8.8,
+     "note": "reset",
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Johnson",
+     "mi": 53.6,
+     "printed_mi": 11.2,
+     "note": "reset",
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 56.4,
+     "printed_mi": 14.0,
+     "note": "reset",
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "334",
+   "origin": "Northville",
+   "destination": "Saratoga Springs, N. Y.",
+   "total_mi": 37.7,
+   "reverse_route": "414",
+   "surface": "Via Galway and Ballston Spa. Sand and dirt to Scott's Church; balance macadam. Thru a hilly farming section. The shortest way between the above terminals.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Northville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Northampton",
+     "mi": 6.2,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Hagedorns Mills",
+     "mi": 11.7,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Galway",
+     "mi": 17.9,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Scott's Church",
+     "mi": 21.0,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga Springs",
+     "mi": 37.7,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "335",
+   "origin": "Gloversville",
+   "destination": "Saratoga Springs, N. Y.",
+   "total_mi": 41.0,
+   "reverse_route": "413",
+   "surface": "Via Vails Mills, Perth, Galway and Ballston Spa. Macadam to Perth, then dirt to Scott's Church; balance macadam. Over rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gloversville",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Vails Mills",
+     "mi": 9.5,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Perth",
+     "mi": 12.1,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Hills Corners",
+     "mi": 13.2,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Galway",
+     "mi": 21.1,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Scott's Church",
+     "mi": 24.3,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga Springs",
+     "mi": 41.0,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "338",
+   "origin": "Speculator",
+   "destination": "Fonda, N. Y.",
+   "total_mi": 52.8,
+   "reverse_route": "328",
+   "surface": "Via Rudeston, Green Lake and Johnstown. State macadam to Rudeston, then gravel to Green Lake; balance state macadam. A picturesque trip thru wooded country, passing numerous lakes. Route 332 offers a good option via Sacandaga.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Speculator",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Pleasant",
+     "mi": 3.3,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Rudeston",
+     "mi": 8.8,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Spy Lake",
+     "mi": 11.3,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Outlet",
+     "mi": 13.0,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Arietta",
+     "mi": 24.9,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Lake",
+     "mi": 29.5,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Green Lake",
+     "mi": 31.4,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Wheelerville",
+     "mi": 33.3,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Garoga Lake",
+     "mi": 34.4,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Newkirk",
+     "mi": 37.1,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Johnstown",
+     "mi": 48.5,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Fonda",
+     "mi": 52.8,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
