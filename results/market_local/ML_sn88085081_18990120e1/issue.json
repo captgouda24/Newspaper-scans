@@ -1,0 +1,87 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88085081_18990120e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.447,
+    0.62,
+    0.573,
+    0.738
+   ],
+   "distant": false,
+   "heading": "FUEL / LIVING",
+   "market_place": "Shelton",
+   "date_text": null,
+   "source_text": null,
+   "note": "Running text in a cost-of-living article on Mason Co.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Fir wood",
+     "grade_text": null,
+     "price_text": "90 cents to $1.",
+     "per_text": "per rick (half cord) delivered",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Best flour",
+     "grade_text": null,
+     "price_text": "90 cents to $1.",
+     "per_text": "per sack",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "15 to 30 cents",
+     "per_text": "according to season",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "15 to 30 cents",
+     "per_text": "according to season",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes and other vegetables",
+     "grade_text": null,
+     "price_text": "25 to 50 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Shelton",
+    "state": "WA",
+    "lat": 47.21333,
+    "lon": -123.1060853,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only image 2 has prices, in running text of a cost-of-living article. Rents ($5 to $10 per month, $8 to $10 for a comfortable dwelling) and land prices ($1 to $5 per acre) are not market prices and were skipped. Image 1 has a state output valuation list, which is not a market report."
+}
