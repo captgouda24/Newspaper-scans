@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84020750_18550721e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6585,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7428,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7632,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7157,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18550721_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.618,
+    0.658,
+    0.803,
+    0.773
+   ],
+   "ocr_hint": ". HAY, N. C. 1 25 C 00\nWOOL, per lb. 12 13\n, TALLOW, fer lb. 124 00\n!e at\n' BEEF on the hoof, per lb . 7 , 74\nBEEF, by the quarter or side, per lb. 7 8\nPORK, pe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020750_18550721_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.662,
+    0.521,
+    0.828,
+    0.622
+   ],
+   "ocr_hint": "Corn. 1 30 (it, 0 00 juir\nWheat, O OO (ay 0 00\nOats, 70 tW 00\nl'eas, 1 10 (V 1 25\nRye, 1 00 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00651,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
