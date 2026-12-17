@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn93060356_19160217e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE, needs re-read: no flagged regions on pages 1-2 (Finnish-language paper, Haiku screen found no local market pages). Pages 3 and 4 have no OCR and need overviews (rule 4), but the overview fetch could not run: Bash was denied in this session and no pre-fetched overview images were found in the work dir. Pages 3-4 were not looked at; the empty reports list does not mean the issue has no market report."
+}
