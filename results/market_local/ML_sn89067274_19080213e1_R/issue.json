@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19080213e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image fetch FAILED: the page 4 zoom (sn89067274_19080213_e1_s04, box 0.032 0.755 0.202 1.0) returned HTTP 404 for the IIIF info.json, so the region was not seen. The page 4 iiif_base uses a different reel path (1904071901:0724) from pages 1-3 (1904071501), which may be wrong. Judging from the OCR hint only ('Butter 151.16; eggs 110.C1; Fruit and Vegetable ...; Meat and lard 18.10; Chickens ...'), it looks like food-cost statistics, not a market report, but this is not verified. Needs a re-read once the image is available."
+}
