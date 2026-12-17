@@ -1,0 +1,167 @@
+{
+ "issue": "ML_sn88077573_19070716e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3154,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1822,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3222,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3352,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3038,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4462,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4706,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3493,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "sn88077573_19070716_e1_s07",
+    "box": [
+     0.543,
+     0.479,
+     0.685,
+     0.649
+    ],
+    "ocr_hint": "ICast Buffalo. N. Y.. July 10. Cat Cattle -\ntle Cattle Receipts 250, slow and easy.\nVeal caIves--ItereIptK 100, slow nnd\nquill tor lower. Top veals, 7.75 Q 8;\nc",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.01208,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
