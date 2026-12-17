@@ -1,0 +1,25 @@
+{
+ "task_id": "CC_0016_00099",
+ "type": "coop_cards",
+ "who": "coop-cards e2e test (Claude Sonnet)",
+ "claimed_at": "2026-12-17T02:21:01.882890+00:00",
+ "done_at": "2026-12-17T02:25:43.550906+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "machine": "m-51d099fb4e0a",
+ "main_commit": "2b609d5cf9fc5da6a81207076068cb39ff5f92d1",
+ "code_changes": [
+  "scripts/coops/coop_tasks.py",
+  "scripts/tests/test_coop_cards.py",
+  "work/types/coop_cards.md"
+ ],
+ "items": 12,
+ "tokens": 0,
+ "notes": "end-to-end test of the new coop_cards type (single-shot sonnet medium); skipped-frame bug found and fixed",
+ "limits": {
+  "at": "2026-12-17T02:25:47.916655+00:00",
+  "seven_day": {
+   "used_pct": 53.0,
+   "resets_at": "2026-12-18T14:00:00+00:00"
+  }
+ }
+}
