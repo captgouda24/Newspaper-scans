@@ -1,0 +1,76 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027238_18660620e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.71,
+    0.052,
+    0.83,
+    0.093
+   ],
+   "distant": false,
+   "heading": "Weather, Markets, &c.",
+   "market_place": "McGregor",
+   "date_text": "To-day",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.55 to $1.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mcgregor",
+    "state": "IA",
+    "lat": 43.01841,
+    "lon": -91.182531,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.71,
+    0.052,
+    0.83,
+    0.093
+   ],
+   "distant": true,
+   "heading": "Weather, Markets, &c.",
+   "market_place": "Milwaukee",
+   "date_text": "To-day",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 165.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "The only market item is a short paragraph in \"Weather, Markets, &c.\" It gives Milwaukee wheat at $1.88 to $2.00 (noted only as a distant exchange) and McGregor wheat at $1.55 to $1.80. It also mentions gold at 1.50¾ in New York, which I did not record as a separate report."
+}

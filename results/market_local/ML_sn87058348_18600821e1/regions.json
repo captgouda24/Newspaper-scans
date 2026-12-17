@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn87058348_18600821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7028,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.495,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6118,
+   "ocr_real_words": 0.521,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.498,
+   "ocr_q": 0.519,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6563,
+   "ocr_real_words": 0.668,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.484,
+   "ocr_q": 0.662,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6676,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.515,
+   "ocr_q": 0.64,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5646,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.267,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6171,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058348_18600821_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  5
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00909,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

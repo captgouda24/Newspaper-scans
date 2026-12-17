@@ -1,0 +1,69 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064305_19130717e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.47,
+    0.14,
+    0.6,
+    0.22
+   ],
+   "distant": false,
+   "heading": "Flour prices (Burris Bros. Ltd.)",
+   "market_place": "Franklinton",
+   "date_text": null,
+   "source_text": null,
+   "note": "Burris Bros. Ltd. Flour prices in a local item",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Royal Flour",
+     "grade_text": null,
+     "price_text": "$6.25",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Self Rising Flour",
+     "grade_text": null,
+     "price_text": "$6.75",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White Rose Flour",
+     "grade_text": null,
+     "price_text": "$5.75",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Franklinton",
+    "state": "LA",
+    "lat": 30.845394,
+    "lon": -90.154549,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Other flour price/produce items on the left page columns (e.g. \"Flour—10c less on the bbl\", \"Fruit jars... prices per dozen, eggs per dozen\") appear in columns outside the supplied images (x<0.43) and could not be transcribed."
+}
