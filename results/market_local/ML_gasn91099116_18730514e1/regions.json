@@ -1,0 +1,144 @@
+{
+ "issue": "ML_gasn91099116_18730514e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6613,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7171,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5568,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3850,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn91099116_18730514_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.415,
+    0.324,
+    0.573,
+    0.414
+   ],
+   "ocr_hint": "Calhoun Prices Current.\nCORRECTED WEEKLY BY BOAZ & BARRETT. year.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn91099116_18730514_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.422,
+    0.572,
+    0.552,
+    0.678
+   ],
+   "ocr_hint": "Atlanta Prices Current.\nAmLAN1 A, Ga., March 28, 1878.\nYellow, per bu. 75@80",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn91099116_18730514_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.641,
+    0.844,
+    0.774
+   ],
+   "ocr_hint": "Produce and Commission Merchants,\nNashville, = 2\nyr JAMES R. WYLIE, : cine\na\nWHOLESALE GROCER AND\nthe COMMISSION MERCHANT, medicines,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn91099116",
+  "source_title_id": "sn91099116",
+  "source_title": "Calhoun weekly times.",
+  "town": "Calhoun",
+  "state": "Georgia",
+  "source_issue": "Pga_sn91099116e1_18730514",
+  "source_shard": "20261216-050948_00226",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_calweeklytimes_ver01%2Fdata%2Fsn91099116%2F11003665%2F1873051401%2F0379.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn91099116",
+  "county": "Gordon",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn91099116/1873-05-14/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00255,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
