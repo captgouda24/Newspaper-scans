@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn88077272_18770208e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9540,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877020801:0398"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8091,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877020801:0399"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8617,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877020801:0400"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 8048,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877020801:0401"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18770208_e1_s04",
+    "box": [
+     0.598,
+     0.515,
+     0.731,
+     0.924
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI Flour OnntHnn nnn .. 1\nMvwm . xauk. fanu mi: mm. mi aiijAK . hnii\nIS 8697 10; spring, $6 s07 28: extra. K M a'\nsuperfine, So 756. Rye fl",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00635,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
