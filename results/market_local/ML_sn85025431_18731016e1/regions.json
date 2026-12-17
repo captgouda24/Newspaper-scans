@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn85025431_18731016e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11280,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873101601:0411"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11566,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873101601:0412"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4385,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873101601:0413"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3765,
+   "ocr_real_words": 0.497,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.447,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873101601:0414"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6820,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.127,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873101601:0415"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10435,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873101601:0416"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025431_18731016_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.063,
+    0.363,
+    0.147,
+    0.47
+   ],
+   "ocr_hint": "Produce Dealer,\nGALLOWAY,\nAUSTIN, MINN.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00844,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "issue": "ML_gasn91099152_18721113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10222,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9576,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8996,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9641,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn91099152_18721113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.291,
+    0.627,
+    0.499,
+    0.726
+   ],
+   "ocr_hint": "Markets by Telegraph.\nber 8.\u2014Comranatiy Cor- Silver Tipped\nst STH, Exports",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn91099152_18721113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.826,
+    0.676,
+    0.953,
+    0.817
+   ],
+   "ocr_hint": "SAVANNAH MARKET\n2413 b. thiculders 99\u00a2@9 Clear side\nBAGGING AND KOPE\u2014per B, Gunny 161417...\n\u2018Hemp OY @1034 @usz.\nIRON TIEB\u2014ver B.S \u2018Goshen $095, Western 18\nQOFF",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn91099152_18721113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.828,
+    0.481,
+    0.955,
+    0.624
+   ],
+   "ocr_hint": "COUNTRY PRODUCE-fggs \u00a5ig#se per_coxen\nChickens 10@20 Sweet potatoes $..GS.-..\njer bale). \u201crian potatoes #0 O0G... par\nCHARLESTON MARKET.\nWholesale Grocers, Char",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn91099152",
+  "source_title_id": "sn91099152",
+  "source_title": "Southern Christian advocate.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn91099152e1_18721113",
+  "source_shard": "20261216-043857_00224",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_southchristadv02_ver01%2Fdata%2Fsn91099152%2F19910456%2F1872111301%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn91099152",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn91099152/1872-11-13/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
