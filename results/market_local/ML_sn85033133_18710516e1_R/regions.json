@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85033133_18710516e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7853,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159373:1871051601:0279"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8418,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159373:1871051601:0280"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7470,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159373:1871051601:0281"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7214,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159373:1871051601:0282"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033133_18710516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.29,
+    0.017,
+    0.407,
+    0.343
+   ],
+   "ocr_hint": "BOSCOBEL MARKET\nWheat, bnehsl 1 00(g) 110\nFloor, cwt 320\nCom, s bushel 60\nOaU, $ bushel 40\nRye, t\u00a3t bu 60\nBarley, No. 1. ft bo 60(4:66\nPotatoes, ~fH bu 60frv60\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.0062,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
