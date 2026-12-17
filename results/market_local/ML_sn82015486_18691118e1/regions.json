@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn82015486_18691118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7366,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6570,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5687,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5559,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015486_18691118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.56,
+    0.791,
+    0.821,
+    0.95
+   ],
+   "ocr_hint": "Corn, 3035 4950 7893\nOats. 25-i0 35 4Rffl49\nBArley\", 65l 751 00 63(3125\nPoUtoes, . 20 25Q30 2545\nFlour, ?100 300(34.00 2.754J25 200f?3 75\nBacon, ) 6 , 1gi9 164'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00483,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

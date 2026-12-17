@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85033622_18620618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4957,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4707,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3518,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4972,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033622_18620618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.358,
+    0.042,
+    0.511,
+    0.215
+   ],
+   "ocr_hint": "Flour, -ft bbl., 5 00fo5 25\nCom, 1 bush....... (.4 40\nOats, \" bush 25 (Vt) 30\nBuckwheat Flour, cwt.,.:. ZOO\nCorn Meal, $1 cwt., 1 00(3)1 25\nPotatoes, M tiush.,\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033622_18620618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.506,
+    0.849,
+    0.803,
+    0.946
+   ],
+   "ocr_hint": "Produce.\nWILLIAM WALLACE. Packinir which is offered cheaD for ciinli. nt the",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00531,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
