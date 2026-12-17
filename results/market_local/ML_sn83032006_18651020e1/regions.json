@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83032006_18651020e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8118,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7816,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7970,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.127,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7539,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032006_18651020_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.412,
+    0.272,
+    0.56,
+    0.419
+   ],
+   "ocr_hint": "BEDFORD MARKET.\n[COGRECTBD WEF.ELT.]\nFlour $10.00a10.50 Coffee 40\nWheat 1.75 Sugar 18a25\nCorn 70 Hams 25a30\nRye 80 Shoulder - 20\nOats 40 Sides 20\nFlaxseed 2.00 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
