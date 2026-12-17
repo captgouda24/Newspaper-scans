@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84028820_18580218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7556,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7463,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8240,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6645,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028820_18580218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.294,
+    0.87,
+    0.446,
+    1
+   ],
+   "ocr_hint": "Millersburg Market.\nMILLERSBURG, Feb. 18, 1858.\nFlour..... g4,f5,50 Cloverseed f4,00\nBuckwheat flour fl, 00 Flaxseed 75\nRyeflourcwt $1.U0 Timo'ydo $1,75$2,00\nWh",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028820_18580218_e1_s03",
+    "box": [
+     0.426,
+     0.014,
+     0.573,
+     0.279
+    ],
+    "ocr_hint": "Cleveland Markets.\nCLEVELAND, Feb. 15, 1858.\nFlour $4 for common, extra $4,50.\nWheat 77--85. r Corn,. 44. Oats 28\n30. Rye, 50. - Hay 810 per ton\nDressed Hogs $5",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00588,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
