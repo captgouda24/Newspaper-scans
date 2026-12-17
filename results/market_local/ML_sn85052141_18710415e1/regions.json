@@ -1,0 +1,142 @@
+{
+ "issue": "ML_sn85052141_18710415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7345,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871041501:0257"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5741,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871041501:0258"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8700,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871041501:0259"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8756,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871041501:0261"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6238,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871041501:0260"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85052141_18710415_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.376,
+    0.629,
+    0.5,
+    0.795
+   ],
+   "ocr_hint": "family Sti 8oaG 50. Wheat steady and in\nmoderate demand; red ?1 \"7al t-'O. Corn\ndnll and unchanged, 67o. Lard dull and un unsettled, -\nsettled, unsettled, nomin",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85052141_18710415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 4,
+  "regions_added": 1,
+  "cost_usd": 0.00724,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
