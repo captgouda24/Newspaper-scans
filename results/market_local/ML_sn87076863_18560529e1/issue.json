@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076863_18560529e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: the zoom fetch for the flagged p4 region (sn87076863_18560529_e1_s04, box 0.193,0.71,0.335,0.884) failed again with repeated HTTP 429 (Too Many Requests) from loc.gov, so no image was opened and pages_checked is empty. An earlier reading listed a possible buying notice on p4 (approx. bbox 0.01,0.92,0.185,0.97), 'Butter! Butter!!' by GILLETT & WIGTON, No. 2 Brick Corner, quoted as 'now paying sixteen cents a pound for fresh Butter', but with no rows. It was removed here: it can't be checked against the scan, and rows must not be added without seeing it. Needs a re-read of p4 (the flagged region and the butter notice) once loc.gov stops rate-limiting."
+}
