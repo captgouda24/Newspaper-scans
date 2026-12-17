@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn86083363_18520519e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10739,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86083363:00415668831:1852051901:0162"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12087,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86083363:00415668831:1852051901:0163"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11716,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86083363:00415668831:1852051901:0164"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12983,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86083363:00415668831:1852051901:0165"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86083363_18520519_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.149,
+    0.397,
+    0.391,
+    0.56
+   ],
+   "ocr_hint": "OATS, 2Gi27c do pink, root \u2022\u2022nly Winter s|erm oil\nBARLF.Y, dull\nPORK,\u2014mess, $16 25a16 50 do sars.i(iarilla, Hondu's do\nprime, 13 75 Salts, Epsom Vials of all ki",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86083363_18520519_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.15,
+    0.242,
+    0.389,
+    0.344
+   ],
+   "ocr_hint": "week Beans, \u00a3-*'2 50c Herb, catnip do blue, 4 oz.\nWheat, fall, flOofiV: Butter, ISaQOc do horehoitmi Pearl pow'd or alabaster\nData, 15.i I Ik Candies, Sperm, Uk",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00531,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

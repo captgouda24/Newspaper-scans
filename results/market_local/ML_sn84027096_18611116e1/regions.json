@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84027096_18611116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7807,
+   "ocr_real_words": 0.731,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6426,
+   "ocr_real_words": 0.622,
+   "ocr_clean": 0.843,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.535,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5744,
+   "ocr_real_words": 0.553,
+   "ocr_clean": 0.808,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.457,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4405,
+   "ocr_real_words": 0.63,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.565,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027096_18611116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.038,
+    0.35,
+    0.39,
+    0.516
+   ],
+   "ocr_hint": "anethtr column. It is carefully corrected\nevery week nnd give, a true report or tbe wb.eti divides St. 11-lena Island fi oinihej lcmbk#.\ncondition uf tbe market",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00376,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
