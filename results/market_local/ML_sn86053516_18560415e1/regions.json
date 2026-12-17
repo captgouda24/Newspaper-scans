@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn86053516_18560415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12322,
+   "ocr_real_words": 0.621,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.567,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10491,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10467,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12731,
+   "ocr_real_words": 0.69,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.639,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86053516_18560415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.309,
+    0.33,
+    0.445,
+    0.474
+   ],
+   "ocr_hint": "SALT By thebbl., per bushel, . . 45\n\" Sack, coarse, f 1 60\n\" \" fine, 1.91)\nFLOUR B M . f67\n\" Sack, per cwt , . . . i2.503.60\nGRAIN\" Wheat, per bush , . . 80cfl.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00704,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
