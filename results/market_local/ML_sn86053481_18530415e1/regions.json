@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn86053481_18530415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6192,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7327,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 7276,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6958,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86053481_18530415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.544,
+    0.657,
+    0.924
+   ],
+   "ocr_hint": "FLAXSEED, bu. (o, 00 White Coffee... do... 910\nGRAIN: SALT:\nWheat, y, bushel, 70fo00King?. bushel, 60\nCorn, do 3035-Liverpool, ff) ?ack,$2 621\ntats, do 2025SOAP",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn86053481_18530415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.502,
+    0.345,
+    0.658,
+    0.492
+   ],
+   "ocr_hint": "LOUnOX PRODUCE MARKET.\nAPPLES: 'Rolled, 3i5\nGreen, bushel, 75 SO Hoop 6(a,0\nDried, pealed C080 Nail Rod 6ifcg7\nunpealed....2530 Pig Metal, f) ton,$20(5,-0Q\nBUTT",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86053481_18530415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.048,
+    0.8,
+    0.294
+   ],
+   "ocr_hint": "Wheat, white,. I 00 25\ndo red, it 0 00\nOats, 35 3 40\nRye, 65 75 AUGUSTA PRICES CURRENT.\nArticle Wholesale. Retail.\nShoulders, (9\nHides.\nHoe Round, 8 9\nCountry,.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00273,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

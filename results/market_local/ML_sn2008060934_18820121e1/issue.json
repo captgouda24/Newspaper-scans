@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn2008060934_18820121e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.48,
+    0.8,
+    0.62,
+    0.83
+   ],
+   "distant": false,
+   "heading": "Wheat Market,",
+   "market_place": "Stephens City",
+   "date_text": "As quoted by A. Shannon, delivered at the Depot",
+   "source_text": "A. Shannon",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 1",
+     "price_text": "$1.30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "$1.2?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Stephens City",
+    "state": "VA",
+    "lat": 39.084183,
+    "lon": -78.217387,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The No. 2 price is cut off at the column edge, so its last digit is unreadable."
+}
