@@ -1,0 +1,207 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1908_vol_2_n0591",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1908_vol_2",
+ "title": "Official Automobile Blue Book 1908, vol. 2",
+ "year": 1908,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  591,
+  592,
+  593,
+  594,
+  595,
+  596
+ ],
+ "extra_leaves": [
+  597,
+  598,
+  599
+ ],
+ "none_found": false,
+ "notes": "Route 4 is headed 'Two Routes' with no overall total. Only the first alternative (via Epsom, Barrington and Dover, 48 miles, page 6) is listed, so Route 4 appears once. The second alternative (via Raymond and Exeter, 55 miles) is printed on page 7, an extra page, and is not listed. The Meredith to Plymouth connection has no printed total.",
+ "routes": [
+  {
+   "route": "",
+   "origin": "Meredith",
+   "destination": "Plymouth",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Connecting Route No. 2 (at Meredith) with Route No. 1 (at Plymouth) making the two interchangeable between these points; map page 586.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Meredith",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 592,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 16.0,
+     "page": 2,
+     "leaf": 592,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 22.0,
+     "page": 3,
+     "leaf": 593,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "3",
+   "origin": "Concord, N. H.",
+   "destination": "Lowell, Mass.",
+   "total_mi": 51.5,
+   "reverse_route": "",
+   "surface": "This route—following the valley of the Merrimack River practically all the way—is the central and in some respects the best natural thorofare from central New Hampshire to Lowell and points beyond, either in eastern or central Massachusetts.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Concord",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 593,
+     "printed_page": null
+    },
+    {
+     "name": "Pembroke",
+     "mi": 6.1,
+     "page": 3,
+     "leaf": 593,
+     "printed_page": null
+    },
+    {
+     "name": "Suncook",
+     "mi": 7.2,
+     "page": 3,
+     "leaf": 593,
+     "printed_page": null
+    },
+    {
+     "name": "Hooksett",
+     "mi": 10.5,
+     "page": 4,
+     "leaf": 594,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 19.1,
+     "page": 4,
+     "leaf": 594,
+     "printed_page": null
+    },
+    {
+     "name": "Merrimack",
+     "mi": 27.5,
+     "page": 4,
+     "leaf": 594,
+     "printed_page": null
+    },
+    {
+     "name": "Thornton's Ferry",
+     "mi": 31.1,
+     "page": 5,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Nashua",
+     "mi": 37.0,
+     "page": 5,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Tyngsboro",
+     "mi": 43.6,
+     "page": 5,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 51.5,
+     "page": 6,
+     "leaf": 596,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "4",
+   "origin": "Concord, N. H.",
+   "destination": "Portsmouth, N. H.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "These routes are fragmentary and need verification; the Blue Book includes them as a general guide for tourists desiring to make either run.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Concord",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Chicester",
+     "mi": null,
+     "page": 6,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Epsom",
+     "mi": 10.0,
+     "page": 6,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood Center",
+     "mi": 16.0,
+     "page": 6,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "West Barrington",
+     "mi": 22.0,
+     "page": 6,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Barrington",
+     "mi": 27.0,
+     "page": 6,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 35.0,
+     "page": 6,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth",
+     "mi": 48.0,
+     "page": 6,
+     "leaf": 596,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

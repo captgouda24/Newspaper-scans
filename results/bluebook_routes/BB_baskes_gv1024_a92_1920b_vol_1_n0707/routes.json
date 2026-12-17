@@ -1,0 +1,537 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1920b_vol_1_n0707",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1920b_vol_1",
+ "title": "Official Automobile Blue Book 1920, vol. 1",
+ "year": 1920,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  707,
+  708,
+  709,
+  710,
+  711,
+  712
+ ],
+ "extra_leaves": [
+  713,
+  714,
+  715
+ ],
+ "none_found": false,
+ "notes": "Route 585 continues past the given pages to Albany. Note (c) header says mileage 66.9 but its first entry is printed 66.6.",
+ "routes": [
+  {
+   "route": "579",
+   "origin": "Utica, N. Y.",
+   "destination": "Old Forge and Inlet, N. Y.",
+   "total_mi": 68.5,
+   "reverse_route": "580",
+   "surface": "Via Alder Creek, Old Forge and Eagle Bay, with connection to Big Moose lake, Raquette lake and Seventh lake in Notes (a), (b) and (c). State road to Old Forge; balance gravel. A delightful trip, with excellent views of woods and lakes.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Alder Creek",
+     "mi": 29.5,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Forestport",
+     "mi": 31.4,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Otter Lake",
+     "mi": 44.3,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "McKeever",
+     "mi": 46.0,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Thendara",
+     "mi": 55.0,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Old Forge",
+     "mi": 56.9,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Bay",
+     "mi": 66.3,
+     "page": 2,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "Inlet",
+     "mi": 68.5,
+     "page": 2,
+     "leaf": 708,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "579a",
+   "origin": "Mileage 66.1",
+   "destination": "Big Moose, N. Y.",
+   "total_mi": 5.9,
+   "reverse_route": "",
+   "surface": "Gravel winding through woods.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 66.1",
+     "mi": 0.0,
+     "page": 2,
+     "note": "start point",
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "Big Moose",
+     "mi": 5.9,
+     "page": 2,
+     "printed_mi": 72.0,
+     "note": "rebased",
+     "leaf": 708,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "579b",
+   "origin": "Inlet",
+   "destination": "Seventh Lake, N. Y.",
+   "total_mi": 2.1,
+   "reverse_route": "",
+   "surface": "Gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Inlet",
+     "mi": 0.0,
+     "page": 3,
+     "note": "start point",
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Seventh Lake",
+     "mi": 2.1,
+     "page": 3,
+     "printed_mi": 70.6,
+     "note": "rebased",
+     "leaf": 709,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "579c",
+   "origin": "Mileage 66.9",
+   "destination": "Raquette Lake, N. Y.",
+   "total_mi": 8.9,
+   "reverse_route": "",
+   "surface": "At Raquette Lake boat may be taken to Deerland or Blue Mountain Lake, connecting at the latter point with Route 384 to Chestertown.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 66.9",
+     "mi": 0.0,
+     "page": 3,
+     "note": "start point",
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Raquette Lake",
+     "mi": 8.9,
+     "page": 3,
+     "printed_mi": 75.5,
+     "note": "rebased",
+     "leaf": 709,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "580",
+   "origin": "Inlet",
+   "destination": "Utica, N. Y.",
+   "total_mi": 68.5,
+   "reverse_route": "579",
+   "surface": "Via Eagle Bay, Old Forge and Alder Creek. Gravel to Old Forge, balance State road. A delightful trip, with excellent scenery of woods and lakes.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Inlet",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Bay",
+     "mi": 2.2,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Old Forge",
+     "mi": 11.6,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Thendara",
+     "mi": 13.5,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "McKeever",
+     "mi": 22.5,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Otter Lake",
+     "mi": 24.2,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Forestport",
+     "mi": 37.1,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Alder Creek",
+     "mi": 38.8,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 68.5,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "581",
+   "origin": "Utica, N. Y.",
+   "destination": "Antwerp, N. Y.",
+   "total_mi": 91.2,
+   "reverse_route": "476",
+   "surface": "Via Barneveld, Lowville and Carthage. All macadam to 4 miles beyond Carthage, balance dirt. Route 576 to Watertown, combined with Route 512 to Antwerp, offers a longer but better option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Lowville",
+     "mi": 59.4,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Denmark",
+     "mi": 68.5,
+     "page": 4,
+     "printed_mi": 9.1,
+     "note": "reset",
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Deer River",
+     "mi": 70.7,
+     "page": 4,
+     "printed_mi": 11.3,
+     "note": "reset",
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "West Carthage",
+     "mi": 73.6,
+     "page": 4,
+     "printed_mi": 14.2,
+     "note": "reset",
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Carthage",
+     "mi": 74.6,
+     "page": 4,
+     "printed_mi": 15.2,
+     "note": "reset",
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "North Wilna",
+     "mi": 83.5,
+     "page": 4,
+     "printed_mi": 24.1,
+     "note": "reset",
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Antwerp",
+     "mi": 91.2,
+     "page": 4,
+     "printed_mi": 31.8,
+     "note": "reset",
+     "leaf": 710,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "583",
+   "origin": "Utica, N. Y.",
+   "destination": "Lake Pleasant and Speculator, N. Y.",
+   "total_mi": 66.5,
+   "reverse_route": "330",
+   "surface": "Via Deerfield, Barneveld, Prospect, Noblesboro and Lake Pleasant. About one-half macadam roads; balance dirt and gravel. Thru a hilly farming country to Barneveld; then thru a sparsely settled wooded country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 1.4,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "South Trenton",
+     "mi": 9.5,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Barneveld",
+     "mi": 13.6,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect",
+     "mi": 16.9,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Noblesboro",
+     "mi": 35.5,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Morehouseville",
+     "mi": 40.2,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Hoffmeister",
+     "mi": 43.2,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Piseco",
+     "mi": 55.4,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Pleasant",
+     "mi": 63.2,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Speculator",
+     "mi": 66.5,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "585",
+   "origin": "Utica, N. Y.",
+   "destination": "Albany, N. Y.",
+   "total_mi": 94.3,
+   "reverse_route": "324",
+   "surface": "Via Deerfield, Herkimer, Little Falls, Amsterdam and Schenectady. Macadam with a few stretches of brick.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 1.4,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Herkimer",
+     "mi": 15.5,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Little Falls",
+     "mi": 22.5,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johnsville",
+     "mi": 32.7,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Nelliston",
+     "mi": 38.7,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Palatine Bridge",
+     "mi": 41.5,
+     "page": 7,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Fonda",
+     "mi": 53.0,
+     "page": 7,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Tribes Hill",
+     "mi": 58.4,
+     "page": 7,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Johnson",
+     "mi": 60.9,
+     "page": 7,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 63.6,
+     "page": 7,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Crainesville",
+     "mi": 66.8,
+     "page": 7,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Hoffmans",
+     "mi": 70.1,
+     "page": 7,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Scotia",
+     "mi": 78.0,
+     "page": 7,
+     "leaf": 713,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
