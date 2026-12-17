@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn87075001_18701021e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12028,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1870102101:0018"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6639,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1870102101:0019"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4511,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.121,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1870102101:0020"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11884,
+   "ocr_real_words": 0.594,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.548,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1870102101:0021"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87075001_18701021_e1_s04",
+    "box": [
+     0.282,
+     0.148,
+     0.407,
+     0.276
+    ],
+    "ocr_hint": "MARKETS.\nNEW YORK.\nfiorCiiTti-Fir lo Prime... !S 00 fitlS 00\nllXili Irfvo . 9 KO (m Ml\nshsip Firl3 rruua...,.... oo a to\nOurruNMiflillinir ......... 16',' lo\nFl",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00613,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
