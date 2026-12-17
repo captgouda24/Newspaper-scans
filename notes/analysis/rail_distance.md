@@ -1,4 +1,53 @@
-# Farm prices and distance along the railroad: descriptive regressions (2026-12-11)
+# Farm prices and distance along the railroad: descriptive regressions
+
+## Rerun on the 2026-12-16 dataset (2026-12-17)
+
+Everything below section "Short version" of the original note (2026-12-11) is kept for the record. The outputs in
+`output/rail_distance/` and `data/rail_distance/town_rail_dist.csv.gz` are now the rerun. Nothing in the scripts changed.
+
+- **Data.** Dataset `2026-12-16+main.0608525c4b+queue.683e5c8bda`. Rail distances for 2,117 papers (was 753). Buy panel:
+  942 towns, 118,708 town-product-months (was 446 and 75,193). West of Chicago: 237 towns (was 140), 89 of them in
+  Nebraska; the new towns come from more issues read and from the state portals (Nebraska Advantage/UNL, GA, OK, TX, SC).
+- **Not a location fix.** The old regressions already used every paper's own coordinates; only 4 of the old 446 towns
+  moved more than 10 km under the new paper-county link (`data/link/paper_county_year.csv.gz`).
+- **Soil controls did not grow.** `data/gaez/link/lccn_year_measures.csv.gz` still covers the 341-paper link, so the
+  soil specifications (`e_gaez_*`) have 99 western towns (was 91). They need the soil measures rebuilt on the new link.
+
+Per 100 rail miles to Chicago, coef ×100 (SE), commodity × year-month FE; west of Chicago unless noted:
+
+| | old (12-11) | rerun (12-17) | rerun, no Nebraska |
+|---|---|---|---|
+| pooled, 8 goods | −0.90 (0.60), 140 towns | **−1.68 (0.54)**, 237 | −1.00 (0.53), 148 |
+| pooled, gap to Chicago/NY | −1.27 (0.56) | −1.71 (0.51) | |
+| export goods / local goods | −1.14 (0.80) / −0.30 (0.70) | **−2.08 (0.72)** / −0.71 (0.55) | |
+| pooled, + state FE | +0.24 (1.15) | +0.67 (0.86) | |
+| wheat | −1.66 (0.60), 125 towns | **−2.60 (0.54)**, 218 | −1.32 (0.70), 132 |
+| wheat, + state FE | −3.12 (0.63) | −2.64 (0.45) | −2.76 (0.75) |
+| wheat 1880s | −4.61 (0.71) | −4.57 (0.62) | −3.70 (0.76) |
+| wheat 1890s | −3.12 (0.90) | −3.85 (0.72) | −2.28 (0.92) |
+| wheat 1900s | −1.69 (0.65) | −2.39 (0.62) | −0.87 (0.86) |
+| wheat 1910–22 | −0.45 (0.61) | **−1.76 (0.53)** | −0.26 (0.55) |
+| corn | −2.06 (1.43) | −3.46 (1.30) | |
+| rail and straight-line together (rail / crow) | −1.16 (5.63) / +0.30 (6.20) | −4.62 (2.32) / +3.39 (2.47) | |
+| all US, rail miles to New York | −1.58 (0.20), 429 towns | −1.46 (0.18), 920 towns | |
+
+What changed:
+- **The gradient is steeper and now significant when pooled.** The export/local split is clearer (−2.1 vs −0.7).
+- **"Gone by the 1910s" no longer holds in the full sample, but that is Nebraska.** Without Nebraska the 1910s wheat
+  gradient is still zero (−0.26, SE 0.55) and the 1900s is −0.87 (0.86). Nebraska towns keep a steep gradient into the
+  1910s. The Nebraska-heavy sample is the thing to report with and without.
+- **Within-state wheat gradient is stable** (−2.6 to −2.8 with state FE, with or without Nebraska): it is not a
+  between-state artifact.
+- **State FE still kill the pooled gradient** (+0.67, SE 0.86); corn and oats still turn positive within state.
+- **Rail vs straight-line: a hint, not a result.** With both in, rail is −4.6 (2.3) and straight-line +3.4 (2.5).
+  Correlation across towns is still about 0.99, so this rests on circuity alone.
+- East of Chicago barely changed (64 → 68 towns).
+
+Reproduce: the four commands in "Reproduce" below, with `prices.parquet` and `papers.parquet` from HF
+`market_local/dataset/latest/` (version above) and `lccns.csv` = every lccn with a home-tier quote of the eight
+products (2,117). `output/rail_distance/tools/make_tables.py results.csv tables.md` writes the tables.
+
+## Original note (2026-12-11)
 
 Branch `claude/rail-distance-regs`. Descriptive only: nothing here is causal, and the land-fertility instrument the
 owner wants is not built yet (section 7 lists what it has to deal with).

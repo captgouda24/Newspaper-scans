@@ -656,8 +656,8 @@ card was not updated (add-only upload); `data/HF_DATASET_CARD.md` on this branch
 
 | File | Size | SHA-256 / checksum | Source / how produced | Branch |
 |---|---|---|---|---|
-| `data/rail_distance/town_rail_dist.csv.gz` | 1.9M | `2f394b39e849b7de` | Rail network miles (Atack lines open that year, 1911 network after 1911) from 753 price papers (lccn) to Chicago, Kansas City, Omaha, St. Louis, Minneapolis, Milwaukee, Toledo, Detroit, Cincinnati, Buffalo, New York; straight-line miles; wagon miles to the nearest open line; 1870–1911; `scripts/rail/rail_network_distance.py`; notes/analysis/rail_distance.md | claude/rail-distance-regs |
-| `output/rail_distance/panel_buy.parquet`, `panel_sell.parquet` | 1.1M / 0.2M | `25f2ffb803edd100` / `6eae779a94dec866` | Town × product × month median log farm prices (dataset 2026-12-11+main.8d1fed89fa+queue.fff0e9397e, home tier, 8 products) with rail distances, Chicago/NY benchmark, soils; `scripts/rail/rail_distance_panel.py` | claude/rail-distance-regs |
+| `data/rail_distance/town_rail_dist.csv.gz` | 4.4M | `664d2a35a04b46ff` | Rail network miles (Atack lines open that year, 1911 network after 1911) from 2,117 price papers (lccn; every paper with a home-tier quote of the 8 products in dataset 2026-12-16) to Chicago, Kansas City, Omaha, St. Louis, Minneapolis, Milwaukee, Toledo, Detroit, Cincinnati, Buffalo, New York; straight-line miles; wagon miles to the nearest open line; 1870–1911; `scripts/rail/rail_network_distance.py`; notes/analysis/rail_distance.md. Rerun 2026-12-17 (was 753 papers) | main |
+| `output/rail_distance/panel_buy.parquet`, `panel_sell.parquet` | 1.8M / 0.3M | `ee741de7e1033ca2` / `3c02a7719daa8b06` | Town × product × month median log farm prices (dataset 2026-12-16+main.0608525c4b+queue.683e5c8bda, home tier, 8 products) with rail distances, Chicago/NY benchmark, soils; `scripts/rail/rail_distance_panel.py`. Rerun 2026-12-17 | main |
 
 ### From branch `claude/weekly-portals`
 
