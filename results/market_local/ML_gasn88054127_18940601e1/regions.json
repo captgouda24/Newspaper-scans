@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn88054127_18940601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5882,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2898,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2895,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7574,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn88054127_18940601_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.184,
+    0.848,
+    0.5,
+    0.98
+   ],
+   "ocr_hint": "20nea ye 1 poultry ya the tariff\nIrish potatoes, et chickens, 10a12%4. per Ica$1\n$1,400.50, Cabi xe, Ial4e, Grapes, Malaga, olution offered\n106. brand average: ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn88054127",
+  "source_title_id": "sn88054127",
+  "source_title": "The Cleveland progress.",
+  "town": "Cleveland",
+  "state": "Georgia",
+  "source_issue": "Pga_sn88054127e1_18940601",
+  "source_shard": "20261217-011036_00312",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cpr1894_ver02%2Fdata%2Fcpr1894_1894-06-01_1%2F0001.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn88054127",
+  "county": "White",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn88054127/1894-06-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00189,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
