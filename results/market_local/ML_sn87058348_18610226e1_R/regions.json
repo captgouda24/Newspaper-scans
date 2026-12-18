@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn87058348_18610226e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5446,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6956,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4888,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6866,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058348_18610226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.176,
+    0.094,
+    0.354,
+    0.199
+   ],
+   "ocr_hint": "Wheat Is selling here \u00a3t 68 cents, Corn NOTICE\n16 cents, Oats 13 cents, Pork #4,00\u00ae\n04,50, Butter 10 cents, Eggs 10 cents,\nTimothy Seed $1,50@1,75.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00456,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
