@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn83032058_18720621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11690,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028721:1872062101:0303"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9649,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028721:1872062101:0304"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8706,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028721:1872062101:0305"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12257,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028721:1872062101:0306"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032058_18720621_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.525,
+    0.205,
+    0.642,
+    0.324
+   ],
+   "ocr_hint": "70 C'luinripiit 6.00 l'uUUiet 46,\nLard per pound H. Portlier pound 09\nHutler'26 Kkk 16 Platter per lon\nsll Tallow H Hat-on K ......llam 111\nWhite wheal 2,00 ...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00324,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
