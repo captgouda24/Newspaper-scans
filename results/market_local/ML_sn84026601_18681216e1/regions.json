@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84026601_18681216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5617,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5246,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7795,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9922,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4301,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026601_18681216_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.15,
+    0.098,
+    0.302,
+    0.264
+   ],
+   "ocr_hint": "Wholesale Price of Country Produce, Corrected Week Weekly -\nly Weekly by BILLISGS 4 PHILLIPS, Dealers in Lrry\nHoods, Groceries. |-r., A c., on Turnpike St (nett",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00801,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
