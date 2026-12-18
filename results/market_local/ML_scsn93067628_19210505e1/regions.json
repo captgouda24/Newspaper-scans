@@ -1,0 +1,185 @@
+{
+ "issue": "ML_scsn93067628_19210505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4456,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3214,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2240,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4503,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4030,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2860,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2503,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 441,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.388,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "sc",
+  "host": "historicnewspapers.sc.edu",
+  "title_id": "scsn93067628",
+  "source_title_id": "sn93067628",
+  "source_title": "The Horry herald.",
+  "town": "Conway",
+  "state": "South Carolina",
+  "source_issue": "Psc_sn93067628e1_19210505",
+  "source_shard": "20261215-163941_00034",
+  "pages": [
+   2,
+   5
+  ],
+  "page_urls": {
+   "2": "https://historicnewspapers.sc.edu/lccn/sn93067628/1921-05-05/ed-1/seq-2.jp2",
+   "5": "https://historicnewspapers.sc.edu/lccn/sn93067628/1921-05-05/ed-1/seq-5.jp2"
+  },
+  "lccn": "sn93067628",
+  "county": "Horry",
+  "ark": "sn93067628e1",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "scsn93067628_19210505_e1_s05",
+    "box": [
+     0.637,
+     0.617,
+     0.973,
+     0.793
+    ],
+    "ocr_hint": "New York wholesale market recently\nbrought 75c\nSpot cotton prices advanced l0\nOS points at 12.05 per lb\nButter prices have declined steadily I box 2.',?2 Cmiway",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   5
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00342,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
