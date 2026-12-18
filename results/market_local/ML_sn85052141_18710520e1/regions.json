@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85052141_18710520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7834,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871052001:0278"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5670,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871052001:0279"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7657,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871052001:0280"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5697,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871052001:0281"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85052141_18710520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.369,
+    0.78,
+    0.493,
+    0.922
+   ],
+   "ocr_hint": "aft 75. Wheat in fair demand and advanced,\n$1 46al 48. Corn quiet and, unchanged,\n67o. Lard dull and holders anxious to sell,\nkettle 10o. Bacon dull and unchang",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00483,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn86081096_18661120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5575,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4014,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5501,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5651,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86081096_18661120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.466,
+    0.071,
+    0.634,
+    0.271
+   ],
+   "ocr_hint": ".j Beef, 10 12\nB- rries. dried, per quart, 22 3'\nBnekvbei t. per bMd, 62 71\nBuckwheat Flour, 3 50 (X\ni- i Butter, per lb., 30 *\u2022'\n' Cheese, \u2022 20 21\nn Cloverseed",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00212,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
