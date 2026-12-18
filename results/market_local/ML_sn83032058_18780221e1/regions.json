@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn83032058_18780221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11521,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1878022101:0120"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9120,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1878022101:0121"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7789,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1878022101:0122"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12825,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1878022101:0123"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032058_18780221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.432,
+    0.419,
+    0.533,
+    0.566
+   ],
+   "ocr_hint": "Flour per barrel, wholesale, fJ 35.\nWhite wheal. 1 15\nRed 116\nRye, 55.\nCorn, shelled, 45\nCorn. cob. 40.\nOats, 28 to 40.\nBarley, rye weight, 55. Potatoes, .40.\nO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83032058_18780221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.824,
+    0.469,
+    0.942,
+    0.633
+   ],
+   "ocr_hint": "MARKET PRICES PAID\nIN CASH OR TRADE.\nCONNECTED WITH SPANGLKRS\nWT AT CURRY,\nB&L't il tiJtihar*\ntLMRL II ILL.PA.\nWould mou respectfully inform the cit\nsen* of thi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00388,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

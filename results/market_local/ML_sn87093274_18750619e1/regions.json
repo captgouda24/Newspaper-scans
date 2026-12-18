@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87093274_18750619e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2898,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_auklet_ver01:data:sn87093274:no_reel:1875061901:0169"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3069,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_auklet_ver01:data:sn87093274:no_reel:1875061901:0170"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2526,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.662,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_auklet_ver01:data:sn87093274:no_reel:1875061901:0171"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2156,
+   "ocr_real_words": 0.652,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.097,
+   "ocr_q": 0.611,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_auklet_ver01:data:sn87093274:no_reel:1875061901:0172"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87093274_18750619_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.339,
+    0.199,
+    0.479,
+    0.375
+   ],
+   "ocr_hint": "thus corrected by In eye-witnen,\u2018\n5110 one of Gen. Howud'. Inf:\n, On Jun. 14:11:, Gen. Hound\nand M left their hmdquuuu\n(a the front, when Stanley\u2019s di divipion ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87093274_18750619_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00632,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
