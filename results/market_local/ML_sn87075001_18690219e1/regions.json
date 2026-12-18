@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87075001_18690219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5219,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10391,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11840,
+   "ocr_real_words": 0.428,
+   "ocr_clean": 0.857,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.375,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3692,
+   "ocr_real_words": 0.658,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.607,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075001_18690219_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.455,
+    0.255,
+    0.844,
+    0.377
+   ],
+   "ocr_hint": "COUNTRY PRODUCE OF ALL KINDS\nCountry Mr r Lenta ran find an nmorlnirnl orCiesds In eur line n low an any In Hie\nMarket.\nF. 8IL L-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0051,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
