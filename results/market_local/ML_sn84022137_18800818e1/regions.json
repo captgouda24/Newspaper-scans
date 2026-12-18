@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84022137_18800818e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7216,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kauai_ver01:data:sn84022137:0027952357A:1880081801:0521"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2295,
+   "ocr_real_words": 0.697,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.644,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kauai_ver01:data:sn84022137:0027952357A:1880081801:0522"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4013,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kauai_ver01:data:sn84022137:0027952357A:1880081801:0523"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5772,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.767,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kauai_ver01:data:sn84022137:0027952357A:1880081801:0524"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022137_18800818_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00412,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

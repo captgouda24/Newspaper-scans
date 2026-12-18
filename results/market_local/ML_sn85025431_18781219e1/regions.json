@@ -1,0 +1,141 @@
+{
+ "issue": "ML_sn85025431_18781219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6962,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479743:1878121901:0136"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10618,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479743:1878121901:0137"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9818,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479743:1878121901:0138"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6632,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479743:1878121901:0139"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025431_18781219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.166,
+    0.806,
+    0.292,
+    0.955
+   ],
+   "ocr_hint": "Cotton\u2014Dull at 8%c for middling uplands.\nFloor\u2014Unchanged receipts 11,000 bbls\nsales 10,000. Wheat\u2014Finn reoeipti 228,*\n000 bos sales none No. 2 spring and seller",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85025431_18781219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.271,
+    0.004,
+    0.397,
+    0.16
+   ],
+   "ocr_hint": "cash $7.77% bid for seller January $7.97M\nfor seller February. Whisky at $1.05.\nHogs\u2014Receipts 18.000 head quiet and\nfirm So liigner light at $2.60@2.G5 heavy\nat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85025431_18781219_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00426,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

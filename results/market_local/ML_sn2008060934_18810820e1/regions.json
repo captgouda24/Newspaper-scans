@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn2008060934_18810820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4565,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_goforwand_ver02:data:sn2008060934:00280762581:1881082001:0026"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3541,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_goforwand_ver02:data:sn2008060934:00280762581:1881082001:0027"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3834,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_goforwand_ver02:data:sn2008060934:00280762581:1881082001:0028"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4954,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_goforwand_ver02:data:sn2008060934:00280762581:1881082001:0029"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2008060934_18810820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.339,
+    0.74,
+    0.497,
+    0.92
+   ],
+   "ocr_hint": "CORRECTED BY STEELE BROTHERS.\nRutter\u2014roll and print, lb, 15\nEggs\u2014 dozen, - - 15\nSpring Chickens\u2014live, f) doz $1.50@2.1i0\nOld Fowls\u2014live, ~fi dozen, $2.50(&3.<!0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00193,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
