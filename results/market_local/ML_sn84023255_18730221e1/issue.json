@@ -1,0 +1,543 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023255_18730221e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.308,
+    0.16,
+    0.391
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Boston",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 150.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.392,
+    0.16,
+    0.464
+   ],
+   "distant": true,
+   "heading": "WOOL MARKET",
+   "market_place": "Boston",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 150.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.468,
+    0.16,
+    0.603
+   ],
+   "distant": true,
+   "heading": "New York Market",
+   "market_place": "New York",
+   "date_text": "Tuesday, Feb. 18",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 275.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.608,
+    0.16,
+    0.634
+   ],
+   "distant": false,
+   "heading": "New York State Dairy Markets.",
+   "market_place": "Utica",
+   "date_text": "Feb. 17",
+   "source_text": "From the Utica Daily Herald",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Prime fall packed",
+     "price_text": "30 @ 32c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "winter roll",
+     "price_text": "28 @ 32c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": "prime",
+     "price_text": "15 @ 16c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Utica",
+    "state": "NY",
+    "lat": 43.1009031,
+    "lon": -75.2326641,
+    "miles": 184.6,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.64,
+    0.16,
+    0.675
+   ],
+   "distant": false,
+   "heading": "St. Albans Market.",
+   "market_place": "St. Albans",
+   "date_text": "Tuesday, Feb. 18",
+   "source_text": "From our Special Reporter",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20 @ 36c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Saint Albans",
+    "state": "VT",
+    "lat": 44.810879,
+    "lon": -73.0831924,
+    "miles": 59.1,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.68,
+    0.16,
+    0.711
+   ],
+   "distant": false,
+   "heading": "New Haven Market.",
+   "market_place": "New Haven",
+   "date_text": "Tuesday, Feb. 18",
+   "source_text": "From our Special Reporter",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "25 @ 35c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": null,
+     "price_text": "14c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "33c",
+     "per_text": "per doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "75c",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$10 @ $14",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New Haven",
+    "state": "VT",
+    "lat": 44.1245015,
+    "lon": -73.1537309,
+    "miles": 59.9,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.713,
+    0.16,
+    0.801
+   ],
+   "distant": false,
+   "heading": "St. Johnsbury Market.",
+   "market_place": "St. Johnsbury",
+   "date_text": "Thursday, Feb. 20",
+   "source_text": "Corrected Weekly for the Vermont Farmer",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Apples",
+     "grade_text": "Native",
+     "price_text": "$3.50@$4.00",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Apples",
+     "grade_text": "Western",
+     "price_text": "$3.00@$4.00",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Apples",
+     "grade_text": "Dried",
+     "price_text": "14@18c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beans",
+     "grade_text": "Marrow and Pea",
+     "price_text": "$2.50@$3",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Selected and choice",
+     "price_text": "20c@25c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Common",
+     "price_text": "12c@18c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": "Farm dairies",
+     "price_text": "10½c@13c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": "Factory",
+     "price_text": "14c@16c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "No. 1 Spring Wheat",
+     "price_text": "$9.50@10.00",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Amber Winter",
+     "price_text": "$10.50@$11.00",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "White Winter",
+     "price_text": "$12.00@$12.50",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "St. Louis Pastry",
+     "price_text": "$13.00",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grain",
+     "grade_text": "Corn",
+     "price_text": "95c@$1",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grain",
+     "grade_text": "Corn Meal",
+     "price_text": "90c@95c",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grain",
+     "grade_text": "Shorts and Middlings",
+     "price_text": "$35@45",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grain",
+     "grade_text": "Oats",
+     "price_text": "50c@65c",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": "Beef, side",
+     "price_text": "9c@10c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": "Veal",
+     "price_text": "10c@12c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": "Mutton",
+     "price_text": "10c@15c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": "Chickens, in lots",
+     "price_text": "12c@15c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": "Turkeys",
+     "price_text": "16c@18c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": "Potatoes",
+     "price_text": "60c@65c",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": "Onions",
+     "price_text": "$2.00",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Produce",
+     "grade_text": "Eggs",
+     "price_text": "25@28c",
+     "per_text": "per doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "Turks Island",
+     "price_text": "80c",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "Ashton Dairy",
+     "price_text": "$5.00",
+     "per_text": "per sack",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "Higgins Dairy",
+     "price_text": "$4.00",
+     "per_text": "per sack",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "Liverpool coarse fine",
+     "price_text": "$2.50",
+     "per_text": "per sack",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$16@$20",
+     "per_text": "as to quality",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Newport",
+    "state": "VT",
+    "lat": 44.4192893,
+    "lon": -72.015541,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Boston report's heading is above the visible area of image 2. Only its lower part is visible (onions, grass seeds, provisions, wool); Boston is inferred from the text. Its W line (provisions) has no heading, and the wool item is a separate W line."
+}
