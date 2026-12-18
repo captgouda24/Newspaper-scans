@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn91068076_18910615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6039,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_cane_ver01:data:sn91068076:00296022895:1891061501:0570"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5403,
+   "ocr_real_words": 0.696,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_cane_ver01:data:sn91068076:00296022895:1891061501:0571"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4188,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_cane_ver01:data:sn91068076:00296022895:1891061501:0572"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5220,
+   "ocr_real_words": 0.654,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.607,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_cane_ver01:data:sn91068076:00296022895:1891061501:0573"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91068076_18910615_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.486,
+    0.013,
+    0.617,
+    0.151
+   ],
+   "ocr_hint": "Potatoes,. w't...... lHOIMone, 11\nI'otatiMS. Irish ....ISOlWIuat. ........1011\nTurnips SvaHO Corn uo\nllni ,ns ......130 Meal 90\nCutibiiKc, per lb 8 louts..... n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00334,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
