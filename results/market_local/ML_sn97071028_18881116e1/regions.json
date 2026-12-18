@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn97071028_18881116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7250,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071028:00416152652:1888111601:0326"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4906,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071028:00416152652:1888111601:0327"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4918,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071028:00416152652:1888111601:0328"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7837,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071028:00416152652:1888111601:0329"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn97071028_18881116_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.624,
+    0.078,
+    0.854,
+    0.412
+   ],
+   "ocr_hint": "MARKET REPORT. AN EDITOR'S WOOING.\nRKMAnt.K QUoTATtOXS Carkfullt Re\nWHEAT Vslley, fl 403?1 421\nWallaWalla.il 321 35.\nBARLEY Whole, 0 851 00;\nground, per ton, '5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn97071028_18881116_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.625,
+    0.454,
+    0.755,
+    0.603
+   ],
+   "ocr_hint": "stepping, per M, $25 00; over 12\ninches wide, extra, fl 00; lengths 40\nto SO, extra, $2 00; lengths 50 to 60.\nextra, 4 00; 1J lath, per M, 2 25;\n4 lath, per M, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn97071028_18881116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.414,
+    0.496,
+    0.568
+   ],
+   "ocr_hint": "LEBANON PRODUCE MARKET.\nCorrwtrd wntklr by C. B MoMira.l\nFlour Pt r 50-lb sack, Jl 15; per bar barrel. -\nrel. barrel. $4 50.\nBacon Rides, 10c per lb.\nButter Frr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00708,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
