@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84020750_18530528e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4841,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6052,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6017,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8442,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.17,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18530528_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.791,
+    0.361,
+    0.96,
+    0.786
+   ],
+   "ocr_hint": "FAYETTEVILLE MARKET.\nCORRECTKD WEEKLY FOR THE CaBOLIJJIAW\nP. A CON 9, a J0\nJiEESWAX a4 a- 23\nCOFFEE Rio j a 00\nCOTTON 10 a 0\nCOTTON BAGGING\nCOTTON YARN Nos.O to",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020750_18530528_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.793,
+    0.649,
+    0.96,
+    0.819
+   ],
+   "ocr_hint": "Corrected weekly by the Wilvx'ton Co mm crcia\nBACON, N. C, 9 a 13\nCORN, per brshel, 53 a (50\nFLOUR Fayetteville 4 25 a 5 37 REMARKS. No change in produce market",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00322,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

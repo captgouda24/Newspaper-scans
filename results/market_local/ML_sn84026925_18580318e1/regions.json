@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn84026925_18580318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7826,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10345,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9579,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8957,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026925_18580318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.154,
+    0.689,
+    0.309,
+    0.861
+   ],
+   "ocr_hint": "! CHICKENS, each, 12.1. (?) 15\nEGGS, T* doz 10\" fa) 12/.\n! FEATHERS, V \"> 80 (?) 33\"\n; FLOUR, ~r> bbl I 25 (? , 1 50\ni FODDER, j? 100 lbs ( ') 75\nj LARD, V lb 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026925_18580318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.156,
+    0.56,
+    0.304,
+    0.661
+   ],
+   "ocr_hint": "YORKVILLE PRICES CURRENT.\nCORRECTED WEEKLY.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
