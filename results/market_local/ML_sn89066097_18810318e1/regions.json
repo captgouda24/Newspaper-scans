@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn89066097_18810318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5982,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_angelou_ver03:data:sn89066097:00211109725:1881031801:0188"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5651,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_angelou_ver03:data:sn89066097:00211109725:1881031801:0189"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5534,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_angelou_ver03:data:sn89066097:00211109725:1881031801:0190"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4422,
+   "ocr_real_words": 0.71,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.68,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_angelou_ver03:data:sn89066097:00211109725:1881031801:0191"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89066097_18810318_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.838,
+    0.181,
+    0.974,
+    0.271
+   ],
+   "ocr_hint": "Country Produce Bought and Sold\nCall and see us TW Griffix",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn89066097_18810318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.513,
+    0.478,
+    0.628,
+    0.592
+   ],
+   "ocr_hint": "Eggs in better supply at 12i\nPotatoes SO to 90c\nLard 9 ti 10c\nBacon buying at 8 to 9c\nApples hy the cad 3U to\nCorn 30e",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00426,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

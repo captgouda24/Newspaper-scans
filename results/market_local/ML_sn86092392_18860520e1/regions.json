@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn86092392_18860520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8297,
+   "ocr_real_words": 0.691,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.635,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_moore_ver01:data:sn86092392:00414187304:1886052001:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4739,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_moore_ver01:data:sn86092392:00414187304:1886052001:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3457,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_moore_ver01:data:sn86092392:00414187304:1886052001:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8360,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_moore_ver01:data:sn86092392:00414187304:1886052001:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86092392_18860520_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn86092392_18860520_e1_s04",
+    "box": [
+     0.725,
+     0.156,
+     0.873,
+     0.456
+    ],
+    "ocr_hint": "DRAIN-Wheat\u2014No. 2 Chicago P7' S .s*\nPORK\u2014Mess . .10 00 \u25a0a iJ 2S\nLARD\u2014Western steam. <a a\nKU *l\u2019K\u2014State niitl Western $4 50 <a 4\nOR A1N \u2014Wheat\u2014 Nn. 3 Spring i 05",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00596,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
