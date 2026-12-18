@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84026536_18501220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9369,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7648,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9977,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9163,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026536_18501220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.205,
+    0.891,
+    0.345
+   ],
+   "ocr_hint": "dip $2 12; scrape 1 30. Corn $3 30. Meal 85c. Pork Gin, ft\n$5 per cwl.\nBaltimore, Dec. 17. Flour $4 62Jc. Wheat 98 a l 15. Do. N.O. do. ... ft\nRye 73 a 75c. Cor",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00212,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
