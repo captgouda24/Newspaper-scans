@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84028817_18571118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6108,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6689,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7459,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7536,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028817_18571118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.295,
+    0.217,
+    0.439,
+    0.336
+   ],
+   "ocr_hint": "STEUBENVILLE EETAIL MARKET,\nTrue American Office,\n. Steubenville, Nov. 18.\nFlour, extra, fbbl $6.00\ndo Superfine, f bbl 5,50\nButter, good table, V lb 20c\nCheese",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00704,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
