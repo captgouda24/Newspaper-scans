@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85054702_18450816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5984,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6068,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6740,
+   "ocr_real_words": 0.678,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.626,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7193,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85054702_18450816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.188,
+    0.04,
+    0.346,
+    0.193
+   ],
+   "ocr_hint": "Corrected weekly by Henry Yoxtheimer.\nWhsat, 85\nRm, 60\nCoast, ...... 40\nOats, ...... 25\nPork, ... 5\nFbAXStRn, ... . itjj\nRtTTTSS, . . . . . o\nEons, .... 0\nHuasw",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00326,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

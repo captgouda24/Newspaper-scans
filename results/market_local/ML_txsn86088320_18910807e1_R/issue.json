@@ -1,0 +1,52 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_txsn86088320_18910807e1_R",
+ "pages_checked": [
+  1,
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.2,
+    0.88,
+    0.36,
+    0.91
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": null,
+   "date_text": "Tuesday",
+   "source_text": null,
+   "note": "Short item in article \"Mr. John Parker\": sold his wheat here",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "77 1-2 cents",
+     "per_text": "a bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Abilene",
+    "state": "TX",
+    "lat": 32.4487364,
+    "lon": -99.7331439,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only price is a short item within a farmer-interview article; the other zoomed text (crop yields, land prices) is not a market report."
+}
