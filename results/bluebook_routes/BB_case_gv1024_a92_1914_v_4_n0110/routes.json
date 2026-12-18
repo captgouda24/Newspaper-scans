@@ -1,0 +1,531 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0110",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  110,
+  111,
+  112,
+  113,
+  114,
+  115
+ ],
+ "extra_leaves": [
+  116,
+  117,
+  118
+ ],
+ "none_found": false,
+ "notes": "Whiting is named without its own figure (mi null). Route 57 prints its final total as 43.3 (header 43.5). Routes 57R and 58R end in the book at 26.7 and 28.9 respectively, picking up Route 371 for Chicago, although their headers give 43.5 and 42.1.",
+ "routes": [
+  {
+   "route": "54",
+   "origin": "Crown Point, Ind.",
+   "destination": "Momence, Ill.",
+   "total_mi": 30.1,
+   "reverse_route": "171A",
+   "surface": "Via Lowell on a mixture of gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Crown Point",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 11.0,
+     "page": 1,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Sherburnville",
+     "mi": 19.8,
+     "page": 1,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Momence",
+     "mi": 30.1,
+     "page": 1,
+     "leaf": 110,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "57",
+   "origin": "Chicago, Ill.",
+   "destination": "Crown Point, Ind.",
+   "total_mi": 43.5,
+   "reverse_route": "57R",
+   "surface": "Via Hammond and Dyer on good stone or gravel all the way.",
+   "complete": false,
+   "note": "book prints final total 43.3 against header 43.5",
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 21.6,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer",
+     "mi": 31.2,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 36.6,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "Crown Point",
+     "mi": 43.3,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 43.3 mi, header total 43.5 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "57R",
+   "origin": "Crown Point, Ind.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 43.5,
+   "reverse_route": "57",
+   "surface": "Via Dyer and Hammond on good stone or gravel all the way.",
+   "complete": false,
+   "note": "book's directions end at 26.7 (5-corners, picking up Route 371 for Chicago); no further places printed",
+   "places": [
+    {
+     "name": "Crown Point",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 6.7,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer",
+     "mi": 12.1,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 21.7,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 21.7 mi, header total 43.5 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "58",
+   "origin": "Chicago, Ill.",
+   "destination": "Crown Point, Ind.",
+   "total_mi": 42.1,
+   "reverse_route": "58R",
+   "surface": "Via Merrillville on good stone all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "South Chicago",
+     "mi": 13.2,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Whiting",
+     "mi": null,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "East Chicago",
+     "mi": 21.1,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Calumet",
+     "mi": 22.1,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Gibson",
+     "mi": 23.7,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Hessville",
+     "mi": 24.8,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillville",
+     "mi": 37.0,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Crown Point",
+     "mi": 42.1,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "58R",
+   "origin": "Crown Point, Ind.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 42.1,
+   "reverse_route": "58",
+   "surface": "Via Merrillville on good stone all the way.",
+   "complete": false,
+   "note": "book's directions end at 28.9 (South Chicago, turn right on Buffalo Ave., picking up Route 371 for Chicago); header says 42.1",
+   "places": [
+    {
+     "name": "Crown Point",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillville",
+     "mi": 5.1,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Hessville",
+     "mi": 17.3,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Gibson",
+     "mi": 18.3,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Calumet",
+     "mi": 20.0,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "East Chicago",
+     "mi": 21.0,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Whiting",
+     "mi": null,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "South Chicago",
+     "mi": 28.9,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 28.9 mi, header total 42.1 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "60",
+   "origin": "Chicago",
+   "destination": "Chicago Heights, Ill.",
+   "total_mi": 30.8,
+   "reverse_route": "60R",
+   "surface": "Although not the most direct route to Chicago Heights, it is one of the best routes to West Pullman, Blue Island and Homewood. Pavement all the way except about 2 miles between West Pullman and Blue Island.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Roseland",
+     "mi": 14.1,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "W. Pullman",
+     "mi": 16.4,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Island",
+     "mi": 19.3,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Homewood",
+     "mi": 25.8,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago Heights",
+     "mi": 30.8,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "60R",
+   "origin": "Chicago Heights",
+   "destination": "Chicago, Ill.",
+   "total_mi": 30.8,
+   "reverse_route": "60",
+   "surface": "Although not the most direct route into Chicago, it is a good option for those desiring to reach Homewood and Blue Island. Pavement or macadam all the way except for about 2 miles between Blue Island and West Pullman.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago Heights",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Homewood",
+     "mi": 5.0,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Island",
+     "mi": 11.5,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "W. Pullman",
+     "mi": 14.4,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Kensington",
+     "mi": 16.0,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Roseland",
+     "mi": 16.7,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 30.8,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "61",
+   "origin": "Joliet, Ill.",
+   "destination": "Elgin, Ill.",
+   "total_mi": 45.7,
+   "reverse_route": "62",
+   "surface": "Via Aurora, Geneva and St. Charles following west bank of Fox River from Aurora.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Joliet",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Plainfield",
+     "mi": 9.1,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 23.7,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Batavia",
+     "mi": 30.7,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 33.6,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 35.5,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Elgin",
+     "mi": 45.7,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "62",
+   "origin": "Elgin, Ill.",
+   "destination": "Joliet, Ill.",
+   "total_mi": 45.7,
+   "reverse_route": "61",
+   "surface": "Via St. Charles, Geneva and Aurora. On west side of Fox River to latter city. Good gravel roads practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elgin",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 10.2,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 12.1,
+     "page": 7,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Batavia",
+     "mi": 15.0,
+     "page": 7,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 22.0,
+     "page": 7,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Plainfield",
+     "mi": 36.5,
+     "page": 7,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Joliet",
+     "mi": 45.7,
+     "page": 7,
+     "leaf": 116,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0318",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325
+ ],
+ "extra_leaves": [
+  326,
+  327,
+  328
+ ],
+ "none_found": false,
+ "notes": "Pages 9-11 are EXTRA; routes 325-327 begin there and were ignored. Note (a) 323 header prints no destination; its last entry (7.1) rejoins Route 323 at mileage 69.8, with no further place named, so the last place is Kramer at 5.4. The surface text is cut off at the right edge.",
+ "routes": [
+  {
+   "route": "322",
+   "origin": "Terre Haute",
+   "destination": "LaFayette, Ind.",
+   "total_mi": 85.6,
+   "reverse_route": "215",
+   "surface": "Via Rockville and Crawfordsville. Macadam and gravel roads. An excellent option via Attica is formed by combining Routes 323 and 220R. See Note (a) for connection to The Shades.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "North Terre Haute",
+     "mi": 5.2,
+     "page": 1,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Rosedale",
+     "mi": 14.3,
+     "page": 1,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Jessup",
+     "mi": 18.0,
+     "page": 1,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Catlin",
+     "mi": 21.1,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville",
+     "mi": 26.0,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": 33.0,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Guion",
+     "mi": 37.2,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Waveland",
+     "mi": 43.9,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Crawfordsville",
+     "mi": 58.5,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Cherry Grove",
+     "mi": 65.7,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Linden",
+     "mi": 69.1,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Romney",
+     "mi": 73.4,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Elston",
+     "mi": 83.4,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 85.6,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "322a",
+   "origin": "Marshall",
+   "destination": "The Shades, Ind.",
+   "total_mi": 12.9,
+   "reverse_route": "",
+   "surface": "A scenic trip, thru beautiful rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marshall",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Byron",
+     "mi": 8.4,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "The Shades",
+     "mi": 12.9,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "323",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 200.9,
+   "reverse_route": "45",
+   "surface": "Via Kingman, Attica, Fowler and Goodland. Macadam and gravel roads. Thru farming country. The best and shortest connection between above terminals. Route 313 combined with this route forms a good Indianapolis-Chicago connection.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Numa",
+     "mi": 12.1,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Lyford",
+     "mi": 14.1,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "West Union",
+     "mi": 27.4,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Tangier",
+     "mi": 34.1,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Kingman",
+     "mi": 39.6,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Yeddo",
+     "mi": 43.3,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Steam Corners",
+     "mi": 46.4,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Veedersburg",
+     "mi": 52.7,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Stonebluff",
+     "mi": 57.4,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Rob Roy",
+     "mi": 61.8,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 66.7,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Rainsville",
+     "mi": 77.8,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Fowler",
+     "mi": 91.6,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Goodland",
+     "mi": 103.3,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 200.9,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "323a",
+   "origin": "Attica, Ind.",
+   "destination": "Route 323 at mileage 69.8",
+   "total_mi": 7.1,
+   "reverse_route": "45",
+   "surface": "Via Mudlavia. Gravel road over beautiful rolling country. An excellent option",
+   "complete": false,
+   "places": [
+    {
+     "name": "Attica",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Mudlavia",
+     "mi": 5.1,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Kramer",
+     "mi": 5.4,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 5.4 mi, header total 7.1 mi (salvaged: set incomplete)"
+  }
+ ]
+}
