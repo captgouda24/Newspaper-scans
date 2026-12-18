@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85053327_19001016e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4463,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_fox_ver01:data:sn85053327:00295860078:1900101601:0148"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3013,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_fox_ver01:data:sn85053327:00295860078:1900101601:0149"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3127,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_fox_ver01:data:sn85053327:00295860078:1900101601:0150"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3504,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_fox_ver01:data:sn85053327:00295860078:1900101601:0151"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85053327_19001016_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.353,
+    0.533,
+    0.518,
+    0.696
+   ],
+   "ocr_hint": "Corrected Mondays and Thursdays of\nHAY HAYTimothy, -\nTimothy, HAYTimothy, $15.00 BEEF$15.00\nBran, - 15.00\nShorts, .... 18.00\nOats, 100 lbs.\nChop feed, per 100 l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00438,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
