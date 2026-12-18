@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84038814_18600615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7451,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6728,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7987,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8100,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038814_18600615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.318,
+    0.812,
+    0.372,
+    0.907
+   ],
+   "ocr_hint": "Produce.\nMerchant.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038814_18600615_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.334,
+    0.838,
+    0.449,
+    0.926
+   ],
+   "ocr_hint": "Domestic Produce.\nfrb29-my",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0062,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

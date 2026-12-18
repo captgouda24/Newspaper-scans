@@ -1,0 +1,87 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026688_18741117e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.17,
+    0.538,
+    0.32,
+    0.554
+   ],
+   "distant": false,
+   "heading": "Wheat is selling at $1 per bushel at Waynesboro'",
+   "market_place": "Waynesboro, Pa.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Waynesboro",
+    "state": "PA",
+    "lat": 39.755927,
+    "lon": -77.5777692,
+    "miles": 12.8,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.17,
+    0.589,
+    0.32,
+    0.602
+   ],
+   "distant": false,
+   "heading": "Wheat is selling in this market at $1.10 per bushel",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.10",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Thurmont",
+    "state": "MD",
+    "lat": 39.621807,
+    "lon": -77.41152,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
