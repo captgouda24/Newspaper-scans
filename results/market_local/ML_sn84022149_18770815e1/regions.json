@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn84022149_18770815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3360,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_baggs_ver01:data:sn84022149:00393349918:1877081501:0771"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3811,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_baggs_ver01:data:sn84022149:00393349918:1877081501:0772"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5585,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_baggs_ver01:data:sn84022149:00393349918:1877081501:0773"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3221,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_baggs_ver01:data:sn84022149:00393349918:1877081501:0774"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022149_18770815_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.076,
+    0.469,
+    0.218,
+    0.723
+   ],
+   "ocr_hint": "Corrected weekly by Whipple A Hay, Wholo Wholo\u25a0ale -\n\u25a0ale Wholo\u25a0ale and Retail Grocer* ami I'ominlgslon\nMerchant*.\nMtate* Corn, per 100 lb 1.1V4L25\nOat* 1 75@2.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022149_18770815_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.716,
+    0.109,
+    0.857,
+    0.258
+   ],
+   "ocr_hint": "PRODUCE.\nSEVENTEENTH STREET,\nCheyenne, - Wyo.\nS. M. PRESHAW,\nContractor and Builder.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00468,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
