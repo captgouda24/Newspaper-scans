@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn95079484_18440516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4856,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5304,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6392,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5655,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95079484_18440516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.053,
+    0.08,
+    0.199,
+    0.24
+   ],
+   "ocr_hint": "WINCHESTER MARKET, May 9.\n[CORRECTKW VEISIT.]\nHour (superfine new) $4 15 a 4 43\nWheat (new) 0 82 a 0 87\nCom 0 35 a 0 4U\nRye 0 00 a 0 40\nOats 0 20 a 0 25\nBacon 4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95079484_18440516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.333,
+    0.431,
+    0.489,
+    0.608
+   ],
+   "ocr_hint": "Country produce taken in exchange for\ngoods at the market price.\nMay 9, 1844.\nIV'EW ARMVAXs.\u2014T,)e subscriber\ni Nl has Just returned trom Baltimore, and is\nrecei",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00489,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
