@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn84027253_18610816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9160,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn84027253:00279528529:1861081601:0134"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9768,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn84027253:00279528529:1861081601:0135"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10063,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn84027253:00279528529:1861081601:0136"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8543,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn84027253:00279528529:1861081601:0137"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027253_18610816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.37,
+    0.111,
+    0.703,
+    0.527
+   ],
+   "ocr_hint": "poleon, Napoleon, Gen. Scott ituered the reception UKTA1L PRICES.\nHistory waiting upon prophecy\u2014memory CHICKENS\u2014Young, 10c.\nThomas A. R. Ni lson, of East Tennes",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00507,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

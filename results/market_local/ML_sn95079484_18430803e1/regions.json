@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn95079484_18430803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4815,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5312,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5765,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6066,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95079484_18430803_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.801,
+    0.05,
+    0.955,
+    0.359
+   ],
+   "ocr_hint": "WINCHESTER MARKET, August 1\nFlour (superfine new) \u00a34 12 a 4 57\nWheat (new) 0 80 a 0 85\nCorn\nRye 0 25 a 0 00 Ground Alum Salt 0 00 0 00\nFlour pet harrcl(new) U 7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
