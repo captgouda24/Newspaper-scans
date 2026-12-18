@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84020750_18451115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5543,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6748,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6178,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6577,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18451115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.189,
+    0.675,
+    0.356,
+    0.79
+   ],
+   "ocr_hint": "are blessed with plenty. Corn 15 cents a\nbushel and plenty of it. The corn crop here\nwe e uuuHually la'ge. Pork S2 50 and S3 00\nper c. Beef $2 00 to $2 50. Chic",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020750_18451115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.797,
+    0.527,
+    0.965,
+    0.661
+   ],
+   "ocr_hint": "of country produce in active demand, and farmed\nmay be assured of ond n-;,.. -p.J r\n. ii . i I r , iic uniuta sen-\nintS; t 8re .\"'. wan,ed.-.nd\nButter, J8 iMola",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
