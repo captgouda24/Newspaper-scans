@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn84020750_18590917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6371,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7201,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6579,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5164,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18590917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.274,
+    0.658,
+    0.543
+   ],
+   "ocr_hint": "FATcETTEVILLE market.\nBY PEMBEHTON & SLOAN.\nSEPTEMBEll IT. 1859.\nBACON 12 l-2a 131-2 MOLASSKS\nAilamantiut, 25 a 30 NAILS 4.50 a 4.75\nSperm. t 42 a 55 OILS\nTallo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020750_18590917_e1_s03",
+    "box": [
+     0.491,
+     0.568,
+     0.659,
+     0.691
+    ],
+    "ocr_hint": "XEW YORK MARKETS. Sep. 14, 1859.\nCotton steady ; sales of the day 700 bales; Mid Middling -\ndling Middling Uplands 1 If, Flour declining; the market\nfor Souther",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00514,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
