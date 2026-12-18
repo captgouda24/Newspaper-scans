@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84027238_18631118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7584,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8408,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6137,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5404,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027238_18631118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.597,
+    0.685,
+    0.727,
+    0.919
+   ],
+   "ocr_hint": "GRAIN,\u2014Account of Produce weighed\non City Scales for week endiug Nov. 7th,\n1863:\n1083 loads wheat, 36,175 15 60\n91 barley, 3,115 00 48\n87 oats, 1,855 10-33\n2 co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
