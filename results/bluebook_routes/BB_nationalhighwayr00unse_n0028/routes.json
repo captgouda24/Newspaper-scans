@@ -1,0 +1,190 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_nationalhighwayr00unse_n0028",
+ "type": "bluebook_routes",
+ "archive_id": "nationalhighwayr00unse",
+ "title": "National Highway Route Book (New York Herald - Atlanta Journal) 1909",
+ "year": 1909,
+ "volume": "",
+ "region": "New York City to Atlanta (NY, NJ, PA, MD, WV, VA, NC, SC, GA)",
+ "leaves": [
+  28,
+  29,
+  30,
+  31,
+  32,
+  33
+ ],
+ "extra_leaves": [
+  34,
+  35,
+  36
+ ],
+ "none_found": false,
+ "notes": "No road paragraph printed for either route; origin places added at 0.0 from the headers. Route 1: the header prints 92 miles, but the book's last entry (Hotel Roanoke, night stop) is at 92.7 and Roanoke town is at 91.5, as printed. Station-only names (Cloverdale, Waller, Ridgeway, Price, Madison, Ellisboro, Stokesdale) omitted. Route 2 continues onto page 7 (EXTRA).",
+ "routes": [
+  {
+   "route": "",
+   "origin": "Staunton, Va.",
+   "destination": "Roanoke, Va.",
+   "total_mi": 92.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Staunton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Mint Spring",
+     "mi": 7.1,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Greenville",
+     "mi": 12.5,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Midway",
+     "mi": 18.7,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 24.6,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Timber Ridge",
+     "mi": 29.6,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 36.9,
+     "page": 1,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Natural Bridge",
+     "mi": 51.9,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan",
+     "mi": 63.9,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Troutville",
+     "mi": 78.6,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Bonsack",
+     "mi": 86.9,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Roanoke",
+     "mi": 91.5,
+     "page": 2,
+     "leaf": 29,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 91.5 mi, header total 92.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "",
+   "origin": "Roanoke, Va.",
+   "destination": "Winston-Salem, N. C.",
+   "total_mi": 125.8,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Roanoke",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Rocky Mount",
+     "mi": 28.6,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Sydnorsville",
+     "mi": 38.8,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Oak Level",
+     "mi": 48.6,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Martinsville",
+     "mi": 61.6,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Stoneville",
+     "mi": 82.8,
+     "page": 6,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Kernersville",
+     "mi": 113.6,
+     "page": 7,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Winston-Salem",
+     "mi": 125.8,
+     "page": 7,
+     "leaf": 34,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
