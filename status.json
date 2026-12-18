@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T04:36:05.028417+00:00",
+ "generated": "2026-12-18T04:41:45.066550+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -66,7 +66,7 @@
    "done": 29
   },
   "market_local": {
-   "ready": 130217,
+   "ready": 130287,
    "held": 0,
    "pilot": 0,
    "claimed": 84,
@@ -472,7 +472,7 @@
   "papers_with_local": 2869
  },
  "activity": {
-  "generated": "2026-12-18T04:36:50.264542+00:00",
+  "generated": "2026-12-18T04:42:32.044606+00:00",
   "active_min": 30,
   "people": [
    {
@@ -502,8 +502,8 @@
     },
     "oldest_claim": "2026-12-18T04:23:25.094018+00:00",
     "last": "2026-12-18T04:32:13.813392+00:00",
-    "done_1h": 1128,
-    "done_24h": 20468,
+    "done_1h": 949,
+    "done_24h": 20464,
     "done_7d": 38609,
     "hours_7d": 208.88,
     "per_hour_7d": 184.8,
@@ -520,7 +520,7 @@
     },
     "oldest_claim": "2026-12-17T18:08:53.015694+00:00",
     "last": "2026-12-18T04:20:32.897000+00:00",
-    "done_1h": 326,
+    "done_1h": 281,
     "done_24h": 1887,
     "done_7d": 17147,
     "hours_7d": 137.3,
@@ -555,12 +555,12 @@
     "oldest_claim": "2026-12-17T22:13:41.330159+00:00",
     "last": "2026-12-18T00:21:41.086877+00:00",
     "done_1h": 0,
-    "done_24h": 4975,
+    "done_24h": 4911,
     "done_7d": 32034,
     "hours_7d": 120.22,
     "per_hour_7d": 266.5,
     "machines_7d": 2,
-    "claim_cap_hits_24h": 123,
+    "claim_cap_hits_24h": 122,
     "open_machines": 1
    },
    {
@@ -690,8 +690,8 @@
     "last": "2026-12-14T13:11:25.663293+00:00",
     "done_1h": 0,
     "done_24h": 0,
-    "done_7d": 19157,
-    "hours_7d": 179.96,
+    "done_7d": 19140,
+    "hours_7d": 179.77,
     "per_hour_7d": 106.5,
     "machines_7d": 7,
     "claim_cap_hits_24h": 0,
@@ -854,9 +854,9 @@
     "last": "2026-12-12T22:42:41.577144+00:00",
     "done_1h": 0,
     "done_24h": 0,
-    "done_7d": 426,
-    "hours_7d": 0.9,
-    "per_hour_7d": 474.4,
+    "done_7d": 425,
+    "hours_7d": 0.8,
+    "per_hour_7d": 529.2,
     "machines_7d": 3,
     "claim_cap_hits_24h": 0,
     "open_machines": 0
@@ -922,9 +922,9 @@
     "last": "2026-12-11T08:52:35.939716+00:00",
     "done_1h": 0,
     "done_24h": 0,
-    "done_7d": 85,
-    "hours_7d": 3.22,
-    "per_hour_7d": 26.4,
+    "done_7d": 65,
+    "hours_7d": 3.12,
+    "per_hour_7d": 20.8,
     "machines_7d": 1,
     "claim_cap_hits_24h": 0,
     "open_machines": 0
@@ -1487,28 +1487,6 @@
     "weekly_allowances_left": null,
     "tokens_per_task": 0
    },
-   "market_local": {
-    "done_1h": 1452,
-    "done_24h": 33971,
-    "done_7d": 213354,
-    "hours_7d": 1160.82,
-    "hours_24h": 66.3,
-    "people_7d": 26,
-    "machines_7d": 143,
-    "machines_24h": 10,
-    "items_7d": 1762040,
-    "tokens_7d": 1753212340,
-    "week_pct": 360.0,
-    "week_pct_tasks": 36415,
-    "per_person_hour": 183.8,
-    "per_session_hour_24h": 512.4,
-    "left": 94471,
-    "left_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2487 of 2678 fully sampled paper-decades print local markets",
-    "person_hours_left": 514,
-    "week_pct_per_task": 0.01,
-    "weekly_allowances_left": 9.3,
-    "tokens_per_task": 8217
-   },
    "rail_town": {
     "done_1h": 0,
     "done_24h": 0,
@@ -1530,6 +1508,28 @@
     "week_pct_per_task": 0.022,
     "weekly_allowances_left": 0.0,
     "tokens_per_task": 9529
+   },
+   "market_local": {
+    "done_1h": 1228,
+    "done_24h": 33903,
+    "done_7d": 213316,
+    "hours_7d": 1160.44,
+    "hours_24h": 66.01,
+    "people_7d": 26,
+    "machines_7d": 143,
+    "machines_24h": 10,
+    "items_7d": 1761593,
+    "tokens_7d": 1752944035,
+    "week_pct": 360.0,
+    "week_pct_tasks": 36415,
+    "per_person_hour": 183.8,
+    "per_session_hour_24h": 513.6,
+    "left": 94471,
+    "left_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2487 of 2678 fully sampled paper-decades print local markets",
+    "person_hours_left": 514,
+    "week_pct_per_task": 0.01,
+    "weekly_allowances_left": 9.3,
+    "tokens_per_task": 8218
    },
    "coop_cards": {
     "done_1h": 2,
@@ -1558,7 +1558,7 @@
     "done_24h": 205,
     "done_7d": 5701,
     "hours_7d": 257.02,
-    "hours_24h": 10.47,
+    "hours_24h": 10.28,
     "people_7d": 6,
     "machines_7d": 10,
     "machines_24h": 4,
@@ -1567,7 +1567,7 @@
     "week_pct": 0.0,
     "week_pct_tasks": 45,
     "per_person_hour": 22.2,
-    "per_session_hour_24h": 19.6,
+    "per_session_hour_24h": 19.9,
     "left": 1262,
     "left_note": "",
     "person_hours_left": 57,
@@ -1621,9 +1621,9 @@
    }
   },
   "working_now": 3,
-  "done_1h": 1454,
-  "done_24h": 34218,
-  "hours_24h": 66.5
+  "done_1h": 1230,
+  "done_24h": 34150,
+  "hours_24h": 66.2
  },
  "people": [
   {
@@ -1745,7 +1745,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1852,7 +1852,7 @@
     }
    },
    "done_24h": 0,
-   "done_7d": 426,
+   "done_7d": 425,
    "first": "2026-12-10T05:18:19.855628+00:00",
    "limits": null
   },
@@ -1926,7 +1926,7 @@
      "items": 307
     }
    },
-   "done_24h": 20472,
+   "done_24h": 20464,
    "done_7d": 38609,
    "first": "2026-12-11T05:38:03.092664+00:00",
    "limits": null
@@ -1999,7 +1999,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -2484,7 +2484,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -3120,7 +3120,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -3265,7 +3265,7 @@
      "items": 167
     }
    },
-   "done_24h": 4975,
+   "done_24h": 4911,
    "done_7d": 32034,
    "first": "2026-12-12T23:48:53.982416+00:00",
    "limits": null
@@ -3305,7 +3305,7 @@
     }
    },
    "done_24h": 0,
-   "done_7d": 19176,
+   "done_7d": 19140,
    "first": "2026-12-08T08:36:29.536531+00:00",
    "limits": null
   },
@@ -3336,7 +3336,7 @@
     }
    },
    "done_24h": 0,
-   "done_7d": 85,
+   "done_7d": 80,
    "first": "2026-12-11T03:57:08.066489+00:00",
    "limits": null
   },
@@ -5581,13 +5581,13 @@
   }
  ],
  "portal_guard": {
-  "at": "2026-12-18T03:50:25.990395+00:00",
+  "at": "2026-12-18T04:37:10.016200+00:00",
   "nebraska_unclaimed": 55,
   "nebraska_in_index": 11093,
-  "nebraska_unfetched_units": 25851,
+  "nebraska_unfetched_units": 25827,
   "nebraska_sample_units": 49796,
   "unstaged_shards": {
-   "adv": 26,
+   "adv": 28,
    "unl": 19
   },
   "min_unclaimed": 500,
