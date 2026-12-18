@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85042591_18580611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8909,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8020,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6714,
+   "ocr_real_words": 0.661,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.606,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9726,
+   "ocr_real_words": 0.635,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.585,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042591_18580611_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.257,
+    0.284,
+    0.392,
+    0.511
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nbest rate at C2J Rye, 40; Corn,\n. . . ,, r\n33; Oats, 20; Wool, from 20 to 31;'\nButter, JO to 12; Etas, 5; LarJ, 8.\nCINCINNATI MARKETS.\nFlour br",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0054,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
