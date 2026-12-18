@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84023017_18801216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5417,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_igglybuff_ver01:data:sn84023017:00414213017:1880121601:0398"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4824,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_igglybuff_ver01:data:sn84023017:00414213017:1880121601:0399"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5053,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_igglybuff_ver01:data:sn84023017:00414213017:1880121601:0400"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7518,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_igglybuff_ver01:data:sn84023017:00414213017:1880121601:0401"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023017_18801216_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.564,
+    0.666,
+    0.709,
+    0.992
+   ],
+   "ocr_hint": "Bervkk\u2014Native iteer*.J I 00 to 610 00\nSheep\u2014Common to choice. 4(0 to 5 .'0\nHooe\u2014Uve. t 10 to 8 00\nCotton\u2014Middling. 11 to .\nFLOUR\u2014Gooa to choice. 8 50 to 8 60\nWh",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84023017_18801216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.007,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
