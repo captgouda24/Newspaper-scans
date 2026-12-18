@@ -1,0 +1,101 @@
+{
+ "issue": "ML_2016270563_18821228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4412,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_price_ver01:data:2016270563:00340582172:1882122801:0035"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4464,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_price_ver01:data:2016270563:00340582172:1882122801:0036"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6283,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_price_ver01:data:2016270563:00340582172:1882122801:0037"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3119,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_price_ver01:data:2016270563:00340582172:1882122801:0038"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2016270563_18821228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.058,
+    0.327,
+    0.195,
+    0.421
+   ],
+   "ocr_hint": "The selling price of produce in Hinton is as\nfollows : Butter ?5c.; eggs 25c.; potatoes 65c.;\ndressed poultry 10c.; apples 75c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00625,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
