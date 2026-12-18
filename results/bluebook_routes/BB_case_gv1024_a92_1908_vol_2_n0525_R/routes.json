@@ -1,0 +1,73 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1908_vol_2_n0525_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1908_vol_2",
+ "title": "Official Automobile Blue Book 1908, vol. 2",
+ "year": 1908,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  525,
+  526,
+  527,
+  528,
+  529,
+  530
+ ],
+ "extra_leaves": [
+  531,
+  532,
+  533
+ ],
+ "none_found": false,
+ "notes": "Only Route 8 has its header on the core pages. Pages 2-3 continue Route 7, whose header is on an earlier page, so Route 7 is not listed.",
+ "routes": [
+  {
+   "route": "8",
+   "origin": "Wareham, Mass.",
+   "destination": "New Bedford, Mass.",
+   "total_mi": 17.4,
+   "reverse_route": "",
+   "surface": "Via Marion, Mattapoisett and Fairhaven, following the Shore nearly all the way. Connecting at New Bedford for Newport, Providence, Boston, etc., by routes already given in this section. (Good roads practically throughout; numerous curves and turns.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wareham",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 5.5,
+     "page": 4,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Mattapoisett",
+     "mi": 10.3,
+     "page": 4,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Fairhaven",
+     "mi": 15.5,
+     "page": 4,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "New Bedford",
+     "mi": 17.4,
+     "page": 4,
+     "leaf": 528,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
