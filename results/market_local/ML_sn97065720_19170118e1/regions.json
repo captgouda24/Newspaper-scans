@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn97065720_19170118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1806,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_jamaica_ver01:data:sn97065720:00279523490:1917011801:0189"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2381,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_jamaica_ver01:data:sn97065720:00279523490:1917011801:0190"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1800,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_jamaica_ver01:data:sn97065720:00279523490:1917011801:0191"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3265,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_jamaica_ver01:data:sn97065720:00279523490:1917011801:0192"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn97065720_19170118_e1_s01",
+    "box": [
+     0.495,
+     0.372,
+     0.654,
+     0.493
+    ],
+    "ocr_hint": "LIVE STOCK PRICES\nAT SOUTH OMAHA",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn97065720_19170118_e1_s02",
+    "box": [
+     0.625,
+     0.619,
+     0.956,
+     0.993
+    ],
+    "ocr_hint": "LIVE STOCK PRICES\nAT SOUTH OMAHA\nFat Cattle Sicw 10-15c Lover\nHOGS STROKGTO10-15C UP\nFairly Liberal Run of 8heep and\nLambs and Not Much Change in\nthe Market\u2014Fat",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00592,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
