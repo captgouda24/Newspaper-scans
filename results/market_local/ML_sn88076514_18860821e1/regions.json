@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn88076514_18860821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4698,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_isley_ver01:data:sn88076514:00295863808:1886082101:0285"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9215,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_isley_ver01:data:sn88076514:00295863808:1886082101:0286"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4964,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_isley_ver01:data:sn88076514:00295863808:1886082101:0287"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5599,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_isley_ver01:data:sn88076514:00295863808:1886082101:0288"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88076514_18860821_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.463,
+    0.296,
+    0.526,
+    0.392
+   ],
+   "ocr_hint": "MARKETS.\n.OOAL MAHKKT.\nCHAIN.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88076514_18860821_e1_s04",
+    "box": [
+     0.427,
+     0.421,
+     0.565,
+     0.584
+    ],
+    "ocr_hint": "Winter wheat, No 2 Red\nSpring wheat, No. 2\nSpring wheat, No 1 hard, Minneapolis m'kt 7HW.\nSpring wheat, No 1 hard. IMiluth nfUt\nCorn, No 2\nOats, No 2 Butter\u2014Cre",
+    "distant_cities": [
+     "minneapolis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00672,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
