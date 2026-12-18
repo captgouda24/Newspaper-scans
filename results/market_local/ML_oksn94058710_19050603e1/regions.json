@@ -1,0 +1,139 @@
+{
+ "issue": "ML_oksn94058710_19050603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2432,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1977429/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2099,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1977429/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3083,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1977429/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2643,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1977429/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn94058710_19050603_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.504,
+    0.602,
+    0.7,
+    0.69
+   ],
+   "ocr_hint": "Local Markets on there could were",
+   "distant_hint": false
+  },
+  {
+   "page_id": "oksn94058710_19050603_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.781,
+    0.631,
+    0.947,
+    0.8
+   ],
+   "ocr_hint": "Sheep markets are strongrthis\nlost 10 to 20 cents last week\nTexas and Arizona wethers sold\nyesterday at $450 to $470 Golo-\nredo\nwinded lambs at $725 clip-\nlambs",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn94058710",
+  "source_title_id": "sn94058710",
+  "source_title": "Westville American",
+  "town": "Westville",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc1977429_19050603",
+  "source_shard": "20261218-063238_00143",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1977429/m1/1/full/max/0/default.jpg"
+  },
+  "lccn": "sn94058710",
+  "county": "Adair County",
+  "ark": "metadc1977429",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00219,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
