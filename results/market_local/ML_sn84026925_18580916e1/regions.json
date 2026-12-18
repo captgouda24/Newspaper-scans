@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84026925_18580916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7509,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10249,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8474,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8563,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026925_18580916_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.021,
+    0.302,
+    0.32,
+    0.474
+   ],
+   "ocr_hint": ", past two days, that we find it difficult to give a I BUTTER, IP lb 12} ? 15\ncorrect scale of quotations. Still the few bales BEEF, $ lb 0} ? 7\nthat were sold ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0057,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

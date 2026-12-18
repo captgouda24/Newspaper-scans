@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84020750_18591217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6280,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8963,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7566,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7787,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18591217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.322,
+    0.8,
+    0.629,
+    0.888
+   ],
+   "ocr_hint": "Cotton quiet Flour firm. : Southern, $5 60 a !, 5 75\nWheat dull ; Southern red .$1 35. Corn firm and Ya!iuiJ!e Land\" For Sale.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020750_18591217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.322,
+    0.609,
+    0.619,
+    0.733
+   ],
+   "ocr_hint": "Oats. Ci a 71 TALLOW 9 a 9 1-2\nI'cas. (10 a tn ' TI'RI'KNTIXK-\nI lye. 1 U a 111 ; \"ell.i(C Uip. 0O a 2 11\nII I D US US-Dry. - V iriiiu 1 7.1 a 1 02\nDry. US-Dry.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020750_18591217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00368,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
