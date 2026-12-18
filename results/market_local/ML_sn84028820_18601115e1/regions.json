@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84028820_18601115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6974,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7765,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7708,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6972,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028820_18601115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.174,
+    0.866,
+    0.317,
+    1
+   ],
+   "ocr_hint": "flour opened dull, with quotations barely\nmaintained, but closed turn at nwgtts.\nWheat oiiiel but firm. Rd western lis\n6d12s4d; Southern 12s6d18s, while\n12-9d14",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028820_18601115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.3,
+    0.489,
+    0.577,
+    0.78
+   ],
+   "ocr_hint": "Class O.\u2014Flour, Grain and Seeds.\nMorehead & McClelland Flour 50\nWm Todd White wheat. 50\nE. Cutter Red wheat 50\nD. Keiswander Corn 25\nC. S. Saddler Barley 25\nE. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0062,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

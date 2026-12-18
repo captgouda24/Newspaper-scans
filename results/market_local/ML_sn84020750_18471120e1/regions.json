@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84020750_18471120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6065,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6351,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7018,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7599,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18471120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.795,
+    0.481,
+    0.962,
+    0.723
+   ],
+   "ocr_hint": "Wool, lb. . 1 fto 15 In St Croix, 1 50 to 78\nButter, U. 15 to 20 iugar. N. O. H. 8 to ;\nChickens, each, 12 to 15 do.- Porto Uieo, bj toi.J\nEggs, doz. 13 do. St ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020750_18471120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.8,
+    0.841,
+    0.966,
+    0.987
+   ],
+   "ocr_hint": "CHARLESTON, Nov. 13. Bacon Sets. Porto\nRico Coffee 7 25 to $S per cwt.; Laguira $7 75\nto $S 25. Cotton 6 25 to S per cwt. Flour\n$5 to $6 per bbl. Corn 70 cts pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
