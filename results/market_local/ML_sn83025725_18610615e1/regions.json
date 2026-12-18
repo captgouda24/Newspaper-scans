@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83025725_18610615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8461,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10545,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10239,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10366,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025725_18610615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.018,
+    0.74,
+    0.282
+   ],
+   "ocr_hint": "brl at 60c per busheL The stock on the market is ache to which females are so subject.\nample to meet the demand.\nCANDLES We quote Parafflne wax at 2730c at\nwhol",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00179,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 4,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

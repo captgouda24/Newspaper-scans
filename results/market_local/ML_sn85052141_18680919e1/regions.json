@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn85052141_18680919e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8115,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7412,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7559,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4925,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85052141_18680919_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.262,
+    0.038,
+    0.466,
+    0.221
+   ],
+   "ocr_hint": "Telegraphic Markets. Fresh Arrivals at\nNew York, Sept. 17. Gold closed at 111 J;\nCotton selling at Hole.\nCineinunti SlarUets.\nAVhcat less firm; No. 1 closed at ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85052141_18680919_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.798,
+    0.712,
+    0.918,
+    0.813
+   ],
+   "ocr_hint": "Produce Merchant,\nWHOLESALE AND RETAIL.\nON KENTUCKY STREET,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00435,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
