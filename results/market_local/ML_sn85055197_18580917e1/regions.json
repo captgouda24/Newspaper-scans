@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85055197_18580917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8157,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8364,
+   "ocr_real_words": 0.689,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.617,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8766,
+   "ocr_real_words": 0.613,
+   "ocr_clean": 0.846,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.53,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7906,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.629,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85055197_18580917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.149,
+    0.831,
+    0.293,
+    0.946
+   ],
+   "ocr_hint": "Wheat 1,00 to 1,10 K?g.'.. .8 12\nRye CO T.ow . 12\nCorn fiO LarJ... . 12\nOats CO liacon . 9\nl'laxscctl 1,25 Ham... . 1-i\nIricJ Apples. l,.r)0 Slionlder. 9",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85055197_18580917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.812,
+    0.375,
+    0.943,
+    0.46
+   ],
+   "ocr_hint": "Produce and Merchamlixa of ail kiiids,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00596,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
