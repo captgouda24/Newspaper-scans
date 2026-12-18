@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn85055197_18530520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6237,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6183,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7833,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.101,
+   "ocr_q": 0.622,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6543,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8391,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85055197_18530520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.07,
+    0.675,
+    0.215,
+    0.795
+   ],
+   "ocr_hint": "best 5 acres Oats 2,00\n2d best 1,00\nbest 3 acres Barley 2,00\n2d best 1,00\nbest J acre Beans, Journal and 50\n2d best 1.00\nbest crop Potatoes, not under 1 acr. 3,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85055197_18530520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.327,
+    0.825,
+    0.474,
+    0.98
+   ],
+   "ocr_hint": "Wheat . 100\nKye C2\n\"oro SO\nOats.. 37\nFlaxserJ 1 12\nDried Apples ........ 1 00\nRuttet I2j\nEgH\nTallow . . .\". 10\nLard 10\nMum 12\nBiicon 10\nCforeneerl 4.00 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85055197_18530520_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.387,
+    0.659,
+    0.531,
+    0.768
+   ],
+   "ocr_hint": "Philadelphia markets.\nHaving adopted the motto \"Quick Sales\nand Small Profits,\" they hope to receive a lib\neral shar oi public patronage. fxyAU kinds\nof COUNTRY",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00818,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
