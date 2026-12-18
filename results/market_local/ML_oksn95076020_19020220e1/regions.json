@@ -1,0 +1,129 @@
+{
+ "issue": "ML_oksn95076020_19020220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2033,
+   "ocr_real_words": 0.612,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.604,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106213/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5270,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106213/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3657,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106213/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4491,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106213/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn95076020_19020220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.442,
+    0.003,
+    0.591,
+    0.109
+   ],
+   "ocr_hint": "MARKETS CORRECTED DAILY\nKiiuai fit jr\nlo hf vjr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn95076020",
+  "source_title_id": "sn95076020",
+  "source_title": "The Record",
+  "town": "Noble",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc106213_19020220",
+  "source_shard": "20261217-065755_00126",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106213/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn95076020",
+  "county": "Cleveland County",
+  "ark": "metadc106213",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00211,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
