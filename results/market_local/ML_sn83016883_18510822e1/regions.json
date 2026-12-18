@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83016883_18510822e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6592,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6950,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8895,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9180,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016883_18510822_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.559,
+    0.066,
+    0.761,
+    0.223
+   ],
+   "ocr_hint": "Bacon-. Common Hams, 9i?10; extra H12tj';;\nSideilOaj lO'.; Shoulders 7(,c 7'.;cts.\nBkef, Dav 10wl2'. c?s.\nCasdlis. Sperm, 50355 cents; Star 23 Pi 2 cts.\nCoffek ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
