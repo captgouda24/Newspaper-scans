@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn86053481_18540920e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6651,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6442,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7116,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7571,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86053481_18540920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.214,
+    0.113,
+    0.36,
+    0.296
+   ],
+   "ocr_hint": "COMMERCIAL.\nCommerehil Correspondence of the Freo Tress.\nTransactions Large Stock of Bacon, Oats, Corn\nBacon hog round 99\nClearSides 9' (10\nChoice Hams 10(a,10\"",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86053481_18540920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.623,
+    0.338,
+    0.775,
+    0.5
+   ],
+   "ocr_hint": "WESTERN PRODUCE AND GROCERIE\nS2- Warehouse oa Commerce and Tennessee\nStreets.\nRefer to Jno. Train i Co., Charleston, S. C.; D'\nAntisnac X Evans, An 'usta Ca.; R",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86053481_18540920_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00406,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

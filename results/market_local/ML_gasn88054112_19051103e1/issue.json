@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn88054112_19051103e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.572,
+    0.083,
+    0.704,
+    0.11
+   ],
+   "distant": false,
+   "heading": "Spots.",
+   "market_place": "Athens, Ga",
+   "date_text": "November 2",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "spot",
+     "price_text": "10 1-2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Athens",
+    "state": "GA",
+    "lat": 33.960948,
+    "lon": -83.3779358,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.572,
+    0.11,
+    0.704,
+    0.162
+   ],
+   "distant": true,
+   "heading": "New York Futures.",
+   "market_place": "New York",
+   "date_text": "November 2",
+   "source_text": null,
+   "note": "includes New York spot 10-95",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 694.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.572,
+    0.164,
+    0.704,
+    0.289
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Produce.",
+   "market_place": "Chicago",
+   "date_text": "November 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 592.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The New Orleans cotton letter below the tables is running text with no prices, so it is skipped."
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025725_18600615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8701,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.292,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11418,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11700,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8447,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025725_18600615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.14,
+    0.685,
+    0.272,
+    0.801
+   ],
+   "ocr_hint": "GLASS. . Jamaica, 44 $1 25(31 50\nWindow Amer., 44 tofd, 2a\n8x10, hx,$3 60(34 OOjGin\n10X12, : . 9 iMifVtfa Holland, 44 $1 30(31 50\n10x14, 44 $5 00(35 50 Amer., 4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025725_18600615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.173,
+    0.349,
+    0.241,
+    0.433
+   ],
+   "ocr_hint": "Corrected Weekly.)",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00216,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
