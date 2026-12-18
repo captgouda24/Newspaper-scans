@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85033019_18701216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12104,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:0041421552A:1870121601:0841"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7053,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:0041421552A:1870121601:0842"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6239,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:0041421552A:1870121601:0843"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11339,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:0041421552A:1870121601:0844"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033019_18701216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.168,
+    0.134,
+    0.309,
+    0.319
+   ],
+   "ocr_hint": "Flour V 85 03@3 25 Dried Currant* 16\nButter, roll V tt>fii(\u00a7l7>4 Dried Apples R> 12@16\nBggs V! doz 12V< Prunes slb 26\nPotatoes V- bit 4\u00a7 Whlteftsh, M>l 000\nOnio",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0062,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
