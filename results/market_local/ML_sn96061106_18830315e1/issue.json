@@ -1,0 +1,105 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn96061106_18830315e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.5,
+    0.5,
+    0.64,
+    0.56
+   ],
+   "distant": false,
+   "heading": "Olympia Courier item (prices given by a leading merchant)",
+   "market_place": "Olympia",
+   "date_text": "today",
+   "source_text": "Olympia Courier",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$6.50 to $7",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "65 cents",
+     "per_text": "a roll",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "35 cts.",
+     "per_text": "a dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hams and bacon",
+     "grade_text": null,
+     "price_text": "20 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Shoulders",
+     "grade_text": null,
+     "price_text": "15 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$25",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh meats",
+     "grade_text": null,
+     "price_text": "15 to 25 cents",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Olympia",
+    "state": "WA",
+    "lat": 47.0378741,
+    "lon": -122.9006951,
+    "miles": 74.8,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Prices appear in running text within a news item (Olympia Courier) in the second column on page 2; the item begins \"The logging train made three trips yesterday\". Bbox approximate; market_place assumed Olympia from the source credit."
+}

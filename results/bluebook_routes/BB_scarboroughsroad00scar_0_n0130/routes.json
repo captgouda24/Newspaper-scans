@@ -1,0 +1,419 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_scarboroughsroad00scar_0_n0130",
+ "type": "bluebook_routes",
+ "archive_id": "scarboroughsroad00scar_0",
+ "title": "Scarborough's Road Map and Motor Guide 1911",
+ "year": 1911,
+ "volume": "",
+ "region": "IN",
+ "leaves": [
+  130,
+  131,
+  132,
+  133,
+  134,
+  135
+ ],
+ "extra_leaves": [
+  136,
+  137,
+  138
+ ],
+ "none_found": false,
+ "notes": "Pages 2, 4 and 6 are illegible scans with no readable text. Trip 87 restarts at 0.0 after Greenfield (20.6), so later figures are rebased as reset. Trip 88 ends at Greenfield (31.0) with the book's printed line 'For Greenfield to Indianapolis see Trip No. 51', so its directions stop short of the 51.6 total and it is marked incomplete.",
+ "routes": [
+  {
+   "route": "86",
+   "origin": "Indianapolis",
+   "destination": "Lebanon",
+   "total_mi": 32.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Augusta",
+     "mi": 9.5,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Zionsville",
+     "mi": 15.8,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Whitestown",
+     "mi": 22.5,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 32.0,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "87",
+   "origin": "Indianapolis",
+   "destination": "Newcastle",
+   "total_mi": 51.6,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Cumberland",
+     "mi": 10.9,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 16.5,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 20.6,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Maxwell",
+     "mi": 25.7,
+     "printed_mi": 5.1,
+     "note": "reset",
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Maple Valley",
+     "mi": 35.9,
+     "printed_mi": 15.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Shirley",
+     "mi": 38.1,
+     "printed_mi": 17.5,
+     "note": "reset",
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Kennard",
+     "mi": 41.8,
+     "printed_mi": 21.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle",
+     "mi": 51.6,
+     "printed_mi": 31.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "88",
+   "origin": "New Castle",
+   "destination": "Indianapolis",
+   "total_mi": 51.6,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "New Castle",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Kennard",
+     "mi": 9.8,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Shirley",
+     "mi": 13.5,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Maple Valley",
+     "mi": 15.7,
+     "page": 3,
+     "leaf": 132,
+     "printed_page": null
+    },
+    {
+     "name": "Maxwell",
+     "mi": 25.9,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 31.0,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "89",
+   "origin": "Lebanon",
+   "destination": "Indianapolis",
+   "total_mi": 26.5,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lebanon",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Royalton",
+     "mi": 11.0,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Trader's Point",
+     "mi": 14.5,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Snacks",
+     "mi": 18.5,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 26.5,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "90",
+   "origin": "Indianapolis",
+   "destination": "Lebanon",
+   "total_mi": 26.5,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Snacks",
+     "mi": 8.0,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Trader's Point",
+     "mi": 12.0,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Royalton",
+     "mi": 15.5,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 26.5,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "91",
+   "origin": "Shelbyville",
+   "destination": "Indianapolis",
+   "total_mi": 28.3,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Shelbyville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Brandywine",
+     "mi": 7.2,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Moral",
+     "mi": 14.8,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 28.3,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "92",
+   "origin": "Indianapolis",
+   "destination": "Shelbyville",
+   "total_mi": 28.3,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Moral",
+     "mi": 13.5,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Brandywine",
+     "mi": 21.1,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbyville",
+     "mi": 28.3,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "93",
+   "origin": "Indianapolis",
+   "destination": "Franklin",
+   "total_mi": 23.7,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Stone's Crossing",
+     "mi": 13.5,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Bargersville",
+     "mi": 17.7,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 23.7,
+     "page": 5,
+     "leaf": 134,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
