@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85052141_18710617e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7417,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871061701:0294"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5556,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871061701:0295"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5972,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871061701:0296"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8044,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871061701:0297"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85052141_18710617_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.476,
+    0.06,
+    0.602,
+    0.186
+   ],
+   "ocr_hint": "COTTON Weouoteat 12itolt.\n01U.I .N APPLKS-Per box 1 23al 50:!\n2 2-'3 00 uer barrel. !\n.VEAL From wagons at 75c.\nBETTER Fresh, 20 to\"J5c per lb.\nPOULTRY, ETC. Yo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 4,
+  "regions_added": 0,
+  "cost_usd": 0.00534,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
