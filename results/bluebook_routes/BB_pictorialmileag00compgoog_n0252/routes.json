@@ -1,0 +1,119 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_pictorialmileag00compgoog_n0252",
+ "type": "bluebook_routes",
+ "archive_id": "pictorialmileag00compgoog",
+ "title": "Pictorial Mileage Road Book (The Motogram Company) 1915",
+ "year": 1915,
+ "volume": "",
+ "region": "CA (Oakland/San Francisco Bay region to Livermore, Sacramento etc.)",
+ "leaves": [
+  252,
+  253,
+  254,
+  255,
+  256,
+  257
+ ],
+ "extra_leaves": [
+  258,
+  259,
+  260
+ ],
+ "none_found": false,
+ "notes": "Pictorial book: no route numbers, mileage columns or road paragraphs; headers are running page titles (LOS ANGELES TO LONG BEACH on p.2, LOS ANGELES TO CORONA VIA RIVERSIDE on p.4). Only photo captions with distances like '12 mi. from Los Angeles', so place mileages are null. Wineville Station and Willows Station omitted as stations.",
+ "routes": [
+  {
+   "route": "",
+   "origin": "Los Angeles",
+   "destination": "Long Beach",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Compton",
+     "mi": null,
+     "page": 1,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Long Beach",
+     "mi": null,
+     "page": 2,
+     "leaf": 253,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Los Angeles",
+   "destination": "Corona",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Los Angeles",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "El Monte",
+     "mi": null,
+     "page": 4,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Puente",
+     "mi": null,
+     "page": 4,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Pomona",
+     "mi": null,
+     "page": 5,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Ontario",
+     "mi": null,
+     "page": 6,
+     "leaf": 257,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": null,
+     "page": 7,
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": null,
+     "page": 9,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Corona",
+     "mi": null,
+     "page": 9,
+     "leaf": 260,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
