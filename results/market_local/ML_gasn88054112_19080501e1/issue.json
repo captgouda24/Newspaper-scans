@@ -1,0 +1,129 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn88054112_19080501e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.54,
+    0.146,
+    0.62
+   ],
+   "distant": false,
+   "heading": "GRIFFITH & WELCH'S COTTON LETTER",
+   "market_place": "Athens, Ga.",
+   "date_text": "Athens, Ga., April 29, 1908",
+   "source_text": "Griffith & Welch",
+   "note": "Cotton letter text; only Athens spot price given",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middling",
+     "price_text": "9 7-8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Athens",
+    "state": "GA",
+    "lat": 33.960948,
+    "lon": -83.3779358,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.63,
+    0.146,
+    0.746
+   ],
+   "distant": true,
+   "heading": "New York Cotton",
+   "market_place": "New York",
+   "date_text": "New York, April 29, 1908",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 694.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.75,
+    0.146,
+    0.862
+   ],
+   "distant": true,
+   "heading": "Liverpool Market.",
+   "market_place": "Liverpool",
+   "date_text": "New York, April 29, 1908",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.15,
+    0.509,
+    0.285,
+    0.572
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 592.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Chicago futures table (July, September, lard, sides) at the top of column 2 has no visible heading and starts below the rule, so the Chicago attribution is a guess."
+}
