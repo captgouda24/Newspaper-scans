@@ -1,0 +1,96 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89064525_18910821e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.053,
+    0.155,
+    0.152,
+    0.173
+   ],
+   "distant": false,
+   "heading": "LOCAL ITEMS.",
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": "One-line wheat quotation opening the Local Items column; No. 1 hard and No. 2 Northern printed with a dash for the price.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "WHEAT",
+     "grade_text": "No. 1 Northern",
+     "price_text": "83",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Little Falls",
+    "state": "MN",
+    "lat": 45.976708,
+    "lon": -94.364111,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.148,
+    0.214,
+    0.25,
+    0.24
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "",
+   "date_text": "during the last Saturday's flurry",
+   "source_text": null,
+   "note": "Local item in running text: 'Wheat, during the last Saturday's flurry, jumped from 83 to 90 cents per bushel, but the excitement has now subsided and the condition of the market is normal at 88 cents.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "83 to 90",
+     "per_text": "cents per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "88",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Little Falls",
+    "state": "MN",
+    "lat": 45.976708,
+    "lon": -94.364111,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The 'Morrison County Wheat' article (page 3, about x 0.45-0.56, y 0.59-0.65) is a crop estimate using an assumed 'eighty cents per bushel', so it is not a market report and was skipped."
+}
