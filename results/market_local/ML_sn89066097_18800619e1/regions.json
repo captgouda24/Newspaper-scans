@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn89066097_18800619e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9787,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_angelou_ver03:data:sn89066097:00211109725:1880061901:0030"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7259,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_angelou_ver03:data:sn89066097:00211109725:1880061901:0031"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7765,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_angelou_ver03:data:sn89066097:00211109725:1880061901:0032"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9406,
+   "ocr_real_words": 0.592,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.558,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_angelou_ver03:data:sn89066097:00211109725:1880061901:0033"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89066097_18800619_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn89066097_18800619_e1_s03",
+    "box": [
+     0.842,
+     0.22,
+     0.976,
+     0.338
+    ],
+    "ocr_hint": "Timothy fK r Umfr 00 Prairie do ft o\nHungarian do V W Mill it do S 00\nSt Louii Jnne 17 Wool 15 to 4to\nAVheat firm 102 te 1jcj Corn 34c\nCattle fair to goo1 42 to",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

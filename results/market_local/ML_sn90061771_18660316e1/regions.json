@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn90061771_18660316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5701,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5075,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5363,
+   "ocr_real_words": 0.693,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.655,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3255,
+   "ocr_real_words": 0.68,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.621,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90061771_18660316_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.66,
+    0.102,
+    0.821,
+    0.259
+   ],
+   "ocr_hint": "Corrected every week by Fa. Swiixr.r.\nPORK. From $.1(3.$ V liundrod lb.\nBEEF From 7fii8 P hundred lb.\nCORN Frira 3i40e V bushel.\nOATS From !6i30e V bushel.\nWHEA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00643,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
