@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85038518_18560215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11317,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_chet_ver01:data:sn85038518:00200293216:1856021501:0160"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10107,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_chet_ver01:data:sn85038518:00200293216:1856021501:0161"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11563,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_chet_ver01:data:sn85038518:00200293216:1856021501:0162"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10074,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_chet_ver01:data:sn85038518:00200293216:1856021501:0163"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038518_18560215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.162,
+    0.565,
+    0.308,
+    0.838
+   ],
+   "ocr_hint": "Heary Woolen Jeans, 40845 Beef, \" 3'a4\nSeamless bags, 5 t? doj liulter, \" 13al5\ni'atect machine, Mweu, iu Lard, \" Sal)\nDEUUS AXD IJVn STUFFS. Meal, V bushel, 51",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0019,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85055197_18550315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8101,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7751,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6480,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8401,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85055197_18550315_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.4,
+    0.509,
+    0.543,
+    0.626
+   ],
+   "ocr_hint": "Wheat... ...S-2 00 E\nRye 1,00 Tallow ..\nCorn 75 L-ird\nUats 45 Bacon ..\nFlaxseed .. 1,12 Ham\nDried Apples. 1,25 Clovtrsced 5,50\nButter 1C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00628,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

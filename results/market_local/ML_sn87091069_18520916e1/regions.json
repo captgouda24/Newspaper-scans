@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn87091069_18520916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6354,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7403,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7499,
+   "ocr_real_words": 0.615,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.558,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87091069_18520916_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.186,
+    0.114,
+    0.345,
+    0.262
+   ],
+   "ocr_hint": "LOVKli SEED, H 00\nI'LAX . . 70 90\nPOTATOES, W'O fit)\nBEANS, .... tl Kii,$2 bO\nONIONS, .... 40'-\nBUTTER, .... 0Kf\nI.AK1), . . - - . OS''\nTALLOW, .... 60\nBEESWAX,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00334,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
