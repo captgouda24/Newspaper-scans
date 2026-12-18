@@ -1,0 +1,147 @@
+{
+ "issue": "ML_txsn86064217_19050601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4393,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730916/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4842,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730916/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4555,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730916/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5508,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730916/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86064217_19050601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.703,
+    0.06,
+    0.933,
+    0.193
+   ],
+   "ocr_hint": "JAGKSBORO MARKET verify the above assertion\nPoultry Eggs and Butter him\nGeese full feathered per doz 4 00\nTurkeys per lb      07 trict\nHens 20c each or per lb 0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "txsn86064217_19050601_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.705,
+    0.268,
+    0.935,
+    0.433
+   ],
+   "ocr_hint": "Grain Hay and Feed Stuffs fact\nJohnson grass per bale\nPrairie hay per ton     9 00\nPrairie hay per bale     35     45 bought of the merchant\nWheat bran per 100 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86064217",
+  "source_title_id": "sn86064217",
+  "source_title": "The Jacksboro Gazette",
+  "town": "Jacksboro",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth730916_19050601",
+  "source_shard": "20261216-212049_00125",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730916/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86064217",
+  "county": "Jack County",
+  "ark": "metapth730916",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   14
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
