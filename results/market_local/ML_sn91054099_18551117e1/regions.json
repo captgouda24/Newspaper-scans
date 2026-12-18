@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn91054099_18551117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4411,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4589,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5163,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5419,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91054099_18551117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.175,
+    0.047,
+    0.338,
+    0.244
+   ],
+   "ocr_hint": "Tallow \u201c Ual6 Flour bbl *7 00\nCom Meal bus ft0$60 Corn in ear $0a'\u00a3i\nWheat 115a 130 Oats 15a20\nHay per ton 50 Hides Dry 8a 10\nLima per bbl 1 JO Feathers 30*31\nE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

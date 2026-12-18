@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84020750_18460221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4474,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6812,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6158,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6149,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18460221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.636,
+    0.503,
+    0.955,
+    0.71
+   ],
+   "ocr_hint": "scbr Shylock from N-w CX leans scbr Am f.om Wool, lb 12 to J 5\nCharleston schr L. P Smith from New Yotk. 13.\nBrie C ii racoa from Charleston 15. Briir Samnel\nIN",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00374,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84020750_18540318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6705,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7415,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6687,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7789,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18540318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.796,
+    0.509,
+    0.957,
+    0.691
+   ],
+   "ocr_hint": "Corrected weekly for the J'orth Carolinian.\nBACON, y lt, new, 10 10i\nBEESWAX, 11 lb, 24 03 25\nCOFFEE, h---\nCOTTON, lb 8 (\nCOTTON BAGGING, ' yard\nCOTTON YARN, \"J",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020750_18540318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.8,
+    0.757,
+    0.955,
+    0.862
+   ],
+   "ocr_hint": "BEEF, bv the quarter or side, 4 ffl 5\nMT'TTON. lb,\nCHICKENS, each,\nEGGS'. 3 dozen,\nBl'TTEi. 9.\nPOTATOES. Swoet. \"t? bushel, 4 50 S 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00324,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
