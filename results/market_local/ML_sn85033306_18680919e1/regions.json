@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85033306_18680919e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7226,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5782,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5767,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5021,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.626,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033306_18680919_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.573,
+    0.693,
+    0.718,
+    0.874
+   ],
+   "ocr_hint": "Produce Commission 7,Icrcl:r.nts,\nNO. FUOXT STREET,\nMemphis, Tenn.\naprlfi 3m\nALLISON I52tOT5IEiIS\nZmpcrtcrs 2nd Wholes alp\n\" \" PEA LEES IS\nII TI D W -A IS ,\nGun",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033306_18680919_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00596,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
