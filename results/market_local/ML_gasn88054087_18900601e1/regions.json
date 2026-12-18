@@ -1,0 +1,118 @@
+{
+ "issue": "ML_gasn88054087_18900601e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2949,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2808,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3403,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1897,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn88054087_18900601_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.065,
+    0.388,
+    0.192,
+    0.475
+   ],
+   "ocr_hint": "QUOTATIONS,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn88054087",
+  "source_title_id": "sn88054087",
+  "source_title": "The Daily times-enterprise.",
+  "town": "Thomasville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn88054087e1_18900601",
+  "source_shard": "20261216-203607_00294",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_tte1890_ver01%2Fdata%2Ftte1890_1890-06-01_1%2F0001.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn88054087",
+  "county": "Thomas",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn88054087/1890-06-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00172,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
