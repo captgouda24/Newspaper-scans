@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85052141_18710218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7436,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871021801:0225"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5884,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871021801:0226"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7850,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871021801:0227"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6814,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_cardinal_ver01:data:sn85052141:00202195301:1871021801:0228"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85052141_18710218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.38,
+    0.433,
+    0.502,
+    0.579
+   ],
+   "ocr_hint": "Commercial\nCOTTON\"- We quote at 12al3c.\nJfEAL Fmm wagons at 60c.\nBUTTKR Fresh, 2o to30c per lb.\nPOULTRY, KTC. Young Chickens 2 2.\"\nto 2 60 per doten. Old from 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00504,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

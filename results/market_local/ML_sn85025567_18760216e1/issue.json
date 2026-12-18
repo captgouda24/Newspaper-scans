@@ -1,0 +1,87 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025567_18760216e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.13,
+    0.305,
+    0.27,
+    0.322
+   ],
+   "distant": false,
+   "heading": "Dressed Pork",
+   "market_place": "Red Wing",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Dressed Pork",
+     "grade_text": null,
+     "price_text": "$7@$7.50",
+     "per_text": "per 100 lbs",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Red Wing",
+    "state": "MN",
+    "lat": 44.5666711,
+    "lon": -92.5342582,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.13,
+    0.325,
+    0.27,
+    0.341
+   ],
+   "distant": false,
+   "heading": "Wheat is now $1.00 per bushel, in Red Wing!",
+   "market_place": "Red Wing",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Red Wing",
+    "state": "MN",
+    "lat": 44.5666711,
+    "lon": -92.5342582,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The \"Financial and Commercial\" column (about x 0.60-0.75, y 0.05-0.37 in the overview) seems to hold running-text market notes (Milwaukee wheat quotations, the Mark Lane Express and the Chicago market). It lies outside the detailed images and is too small to read in the overview, so it is not transcribed."
+}
