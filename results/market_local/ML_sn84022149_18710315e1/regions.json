@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn84022149_18710315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5846,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588101:1871031501:0619"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7216,
+   "ocr_real_words": 0.688,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.626,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588101:1871031501:0620"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3576,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588101:1871031501:0621"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6044,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588101:1871031501:0622"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022149_18710315_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.571,
+    0.379,
+    0.715,
+    0.595
+   ],
+   "ocr_hint": "MARKETS.\nWASHIIi G-TON\nL , .* \u2022? 7*.pjr \u2022* rp \u2022\n[ , * i*A - v -jX , a *:\nTlie deal 3IorL( 1 !n (lie City,\niz. e:sn.wi;:n,\nf* * i c- \u20221 7*\nGomo, I (, l.*>!i. T'v",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022149_18710315_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.302,
+    0.011,
+    0.451,
+    0.168
+   ],
+   "ocr_hint": "[Corrected Friday of Kach Wuk.]\nStates Cora, per lb 2*4\nColorado Oats \u201c 2 , / i\u00ae2\u20184\nFlonr. States, nor snek 4.fto\u00ae 5.00\nFlour. Colorado, ** 4.00 UU 5.(41\n- Buck",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022149_18710315_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.583,
+    0.386,
+    0.702,
+    0.487
+   ],
+   "ocr_hint": "MARKETS.\nWASHINGTON",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00528,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
