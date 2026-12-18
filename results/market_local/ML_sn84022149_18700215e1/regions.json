@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn84022149_18700215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4279,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_diamondville_ver05:data:sn84022149:00514150096:1870021501:0273"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3797,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_diamondville_ver05:data:sn84022149:00514150096:1870021501:0274"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2822,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_diamondville_ver05:data:sn84022149:00514150096:1870021501:0275"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4219,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_diamondville_ver05:data:sn84022149:00514150096:1870021501:0276"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022149_18700215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.694,
+    0.032,
+    0.836,
+    0.19
+   ],
+   "ocr_hint": "CHEYENNE MARKETS.\nCnlorado do \u2022\u2022 3\nFlour, States, per sack 5.5*M? 7.<>o\nFlour. Colorado. \u2022\u2022 s.so'ff 6.50\nBuckwheat Flour. \u201c 10.00Q11.00\nPotatoes. p<sr 1b 3\nOnio",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00498,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

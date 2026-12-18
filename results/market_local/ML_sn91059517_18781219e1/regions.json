@@ -1,0 +1,151 @@
+{
+ "issue": "ML_sn91059517_18781219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3773,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_hula_ver01:data:sn91059517:00383347695:1878121901:0153"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9007,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_hula_ver01:data:sn91059517:00383347695:1878121901:0154"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7827,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_hula_ver01:data:sn91059517:00383347695:1878121901:0155"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4939,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_hula_ver01:data:sn91059517:00383347695:1878121901:0156"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5001,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_hula_ver01:data:sn91059517:00383347695:1878121901:0157"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91059517_18781219_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.313,
+    0.529,
+    0.457,
+    0.695
+   ],
+   "ocr_hint": "Wheat, No. 1 $0.61\nOats, per bush 25\nCorn, 40\nFeed, per cwt 1.25\nBeans, per bush .... 1.50\nPotatoes, .... .35\nFlour, per cwt $2.25 3.25\nCorn Meal, per cwt. 1.25",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn91059517_18781219_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.317,
+    0.535,
+    0.501,
+    0.695
+   ],
+   "ocr_hint": "Wheat, No. 1 $0.61\nCorn, .40\nFeed, per cwt. \u2022$*,..jL.. 1.25\nBeans, per busli 1.50\nPotatoes, :... ,35\nFlour, per cwt .. $2.25 3.25\nCorn Meal, per cwt.. 1.25\nButt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn91059517_18781219_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.737,
+    0.44,
+    0.845,
+    0.545
+   ],
+   "ocr_hint": "Produce taken in exchange\nfor wheat and furs.\n\"WEED",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   4,
+   5
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00648,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
