@@ -1,0 +1,189 @@
+{
+ "issue": "ML_gasn89053018_19100204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2310,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2067,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 580,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.481,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1183,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1935,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1229,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1260,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 417,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.394,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053018_19100204_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.255,
+    0.32,
+    0.411,
+    0.407
+   ],
+   "ocr_hint": "MARKETS and CROPS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053018",
+  "source_title_id": "sn89053018",
+  "source_title": "The Butts County progress.",
+  "town": "Jackson",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053018e1_19100204",
+  "source_shard": "20261218-032739_00392",
+  "pages": [
+   6
+  ],
+  "page_urls": {
+   "6": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_buttscoprogress_ver01%2Fdata%2Fsn89053018%2F11007007%2F1910020401%2F0808.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053018",
+  "county": "Butts",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053018/1910-02-04/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00206,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
