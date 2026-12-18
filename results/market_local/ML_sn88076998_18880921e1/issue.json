@@ -1,0 +1,74 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88076998_18880921e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.345,
+    0.785,
+    0.375
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Cooperstown",
+   "date_text": "Tuesday",
+   "source_text": null,
+   "note": "Local item: 'The wheat market Tuesday—Duluth, No. 1 Hard, $1.2½c; Cooperstown, 83c; difference, 19½c.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "83c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Cooperstown",
+    "state": "ND",
+    "lat": 47.4388279,
+    "lon": -98.1238483,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.345,
+    0.785,
+    0.375
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Duluth",
+   "rows": [],
+   "place": {
+    "place": "Duluth",
+    "state": "MN",
+    "lat": 46.7832731,
+    "lon": -92.1065787,
+    "miles": 286.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Single short local item in Additional Local column compares Duluth No. 1 Hard ('$1.2½c' as printed, presumably $1.02½) with Cooperstown 83c, difference 19½c; Duluth noted as distant only. No other market reports on page 4 images."
+}
