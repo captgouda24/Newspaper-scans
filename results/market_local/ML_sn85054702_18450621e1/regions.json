@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85054702_18450621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6148,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6063,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6673,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7544,
+   "ocr_real_words": 0.664,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.623,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85054702_18450621_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.035,
+    0.047,
+    0.199,
+    0.191
+   ],
+   "ocr_hint": "market ; we quote light inferior to best reds at\n2 a 32 cents. We quote good to best Md. reds\nat 85 a 00 cents ; and good to prime Md. whites\nat 05 a 100 cents.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85054702_18450621_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.051,
+    0.324,
+    0.187,
+    0.409
+   ],
+   "ocr_hint": "Corrected weekly by Henry Yoxtheimer.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0032,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
