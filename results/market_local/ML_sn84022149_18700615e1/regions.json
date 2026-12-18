@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn84022149_18700615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5042,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_diamondville_ver05:data:sn84022149:00514150096:1870061501:0681"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4858,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_diamondville_ver05:data:sn84022149:00514150096:1870061501:0682"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3358,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_diamondville_ver05:data:sn84022149:00514150096:1870061501:0683"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4327,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_diamondville_ver05:data:sn84022149:00514150096:1870061501:0684"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022149_18700615_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.816,
+    0.013,
+    0.965,
+    0.167
+   ],
+   "ocr_hint": "CHEYENNE MARKETS.\nStates Corn, per 1b\nColorado do \u201d\n<*s$s\u2022$ fs3>4\nFlour. States, per sack 4.no<s 5.5 T\nFlour, Colorado. \u2022* s.otxfa 7.00\nBuckwheat Flour, \u2022\u2022\nPota",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022149_18700615_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.817,
+    0.01,
+    0.962,
+    0.165
+   ],
+   "ocr_hint": "CHEYENNE MARKETS.\ns-n\u2019o, rvi-Ti. per *b\nColorado do \u2022\u2022\nOats |$er th\nj Flour. Stales. *>cr nnrk\n1 Flqnr, Colorado. \u201c s.ooffi 7,urt\nBuOkwhcnl Flour. 7.oU<aii$Loa\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
