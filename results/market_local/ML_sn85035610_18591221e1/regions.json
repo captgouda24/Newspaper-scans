@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn85035610_18591221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6593,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6944,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7363,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8494,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85035610_18591221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.487,
+    0.179,
+    0.618,
+    0.381
+   ],
+   "ocr_hint": "I Best Wheat Flour, ^ cwt. Cash, $3 50\n1 Common Flour, ^ cwt. 2 75\n: Wheat, ^ bushel, 1 33\n; Corn Meal, bushel, 80\n! Corn, do 56 lbs 70\n! Oats, do 30 lbs 40\n| F",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85035610_18591221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.603,
+    0.708,
+    0.732,
+    0.799
+   ],
+   "ocr_hint": "Country Produce and Fruits,\nCALVES,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85035610_18591221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.798,
+    0.561,
+    0.845,
+    0.645
+   ],
+   "ocr_hint": "MARKETS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
