@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:28:52.642202+00:00",
+ "generated": "2026-12-18T22:38:46.024187+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -50,10 +50,10 @@
    "done": 52
   },
   "bluebook_routes": {
-   "ready": 896,
+   "ready": 904,
    "held": 1,
    "pilot": 0,
-   "claimed": 12,
+   "claimed": 4,
    "stale": 0,
    "done": 6090
   },
@@ -66,11 +66,11 @@
    "done": 53
   },
   "market_local": {
-   "ready": 128575,
+   "ready": 128478,
    "held": 0,
    "pilot": 0,
-   "claimed": 268,
-   "stale": 62,
+   "claimed": 376,
+   "stale": 58,
    "done": 363617
   },
   "market_tables": {
@@ -472,34 +472,50 @@
   "papers_with_local": 2892
  },
  "activity": {
-  "generated": "2026-12-18T22:29:55.961647+00:00",
+  "generated": "2026-12-18T22:40:28.548164+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Digger Rockwell",
     "status": "working",
-    "open": 51,
+    "open": 155,
     "open_by_type": {
-     "bluebook_routes": 12,
-     "market_local": 39
+     "bluebook_routes": 4,
+     "market_local": 151
     },
     "oldest_claim": "2026-12-18T18:07:03.980432+00:00",
-    "last": "2026-12-18T22:27:47.599233+00:00",
+    "last": "2026-12-18T22:37:09.219154+00:00",
     "done_1h": 3,
     "done_24h": 190,
-    "done_7d": 1012,
-    "hours_7d": 21.64,
-    "per_hour_7d": 46.8,
+    "done_7d": 942,
+    "hours_7d": 21.46,
+    "per_hour_7d": 43.9,
     "machines_7d": 4,
     "claim_cap_hits_24h": 0,
     "open_machines": 2
    },
    {
+    "who": "GitHub Actions (adv_fetch)",
+    "status": "working",
+    "open": 0,
+    "open_by_type": {},
+    "oldest_claim": "",
+    "last": "2026-12-18T22:36:53.188577+00:00",
+    "done_1h": 1,
+    "done_24h": 3,
+    "done_7d": 137,
+    "hours_7d": 13.11,
+    "per_hour_7d": 10.4,
+    "machines_7d": 13,
+    "claim_cap_hits_24h": 15,
+    "open_machines": 0
+   },
+   {
     "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
     "status": "working",
-    "open": 189,
+    "open": 185,
     "open_by_type": {
-     "market_local": 189
+     "market_local": 185
     },
     "oldest_claim": "2026-12-18T21:14:42.402662+00:00",
     "last": "2026-12-18T22:26:39.584498+00:00",
@@ -549,36 +565,20 @@
    {
     "who": "Nicholas Decker",
     "status": "idle",
-    "open": 13,
+    "open": 9,
     "open_by_type": {
-     "market_local": 13
+     "market_local": 9
     },
     "oldest_claim": "2026-12-08T07:08:45.184192+00:00",
     "last": "2026-12-18T16:14:15.677410+00:00",
     "done_1h": 0,
     "done_24h": 3271,
-    "done_7d": 44926,
-    "hours_7d": 169.86,
-    "per_hour_7d": 264.5,
+    "done_7d": 44839,
+    "hours_7d": 169.68,
+    "per_hour_7d": 264.3,
     "machines_7d": 7,
     "claim_cap_hits_24h": 126,
     "open_machines": 2
-   },
-   {
-    "who": "GitHub Actions (adv_fetch)",
-    "status": "off",
-    "open": 0,
-    "open_by_type": {},
-    "oldest_claim": "",
-    "last": "2026-12-18T10:33:45.376223+00:00",
-    "done_1h": 0,
-    "done_24h": 2,
-    "done_7d": 136,
-    "hours_7d": 13.04,
-    "per_hour_7d": 10.4,
-    "machines_7d": 12,
-    "claim_cap_hits_24h": 5,
-    "open_machines": 0
    },
    {
     "who": "Trey Shaffer",
@@ -588,7 +588,7 @@
     "oldest_claim": "",
     "last": "2026-12-18T04:32:13.813392+00:00",
     "done_1h": 0,
-    "done_24h": 5408,
+    "done_24h": 5201,
     "done_7d": 37064,
     "hours_7d": 203.98,
     "per_hour_7d": 181.7,
@@ -604,7 +604,7 @@
     "oldest_claim": "",
     "last": "2026-12-18T03:35:29.775175+00:00",
     "done_1h": 0,
-    "done_24h": 3410,
+    "done_24h": 3305,
     "done_7d": 13120,
     "hours_7d": 30.61,
     "per_hour_7d": 428.6,
@@ -620,7 +620,7 @@
     "oldest_claim": "",
     "last": "2026-12-18T00:21:41.086877+00:00",
     "done_1h": 0,
-    "done_24h": 434,
+    "done_24h": 420,
     "done_7d": 32034,
     "hours_7d": 120.22,
     "per_hour_7d": 266.5,
@@ -654,7 +654,7 @@
     "done_1h": 0,
     "done_24h": 0,
     "done_7d": 627,
-    "hours_7d": 74.14,
+    "hours_7d": 73.97,
     "per_hour_7d": 8.5,
     "machines_7d": 2,
     "claim_cap_hits_24h": 0,
@@ -722,8 +722,8 @@
     "done_1h": 0,
     "done_24h": 0,
     "done_7d": 12732,
-    "hours_7d": 146.33,
-    "per_hour_7d": 87.0,
+    "hours_7d": 146.16,
+    "per_hour_7d": 87.1,
     "machines_7d": 7,
     "claim_cap_hits_24h": 0,
     "open_machines": 3
@@ -885,10 +885,10 @@
     "last": "2026-12-12T22:42:41.577144+00:00",
     "done_1h": 0,
     "done_24h": 0,
-    "done_7d": 242,
-    "hours_7d": 0.39,
-    "per_hour_7d": 620.8,
-    "machines_7d": 2,
+    "done_7d": 177,
+    "hours_7d": 0.36,
+    "per_hour_7d": 487.0,
+    "machines_7d": 1,
     "claim_cap_hits_24h": 0,
     "open_machines": 0
    },
@@ -937,9 +937,9 @@
     "last": "2026-12-12T01:18:26.225819+00:00",
     "done_1h": 0,
     "done_24h": 0,
-    "done_7d": 533,
-    "hours_7d": 2.15,
-    "per_hour_7d": 248.0,
+    "done_7d": 454,
+    "hours_7d": 1.97,
+    "per_hour_7d": 230.1,
     "machines_7d": 1,
     "claim_cap_hits_24h": 0,
     "open_machines": 0
@@ -1497,70 +1497,26 @@
   ],
   "types": {
    "adv_fetch": {
-    "done_1h": 0,
-    "done_24h": 2,
-    "done_7d": 136,
-    "hours_7d": 13.04,
-    "hours_24h": 0.1,
+    "done_1h": 1,
+    "done_24h": 3,
+    "done_7d": 137,
+    "hours_7d": 13.11,
+    "hours_24h": 0.17,
     "people_7d": 1,
-    "machines_7d": 12,
-    "machines_24h": 1,
-    "items_7d": 3976,
+    "machines_7d": 13,
+    "machines_24h": 2,
+    "items_7d": 3977,
     "tokens_7d": 0,
     "week_pct": 0.0,
     "week_pct_tasks": 0,
-    "per_person_hour": 10.4,
-    "per_session_hour_24h": 20.0,
+    "per_person_hour": 10.5,
+    "per_session_hour_24h": 17.6,
     "left": 0,
     "left_note": "",
     "person_hours_left": 0,
     "week_pct_per_task": null,
     "weekly_allowances_left": null,
     "tokens_per_task": 0
-   },
-   "coop_cards": {
-    "done_1h": 0,
-    "done_24h": 48,
-    "done_7d": 53,
-    "hours_7d": 2.09,
-    "hours_24h": 1.83,
-    "people_7d": 2,
-    "machines_7d": 6,
-    "machines_24h": 4,
-    "items_7d": 546,
-    "tokens_7d": 1414814,
-    "week_pct": 3.0,
-    "week_pct_tasks": 52,
-    "per_person_hour": 25.4,
-    "per_session_hour_24h": 26.2,
-    "left": 1563,
-    "left_note": "",
-    "person_hours_left": 62,
-    "week_pct_per_task": 0.058,
-    "weekly_allowances_left": 0.9,
-    "tokens_per_task": 26695
-   },
-   "market_local": {
-    "done_1h": 0,
-    "done_24h": 14023,
-    "done_7d": 205015,
-    "hours_7d": 1104.87,
-    "hours_24h": 34.26,
-    "people_7d": 25,
-    "machines_7d": 144,
-    "machines_24h": 9,
-    "items_7d": 1646941,
-    "tokens_7d": 1692470646,
-    "week_pct": 373.0,
-    "week_pct_tasks": 37217,
-    "per_person_hour": 185.6,
-    "per_session_hour_24h": 409.3,
-    "left": 90963,
-    "left_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2502 of 2694 fully sampled paper-decades print local markets",
-    "person_hours_left": 490,
-    "week_pct_per_task": 0.01,
-    "weekly_allowances_left": 9.1,
-    "tokens_per_task": 8255
    },
    "rail_town": {
     "done_1h": 0,
@@ -1583,6 +1539,50 @@
     "week_pct_per_task": 0.022,
     "weekly_allowances_left": 0.0,
     "tokens_per_task": 9529
+   },
+   "market_local": {
+    "done_1h": 0,
+    "done_24h": 13697,
+    "done_7d": 204714,
+    "hours_7d": 1103.96,
+    "hours_24h": 33.73,
+    "people_7d": 25,
+    "machines_7d": 143,
+    "machines_24h": 9,
+    "items_7d": 1644078,
+    "tokens_7d": 1690662464,
+    "week_pct": 373.0,
+    "week_pct_tasks": 37217,
+    "per_person_hour": 185.4,
+    "per_session_hour_24h": 406.1,
+    "left": 90963,
+    "left_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2502 of 2694 fully sampled paper-decades print local markets",
+    "person_hours_left": 491,
+    "week_pct_per_task": 0.01,
+    "weekly_allowances_left": 9.1,
+    "tokens_per_task": 8259
+   },
+   "coop_cards": {
+    "done_1h": 0,
+    "done_24h": 48,
+    "done_7d": 53,
+    "hours_7d": 2.09,
+    "hours_24h": 1.83,
+    "people_7d": 2,
+    "machines_7d": 6,
+    "machines_24h": 4,
+    "items_7d": 546,
+    "tokens_7d": 1414814,
+    "week_pct": 3.0,
+    "week_pct_tasks": 52,
+    "per_person_hour": 25.4,
+    "per_session_hour_24h": 26.2,
+    "left": 1563,
+    "left_note": "",
+    "person_hours_left": 62,
+    "week_pct_per_task": 0.058,
+    "weekly_allowances_left": 0.9,
+    "tokens_per_task": 26695
    },
    "bluebook_routes": {
     "done_1h": 3,
@@ -1651,12 +1651,663 @@
     "tokens_per_task": 28634
    }
   },
-  "working_now": 2,
-  "done_1h": 3,
-  "done_24h": 14466,
-  "hours_24h": 35.5
+  "working_now": 3,
+  "done_1h": 4,
+  "done_24h": 14141,
+  "hours_24h": 35.1
  },
  "people": [
+  {
+   "who": "Tyler Brainard",
+   "units": {
+    "issues_touched": 7,
+    "pages": 24,
+    "ads": 225,
+    "items": 820,
+    "priced_items": 171,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 7,
+    "market_reports": 16,
+    "quotes": 152
+   },
+   "checked": "2026-12-07T00:07:44.539950+00:00",
+   "calib": [],
+   "done": 17,
+   "items": 386,
+   "last": "2026-12-07T00:10:21.634460+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_page": {
+     "tasks": 2,
+     "items": 225
+    },
+    "market_local": {
+     "tasks": 10,
+     "items": 9
+    },
+    "market_tables": {
+     "tasks": 5,
+     "items": 152
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-06T04:15:20.622409+00:00",
+   "limits": {
+    "at": "2026-12-07T00:10:23.534548+00:00",
+    "five_hour": {
+     "used_pct": 18.0,
+     "resets_at": "2026-12-07T04:50:00+00:00"
+    },
+    "seven_day": {
+     "used_pct": 18.0,
+     "resets_at": "2026-12-11T16:00:00+00:00"
+    }
+   }
+  },
+  {
+   "who": "Trey Shaffer",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-13T17:18:17.576827+00:00",
+   "calib": [
+    "stat_table: pass",
+    "bluebook_routes: pass",
+    "news_items: pass",
+    "coop_cards: pass"
+   ],
+   "done": 38609,
+   "items": 387254,
+   "last": "2026-12-18T04:32:13.813392+00:00",
+   "open": 0,
+   "by_type": {
+    "bluebook_routes": {
+     "tasks": 2550,
+     "items": 108656
+    },
+    "market_local": {
+     "tasks": 36048,
+     "items": 278291
+    },
+    "news_items": {
+     "tasks": 11,
+     "items": 307
+    }
+   },
+   "done_24h": 5238,
+   "done_7d": 37064,
+   "first": "2026-12-11T05:38:03.092664+00:00",
+   "limits": null
+  },
+  {
+   "who": "muduri",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-09T11:31:46.688766+00:00",
+   "calib": [],
+   "done": 1123,
+   "items": 15959,
+   "last": "2026-12-09T11:44:00.147083+00:00",
+   "open": 3,
+   "by_type": {
+    "market_local": {
+     "tasks": 1123,
+     "items": 15959
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-08T04:08:30.819298+00:00",
+   "limits": null
+  },
+  {
+   "who": "Claude pilot B",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 195,
+    "priced_items": 155,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T17:10:22.965838+00:00",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T17:44:15.720955+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-05T17:39:29.062013+00:00",
+   "limits": null
+  },
+  {
+   "who": "term1ght",
+   "units": {},
+   "checked": "2026-12-07T18:41:24.853197+00:00",
+   "calib": [],
+   "done": 0,
+   "items": 0,
+   "last": "",
+   "open": 0,
+   "by_type": {},
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "",
+   "limits": null
+  },
+  {
+   "who": "Alexander",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-12T23:51:51.808851+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 5113,
+   "items": 43684,
+   "last": "2026-12-13T01:10:22.178309+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 5113,
+     "items": 43684
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 2966,
+   "first": "2026-12-07T01:04:02.182168+00:00",
+   "limits": {
+    "at": "2026-12-13T01:10:20.591896+00:00",
+    "five_hour": {
+     "used_pct": 73.0,
+     "resets_at": "2026-12-13T02:00:00+00:00"
+    },
+    "seven_day": {
+     "used_pct": 51.0,
+     "resets_at": "2026-12-16T17:00:00+00:00"
+    }
+   }
+  },
+  {
+   "who": "David Gringras",
+   "units": {
+    "issues_touched": 35,
+    "pages": 125,
+    "ads": 3694,
+    "items": 11897,
+    "priced_items": 2744,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 33,
+    "market_reports": 69,
+    "quotes": 763
+   },
+   "checked": "2026-12-06T05:11:03.863368+00:00",
+   "calib": [],
+   "done": 67,
+   "items": 4457,
+   "last": "2026-12-06T07:06:26.275482+00:00",
+   "open": 6,
+   "by_type": {
+    "ads_page": {
+     "tasks": 48,
+     "items": 3694
+    },
+    "market_tables": {
+     "tasks": 19,
+     "items": 763
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-06T03:17:58.553819+00:00",
+   "limits": null
+  },
+  {
+   "who": "Thadeus",
+   "units": {
+    "issues_touched": 6,
+    "pages": 12,
+    "ads": 575,
+    "items": 2118,
+    "priced_items": 547,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-06T05:46:05.568145+00:00",
+   "calib": [],
+   "done": 6,
+   "items": 577,
+   "last": "2026-12-06T06:36:52.275936+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_page": {
+     "tasks": 6,
+     "items": 577
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-06T05:47:41.433392+00:00",
+   "limits": null
+  },
+  {
+   "who": "Santiago (GPT-6.2 Astra ultra)",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-07T00:45:47.527611+00:00",
+   "calib": [
+    "dun_refbook_pages: FAIL"
+   ],
+   "done": 5,
+   "items": 268,
+   "last": "2026-12-07T00:55:46.905653+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 5,
+     "items": 268
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-07T00:46:20.941522+00:00",
+   "limits": null
+  },
+  {
+   "who": "Codyz",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-12T06:46:16.504265+00:00",
+   "calib": [],
+   "done": 2890,
+   "items": 19890,
+   "last": "2026-12-12T12:13:38.642036+00:00",
+   "open": 1,
+   "by_type": {
+    "market_local": {
+     "tasks": 2890,
+     "items": 19890
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 2129,
+   "first": "2026-12-08T04:20:39.272213+00:00",
+   "limits": null
+  },
+  {
+   "who": "Claude pilot A",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 166,
+    "priced_items": 77,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T17:10:22.544331+00:00",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T17:25:45.057022+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-05T17:20:20.280361+00:00",
+   "limits": null
+  },
+  {
+   "who": "Claude worker A",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 2,
+    "dun_lines": 2859,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T20:42:19.983446+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 1,
+   "items": 2859,
+   "last": "2026-12-05T20:55:44.275138+00:00",
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 1,
+     "items": 2859
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-05T20:45:10.077866+00:00",
+   "limits": null
+  },
+  {
+   "who": "Krutarth Fulare",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-13T22:38:30.637706+00:00",
+   "calib": [],
+   "done": 2632,
+   "items": 26575,
+   "last": "2026-12-14T00:06:22.705198+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 2602,
+     "items": 26512
+    },
+    "rail_town": {
+     "tasks": 30,
+     "items": 63
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 2632,
+   "first": "2026-12-12T10:45:33.876245+00:00",
+   "limits": null
+  },
+  {
+   "who": "Addison LeClair",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-10T07:30:21.014803+00:00",
+   "calib": [
+    "stat_table: pass",
+    "news_items: pass",
+    "bluebook_routes: pass"
+   ],
+   "done": 75377,
+   "items": 875419,
+   "last": "2026-12-14T13:11:25.663293+00:00",
+   "open": 9,
+   "by_type": {
+    "bluebook_routes": {
+     "tasks": 367,
+     "items": 16095
+    },
+    "market_local": {
+     "tasks": 75010,
+     "items": 859324
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 12732,
+   "first": "2026-12-08T08:36:29.536531+00:00",
+   "limits": null
+  },
+  {
+   "who": "@a_moral_animal",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-13T16:15:52.322283+00:00",
+   "calib": [
+    "stat_table: FAIL",
+    "bluebook_routes: pass",
+    "news_items: pass"
+   ],
+   "done": 9997,
+   "items": 138111,
+   "last": "2026-12-14T07:38:10.505212+00:00",
+   "open": 1,
+   "by_type": {
+    "market_local": {
+     "tasks": 9933,
+     "items": 137832
+    },
+    "rail_segment": {
+     "tasks": 5,
+     "items": 211
+    },
+    "rail_town": {
+     "tasks": 59,
+     "items": 68
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 1800,
+   "first": "2026-12-08T06:16:22.194787+00:00",
+   "limits": null
+  },
+  {
+   "who": "Cameron",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-13T13:17:25.282698+00:00",
+   "calib": [
+    "bluebook_routes: pass"
+   ],
+   "done": 13416,
+   "items": 136299,
+   "last": "2026-12-18T03:35:29.775175+00:00",
+   "open": 0,
+   "by_type": {
+    "bluebook_routes": {
+     "tasks": 3,
+     "items": 175
+    },
+    "market_local": {
+     "tasks": 13303,
+     "items": 135503
+    },
+    "rail_segment": {
+     "tasks": 18,
+     "items": 470
+    },
+    "rail_town": {
+     "tasks": 92,
+     "items": 151
+    }
+   },
+   "done_24h": 3331,
+   "done_7d": 13120,
+   "first": "2026-12-08T20:25:57.819386+00:00",
+   "limits": null
+  },
+  {
+   "who": "Angus",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-12T22:16:36.098584+00:00",
+   "calib": [],
+   "done": 1680,
+   "items": 20151,
+   "last": "2026-12-12T22:42:41.577144+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 1680,
+     "items": 20151
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 177,
+   "first": "2026-12-10T05:18:19.855628+00:00",
+   "limits": null
+  },
+  {
+   "who": "davidgringras",
+   "units": {
+    "issues_touched": 16,
+    "pages": 64,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 16,
+    "dun_lines": 21454,
+    "issues_complete": 16,
+    "market_reports": 37,
+    "quotes": 446
+   },
+   "checked": "2026-12-08T00:19:51.631284+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 1743,
+   "items": 34274,
+   "last": "2026-12-08T14:38:23.649742+00:00",
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 8,
+     "items": 21454
+    },
+    "market_local": {
+     "tasks": 1719,
+     "items": 12374
+    },
+    "market_tables": {
+     "tasks": 16,
+     "items": 446
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-06T07:14:00.623289+00:00",
+   "limits": {
+    "at": "2026-12-08T01:02:09.545636+00:00",
+    "five_hour": {
+     "used_pct": 14.0,
+     "resets_at": "2026-12-08T05:40:00+00:00"
+    },
+    "seven_day": {
+     "used_pct": 89.0,
+     "resets_at": "2026-12-08T19:00:00+00:00"
+    }
+   }
+  },
   {
    "who": "Claude (owner session)",
    "units": {
@@ -1701,255 +2352,65 @@
    }
   },
   {
-   "who": "Krutarth",
+   "who": "Patrick Zhao",
    "units": {
-    "issues_touched": 2,
-    "pages": 6,
-    "ads": 328,
-    "items": 1133,
-    "priced_items": 232,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 1,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-08T17:36:33.090384+00:00",
-   "calib": [],
-   "done": 1303,
-   "items": 14692,
-   "last": "2026-12-09T00:32:09.444722+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_page": {
-     "tasks": 3,
-     "items": 328
-    },
-    "market_local": {
-     "tasks": 1300,
-     "items": 14364
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-06T05:56:31.739092+00:00",
-   "limits": null
-  },
-  {
-   "who": "Ame",
-   "units": {
-    "issues_touched": 8,
-    "pages": 17,
-    "ads": 399,
-    "items": 1108,
-    "priced_items": 457,
-    "dun_pages": 16,
-    "dun_lines": 24112,
+    "issues_touched": 6,
+    "pages": 16,
+    "ads": 234,
+    "items": 641,
+    "priced_items": 292,
+    "dun_pages": 4,
+    "dun_lines": 5933,
     "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-15T18:19:15.110706+00:00",
+   "checked": "2026-12-14T04:40:02.961420+00:00",
    "calib": [
+    "news_items: pass",
+    "stat_table: pass",
+    "bluebook_routes: pass",
     "dun_refbook_pages: pass"
    ],
-   "done": 4912,
-   "items": 89604,
-   "last": "2026-12-15T19:15:12.962249+00:00",
-   "open": 10,
+   "done": 333,
+   "items": 9516,
+   "last": "2026-12-14T10:27:41.970617+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 10,
-     "items": 399
+     "tasks": 8,
+     "items": 234
+    },
+    "bluebook_routes": {
+     "tasks": 45,
+     "items": 1856
     },
     "dun_refbook_pages": {
-     "tasks": 8,
-     "items": 24112
+     "tasks": 2,
+     "items": 5933
     },
     "market_local": {
-     "tasks": 4894,
-     "items": 65093
+     "tasks": 278,
+     "items": 1493
     }
    },
    "done_24h": 0,
-   "done_7d": 1799,
-   "first": "2026-12-05T21:42:58.801741+00:00",
+   "done_7d": 323,
+   "first": "2026-12-05T22:54:20.921203+00:00",
    "limits": {
-    "at": "2026-12-08T02:57:17.289111+00:00",
+    "at": "2026-12-14T10:27:38.132256+00:00",
     "five_hour": {
-     "used_pct": 38.0,
-     "resets_at": "2026-12-08T04:00:00+00:00"
+     "used_pct": 52.0,
+     "resets_at": "2026-12-14T12:20:00+00:00"
     },
     "seven_day": {
      "used_pct": 67.0,
-     "resets_at": "2026-12-08T19:00:00+00:00"
-    }
-   }
-  },
-  {
-   "who": "David Gringras",
-   "units": {
-    "issues_touched": 35,
-    "pages": 125,
-    "ads": 3694,
-    "items": 11897,
-    "priced_items": 2744,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 34,
-    "market_reports": 69,
-    "quotes": 763
-   },
-   "checked": "2026-12-06T05:11:03.863368+00:00",
-   "calib": [],
-   "done": 67,
-   "items": 4457,
-   "last": "2026-12-06T07:06:26.275482+00:00",
-   "open": 6,
-   "by_type": {
-    "ads_page": {
-     "tasks": 48,
-     "items": 3694
-    },
-    "market_tables": {
-     "tasks": 19,
-     "items": 763
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-06T03:17:58.553819+00:00",
-   "limits": null
-  },
-  {
-   "who": "muduri",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-09T11:31:46.688766+00:00",
-   "calib": [],
-   "done": 1123,
-   "items": 15959,
-   "last": "2026-12-09T11:44:00.147083+00:00",
-   "open": 3,
-   "by_type": {
-    "market_local": {
-     "tasks": 1123,
-     "items": 15959
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-08T04:08:30.819298+00:00",
-   "limits": null
-  },
-  {
-   "who": "Benjamin Bjerkan-Wade",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-12T17:49:32.659324+00:00",
-   "calib": [],
-   "done": 2328,
-   "items": 15543,
-   "last": "2026-12-16T02:31:30.409666+00:00",
-   "open": 0,
-   "by_type": {
-    "map_edges": {
-     "tasks": 5,
-     "items": 130
-    },
-    "market_local": {
-     "tasks": 2323,
-     "items": 15413
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 2323,
-   "first": "2026-12-06T20:40:49.474248+00:00",
-   "limits": {
-    "at": "2026-12-16T02:31:27.644707+00:00",
-    "five_hour": {
-     "used_pct": 40.0,
-     "resets_at": "2026-12-16T03:40:00+00:00"
-    },
-    "seven_day": {
-     "used_pct": 13.0,
-     "resets_at": "2026-12-22T01:00:00+00:00"
-    }
-   }
-  },
-  {
-   "who": "Lorenzo Ruffino",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 10,
-    "dun_lines": 11929,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-12T12:52:45.783863+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 3869,
-   "items": 51273,
-   "last": "2026-12-12T19:02:34.944774+00:00",
-   "open": 5,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 5,
-     "items": 11929
-    },
-    "map_edges": {
-     "tasks": 25,
-     "items": 615
-    },
-    "market_local": {
-     "tasks": 3839,
-     "items": 38729
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 1814,
-   "first": "2026-12-06T19:21:53.046870+00:00",
-   "limits": {
-    "at": "2026-12-08T23:54:09.424637+00:00",
-    "five_hour": {
-     "used_pct": 100.0,
-     "resets_at": "2026-12-09T02:30:00+00:00"
-    },
-    "seven_day": {
-     "used_pct": 61.0,
      "resets_at": "2026-12-14T11:00:00+00:00"
     }
    }
   },
   {
-   "who": "Nicholas Decker",
+   "who": "AJAYDAS DEVADAS",
    "units": {
     "issues_touched": 0,
     "pages": 0,
@@ -1962,131 +2423,313 @@
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-18T04:23:46.294512+00:00",
+   "checked": "2026-12-07T01:13:11.451038+00:00",
    "calib": [
-    "news_items: pass",
-    "coop_cards: pass",
-    "bluebook_routes: pass"
+    "dun_refbook_pages: pass"
    ],
-   "done": 47589,
-   "items": 485969,
-   "last": "2026-12-18T16:14:15.677410+00:00",
-   "open": 13,
+   "done": 72,
+   "items": 1550,
+   "last": "2026-12-07T01:44:26.018572+00:00",
+   "open": 0,
    "by_type": {
-    "bluebook_routes": {
-     "tasks": 1995,
-     "items": 85063
-    },
     "market_local": {
-     "tasks": 45563,
-     "items": 400541
+     "tasks": 72,
+     "items": 1550
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-07T01:14:09.175985+00:00",
+   "limits": {
+    "at": "2026-12-07T01:44:27.948263+00:00",
+    "five_hour": {
+     "used_pct": 77.0,
+     "resets_at": "2026-12-07T02:50:00+00:00"
     },
-    "rail_segment": {
-     "tasks": 10,
-     "items": 319
+    "seven_day": {
+     "used_pct": 24.0,
+     "resets_at": "2026-12-10T01:00:00+00:00"
+    }
+   }
+  },
+  {
+   "who": "Trey Shaffer B",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-11T20:55:17.391335+00:00",
+   "calib": [],
+   "done": 1152,
+   "items": 9006,
+   "last": "2026-12-12T01:18:26.225819+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 1152,
+     "items": 9006
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 473,
+   "first": "2026-12-11T20:57:13.079315+00:00",
+   "limits": null
+  },
+  {
+   "who": "irajmoradi",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-10T10:30:37.153766+00:00",
+   "calib": [],
+   "done": 6475,
+   "items": 84308,
+   "last": "2026-12-11T01:23:45.601869+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 6475,
+     "items": 84308
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-10T10:33:47.410641+00:00",
+   "limits": null
+  },
+  {
+   "who": "grandwazoo",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-11T00:39:05.786699+00:00",
+   "calib": [],
+   "done": 4634,
+   "items": 41766,
+   "last": "2026-12-15T12:45:15.054363+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 4592,
+     "items": 41700
     },
     "rail_town": {
-     "tasks": 21,
-     "items": 46
+     "tasks": 42,
+     "items": 66
     }
    },
-   "done_24h": 3271,
-   "done_7d": 44926,
-   "first": "2026-12-08T02:03:54.089596+00:00",
+   "done_24h": 0,
+   "done_7d": 3983,
+   "first": "2026-12-11T00:46:29.086934+00:00",
    "limits": null
   },
   {
-   "who": "Thadeus",
+   "who": "mackenzie",
    "units": {
-    "issues_touched": 6,
-    "pages": 12,
-    "ads": 575,
-    "items": 2118,
-    "priced_items": 547,
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-06T05:46:05.568145+00:00",
+   "checked": "2026-12-11T05:01:45.912345+00:00",
    "calib": [],
-   "done": 6,
-   "items": 577,
-   "last": "2026-12-06T06:36:52.275936+00:00",
+   "done": 328,
+   "items": 2986,
+   "last": "2026-12-11T05:44:54.268653+00:00",
    "open": 0,
    "by_type": {
-    "ads_page": {
-     "tasks": 6,
-     "items": 577
+    "market_local": {
+     "tasks": 328,
+     "items": 2986
     }
    },
    "done_24h": 0,
    "done_7d": 0,
-   "first": "2026-12-06T05:47:41.433392+00:00",
+   "first": "2026-12-11T05:03:15.795439+00:00",
    "limits": null
   },
   {
-   "who": "Claude pilot A",
+   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
    "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 166,
-    "priced_items": 77,
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-05T17:10:22.544331+00:00",
+   "checked": "2026-12-09T01:59:59.283200+00:00",
+   "calib": [],
+   "done": 11951,
+   "items": 110327,
+   "last": "2026-12-09T02:56:34.860744+00:00",
+   "open": 4,
+   "by_type": {
+    "market_local": {
+     "tasks": 11951,
+     "items": 110327
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-07T03:12:21.694599+00:00",
+   "limits": {
+    "at": "2026-12-09T02:56:26.747282+00:00",
+    "source": "codex",
+    "tokens_total": 947856,
+    "seven_day": {
+     "used_pct": 56.0,
+     "resets_at": "2026-12-14T02:01:41+00:00"
+    }
+   }
+  },
+  {
+   "who": "Evil Hag",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-11T03:35:32.480991+00:00",
+   "calib": [],
+   "done": 166,
+   "items": 1489,
+   "last": "2026-12-11T08:52:35.939716+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 166,
+     "items": 1489
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-11T03:57:08.066489+00:00",
+   "limits": null
+  },
+  {
+   "who": "Guru Naishadh Nemani (GPT-6.1 Sol, medium)",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-07T12:39:44.724820+00:00",
    "calib": [],
    "done": 1,
-   "items": 25,
-   "last": "2026-12-05T17:25:45.057022+00:00",
+   "items": 0,
+   "last": "2026-12-07T12:41:42.404133+00:00",
    "open": 0,
    "by_type": {
-    "ads_transcribe": {
+    "market_local": {
      "tasks": 1,
-     "items": 25
+     "items": 0
     }
    },
    "done_24h": 0,
    "done_7d": 0,
-   "first": "2026-12-05T17:20:20.280361+00:00",
+   "first": "2026-12-07T12:40:13.479342+00:00",
    "limits": null
   },
   {
-   "who": "Noah Collins",
+   "who": "incandescent fixture",
+   "units": {},
+   "checked": "2026-12-09T10:57:23.174170+00:00",
+   "calib": [],
+   "done": 0,
+   "items": 0,
+   "last": "",
+   "open": 0,
+   "by_type": {},
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "",
+   "limits": null
+  },
+  {
+   "who": "Aaron Bergman (Gemini 4 Neon, high)",
    "units": {
-    "issues_touched": 6,
-    "pages": 17,
-    "ads": 300,
-    "items": 772,
-    "priced_items": 294,
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-06T03:47:42.318020+00:00",
+   "checked": "2026-12-12T06:54:40.813661+00:00",
    "calib": [],
-   "done": 9,
-   "items": 300,
-   "last": "2026-12-06T04:07:15.405738+00:00",
+   "done": 4974,
+   "items": 22534,
+   "last": "2026-12-12T23:38:51.999464+00:00",
    "open": 0,
    "by_type": {
-    "ads_page": {
-     "tasks": 9,
-     "items": 300
+    "market_local": {
+     "tasks": 4974,
+     "items": 22534
     }
    },
    "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-06T03:08:56.281819+00:00",
-   "limits": null
+   "done_7d": 4974,
+   "first": "2026-12-12T06:58:10.293264+00:00",
+   "limits": {
+    "at": "2026-12-12T23:38:42.417706+00:00",
+    "source": "antigravity",
+    "tokens_total": 414460969
+   }
   },
   {
    "who": "Nathan Nguyen",
@@ -2148,6 +2791,176 @@
    }
   },
   {
+   "who": "Digger Rockwell",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-18T18:41:09.696274+00:00",
+   "calib": [
+    "stat_table: pass",
+    "bluebook_routes: pass"
+   ],
+   "done": 3706,
+   "items": 39648,
+   "last": "2026-12-18T22:37:09.219154+00:00",
+   "open": 155,
+   "by_type": {
+    "bluebook_routes": {
+     "tasks": 15,
+     "items": 437
+    },
+    "market_local": {
+     "tasks": 3691,
+     "items": 39211
+    }
+   },
+   "done_24h": 190,
+   "done_7d": 942,
+   "first": "2026-12-09T07:09:35.202080+00:00",
+   "limits": null
+  },
+  {
+   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
+   "units": {},
+   "checked": "2026-12-18T19:39:49.196916+00:00",
+   "calib": [],
+   "done": 0,
+   "items": 0,
+   "last": "2026-12-18T22:26:39.584498+00:00",
+   "open": 185,
+   "by_type": {},
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "",
+   "limits": null
+  },
+  {
+   "who": "Lea",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-12T21:42:41.148034+00:00",
+   "calib": [],
+   "done": 19366,
+   "items": 202762,
+   "last": "2026-12-13T06:26:47.483175+00:00",
+   "open": 17,
+   "by_type": {
+    "market_local": {
+     "tasks": 19366,
+     "items": 202762
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 3628,
+   "first": "2026-12-07T03:05:11.117969+00:00",
+   "limits": {
+    "at": "2026-12-07T22:52:28.167128+00:00",
+    "five_hour": {
+     "used_pct": 75.0,
+     "resets_at": "2026-12-08T02:10:00+00:00"
+    },
+    "seven_day": {
+     "used_pct": 27.0,
+     "resets_at": "2026-12-12T05:00:00+00:00"
+    }
+   }
+  },
+  {
+   "who": "Decker3",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-13T10:13:51.953110+00:00",
+   "calib": [
+    "bluebook_routes: pass"
+   ],
+   "done": 32034,
+   "items": 311860,
+   "last": "2026-12-18T00:21:41.086877+00:00",
+   "open": 0,
+   "by_type": {
+    "bluebook_routes": {
+     "tasks": 1106,
+     "items": 49769
+    },
+    "market_local": {
+     "tasks": 30826,
+     "items": 261535
+    },
+    "rail_segment": {
+     "tasks": 13,
+     "items": 389
+    },
+    "rail_town": {
+     "tasks": 89,
+     "items": 167
+    }
+   },
+   "done_24h": 420,
+   "done_7d": 32034,
+   "first": "2026-12-12T23:48:53.982416+00:00",
+   "limits": null
+  },
+  {
+   "who": "term1ght (GPT-6.1 Sol, medium)",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-09T05:01:55.909666+00:00",
+   "calib": [],
+   "done": 155,
+   "items": 1873,
+   "last": "2026-12-08T22:01:50.472351+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 155,
+     "items": 1873
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "2026-12-07T18:43:17.098676+00:00",
+   "limits": null
+  },
+  {
    "who": "Jack Whitcomb",
    "units": {
     "issues_touched": 4,
@@ -2186,49 +2999,6 @@
    "done_24h": 0,
    "done_7d": 581,
    "first": "2026-12-05T18:39:55.516039+00:00",
-   "limits": null
-  },
-  {
-   "who": "@a_moral_animal",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-13T16:15:52.322283+00:00",
-   "calib": [
-    "stat_table: FAIL",
-    "bluebook_routes: pass",
-    "news_items: pass"
-   ],
-   "done": 9997,
-   "items": 138111,
-   "last": "2026-12-14T07:38:10.505212+00:00",
-   "open": 1,
-   "by_type": {
-    "market_local": {
-     "tasks": 9933,
-     "items": 137832
-    },
-    "rail_segment": {
-     "tasks": 5,
-     "items": 211
-    },
-    "rail_town": {
-     "tasks": 59,
-     "items": 68
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 1800,
-   "first": "2026-12-08T06:16:22.194787+00:00",
    "limits": null
   },
   {
@@ -2281,6 +3051,64 @@
    }
   },
   {
+   "who": "Digger Rockwell (Claude Opus 5.5, Antigravity)",
+   "units": {},
+   "checked": "2026-12-09T19:56:24.477629+00:00",
+   "calib": [],
+   "done": 0,
+   "items": 0,
+   "last": "",
+   "open": 0,
+   "by_type": {},
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "",
+   "limits": null
+  },
+  {
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-13T12:03:04.641217+00:00",
+   "calib": [
+    "news_items: pass",
+    "bluebook_routes: pass",
+    "stat_table: pass"
+   ],
+   "done": 40908,
+   "items": 491348,
+   "last": "2026-12-14T08:44:15.724293+00:00",
+   "open": 0,
+   "by_type": {
+    "market_local": {
+     "tasks": 40908,
+     "items": 491348
+    }
+   },
+   "done_24h": 0,
+   "done_7d": 15830,
+   "first": "2026-12-09T03:00:23.126737+00:00",
+   "limits": {
+    "at": "2026-12-14T07:50:06.734474+00:00",
+    "source": "codex",
+    "tokens_total": 64059,
+    "seven_day": {
+     "used_pct": 18.0,
+     "resets_at": "2026-12-19T04:33:08+00:00"
+    }
+   }
+  },
+  {
    "who": "Digger-Rockwell-Neon-High (Gemini 4 Neon, high)",
    "units": {
     "issues_touched": 0,
@@ -2322,564 +3150,6 @@
    }
   },
   {
-   "who": "Claude pilot B",
-   "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 195,
-    "priced_items": 155,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-05T17:10:22.965838+00:00",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T17:44:15.720955+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-05T17:39:29.062013+00:00",
-   "limits": null
-  },
-  {
-   "who": "Trey Shaffer",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-13T17:18:17.576827+00:00",
-   "calib": [
-    "stat_table: pass",
-    "coop_cards: pass",
-    "bluebook_routes: pass",
-    "news_items: pass"
-   ],
-   "done": 38609,
-   "items": 387254,
-   "last": "2026-12-18T04:32:13.813392+00:00",
-   "open": 0,
-   "by_type": {
-    "bluebook_routes": {
-     "tasks": 2550,
-     "items": 108656
-    },
-    "market_local": {
-     "tasks": 36048,
-     "items": 278291
-    },
-    "news_items": {
-     "tasks": 11,
-     "items": 307
-    }
-   },
-   "done_24h": 5408,
-   "done_7d": 37064,
-   "first": "2026-12-11T05:38:03.092664+00:00",
-   "limits": null
-  },
-  {
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-13T12:03:04.641217+00:00",
-   "calib": [
-    "bluebook_routes: pass",
-    "news_items: pass",
-    "stat_table: pass"
-   ],
-   "done": 40908,
-   "items": 491348,
-   "last": "2026-12-14T08:44:15.724293+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 40908,
-     "items": 491348
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 15830,
-   "first": "2026-12-09T03:00:23.126737+00:00",
-   "limits": {
-    "at": "2026-12-14T07:50:06.734474+00:00",
-    "source": "codex",
-    "tokens_total": 64059,
-    "seven_day": {
-     "used_pct": 18.0,
-     "resets_at": "2026-12-19T04:33:08+00:00"
-    }
-   }
-  },
-  {
-   "who": "Lea",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-12T21:42:41.148034+00:00",
-   "calib": [],
-   "done": 19366,
-   "items": 202762,
-   "last": "2026-12-13T06:26:47.483175+00:00",
-   "open": 17,
-   "by_type": {
-    "market_local": {
-     "tasks": 19366,
-     "items": 202762
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 3628,
-   "first": "2026-12-07T03:05:11.117969+00:00",
-   "limits": {
-    "at": "2026-12-07T22:52:28.167128+00:00",
-    "five_hour": {
-     "used_pct": 75.0,
-     "resets_at": "2026-12-08T02:10:00+00:00"
-    },
-    "seven_day": {
-     "used_pct": 27.0,
-     "resets_at": "2026-12-12T05:00:00+00:00"
-    }
-   }
-  },
-  {
-   "who": "term1ght",
-   "units": {},
-   "checked": "2026-12-07T18:41:24.853197+00:00",
-   "calib": [],
-   "done": 0,
-   "items": 0,
-   "last": "",
-   "open": 0,
-   "by_type": {},
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "",
-   "limits": null
-  },
-  {
-   "who": "Evil Hag",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-11T03:35:32.480991+00:00",
-   "calib": [],
-   "done": 166,
-   "items": 1489,
-   "last": "2026-12-11T08:52:35.939716+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 166,
-     "items": 1489
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-11T03:57:08.066489+00:00",
-   "limits": null
-  },
-  {
-   "who": "grandwazoo",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-11T00:39:05.786699+00:00",
-   "calib": [],
-   "done": 4634,
-   "items": 41766,
-   "last": "2026-12-15T12:45:15.054363+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 4592,
-     "items": 41700
-    },
-    "rail_town": {
-     "tasks": 42,
-     "items": 66
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 3983,
-   "first": "2026-12-11T00:46:29.086934+00:00",
-   "limits": null
-  },
-  {
-   "who": "Patrick Zhao",
-   "units": {
-    "issues_touched": 6,
-    "pages": 16,
-    "ads": 234,
-    "items": 641,
-    "priced_items": 292,
-    "dun_pages": 4,
-    "dun_lines": 5933,
-    "issues_complete": 5,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-14T04:40:02.961420+00:00",
-   "calib": [
-    "stat_table: pass",
-    "dun_refbook_pages: pass",
-    "bluebook_routes: pass",
-    "news_items: pass"
-   ],
-   "done": 333,
-   "items": 9516,
-   "last": "2026-12-14T10:27:41.970617+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_page": {
-     "tasks": 8,
-     "items": 234
-    },
-    "bluebook_routes": {
-     "tasks": 45,
-     "items": 1856
-    },
-    "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 5933
-    },
-    "market_local": {
-     "tasks": 278,
-     "items": 1493
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 323,
-   "first": "2026-12-05T22:54:20.921203+00:00",
-   "limits": {
-    "at": "2026-12-14T10:27:38.132256+00:00",
-    "five_hour": {
-     "used_pct": 52.0,
-     "resets_at": "2026-12-14T12:20:00+00:00"
-    },
-    "seven_day": {
-     "used_pct": 67.0,
-     "resets_at": "2026-12-14T11:00:00+00:00"
-    }
-   }
-  },
-  {
-   "who": "term1ght (GPT-6.1 Sol, medium)",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-09T05:01:55.909666+00:00",
-   "calib": [],
-   "done": 155,
-   "items": 1873,
-   "last": "2026-12-08T22:01:50.472351+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 155,
-     "items": 1873
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-07T18:43:17.098676+00:00",
-   "limits": null
-  },
-  {
-   "who": "Guru Naishadh Nemani (GPT-6.1 Sol, medium)",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-07T12:39:44.724820+00:00",
-   "calib": [],
-   "done": 1,
-   "items": 0,
-   "last": "2026-12-07T12:41:42.404133+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 1,
-     "items": 0
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-07T12:40:13.479342+00:00",
-   "limits": null
-  },
-  {
-   "who": "Digger Rockwell (Claude Opus 5.5, Antigravity)",
-   "units": {},
-   "checked": "2026-12-09T19:56:24.477629+00:00",
-   "calib": [],
-   "done": 0,
-   "items": 0,
-   "last": "",
-   "open": 0,
-   "by_type": {},
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "",
-   "limits": null
-  },
-  {
-   "who": "Codyz",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-12T06:46:16.504265+00:00",
-   "calib": [],
-   "done": 2890,
-   "items": 19890,
-   "last": "2026-12-12T12:13:38.642036+00:00",
-   "open": 1,
-   "by_type": {
-    "market_local": {
-     "tasks": 2890,
-     "items": 19890
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 2129,
-   "first": "2026-12-08T04:20:39.272213+00:00",
-   "limits": null
-  },
-  {
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-09T01:59:59.283200+00:00",
-   "calib": [],
-   "done": 11951,
-   "items": 110327,
-   "last": "2026-12-09T02:56:34.860744+00:00",
-   "open": 4,
-   "by_type": {
-    "market_local": {
-     "tasks": 11951,
-     "items": 110327
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-07T03:12:21.694599+00:00",
-   "limits": {
-    "at": "2026-12-09T02:56:26.747282+00:00",
-    "source": "codex",
-    "tokens_total": 947856,
-    "seven_day": {
-     "used_pct": 56.0,
-     "resets_at": "2026-12-14T02:01:41+00:00"
-    }
-   }
-  },
-  {
-   "who": "Tyler Brainard",
-   "units": {
-    "issues_touched": 7,
-    "pages": 24,
-    "ads": 225,
-    "items": 820,
-    "priced_items": 171,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 7,
-    "market_reports": 16,
-    "quotes": 152
-   },
-   "checked": "2026-12-07T00:07:44.539950+00:00",
-   "calib": [],
-   "done": 17,
-   "items": 386,
-   "last": "2026-12-07T00:10:21.634460+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_page": {
-     "tasks": 2,
-     "items": 225
-    },
-    "market_local": {
-     "tasks": 10,
-     "items": 9
-    },
-    "market_tables": {
-     "tasks": 5,
-     "items": 152
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-06T04:15:20.622409+00:00",
-   "limits": {
-    "at": "2026-12-07T00:10:23.534548+00:00",
-    "five_hour": {
-     "used_pct": 18.0,
-     "resets_at": "2026-12-07T04:50:00+00:00"
-    },
-    "seven_day": {
-     "used_pct": 18.0,
-     "resets_at": "2026-12-11T16:00:00+00:00"
-    }
-   }
-  },
-  {
-   "who": "Trey Shaffer B",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-11T20:55:17.391335+00:00",
-   "calib": [],
-   "done": 1152,
-   "items": 9006,
-   "last": "2026-12-12T01:18:26.225819+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 1152,
-     "items": 9006
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 549,
-   "first": "2026-12-11T20:57:13.079315+00:00",
-   "limits": null
-  },
-  {
-   "who": "Santiago (GPT-6.2 Astra ultra)",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-07T00:45:47.527611+00:00",
-   "calib": [
-    "dun_refbook_pages: FAIL"
-   ],
-   "done": 5,
-   "items": 268,
-   "last": "2026-12-07T00:55:46.905653+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 5,
-     "items": 268
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-07T00:46:20.941522+00:00",
-   "limits": null
-  },
-  {
    "who": "Santiago (GPT-6.1 sol medium)",
    "units": {
     "issues_touched": 0,
@@ -2919,375 +3189,89 @@
    }
   },
   {
-   "who": "Claude worker A",
+   "who": "Ame",
    "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 2,
-    "dun_lines": 2859,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-05T20:42:19.983446+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 1,
-   "items": 2859,
-   "last": "2026-12-05T20:55:44.275138+00:00",
-   "open": 0,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 1,
-     "items": 2859
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-05T20:45:10.077866+00:00",
-   "limits": null
-  },
-  {
-   "who": "incandescent fixture",
-   "units": {},
-   "checked": "2026-12-09T10:57:23.174170+00:00",
-   "calib": [],
-   "done": 0,
-   "items": 0,
-   "last": "",
-   "open": 0,
-   "by_type": {},
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "",
-   "limits": null
-  },
-  {
-   "who": "Krutarth Fulare",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-13T22:38:30.637706+00:00",
-   "calib": [],
-   "done": 2632,
-   "items": 26575,
-   "last": "2026-12-14T00:06:22.705198+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 2602,
-     "items": 26512
-    },
-    "rail_town": {
-     "tasks": 30,
-     "items": 63
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 2632,
-   "first": "2026-12-12T10:45:33.876245+00:00",
-   "limits": null
-  },
-  {
-   "who": "mackenzie",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-11T05:01:45.912345+00:00",
-   "calib": [],
-   "done": 328,
-   "items": 2986,
-   "last": "2026-12-11T05:44:54.268653+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 328,
-     "items": 2986
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-11T05:03:15.795439+00:00",
-   "limits": null
-  },
-  {
-   "who": "AJAYDAS DEVADAS",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-07T01:13:11.451038+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 72,
-   "items": 1550,
-   "last": "2026-12-07T01:44:26.018572+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 72,
-     "items": 1550
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-07T01:14:09.175985+00:00",
-   "limits": {
-    "at": "2026-12-07T01:44:27.948263+00:00",
-    "five_hour": {
-     "used_pct": 77.0,
-     "resets_at": "2026-12-07T02:50:00+00:00"
-    },
-    "seven_day": {
-     "used_pct": 24.0,
-     "resets_at": "2026-12-10T01:00:00+00:00"
-    }
-   }
-  },
-  {
-   "who": "Addison LeClair",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-10T07:30:21.014803+00:00",
-   "calib": [
-    "news_items: pass",
-    "stat_table: pass",
-    "bluebook_routes: pass"
-   ],
-   "done": 75377,
-   "items": 875419,
-   "last": "2026-12-14T13:11:25.663293+00:00",
-   "open": 9,
-   "by_type": {
-    "bluebook_routes": {
-     "tasks": 367,
-     "items": 16095
-    },
-    "market_local": {
-     "tasks": 75010,
-     "items": 859324
-    }
-   },
-   "done_24h": 0,
-   "done_7d": 12732,
-   "first": "2026-12-08T08:36:29.536531+00:00",
-   "limits": null
-  },
-  {
-   "who": "davidgringras",
-   "units": {
-    "issues_touched": 16,
-    "pages": 64,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
+    "issues_touched": 8,
+    "pages": 17,
+    "ads": 399,
+    "items": 1108,
+    "priced_items": 457,
     "dun_pages": 16,
-    "dun_lines": 21454,
-    "issues_complete": 16,
-    "market_reports": 37,
-    "quotes": 446
+    "dun_lines": 24112,
+    "issues_complete": 5,
+    "market_reports": 0,
+    "quotes": 0
    },
-   "checked": "2026-12-08T00:19:51.631284+00:00",
+   "checked": "2026-12-15T18:19:15.110706+00:00",
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 1743,
-   "items": 34274,
-   "last": "2026-12-08T14:38:23.649742+00:00",
-   "open": 0,
+   "done": 4912,
+   "items": 89604,
+   "last": "2026-12-15T19:15:12.962249+00:00",
+   "open": 10,
    "by_type": {
+    "ads_page": {
+     "tasks": 10,
+     "items": 399
+    },
     "dun_refbook_pages": {
      "tasks": 8,
-     "items": 21454
+     "items": 24112
     },
     "market_local": {
-     "tasks": 1719,
-     "items": 12374
-    },
-    "market_tables": {
-     "tasks": 16,
-     "items": 446
+     "tasks": 4894,
+     "items": 65093
     }
    },
    "done_24h": 0,
-   "done_7d": 0,
-   "first": "2026-12-06T07:14:00.623289+00:00",
+   "done_7d": 1799,
+   "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-08T01:02:09.545636+00:00",
+    "at": "2026-12-08T02:57:17.289111+00:00",
     "five_hour": {
-     "used_pct": 14.0,
-     "resets_at": "2026-12-08T05:40:00+00:00"
+     "used_pct": 38.0,
+     "resets_at": "2026-12-08T04:00:00+00:00"
     },
     "seven_day": {
-     "used_pct": 89.0,
+     "used_pct": 67.0,
      "resets_at": "2026-12-08T19:00:00+00:00"
     }
    }
   },
   {
-   "who": "Decker3",
+   "who": "Noah Collins",
    "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
+    "issues_touched": 6,
+    "pages": 17,
+    "ads": 300,
+    "items": 772,
+    "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-13T10:13:51.953110+00:00",
-   "calib": [
-    "bluebook_routes: pass"
-   ],
-   "done": 32034,
-   "items": 311860,
-   "last": "2026-12-18T00:21:41.086877+00:00",
-   "open": 0,
-   "by_type": {
-    "bluebook_routes": {
-     "tasks": 1106,
-     "items": 49769
-    },
-    "market_local": {
-     "tasks": 30826,
-     "items": 261535
-    },
-    "rail_segment": {
-     "tasks": 13,
-     "items": 389
-    },
-    "rail_town": {
-     "tasks": 89,
-     "items": 167
-    }
-   },
-   "done_24h": 434,
-   "done_7d": 32034,
-   "first": "2026-12-12T23:48:53.982416+00:00",
-   "limits": null
-  },
-  {
-   "who": "Cameron",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-13T13:17:25.282698+00:00",
-   "calib": [
-    "bluebook_routes: pass"
-   ],
-   "done": 13416,
-   "items": 136299,
-   "last": "2026-12-18T03:35:29.775175+00:00",
-   "open": 0,
-   "by_type": {
-    "bluebook_routes": {
-     "tasks": 3,
-     "items": 175
-    },
-    "market_local": {
-     "tasks": 13303,
-     "items": 135503
-    },
-    "rail_segment": {
-     "tasks": 18,
-     "items": 470
-    },
-    "rail_town": {
-     "tasks": 92,
-     "items": 151
-    }
-   },
-   "done_24h": 3410,
-   "done_7d": 13120,
-   "first": "2026-12-08T20:25:57.819386+00:00",
-   "limits": null
-  },
-  {
-   "who": "Angus",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-12T22:16:36.098584+00:00",
+   "checked": "2026-12-06T03:47:42.318020+00:00",
    "calib": [],
-   "done": 1680,
-   "items": 20151,
-   "last": "2026-12-12T22:42:41.577144+00:00",
+   "done": 9,
+   "items": 300,
+   "last": "2026-12-06T04:07:15.405738+00:00",
    "open": 0,
    "by_type": {
-    "market_local": {
-     "tasks": 1680,
-     "items": 20151
+    "ads_page": {
+     "tasks": 9,
+     "items": 300
     }
    },
    "done_24h": 0,
-   "done_7d": 242,
-   "first": "2026-12-10T05:18:19.855628+00:00",
+   "done_7d": 0,
+   "first": "2026-12-06T03:08:56.281819+00:00",
    "limits": null
   },
   {
-   "who": "Aaron Bergman (Gemini 4 Neon, high)",
+   "who": "Benjamin Bjerkan-Wade",
    "units": {
     "issues_touched": 0,
     "pages": 0,
@@ -3300,44 +3284,39 @@
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-12T06:54:40.813661+00:00",
+   "checked": "2026-12-12T17:49:32.659324+00:00",
    "calib": [],
-   "done": 4974,
-   "items": 22534,
-   "last": "2026-12-12T23:38:51.999464+00:00",
+   "done": 2328,
+   "items": 15543,
+   "last": "2026-12-16T02:31:30.409666+00:00",
    "open": 0,
    "by_type": {
+    "map_edges": {
+     "tasks": 5,
+     "items": 130
+    },
     "market_local": {
-     "tasks": 4974,
-     "items": 22534
+     "tasks": 2323,
+     "items": 15413
     }
    },
    "done_24h": 0,
-   "done_7d": 4974,
-   "first": "2026-12-12T06:58:10.293264+00:00",
+   "done_7d": 2323,
+   "first": "2026-12-06T20:40:49.474248+00:00",
    "limits": {
-    "at": "2026-12-12T23:38:42.417706+00:00",
-    "source": "antigravity",
-    "tokens_total": 414460969
+    "at": "2026-12-16T02:31:27.644707+00:00",
+    "five_hour": {
+     "used_pct": 40.0,
+     "resets_at": "2026-12-16T03:40:00+00:00"
+    },
+    "seven_day": {
+     "used_pct": 13.0,
+     "resets_at": "2026-12-22T01:00:00+00:00"
+    }
    }
   },
   {
-   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
-   "units": {},
-   "checked": "2026-12-18T19:39:49.196916+00:00",
-   "calib": [],
-   "done": 0,
-   "items": 0,
-   "last": "2026-12-18T22:26:39.584498+00:00",
-   "open": 189,
-   "by_type": {},
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "",
-   "limits": null
-  },
-  {
-   "who": "Alexander",
+   "who": "Nicholas Decker",
    "units": {
     "issues_touched": 0,
     "pages": 0,
@@ -3350,119 +3329,123 @@
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-12T23:51:51.808851+00:00",
+   "checked": "2026-12-18T04:23:46.294512+00:00",
+   "calib": [
+    "bluebook_routes: pass",
+    "news_items: pass",
+    "coop_cards: pass"
+   ],
+   "done": 47589,
+   "items": 485969,
+   "last": "2026-12-18T16:14:15.677410+00:00",
+   "open": 9,
+   "by_type": {
+    "bluebook_routes": {
+     "tasks": 1995,
+     "items": 85063
+    },
+    "market_local": {
+     "tasks": 45563,
+     "items": 400541
+    },
+    "rail_segment": {
+     "tasks": 10,
+     "items": 319
+    },
+    "rail_town": {
+     "tasks": 21,
+     "items": 46
+    }
+   },
+   "done_24h": 3271,
+   "done_7d": 44866,
+   "first": "2026-12-08T02:03:54.089596+00:00",
+   "limits": null
+  },
+  {
+   "who": "Lorenzo Ruffino",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 10,
+    "dun_lines": 11929,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-12T12:52:45.783863+00:00",
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 5113,
-   "items": 43684,
-   "last": "2026-12-13T01:10:22.178309+00:00",
-   "open": 0,
+   "done": 3869,
+   "items": 51273,
+   "last": "2026-12-12T19:02:34.944774+00:00",
+   "open": 5,
    "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 5,
+     "items": 11929
+    },
+    "map_edges": {
+     "tasks": 25,
+     "items": 615
+    },
     "market_local": {
-     "tasks": 5113,
-     "items": 43684
+     "tasks": 3839,
+     "items": 38729
     }
    },
    "done_24h": 0,
-   "done_7d": 2966,
-   "first": "2026-12-07T01:04:02.182168+00:00",
+   "done_7d": 1814,
+   "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-13T01:10:20.591896+00:00",
+    "at": "2026-12-08T23:54:09.424637+00:00",
     "five_hour": {
-     "used_pct": 73.0,
-     "resets_at": "2026-12-13T02:00:00+00:00"
+     "used_pct": 100.0,
+     "resets_at": "2026-12-09T02:30:00+00:00"
     },
     "seven_day": {
-     "used_pct": 51.0,
-     "resets_at": "2026-12-16T17:00:00+00:00"
+     "used_pct": 61.0,
+     "resets_at": "2026-12-14T11:00:00+00:00"
     }
    }
   },
   {
-   "who": "Digger Rockwell",
+   "who": "Krutarth",
    "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
+    "issues_touched": 2,
+    "pages": 6,
+    "ads": 328,
+    "items": 1133,
+    "priced_items": 232,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-18T18:41:09.696274+00:00",
-   "calib": [
-    "stat_table: pass",
-    "bluebook_routes: pass"
-   ],
-   "done": 3706,
-   "items": 39648,
-   "last": "2026-12-18T22:27:47.599233+00:00",
-   "open": 51,
+   "checked": "2026-12-08T17:36:33.090384+00:00",
+   "calib": [],
+   "done": 1303,
+   "items": 14692,
+   "last": "2026-12-09T00:32:09.444722+00:00",
+   "open": 0,
    "by_type": {
-    "bluebook_routes": {
-     "tasks": 15,
-     "items": 437
+    "ads_page": {
+     "tasks": 3,
+     "items": 328
     },
     "market_local": {
-     "tasks": 3691,
-     "items": 39211
-    }
-   },
-   "done_24h": 190,
-   "done_7d": 1012,
-   "first": "2026-12-09T07:09:35.202080+00:00",
-   "limits": null
-  },
-  {
-   "who": "irajmoradi",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-10T10:30:37.153766+00:00",
-   "calib": [],
-   "done": 6475,
-   "items": 84308,
-   "last": "2026-12-11T01:23:45.601869+00:00",
-   "open": 0,
-   "by_type": {
-    "market_local": {
-     "tasks": 6475,
-     "items": 84308
+     "tasks": 1300,
+     "items": 14364
     }
    },
    "done_24h": 0,
    "done_7d": 0,
-   "first": "2026-12-10T10:33:47.410641+00:00",
-   "limits": null
-  },
-  {
-   "who": "Handoff Test",
-   "units": {},
-   "checked": "",
-   "calib": [
-    "bluebook_routes: pass"
-   ],
-   "done": 0,
-   "items": 0,
-   "last": "",
-   "open": 0,
-   "by_type": {},
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "",
+   "first": "2026-12-06T05:56:31.739092+00:00",
    "limits": null
   },
   {
@@ -3503,6 +3486,23 @@
      "resets_at": "2026-12-18T14:00:00+00:00"
     }
    }
+  },
+  {
+   "who": "Handoff Test",
+   "units": {},
+   "checked": "",
+   "calib": [
+    "bluebook_routes: pass"
+   ],
+   "done": 0,
+   "items": 0,
+   "last": "",
+   "open": 0,
+   "by_type": {},
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "",
+   "limits": null
   },
   {
    "who": "Ann",
@@ -3847,18 +3847,18 @@
    },
    "checked": "",
    "calib": [],
-   "done": 136,
-   "items": 3976,
-   "last": "2026-12-18T10:33:45.376223+00:00",
+   "done": 137,
+   "items": 3977,
+   "last": "2026-12-18T22:36:53.188577+00:00",
    "open": 0,
    "by_type": {
     "adv_fetch": {
-     "tasks": 136,
-     "items": 3976
+     "tasks": 137,
+     "items": 3977
     }
    },
-   "done_24h": 2,
-   "done_7d": 136,
+   "done_24h": 3,
+   "done_7d": 137,
    "first": "2026-12-13T15:34:03.607991+00:00",
    "limits": null
   },
@@ -4044,13 +4044,6 @@
    "stale": false
   },
   {
-   "task_id": "BB_maineautomobile00assogoog_n0087",
-   "type": "bluebook_routes",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-18T22:27:14.623712+00:00",
-   "stale": false
-  },
-  {
    "task_id": "BB_maineautomobile00assogoog_n0285",
    "type": "bluebook_routes",
    "who": "Digger Rockwell",
@@ -4058,59 +4051,10 @@
    "stale": false
   },
   {
-   "task_id": "BB_officialtourbook00loui_n0081",
-   "type": "bluebook_routes",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-18T22:18:07.046311+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "BB_redbookintersta00unkngoog_n0126",
-   "type": "bluebook_routes",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-18T22:18:07.044432+00:00",
-   "stale": false
-  },
-  {
    "task_id": "BB_redbookintersta00unkngoog_n0192",
    "type": "bluebook_routes",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-18T18:07:04.100174+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "BB_redbookintersta01unkngoog_n0091",
-   "type": "bluebook_routes",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-18T22:18:07.042487+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "BB_redroadbookforne00unse_n0087",
-   "type": "bluebook_routes",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-18T22:27:14.637754+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "BB_scarboroughsroad00scar_n0207",
-   "type": "bluebook_routes",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-18T22:18:07.036943+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "BB_westernpennsylva00auto_n0275",
-   "type": "bluebook_routes",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-18T22:27:14.631232+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "BB_whiteroutebooknu08unse_n0051_R",
-   "type": "bluebook_routes",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-18T22:27:14.635286+00:00",
    "stale": false
   },
   {
@@ -4156,10 +4100,31 @@
    "stale": false
   },
   {
-   "task_id": "ML_gasn85034046_19091104e1",
+   "task_id": "ML_gasn82014179_19050301e1",
    "type": "market_local",
-   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
-   "claimed_at": "2026-12-18T22:26:39.513757+00:00",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.518118+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn82015287_19100902e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.570583+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn85034007_19160302e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.449473+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn85034007_19160504e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.452404+00:00",
    "stale": false
   },
   {
@@ -4177,6 +4142,20 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn86053065_19110302e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.149911+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn86053065_19170201e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.176100+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn86053149_19100604e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -4184,10 +4163,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn88054073_18991102e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.454860+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn88054073_19110907e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:20:41.061163+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn88054076_19060301e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.193532+00:00",
    "stale": false
   },
   {
@@ -4202,6 +4195,20 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T22:26:39.562962+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn88054087_19151101e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.521741+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn88054088_19130304e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.209904+00:00",
    "stale": false
   },
   {
@@ -4247,10 +4254,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn88061212_19110505e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.524816+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn88061212_19130905e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:39.087806+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn88061212_19150806e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.456985+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn88063051_19140306e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.585211+00:00",
    "stale": false
   },
   {
@@ -4268,10 +4296,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053017_19070301e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.458857+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053042_19110805e1",
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-18T19:16:06.951425+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053042_19120203e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.578695+00:00",
    "stale": false
   },
   {
@@ -4293,6 +4335,13 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:39.073111+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053120_19130801e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.211992+00:00",
    "stale": false
   },
   {
@@ -4324,10 +4373,38 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053209_19070913e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.526774+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053210_19150805e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.215753+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053226_19070905e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.528851+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053226_19110302e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:38.681472+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053231_19110504e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.152272+00:00",
    "stale": false
   },
   {
@@ -4338,10 +4415,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053235_19100204e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.460502+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053235_19120802e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.208143+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053235_19151203e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:20:41.064693+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053246_19050901e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.462564+00:00",
    "stale": false
   },
   {
@@ -4352,10 +4450,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053257_19131203e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.464331+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053257_19161207e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:18:31.788423+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053265_19020201e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.111261+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053269_19090306e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.567191+00:00",
    "stale": false
   },
   {
@@ -4373,6 +4492,27 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053349_19081106e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.466126+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053349_19130905e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.530881+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053456_19070201e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.563590+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053459_19060907e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -4380,10 +4520,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053488_18990907e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:08.955172+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053488_19050908e1",
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-18T19:16:06.884157+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053488_19130307e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.532541+00:00",
    "stale": false
   },
   {
@@ -4429,6 +4583,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053641_19170907e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.177961+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053728_19100801e1",
    "type": "market_local",
    "who": "Digger Rockwell",
@@ -4443,10 +4604,52 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053728_19110801e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.155152+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053728_19111101e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.576646+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053933_19110202e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.573083+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053937_19110907e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.467694+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053972_19160201e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:38.683176+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053972_19160601e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.173535+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053972_19170201e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.588218+00:00",
    "stale": false
   },
   {
@@ -4464,6 +4667,20 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053973_19120801e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.206029+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053973_19130501e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.164389+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053973_19140301e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -4478,6 +4695,27 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn90052161_19140206e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.169209+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn90052217_19130207e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:08.958331+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn90052217_19160202e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.171234+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn90052249_19100304e1",
    "type": "market_local",
    "who": "Digger Rockwell",
@@ -4485,10 +4723,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn90052250_19101125e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:08.959815+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn90052250_19140206e1",
    "type": "market_local",
-   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
-   "claimed_at": "2026-12-18T22:26:39.526292+00:00",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:08.961134+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn96069010_19110303e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.574911+00:00",
    "stale": false
   },
   {
@@ -4513,6 +4765,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn86063905_19030306e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.469125+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn86063908_19040507e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -4524,6 +4783,20 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:18:31.768936+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn86063924_19051103e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.470535+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn86064102_19050602e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.189990+00:00",
    "stale": false
   },
   {
@@ -4552,6 +4825,13 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:39.059966+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn86064126_19060901e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.534406+00:00",
    "stale": false
   },
   {
@@ -4594,6 +4874,20 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:18:31.772418+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn86064192_19060901e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.472593+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn91061031_19060518e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.196148+00:00",
    "stale": false
   },
   {
@@ -4667,10 +4961,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn94058809_19060802e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.198356+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn94058880_19050601e1",
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-18T19:16:06.912940+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn94058969_19030604e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:08.962598+00:00",
    "stale": false
   },
   {
@@ -4702,6 +5010,20 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn94061265_19060201e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.474066+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn94061265_19060802e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.199967+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn94061266_19040826e1_R",
    "type": "market_local",
    "who": "Digger Rockwell",
@@ -4730,10 +5052,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn94061329_19060907e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.139775+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn95076015_19050811e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:18:31.189313+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn95076038_19051103e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.126222+00:00",
    "stale": false
   },
   {
@@ -4751,10 +5087,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn95076041_19060601e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.561603+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn95076131_19050907e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.124085+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn95076131_19051207e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:20:41.057197+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn95076232_19020214e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.117617+00:00",
    "stale": false
   },
   {
@@ -4779,6 +5136,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn96087724_19050907e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:08.963945+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn96087724_19060201e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -4786,10 +5150,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn96087757_19050804e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.475861+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn96087757_19050901e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:39.063156+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96087829_19050803e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.536525+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96087829_19060201e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:08.965179+00:00",
    "stale": false
   },
   {
@@ -4814,10 +5199,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_oksn96087990_19060503e1",
+   "task_id": "ML_oksn96087990_19060301e1",
    "type": "market_local",
-   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
-   "claimed_at": "2026-12-18T22:26:39.529102+00:00",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.135992+00:00",
    "stale": false
   },
   {
@@ -4839,6 +5224,20 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:39.058169+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96093054_19060301e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.558155+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96093060_19051110e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.538095+00:00",
    "stale": false
   },
   {
@@ -4877,6 +5276,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn96093095_19060202e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.133510+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn96093130_19050303e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -4886,15 +5292,43 @@
   {
    "task_id": "ML_oksn96093148_19040506e1",
    "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-18T08:47:40.115837+00:00",
-   "stale": true
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.173872+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96093201_19050505e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.555719+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96093201_19050804e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.121454+00:00",
+   "stale": false
   },
   {
    "task_id": "ML_oksn96093202_19060302e1",
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-18T19:16:06.928046+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96093254_19050505e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.176047+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96093254_19060504e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.137884+00:00",
    "stale": false
   },
   {
@@ -4905,10 +5339,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn96093338_19051103e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.539840+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn96093800_19050901e1",
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-18T19:16:06.920125+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96093820_19050505e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.477495+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn96093874_19040304e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.541223+00:00",
    "stale": false
   },
   {
@@ -4954,10 +5409,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn96093919_19060301e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.559956+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn97064746_19060803e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T22:26:39.560800+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn97064765_19041101e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.479211+00:00",
    "stale": false
   },
   {
@@ -4979,6 +5448,13 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:14:42.844855+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn97064836_19031105e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.552726+00:00",
    "stale": false
   },
   {
@@ -5031,6 +5507,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn97070417_19050907e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.191868+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_okx9636398cea_19041201e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -5042,6 +5525,13 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:38.696068+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_scsn86063789_19080806e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.542683+00:00",
    "stale": false
   },
   {
@@ -5182,6 +5672,13 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:38.698668+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83004262_19110216e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.177733+00:00",
    "stale": false
   },
   {
@@ -5334,9 +5831,9 @@
   {
    "task_id": "ML_sn84025980_18621121e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-18T08:47:40.167903+00:00",
-   "stale": true
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.694439+00:00",
+   "stale": false
   },
   {
    "task_id": "ML_sn84026409_18790820e1",
@@ -5439,9 +5936,16 @@
   {
    "task_id": "ML_sn84038126_18751120e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-18T08:47:40.176935+00:00",
-   "stale": true
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.893375+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84038328_18811021e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.219154+00:00",
+   "stale": false
   },
   {
    "task_id": "ML_sn85025620_18810217e1",
@@ -5488,8 +5992,8 @@
   {
    "task_id": "ML_sn85033221_18680515e1",
    "type": "market_local",
-   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
-   "claimed_at": "2026-12-18T22:06:07.744608+00:00",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.180386+00:00",
    "stale": false
   },
   {
@@ -5547,6 +6051,13 @@
    "who": "Codyz",
    "claimed_at": "2026-12-08T06:51:43.327064+00:00",
    "stale": true
+  },
+  {
+   "task_id": "ML_sn85038443_18630317e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.544037+00:00",
+   "stale": false
   },
   {
    "task_id": "ML_sn85042331_18801217e1",
@@ -6011,6 +6522,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn90059653_18820315e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.181871+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn90061771_18660921e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -6032,6 +6550,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn91059394_18820615e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.183259+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn91059394_18830317e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -6039,10 +6564,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn91059394_18850520e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.895819+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn91059394_18850916e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:14:42.833998+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn91059394_18860616e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:20.898127+00:00",
    "stale": false
   },
   {
@@ -6090,9 +6629,9 @@
   {
    "task_id": "ML_sn97065761_18890221e1",
    "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-18T08:47:40.218282+00:00",
-   "stale": true
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.101143+00:00",
+   "stale": false
   },
   {
    "task_id": "ML_sn97071028_18880518e1",
@@ -6172,10 +6711,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn99062858_18930519e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.184535+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn99067997_18911120e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-18T18:24:51.052706+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn83021348_19130501e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.583453+00:00",
    "stale": false
   },
   {
@@ -6190,6 +6743,20 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:20:41.063023+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn84022103_19091203e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.203079+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn84024147_19090601e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.141602+00:00",
    "stale": false
   },
   {
@@ -6228,6 +6795,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_txsn86064217_19120502e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.157978+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_txsn86064217_19120801e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -6246,6 +6820,13 @@
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-18T19:16:06.955702+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn86064223_19100204e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.146307+00:00",
    "stale": false
   },
   {
@@ -6270,10 +6851,38 @@
    "stale": false
   },
   {
+   "task_id": "ML_txsn86088032_19121205e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.546076+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn86088143_19090802e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.185813+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_txsn86088202_19130307e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:39.084175+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn86088277_19060201e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.130457+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn86088462_19130301e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.104091+00:00",
    "stale": false
   },
   {
@@ -6305,10 +6914,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_txsn86088705_19120905e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.548056+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_txsn86088805_19100901e1",
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-18T19:16:06.947870+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn86088871_19050504e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.107352+00:00",
    "stale": false
   },
   {
@@ -6333,6 +6956,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_txsn86088902_19110602e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.204572+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_txsn86088916_19130501e1",
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
@@ -6347,10 +6977,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_txsn86088950_19121101e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.161172+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn86089088_19120907e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:33:14.580543+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_txsn86089144_19070307e1",
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-18T19:16:06.934168+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn86089333_19130607e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:35:21.167162+00:00",
    "stale": false
   },
   {
@@ -6379,6 +7030,20 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:18:31.742684+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn86090244_19140227e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.214087+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn86090706_19091105e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.201456+00:00",
    "stale": false
   },
   {
@@ -6414,6 +7079,13 @@
    "type": "market_local",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "claimed_at": "2026-12-18T21:16:39.071527+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_txsn88083983_19111101e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-18T22:37:09.187386+00:00",
    "stale": false
   },
   {
@@ -6467,6 +7139,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AF_hallcountyne_15c59bae1f",
+   "type": "adv_fetch",
+   "who": "GitHub Actions (adv_fetch)",
+   "claimed_at": "2026-12-18T22:32:47.315562+00:00",
+   "done_at": "2026-12-18T22:36:53.188577+00:00",
+   "items": 1,
+   "tokens": 0,
+   "usage": "",
+   "notes": "shards: 20261218-223611_00449_15c59bae1f"
+  },
   {
    "task_id": "BB_newenglandautomo00bost_n0101",
    "type": "bluebook_routes",
@@ -7005,79 +7688,68 @@
    "tokens": 4883,
    "usage": "",
    "notes": "1 regions; reader 0 min; width 20; feeder; path=single sonnet; usage in=2182 cache_read=2391 cache_write=0 out=310 think=0 calls=1 cost=$0.0077; screen 1 pages (all), 1 local, $0.00194; lanes.py claude x20"
-  },
-  {
-   "task_id": "ML_gasn85034106_19030205e1_R",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-18T19:34:46.440907+00:00",
-   "done_at": "2026-12-18T19:45:47.994113+00:00",
-   "items": 0,
-   "tokens": 25263,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=314 cache_read=18154 cache_write=6344 out=451 think=0 calls=4 cost=$0.0456; screen 1 pages (all), 1 local, $0.0018; lanes.py claude x20"
   }
  ],
  "released": [
   {
-   "at": "2026-12-18T22:27:59.402114+00:00",
-   "task_id": "BB_automobileblueb01unkngoog_n0348",
-   "who": "Digger Rockwell",
-   "why": "readers stopped before reading"
+   "at": "2026-12-18T22:38:13.975693+00:00",
+   "task_id": "AF_fillmorecountyne_77734a5cd4",
+   "who": "GitHub Actions (adv_fetch)",
+   "why": "adv_fetch: paused by another client's signal; shipped 20261218-223804_00449_77734a5cd4"
   },
   {
-   "at": "2026-12-18T22:27:59.203719+00:00",
-   "task_id": "BB_officialtourbook00loui_n0201",
-   "who": "Digger Rockwell",
-   "why": "readers stopped before reading"
-  },
-  {
-   "at": "2026-12-18T22:27:59.008623+00:00",
-   "task_id": "BB_washingtonpostau00unse_n0013",
-   "who": "Digger Rockwell",
-   "why": "readers stopped before reading"
-  },
-  {
-   "at": "2026-12-18T22:27:58.817469+00:00",
-   "task_id": "BB_goodrichrouteboo00nati_n0018_R",
-   "who": "Digger Rockwell",
-   "why": "readers stopped before reading"
-  },
-  {
-   "at": "2026-12-18T22:27:37.073168+00:00",
-   "task_id": "ML_txsn86088462_19131101e1",
+   "at": "2026-12-18T22:35:31.296591+00:00",
+   "task_id": "ML_gasn85034046_19091104e1",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "why": "no reading: the reader produced nothing (model calls failed?)"
   },
   {
-   "at": "2026-12-18T22:27:26.231905+00:00",
-   "task_id": "ML_gasn85034007_19160302e1",
+   "at": "2026-12-18T22:35:06.913916+00:00",
+   "task_id": "ML_gasn90052250_19140206e1",
    "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
    "why": "no reading: the reader produced nothing (model calls failed?)"
   },
   {
-   "at": "2026-12-18T22:27:20.428362+00:00",
-   "task_id": "BB_case_gv1024_a92_1921_vol_1_n0266_R",
+   "at": "2026-12-18T22:34:57.564493+00:00",
+   "task_id": "ML_oksn96087990_19060503e1",
+   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
+  {
+   "at": "2026-12-18T22:34:08.784389+00:00",
+   "task_id": "AF_seward_4bf8b052c2",
+   "who": "GitHub Actions (adv_fetch)",
+   "why": "adv_fetch signal 200"
+  },
+  {
+   "at": "2026-12-18T22:30:12.486801+00:00",
+   "task_id": "BB_redroadbookforne00unse_n0087",
    "who": "Digger Rockwell",
-   "why": "bluebook_routes images not readable here"
+   "why": "feeder stopped before reading"
   },
   {
-   "at": "2026-12-18T22:27:16.570255+00:00",
-   "task_id": "ML_gasn89053235_19100204e1",
-   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
-   "why": "no reading: the reader produced nothing (model calls failed?)"
+   "at": "2026-12-18T22:30:12.313077+00:00",
+   "task_id": "BB_whiteroutebooknu08unse_n0051_R",
+   "who": "Digger Rockwell",
+   "why": "feeder stopped before reading"
   },
   {
-   "at": "2026-12-18T22:24:43.905343+00:00",
-   "task_id": "ML_sn85038443_18630317e1",
-   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
-   "why": "no reading: the reader produced nothing (model calls failed?)"
+   "at": "2026-12-18T22:30:12.139556+00:00",
+   "task_id": "BB_maineautomobile00assogoog_n0087",
+   "who": "Digger Rockwell",
+   "why": "feeder stopped before reading"
   },
   {
-   "at": "2026-12-18T22:15:34.713556+00:00",
-   "task_id": "ML_oksn96087724_19050907e1",
-   "who": "Digger-Rockwell-Helium-XHigh (Gemini 4 Helium, xhigh)",
-   "why": "no reading: the reader produced nothing (model calls failed?)"
+   "at": "2026-12-18T22:30:11.968902+00:00",
+   "task_id": "BB_westernpennsylva00auto_n0275",
+   "who": "Digger Rockwell",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-18T22:30:11.796183+00:00",
+   "task_id": "BB_redbookintersta00unkngoog_n0126",
+   "who": "Digger Rockwell",
+   "why": "feeder stopped before reading"
   }
  ],
  "portal_guard": {
