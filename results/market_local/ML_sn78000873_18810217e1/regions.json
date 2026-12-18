@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn78000873_18810217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13489,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_camden_ver01:data:sn78000873:00279524706:1881021701:0031"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13868,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_camden_ver01:data:sn78000873:00279524706:1881021701:0032"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9857,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_camden_ver01:data:sn78000873:00279524706:1881021701:0033"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8939,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_camden_ver01:data:sn78000873:00279524706:1881021701:0034"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn78000873_18810217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.239,
+    0.824,
+    0.373,
+    1
+   ],
+   "ocr_hint": "PRODUCE MARKET. PRICES PAID PRODUCERS.\nApples r bush, iffigaO Hav r ton, *12,00816.00\n\u201c dried, rib 4g5 Hides rib, 580\nBeans,pea,bush I.65gl.80 Lamb r tt., 556\n\u201c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn78000873_18810217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.831,
+    0.806,
+    0.963,
+    0.951
+   ],
+   "ocr_hint": "The quotations on our goods and\nthe fact that these prices may be relied\nupon, should induce the trade far and\nnear to avail themselves of an opportuni opportun",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn78000873_18810217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00642,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
