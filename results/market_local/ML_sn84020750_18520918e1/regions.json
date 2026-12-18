@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84020750_18520918e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5313,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6315,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6301,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5551,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18520918_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.785,
+    0.58,
+    0.95,
+    0.843
+   ],
+   "ocr_hint": "FLOUR, 4 55 to 4 35\nGRAIN Corn, 70 to \"75\nWheat, 85 to S0\nOats, 40 to 50\nPeas, 1 00 to 1 10\nRye, 75 to b5\nHIDES Dry, 7 to 0 TALLOW, 7 to 0\nTOBACCO Leaf (none) O",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020750_18520918_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.785,
+    0.778,
+    0.955,
+    0.925
+   ],
+   "ocr_hint": "Corrected weekly by the WilnCton Commercial.\nBACON, 12 to 14\nCORN 50 to 00\nFLOUR Baltimore 4 67J to 5 00\nCanal, extra brands C 50 to 7 00\nFayetteville, 5 25 to ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00316,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
