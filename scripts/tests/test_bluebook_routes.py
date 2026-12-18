@@ -327,10 +327,48 @@ def test_single_reader(tmp):
     print("ok   single_reader: bluebook task read in one call with the pages model, retried once, written, finished")
 
 
+def test_salvage():
+    """a reading whose only fault is a complete route ending off its printed total is kept, that route set incomplete
+    with total_check; any other fault is still refused (2026-12-18)"""
+    i = next(k for k, r in enumerate(A1["routes"]) if r.get("complete") is True and isinstance(r.get("total_mi"), (int, float)))
+    bad = json.loads(json.dumps(A1))
+    bad["routes"][i]["total_mi"] = round(bad["routes"][i]["total_mi"] + 2.0, 1)
+    bad["routes"][i]["places"][-1].pop("note", None)
+    errs = BB.validate(P1, bad)
+    assert errs and all(BB.TOTAL_MISMATCH in e for e in errs), errs
+    out = BB.salvage(P1, bad, errs)
+    assert out is not None and BB.validate(P1, out) == []
+    r = out["routes"][i]
+    assert r["complete"] is False and "header total" in r["total_check"]
+    assert bad["routes"][i]["complete"] is True                        # the reply itself is not changed
+    assert [x.get("places") for x in out["routes"]] == [x.get("places") for x in bad["routes"]]
+    worse = json.loads(json.dumps(bad))
+    worse["routes"][0]["places"][0]["page"] = 99                       # another fault too: no salvage
+    assert BB.salvage(P1, worse, BB.validate(P1, worse)) is None
+    assert BB.salvage(P1, A1, []) is None
+    print("ok   salvage: a route-total mismatch alone is kept as incomplete with total_check; other faults refused")
+
+
+def test_starved(tmp):
+    F = load_feeder(tmp / "feeds")
+    F.loc_rate.HEALTH = tmp / "lhs.json"
+    d = feeder_state(F, "Ann", started_at_ts=time.time())
+    s = F.load(d); s["width"] = 4; s["handed"] = {"x": {"kind": None}}; s["ml_ready_at"] = time.time(); F.save(d, s)
+    assert F.fallback_reason(d, 5) is None                            # starved, but only just
+    F._STARVED_SINCE[str(d)] -= F.FALLBACK_STARVED + 1
+    assert F.fallback_reason(d, 5).startswith("lanes starved: 1 of 4 reading")
+    s["ready"] = [{"task_id": "ML_a", "kind": None}]; F.save(d, s)
+    assert F.fallback_reason(d, 5) is None and str(d) not in F._STARVED_SINCE   # an issue is waiting: clock reset
+    s["ready"] = []; s["handed"] = {str(k): {"kind": None} for k in range(4)}; F.save(d, s)
+    assert F.fallback_reason(d, 5) is None and str(d) not in F._STARVED_SINCE   # every lane busy
+    print("ok   fallback: lanes idle with nothing ready for FALLBACK_STARVED s -> fallback, reset when busy or fed")
+
+
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as td:
         t = Path(td)
         test_validate()
+        test_salvage()
         test_score()
         test_finalize_and_check(t)
         test_prepare(t)
@@ -339,6 +377,7 @@ if __name__ == "__main__":
         test_loc_health(t)
         test_fallback_claim(t)
         test_claim_into_fallback(t)
+        test_starved(t)
         test_ready_and_finish(t)
         test_single_reader(t)
     print("all ok")

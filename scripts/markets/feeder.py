@@ -121,7 +121,8 @@ RAIL_EMPTY_WAIT = 3600      # a rail type with no open task is not asked for aga
 # tile.loc.gov): when no market_local issue can be prepared, the feeder claims tasks whose images come from
 # archive.org / Hugging Face, never LoC, in FALLBACK_TYPES order, and hands them out like rail tasks. It does so when
 # (a) the queue has no market_local work for this machine, (b) LoC is failing (loc_rate.loc_down: repeated 5xx/52x
-# or no answer), or (c) no market_local issue became ready for FALLBACK_IDLE seconds while readers wait. It holds at
+# or no answer), (c) no market_local issue became ready for FALLBACK_IDLE seconds while readers wait, or (d) lanes sit
+# idle with nothing ready for FALLBACK_STARVED seconds (FALLBACK_STARVED below). It holds at
 # most about one fallback task per lane, so when LoC answers again market_local is first again at once (its issues
 # go on the ready list as before; fallback tasks are appended after them). MARKET_FALLBACK_TYPES="" turns it off.
 # Types, in claim order (owner 2026-12-14): bluebook_routes, news_items (Grain Dealers' Journal pages, source
@@ -140,6 +141,11 @@ FALLBACK_TYPES = tuple(t.strip() for t in os.environ.get("MARKET_FALLBACK_TYPES"
 FALLBACK_ENGINES = ("claude", "codex")
 FALLBACK_BATCH = int(os.environ.get("MARKET_FALLBACK_BATCH", "4"))
 FALLBACK_IDLE = float(os.environ.get("MARKET_FALLBACK_IDLE", "300"))
+# (d) lanes starved (2026-12-18: LoC item JSON answered 503/429 for hours; market_local issues trickled in one at a
+# time, each reset (c)'s clock and was read at once, so 10-16 of 26 lanes sat idle and (c) never fired): fewer
+# readers busy than the width and no market_local issue on the ready list for FALLBACK_STARVED seconds in a row.
+FALLBACK_STARVED = float(os.environ.get("MARKET_FALLBACK_STARVED", "90"))
+_STARVED_SINCE = {}     # feed dir -> when its lanes were first seen starved (fallback_reason (d))
 FALLBACK_EMPTY_WAIT = 1800  # a fallback type with no open task (or a failed calibration) is not asked for for 30 min
 MARKET_CLAIMS = os.environ.get("MARKET_LOCAL_CLAIMS", "1") != "0"   # 0: claim only side/fallback work (tests; a long LoC outage)
 
@@ -2302,6 +2308,15 @@ def fallback_reason(d, market_got):
     if last and time.time() - last >= FALLBACK_IDLE and not any(
             not side_mod(x.get("kind")) for x in s.get("ready", [])):
         return f"no market_local issue became ready for {int(time.time() - last) // 60} min"
+    width = int(s.get("width") or 0)
+    if width and len(s.get("handed") or {}) < width and not any(
+            not side_mod(x.get("kind")) for x in s.get("ready", [])):
+        since = _STARVED_SINCE.setdefault(str(d), time.time())
+        if time.time() - since >= FALLBACK_STARVED:
+            return (f"lanes starved: {len(s.get('handed') or {})} of {width} reading and no market_local issue ready "
+                    f"for {int(time.time() - since)} s")
+    else:
+        _STARVED_SINCE.pop(str(d), None)
     return None
 
 

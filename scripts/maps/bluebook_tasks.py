@@ -323,6 +323,33 @@ def validate(P, d):
     return errs
 
 
+TOTAL_MISMATCH = ": complete, but the last place is at "
+
+
+def salvage(P, d, errs):
+    """The reply with its total-mismatch routes kept but marked incomplete, or None. Only when every remaining error
+    (after the retry) is a complete route whose last place differs from its printed total: such a route is set
+    complete false and carries "total_check" (last place vs header total), so its places and miles are kept and the
+    route-total check can find it. Why (2026-12-18): 3 of 3 re-read failures were only this (43.3 vs 43.5 mi, a route
+    ending where it joins another), the readings were otherwise valid, and each such task had been read and thrown
+    away up to 29 times fleet-wide."""
+    if not errs or not isinstance(d, dict) or not all(TOTAL_MISMATCH in e for e in errs):
+        return None
+    out = dict(d)
+    out["routes"] = []
+    for r in d.get("routes") or []:
+        r = dict(r) if isinstance(r, dict) else r
+        if isinstance(r, dict) and r.get("complete") is True and _num(r.get("total_mi")):
+            pl = [p for p in r.get("places") or [] if isinstance(p, dict) and _num(p.get("mi"))]
+            last = pl[-1]["mi"] if pl else None
+            if last is not None and abs(last - r["total_mi"]) > 0.15 and not (
+                    (r.get("places") or [{}])[-1].get("note") if isinstance((r.get("places") or [{}])[-1], dict) else None):
+                r["complete"] = False
+                r["total_check"] = f"last place at {last} mi, header total {r['total_mi']} mi (salvaged: set incomplete)"
+        out["routes"].append(r)
+    return out if not validate(P, out) else None
+
+
 def finalize(P, d):
     pages = {n: (lf, role) for n, lf, role in pages_of(P)}
     pn = P.get("printed_pages") or {}

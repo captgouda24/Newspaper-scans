@@ -756,6 +756,10 @@ def side_read(engine, Pd, images, m, model, effort, cmd):
                       "check:\n" + "\n".join("- " + e for e in errs[:20]) + "\nReply again with the COMPLETE "
                       "corrected reply only, in the same format.")
         recs.append(r)
+    if errs and d is not None and hasattr(m, "salvage"):
+        d2 = m.salvage(Pd, d, errs)     # bluebook_tasks.salvage: keep a reading whose only fault is a route total
+        if d2 is not None:
+            d, errs = d2, []
     return (d if not errs else None), errs, recs
 
 
