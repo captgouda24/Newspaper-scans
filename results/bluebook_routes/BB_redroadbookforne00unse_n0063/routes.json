@@ -1,0 +1,2008 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_redroadbookforne00unse_n0063",
+ "type": "bluebook_routes",
+ "archive_id": "redroadbookforne00unse",
+ "title": "Red Road Book (The Bullard Company) 1917",
+ "year": 1917,
+ "volume": "",
+ "region": "New England, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, West Virginia",
+ "leaves": [
+  63,
+  64,
+  65,
+  66,
+  67,
+  68
+ ],
+ "extra_leaves": [
+  69,
+  70,
+  71
+ ],
+ "none_found": false,
+ "notes": "Route 75: Seaville 145.8 precedes Ocean View 143.6 (misprint). Several routes print a final mileage that differs slightly from the header total; kept as printed. Stations (Gabriel Sta., Iselin Station, Chattolanee Sta.) and Red Lion Inn omitted. Route 77A/277A headers print no cities; origin/destination taken from entries. Pages 7-9 contain only routes whose headers fall on extra pages and are excluded.",
+ "routes": [
+  {
+   "route": "73",
+   "origin": "Malone",
+   "destination": "Saranac Lake",
+   "total_mi": 48.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Malone",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Duane Center",
+     "mi": 16.6,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Saranac Lake",
+     "mi": 48.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "273",
+   "origin": "Saranac Lake",
+   "destination": "Malone",
+   "total_mi": 48.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saranac Lake",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Duane Center",
+     "mi": 31.1,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Malone",
+     "mi": 48.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "74",
+   "origin": "Saranac Lake",
+   "destination": "Plattsburg",
+   "total_mi": 75.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "book prints final mileage 75.4 against header 75 miles",
+   "places": [
+    {
+     "name": "Saranac Lake",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Placid",
+     "mi": 9.5,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 25.1,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 37.3,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis",
+     "mi": 42.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Deerhead",
+     "mi": 47.7,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 59.6,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 65.6,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "South Plattsburg",
+     "mi": 70.4,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Plattsburg",
+     "mi": 75.4,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 75.4 mi, header total 75.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "274",
+   "origin": "Plattsburg",
+   "destination": "Saranac Lake",
+   "total_mi": 75.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "book prints final mileage 75.4 against header 75 miles",
+   "places": [
+    {
+     "name": "Plattsburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "South Plattsburg",
+     "mi": 5.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 9.8,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 15.8,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Deerhead",
+     "mi": 27.7,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis",
+     "mi": 33.4,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 38.1,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 50.3,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Placid",
+     "mi": 65.6,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Saranac Lake",
+     "mi": 75.4,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 75.4 mi, header total 75.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "75",
+   "origin": "New York",
+   "destination": "Atlantic City",
+   "total_mi": 167.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "book prints final mileage 166.6 against header 167 miles; route runs on to Cape May and back",
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "St. George",
+     "mi": null,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Stapleton",
+     "mi": 1.3,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "New Dorp",
+     "mi": 6.4,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Gifford",
+     "mi": 8.7,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Huguenot",
+     "mi": 11.4,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Plains",
+     "mi": 11.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Tottenville",
+     "mi": 15.0,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Perth Amboy",
+     "mi": 15.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "South Amboy",
+     "mi": 18.9,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Morgan",
+     "mi": 21.5,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Keyport",
+     "mi": 25.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Matawan",
+     "mi": 27.0,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Freneau",
+     "mi": 27.9,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Wickatunk",
+     "mi": 31.7,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 34.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Freehold",
+     "mi": 38.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Adelphia",
+     "mi": 41.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 50.5,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Toms River",
+     "mi": 60.1,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Forked River",
+     "mi": 69.4,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Waretown",
+     "mi": 73.3,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Barnegat",
+     "mi": 76.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Manahawkin",
+     "mi": 80.7,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "West Creek",
+     "mi": 85.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Parkertown",
+     "mi": 86.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Tuckertown",
+     "mi": 88.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "New Gretna",
+     "mi": 94.7,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Port Republic",
+     "mi": 101.3,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Oceanville",
+     "mi": 105.4,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Absecon",
+     "mi": 109.4,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasantville",
+     "mi": 110.9,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Atlantic City",
+     "mi": 118.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Linwood",
+     "mi": 129.1,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Somer's Point",
+     "mi": 132.1,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Ocena City",
+     "mi": 134.1,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Marmora",
+     "mi": 138.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Palermo",
+     "mi": 140.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Seaville",
+     "mi": null,
+     "printed_mi": 145.8,
+     "note": "misprint",
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean View",
+     "mi": 143.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Cape May Court House",
+     "mi": 154.4,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Cape May City",
+     "mi": 166.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 166.6 mi, header total 167.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "275",
+   "origin": "Cape May City",
+   "destination": "New York",
+   "total_mi": 167.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cape May City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Cape May Court House",
+     "mi": 12.2,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean View",
+     "mi": 20.8,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Seaville",
+     "mi": 23.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Palermo",
+     "mi": 26.0,
+     "page": 1,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Marmora",
+     "mi": 28.0,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean City",
+     "mi": 32.5,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Somer's Point",
+     "mi": 34.5,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Linwood",
+     "mi": 37.5,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Atlantic City",
+     "mi": 48.0,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Absecon",
+     "mi": 57.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Oceanville",
+     "mi": 61.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Port Republic",
+     "mi": 65.3,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Tuckertown",
+     "mi": 77.7,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Parkertown",
+     "mi": 80.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "West Creek",
+     "mi": 81.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Manahawkin",
+     "mi": 86.1,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Barnegat",
+     "mi": 90.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Waretown",
+     "mi": 93.5,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Forked River",
+     "mi": 97.4,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Toms River",
+     "mi": 106.7,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 116.3,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Adelphia",
+     "mi": 125.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Freehold",
+     "mi": 128.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 132.6,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Wickatunk",
+     "mi": 135.1,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Freneau",
+     "mi": 138.9,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Matawan",
+     "mi": 139.8,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Keyport",
+     "mi": 143.7,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Morgan",
+     "mi": 147.4,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "South Amboy",
+     "mi": 150.0,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Tottenville",
+     "mi": 153.5,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Plains",
+     "mi": 155.9,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Huguenot",
+     "mi": 157.5,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Gifford",
+     "mi": 160.2,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "New Dorp",
+     "mi": 162.5,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "Stapleton",
+     "mi": 165.8,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "New York",
+     "mi": 167.0,
+     "page": 2,
+     "leaf": 64,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "76",
+   "origin": "New York",
+   "destination": "Philadelphia",
+   "total_mi": 96.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "book prints final mileage 97.0 against header 96 miles",
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Weehawken",
+     "mi": 1.6,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 6.3,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 12.2,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabeth",
+     "mi": 18.0,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Rahway",
+     "mi": 23.1,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Metuchen",
+     "mi": 31.4,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "New Brunswick",
+     "mi": 36.0,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Monmouth Junction",
+     "mi": 46.8,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Trenton",
+     "mi": 63.4,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Fallsington",
+     "mi": 67.0,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Oxford Valley",
+     "mi": 70.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Hulmeville",
+     "mi": 73.6,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Andalusia",
+     "mi": 78.9,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Torresdale",
+     "mi": 81.1,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Holmesburg",
+     "mi": 83.4,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 97.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 97.0 mi, header total 96.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "276",
+   "origin": "Philadelphia",
+   "destination": "New York",
+   "total_mi": 96.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Holmesburg",
+     "mi": 12.2,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Torresdale",
+     "mi": 14.5,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Andalusia",
+     "mi": 16.7,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Hulmeville",
+     "mi": 22.0,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Oxford Valley",
+     "mi": 25.6,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Fallsington",
+     "mi": 28.3,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Trenton",
+     "mi": 32.2,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Clarksville",
+     "mi": 39.3,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Monmouth Junction",
+     "mi": 49.1,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "New Brunswick",
+     "mi": 59.7,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Metuchen",
+     "mi": 64.3,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Rahway",
+     "mi": 72.6,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabeth",
+     "mi": 78.0,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 83.5,
+     "page": 3,
+     "leaf": 65,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 89.4,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "New York",
+     "mi": 96.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "77",
+   "origin": "Philadelphia",
+   "destination": "Atlantic City",
+   "total_mi": 61.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Magnolia",
+     "mi": 8.6,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Overbrook",
+     "mi": 11.7,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 15.9,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Ancora",
+     "mi": 24.2,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Hammonton",
+     "mi": 29.8,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Egg Harbor City",
+     "mi": 40.9,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Pomona",
+     "mi": 46.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Absecon",
+     "mi": 51.6,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Atlantic City",
+     "mi": 61.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "277",
+   "origin": "Atlantic City",
+   "destination": "Philadelphia",
+   "total_mi": 61.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "last printed entry is 61.0 Philadelphia Ferry (Camden 59.9)",
+   "places": [
+    {
+     "name": "Atlantic City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasantville",
+     "mi": 6.5,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Absecon",
+     "mi": 9.2,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Pomona",
+     "mi": 14.8,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Egg Harbor City",
+     "mi": 19.9,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Hammonton",
+     "mi": 31.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Ancora",
+     "mi": 36.7,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 44.9,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Overbrook",
+     "mi": 49.1,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Magnolia",
+     "mi": 52.2,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Camden",
+     "mi": 59.9,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 59.9 mi, header total 61.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "77A",
+   "origin": "Egg Harbor City",
+   "destination": "Cape May City",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Egg Harbor City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "May's Landing",
+     "mi": 6.9,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Tuckahoe",
+     "mi": 19.5,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 22.5,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Seaville",
+     "mi": 26.4,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean View",
+     "mi": 28.6,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Cape May Court House",
+     "mi": 37.2,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Cape May City",
+     "mi": 49.5,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "277A",
+   "origin": "Cape May City",
+   "destination": "Egg Harbor City",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cape May City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Cape May Court House",
+     "mi": 12.2,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean View",
+     "mi": 20.8,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Seaville",
+     "mi": 23.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 26.9,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Tuckahoe",
+     "mi": 29.9,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Mays Landing",
+     "mi": 41.8,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Egg Harbor City",
+     "mi": 49.5,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "78",
+   "origin": "Philadelphia",
+   "destination": "Washington",
+   "total_mi": 142.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "book prints final mileage 141.6 against header 142 miles",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Darby",
+     "mi": 6.8,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon Hill",
+     "mi": 7.4,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 14.2,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Marcus Hook",
+     "mi": 18.1,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Claymont",
+     "mi": 20.0,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington, Del.",
+     "mi": 27.0,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Ellsmere Jct.",
+     "mi": 30.1,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Marshallton",
+     "mi": 33.0,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Newark, Del.",
+     "mi": 40.9,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Elkton",
+     "mi": 47.5,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Northeast",
+     "mi": 53.7,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Charlestown",
+     "mi": 56.7,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Principio Furnace",
+     "mi": 60.1,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Perryville",
+     "mi": 63.0,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Havre De Grace",
+     "mi": 63.7,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Earlton",
+     "mi": 67.4,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Churchville",
+     "mi": null,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Fountain Green",
+     "mi": null,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Belair",
+     "mi": 79.4,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Kingsville",
+     "mi": 86.8,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Perry Hall",
+     "mi": 90.5,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Baltimore",
+     "mi": 102.1,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Winans",
+     "mi": 111.2,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Relay",
+     "mi": 112.1,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Elkridge",
+     "mi": 113.4,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": 117.8,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Laurel",
+     "mi": 123.4,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Beltsville",
+     "mi": 129.3,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Hyattsville",
+     "mi": 135.7,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Bladensburg",
+     "mi": 136.4,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 141.6,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 141.6 mi, header total 142.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "278",
+   "origin": "Washington",
+   "destination": "Philadelphia",
+   "total_mi": 142.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "book prints final mileage 141.6 against header 142 miles",
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 66,
+     "printed_page": null
+    },
+    {
+     "name": "Bladensburg",
+     "mi": 5.2,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Hyattsville",
+     "mi": 5.9,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Beltsville",
+     "mi": 12.3,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Laurel",
+     "mi": 18.2,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": 23.8,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Elkridge",
+     "mi": 28.2,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Relay",
+     "mi": 29.5,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Winans",
+     "mi": 30.4,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Baltimore",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Perry Hall",
+     "mi": 51.3,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Kingsville",
+     "mi": 54.8,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Belair",
+     "mi": 62.2,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Fountain Green",
+     "mi": 64.3,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Churchville",
+     "mi": 67.8,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Earlton",
+     "mi": 74.2,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Havre de Grace",
+     "mi": 77.9,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Perryville",
+     "mi": 78.6,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Principio Furnace",
+     "mi": 81.5,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Charlestown",
+     "mi": 84.9,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Northeast",
+     "mi": 87.9,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Elkton",
+     "mi": 94.1,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 100.7,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Marshallton",
+     "mi": 108.6,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Ellsmere Jct.",
+     "mi": 111.5,
+     "page": 5,
+     "leaf": 67,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington",
+     "mi": 114.6,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Claymont",
+     "mi": 121.6,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Marcus Hook",
+     "mi": 123.5,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 127.4,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon Hill",
+     "mi": 134.2,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Darby",
+     "mi": 134.7,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 141.6,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 141.6 mi, header total 142.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "79",
+   "origin": "Baltimore",
+   "destination": "Gettysburg",
+   "total_mi": 54.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "book prints final mileage 54.4 against header 54 miles",
+   "places": [
+    {
+     "name": "Baltimore",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Reistertown",
+     "mi": 18.0,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Finksburg",
+     "mi": 21.3,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 30.3,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Union Mills",
+     "mi": 37.9,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Littlestown",
+     "mi": 44.3,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Gettysburg",
+     "mi": 54.4,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 54.4 mi, header total 54.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "279",
+   "origin": "Gettysburg",
+   "destination": "Baltimore",
+   "total_mi": 54.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "book prints final mileage 54.4 against header 54 miles",
+   "places": [
+    {
+     "name": "Gettysburg",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Littlestown",
+     "mi": 10.1,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Union Mills",
+     "mi": 16.5,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 24.1,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Finksburg",
+     "mi": 33.1,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Reistertown",
+     "mi": 36.4,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Baltimore",
+     "mi": 54.4,
+     "page": 6,
+     "leaf": 68,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 54.4 mi, header total 54.0 mi (salvaged: set incomplete)"
+  }
+ ]
+}
