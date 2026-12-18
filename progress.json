@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:31:50.749993+00:00",
+ "generated": "2026-12-18T17:38:51.466596+00:00",
  "issues": {
   "issues": 135,
   "pages": 586,
@@ -16,7 +16,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 91602,
+  "expected_left": 91580,
   "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2498 of 2690 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.929,
   "screen_total": 31569,
@@ -309,9 +309,9 @@
    },
    "others": {
     "total": 322119,
-    "done": 83918,
-    "left_open": 65746,
-    "left_pending": 171955,
+    "done": 83940,
+    "left_open": 65735,
+    "left_pending": 171944,
     "left_empty": 500
    },
    "read_all": true,
@@ -350,7 +350,7 @@
    },
    "note": "read_all (owner 2026-12-11, scope_order.py --read-all): every in-scope paper-week of the focus states is read whatever its decade's screen says: open decades first (left_open), then undecided (left_pending) and closed (left_empty) ones, all before every other state. the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before the other states' monthly sample. left_open: in paper-decades that print local markets (read now); left_pending: decades not yet decided, their sample or the extra runs after an empty sample still being read (fill read only if they open); left_empty: decades whose sample found no local market (monthly read last, after every other state; fill never read). done counts first readings (not _R re-reads) of these exact issues"
   },
-  "issues_done_in_scope": 122894,
+  "issues_done_in_scope": 122916,
   "skip_screen": {
    "min_score": 0.55,
    "issues_prepared_good": 200667,
@@ -366,9 +366,9 @@
   },
   "issues_total": 364276,
   "issues_quarterly": 0,
-  "issues_done": 272674,
-  "issues_with_local": 95159,
-  "price_rows": 2983005,
+  "issues_done": 272696,
+  "issues_with_local": 95164,
+  "price_rows": 2983445,
   "papers_total": 3879,
   "papers_seen": 5545,
   "papers_with_local": 2891
@@ -415,9 +415,9 @@
    "done": 45
   },
   "market_local": {
-   "open": 128873,
-   "in_progress": 113,
-   "done": 362908
+   "open": 128860,
+   "in_progress": 101,
+   "done": 362935
   },
   "market_tables": {
    "open": 0,
@@ -435,6 +435,6 @@
    "done": 0
   }
  },
- "tasks_done_24h": 23022,
+ "tasks_done_24h": 22929,
  "people_active_24h": 6
 }
