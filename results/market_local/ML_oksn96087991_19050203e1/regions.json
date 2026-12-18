@@ -1,0 +1,127 @@
+{
+ "issue": "ML_oksn96087991_19050203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2848,
+   "ocr_real_words": 0.264,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.236,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2537528/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2373,
+   "ocr_real_words": 0.33,
+   "ocr_clean": 0.798,
+   "ocr_digits": 0.097,
+   "ocr_q": 0.269,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2537528/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1259,
+   "ocr_real_words": 0.348,
+   "ocr_clean": 0.861,
+   "ocr_digits": 0.123,
+   "ocr_q": 0.306,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2537528/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2479,
+   "ocr_real_words": 0.232,
+   "ocr_clean": 0.833,
+   "ocr_digits": 0.122,
+   "ocr_q": 0.197,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2537528/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn96087991_19050203_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn96087991",
+  "source_title_id": "sn96087991",
+  "source_title": "Deutscher Anzeiger",
+  "town": "Okeene",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc2537528_19050203",
+  "source_shard": "20261218-030053_00140",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2537528/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn96087991",
+  "county": "Blaine County",
+  "ark": "metadc2537528",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00206,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
