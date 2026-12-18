@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84028880_18540516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6507,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_drake_ver01:data:sn84028880:00296027558:1854051601:0271"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6415,
+   "ocr_real_words": 0.685,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_drake_ver01:data:sn84028880:00296027558:1854051601:0272"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7694,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_drake_ver01:data:sn84028880:00296027558:1854051601:0273"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7201,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_drake_ver01:data:sn84028880:00296027558:1854051601:0274"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028880_18540516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.693,
+    0.072,
+    0.958,
+    0.232
+   ],
+   "ocr_hint": "PRODUCE. or yvLurfr t\nA TtbeoldsUad ofT.D Muxdock, eora made, as is certl fieri, y the wWderTj ,\nof Sd and Lawrence sts, Ironton, Ohio.\niTnnna mrehased of Clark",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00304,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
