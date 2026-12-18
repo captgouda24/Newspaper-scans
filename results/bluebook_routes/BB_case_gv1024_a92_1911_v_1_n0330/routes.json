@@ -1,0 +1,556 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1911_v_1_n0330",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1911_v_1",
+ "title": "Official Automobile Blue Book 1911, vol. 1",
+ "year": 1911,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  330,
+  331,
+  332,
+  333,
+  334,
+  335
+ ],
+ "extra_leaves": [
+  336,
+  337,
+  338
+ ],
+ "none_found": false,
+ "notes": "Route 112R header prints 76.2 m. but the book's final running total is 75.8 (printed so). Origin and destination New York are printed as Columbus Circle in the directions. Route 116 header is on an EXTRA page and was left out.",
+ "routes": [
+  {
+   "route": "111",
+   "origin": "New York",
+   "destination": "Oyster Bay",
+   "total_mi": 37.2,
+   "reverse_route": "111R",
+   "surface": "Descriptive Outline—Crossing Queensboro Bridge, we emerge into Long Island City and traverse the Borough of Queens. Flushing is a very historical old place, and among the points of interest are the old Quaker Meeting House (1694); Bowne Homestead, one of New York's oldest buildings; the site of Fox Oaks, opposite the Bowne House, is marked by a boulder at the",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Winfield",
+     "mi": 5.3,
+     "page": 1,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Corona",
+     "mi": 7.3,
+     "page": 1,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Flushing",
+     "mi": 9.2,
+     "page": 1,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Bayside",
+     "mi": 12.7,
+     "page": 1,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Little Neck",
+     "mi": 14.6,
+     "page": 1,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Manhasset",
+     "mi": 16.8,
+     "page": 1,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Manhasset Hills",
+     "mi": 17.3,
+     "page": 1,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Roslyn",
+     "mi": 20.2,
+     "page": 2,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Sea Cliff",
+     "mi": 24.2,
+     "page": 2,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Glen Cove",
+     "mi": 26.1,
+     "page": 2,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Bayville",
+     "mi": 33.0,
+     "page": 2,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Oyster Bay",
+     "mi": 37.2,
+     "page": 2,
+     "leaf": 331,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "111R",
+   "origin": "Oyster Bay",
+   "destination": "New York",
+   "total_mi": 37.6,
+   "reverse_route": "111",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oyster Bay",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Bayville",
+     "mi": 4.2,
+     "page": 2,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Glen Cove",
+     "mi": 11.1,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Sea Cliff",
+     "mi": 13.0,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Roslyn",
+     "mi": 16.9,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Manhasset Hills",
+     "mi": 19.8,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Manhasset",
+     "mi": 20.3,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Little Neck",
+     "mi": 22.5,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Bayside",
+     "mi": 24.4,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Flushing",
+     "mi": 27.9,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Corona",
+     "mi": 29.8,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Winfield",
+     "mi": 31.8,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 34.9,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "New York",
+     "mi": 37.6,
+     "page": 3,
+     "leaf": 332,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "112",
+   "origin": "New York",
+   "destination": "New York",
+   "total_mi": 75.8,
+   "reverse_route": "112R",
+   "surface": "Going via the North Shore and Glen Cove, crossing Long Island thru Jericho and Hicksville. Returning via Rockville Center and Jamaica.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Roslyn",
+     "mi": 20.2,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Sea Cliff",
+     "mi": 24.0,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Glen Cove",
+     "mi": 25.9,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Oyster Bay",
+     "mi": 31.8,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "E. Norwich",
+     "mi": 33.8,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Jericho",
+     "mi": 37.4,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Hicksville",
+     "mi": 39.3,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Massapequa",
+     "mi": 46.3,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Merrick",
+     "mi": 50.5,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 52.1,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Baldwin",
+     "mi": 53.8,
+     "page": 4,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville Center",
+     "mi": 55.7,
+     "page": 5,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Lynbrook",
+     "mi": 57.0,
+     "page": 5,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 61.6,
+     "page": 5,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Jamaica",
+     "mi": 64.4,
+     "page": 5,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 73.2,
+     "page": 5,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "New York",
+     "mi": 75.8,
+     "page": 5,
+     "leaf": 334,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "112R",
+   "origin": "New York",
+   "destination": "New York",
+   "total_mi": 76.2,
+   "reverse_route": "112",
+   "surface": "An agreeable round trip over good macadam roads thru several interesting localities.",
+   "complete": false,
+   "note": "Book prints header total 76.2 m. but the final entry (Columbus Circle) is printed as 75.8; kept as printed.",
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Winfield",
+     "mi": 5.3,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Jamaica",
+     "mi": 11.4,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 14.3,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Lynbrook",
+     "mi": 18.9,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville Center",
+     "mi": 20.2,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Baldwin",
+     "mi": 22.1,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 23.8,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Merrick",
+     "mi": 25.4,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Massapequa",
+     "mi": 28.8,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Hicksville",
+     "mi": 35.8,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "E. Norwich",
+     "mi": 41.3,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Oyster Bay",
+     "mi": 43.3,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Glen Cove",
+     "mi": 49.2,
+     "page": 6,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Roslyn",
+     "mi": 55.6,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Manhasset Hills",
+     "mi": 58.5,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Manhasset",
+     "mi": 59.0,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Little Neck",
+     "mi": 61.2,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Bayside",
+     "mi": 63.1,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Flushing",
+     "mi": 66.6,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Corona",
+     "mi": 68.5,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Winfield",
+     "mi": 70.5,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 73.2,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "New York",
+     "mi": 75.8,
+     "page": 7,
+     "leaf": 336,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 75.8 mi, header total 76.2 mi (salvaged: set incomplete)"
+  }
+ ]
+}
