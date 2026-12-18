@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84023881_18550615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8783,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_gary_ver01:data:sn84023881:00202191368:1855061501:0396"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10076,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_gary_ver01:data:sn84023881:00202191368:1855061501:0397"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10322,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_gary_ver01:data:sn84023881:00202191368:1855061501:0398"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11188,
+   "ocr_real_words": 0.71,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_gary_ver01:data:sn84023881:00202191368:1855061501:0399"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023881_18550615_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.626,
+    0.86,
+    0.847
+   ],
+   "ocr_hint": "BROOKVILLE MARKETS.\nCorrected r.vrrr Wrdnrtday tjr\nT.ivrK x- rAiroinien.\nCommercial How.\nWheat l.To, Prlcd ApplM 1.50.\nCorn , Ci. Timothy toed\nOala 33440. Kealh",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00306,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

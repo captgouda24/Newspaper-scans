@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038518_18610615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12006,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12842,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13097,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11069,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038518_18610615_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.251,
+    0.64,
+    0.383,
+    0.905
+   ],
+   "ocr_hint": "Produce Dealer,\nNo. 2i Fourth Sired, belieeen 2Iain and Ike Riff\nLOUISVILLE.KY.,\n'IT EEPS constantly on hand birge supplies cf Hay, Corn,\nV. Oats, Bran, Shorts ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038518_18610615_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.868,
+    0.653,
+    0.998,
+    0.823
+   ],
+   "ocr_hint": "Produce and Commissi (\nIVE er oUant s,\nIVo. 5 College M., near CUurcls,\nT7ZX?S constantly on band a larz itock of all kind\nJLJk Produce. Ordrra filled at the sh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038518_18610615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0058,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
