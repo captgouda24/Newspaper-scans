@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-18 00:25 UTC (rebuilt at most every 5 minutes by queue actions). It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-18 00:30 UTC (rebuilt at most every 5 minutes by queue actions). It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 **Warning:** skip-screen false alarms 56% of 326 reads > 35%: raise MARKET_SKIP_SCREEN_MIN.
 
@@ -14,7 +14,7 @@ Generated 2026-12-18 00:25 UTC (rebuilt at most every 5 minutes by queue actions
 | coop_cards | 1611 | 0 | 0 | 0 | 0 | 5 |
 | dun_refbook_pages | 16471 | 0 | 0 | 0 | 0 | 32 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 135777 | 0 | 0 | 194 | 54 | 353072 |
+| market_local | 135560 | 0 | 0 | 301 | 54 | 353191 |
 | market_tables | 0 | 2642177 | 0 | 0 | 6 | 119 |
 | news_items | 1734 | 0 | 0 | 0 | 0 | 7 |
 | rail_segment | 0 | 0 | 0 | 0 | 0 | 52 |
@@ -27,33 +27,33 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Trey Shaffer | 2026-12-13 17:18 | bluebook_routes: pass; news_items: pass; stat_table: pass; coop_cards: FAIL | 50 | 34907 | 327269 | 1 min ago |  |  |  |  |
-| Cameron | 2026-12-13 13:17 | bluebook_routes: pass | 50 | 11375 | 108459 | 2 min ago |  |  |  |  |
-| Decker3 | 2026-12-13 10:13 | bluebook_routes: pass | 29 | 32007 | 311193 | 4 min ago |  |  |  |  |
-| GitHub Actions (adv_fetch) |  |  | 0 | 134 | 3958 | 2.1 h ago |  |  |  |  |
-| Nathan Nguyen | 2026-12-18 00:24 | coop_cards: pass | 65 | 18996 | 160957 | 4.9 h ago | 1% | 26% | 2026-12-23 18:00 | 4.9 h ago |
-| Digger Rockwell | 2026-12-11 13:55 | bluebook_routes: pass; stat_table: pass | 3 | 3516 | 36987 | 6.2 h ago |  |  |  |  |
-| coop-cards e2e test (Claude Sonnet) |  | coop_cards: pass | 0 | 2 | 24 | 22.0 h ago |  | 53% | 2026-12-18 14:00 | 22.0 h ago |
-| Kass "Evil Hag" |  |  | 0 | 1245 | 10033 | 38.3 h ago |  |  |  |  |
-| Nicholas Decker | 2026-12-15 01:04 | bluebook_routes: pass | 5 | 44318 | 449512 | 42.9 h ago |  |  |  |  |
-| Benjamin Bjerkan-Wade | 2026-12-12 17:49 |  | 0 | 2328 | 15543 | 45.9 h ago | 40% | 13% | 2026-12-22 01:00 | 45.9 h ago |
+| Trey Shaffer | 2026-12-13 17:18 | coop_cards: FAIL; news_items: pass; stat_table: pass; bluebook_routes: pass | 187 | 34952 | 327637 | 1 min ago |  |  |  |  |
+| Cameron | 2026-12-13 13:17 | bluebook_routes: pass | 47 | 11422 | 108980 | 2 min ago |  |  |  |  |
+| Decker3 | 2026-12-13 10:13 | bluebook_routes: pass | 2 | 32034 | 311860 | 9 min ago |  |  |  |  |
+| GitHub Actions (adv_fetch) |  |  | 0 | 134 | 3958 | 2.2 h ago |  |  |  |  |
+| Nathan Nguyen | 2026-12-18 00:24 | coop_cards: pass | 65 | 18996 | 160957 | 5.0 h ago | 1% | 26% | 2026-12-23 18:00 | 5.0 h ago |
+| Digger Rockwell | 2026-12-11 13:55 | stat_table: pass; bluebook_routes: pass | 3 | 3516 | 36987 | 6.3 h ago |  |  |  |  |
+| coop-cards e2e test (Claude Sonnet) |  | coop_cards: pass | 0 | 2 | 24 | 22.1 h ago |  | 53% | 2026-12-18 14:00 | 22.1 h ago |
+| Kass "Evil Hag" |  |  | 0 | 1245 | 10033 | 38.4 h ago |  |  |  |  |
+| Nicholas Decker | 2026-12-15 01:04 | bluebook_routes: pass | 5 | 44318 | 449512 | 43.0 h ago |  |  |  |  |
+| Benjamin Bjerkan-Wade | 2026-12-12 17:49 |  | 0 | 2328 | 15543 | 46.0 h ago | 40% | 13% | 2026-12-22 01:00 | 46.0 h ago |
 | Ame | 2026-12-15 18:19 | dun_refbook_pages: pass | 10 | 4912 | 89604 | 2.2 d ago | 38% | 67% | 2026-12-08 19:00 | 9.9 d ago |
 | grandwazoo | 2026-12-11 00:39 |  | 0 | 4634 | 41766 | 2.5 d ago |  |  |  |  |
 | Addison LeClair | 2026-12-10 07:30 | bluebook_routes: pass; stat_table: pass; news_items: pass | 9 | 75377 | 875419 | 3.5 d ago |  |  |  |  |
-| Patrick Zhao | 2026-12-14 04:40 | stat_table: pass; news_items: pass; dun_refbook_pages: pass; bluebook_routes: pass | 0 | 333 | 9516 | 3.6 d ago | 52% | 67% | 2026-12-14 11:00 | 3.6 d ago |
-| Nicholas Decker (GPT-6.1 Terra, xhigh) | 2026-12-13 12:03 | stat_table: pass; news_items: pass; bluebook_routes: pass | 0 | 40908 | 491348 | 3.7 d ago |  | 18% | 2026-12-19 04:33 | 3.7 d ago |
-| @a_moral_animal | 2026-12-13 16:15 | stat_table: FAIL; bluebook_routes: pass; news_items: pass | 1 | 9997 | 138111 | 3.7 d ago |  |  |  |  |
+| Patrick Zhao | 2026-12-14 04:40 | stat_table: pass; bluebook_routes: pass; news_items: pass; dun_refbook_pages: pass | 0 | 333 | 9516 | 3.6 d ago | 52% | 67% | 2026-12-14 11:00 | 3.6 d ago |
+| Nicholas Decker (GPT-6.1 Terra, xhigh) | 2026-12-13 12:03 | news_items: pass; stat_table: pass; bluebook_routes: pass | 0 | 40908 | 491348 | 3.7 d ago |  | 18% | 2026-12-19 04:33 | 3.7 d ago |
+| @a_moral_animal | 2026-12-13 16:15 | news_items: pass; bluebook_routes: pass; stat_table: FAIL | 1 | 9997 | 138111 | 3.7 d ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-14 01:40 | dun_refbook_pages: pass | 0 | 1502 | 26848 | 3.8 d ago |  |  |  |  |
 | Krutarth Fulare | 2026-12-13 22:38 |  | 0 | 2632 | 26575 | 4.0 d ago |  |  |  |  |
 | HiHoeSilver | 2026-12-13 20:33 |  | 0 | 6591 | 57755 | 4.1 d ago | 89% | 42% | 2026-12-13 22:00 | 4.9 d ago |
-| Lea | 2026-12-12 21:42 |  | 17 | 19366 | 202762 | 4.7 d ago | 75% | 27% | 2026-12-12 05:00 | 10.1 d ago |
+| Lea | 2026-12-12 21:42 |  | 17 | 19366 | 202762 | 4.8 d ago | 75% | 27% | 2026-12-12 05:00 | 10.1 d ago |
 | Alexander | 2026-12-12 23:51 | dun_refbook_pages: pass | 0 | 5113 | 43684 | 5.0 d ago | 73% | 51% | 2026-12-16 17:00 | 5.0 d ago |
 | Aaron Bergman (Gemini 4 Neon, high) | 2026-12-12 06:54 |  | 0 | 4974 | 22534 | 5.0 d ago |  |  |  | 5.0 d ago |
 | Angus | 2026-12-12 22:16 |  | 0 | 1680 | 20151 | 5.1 d ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-12 12:52 | dun_refbook_pages: pass | 5 | 3869 | 51273 | 5.2 d ago | 100% | 61% | 2026-12-14 11:00 | 9.0 d ago |
 | Codyz | 2026-12-12 06:46 |  | 1 | 2890 | 19890 | 5.5 d ago |  |  |  |  |
 | Trey Shaffer B | 2026-12-11 20:55 |  | 0 | 1152 | 9006 | 6.0 d ago |  |  |  |  |
-| Evil Hag | 2026-12-11 03:35 |  | 0 | 166 | 1489 | 6.6 d ago |  |  |  |  |
+| Evil Hag | 2026-12-11 03:35 |  | 0 | 166 | 1489 | 6.7 d ago |  |  |  |  |
 | mackenzie | 2026-12-11 05:01 |  | 0 | 328 | 2986 | 6.8 d ago |  |  |  |  |
 | irajmoradi | 2026-12-10 10:30 |  | 0 | 6475 | 84308 | 7.0 d ago |  |  |  |  |
 | Digger Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-09 19:56 |  | 0 | 0 | 0 | 8.2 d ago |  |  |  |  |
@@ -79,7 +79,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.8 d ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 12.1 d ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 12.2 d ago |  |  |  |  |
-| Claude pilot K |  |  | 0 | 1 | 25 | 12.2 d ago |  |  |  |  |
+| Claude pilot K |  |  | 0 | 1 | 25 | 12.3 d ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 12.3 d ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 12.3 d ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 12.3 d ago |  |  |  |  |
@@ -90,212 +90,319 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot D |  |  | 0 | 2 | 50 | 12.3 d ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 12.3 d ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 12.3 d ago |  |  |  |  |
-| Ann |  | bluebook_routes: pass | 0 | 0 | 0 |  |  |  |  |  |
 | Handoff Test |  | bluebook_routes: pass | 0 | 0 | 0 |  |  |  |  |  |
+| Ann |  | bluebook_routes: pass | 0 | 0 | 0 |  |  |  |  |  |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn83020846_18470619e1 | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_sn83016785_18451219e1 | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_sn85054702_18410227e1 | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_sn89051015_19090115e1 | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_sn85053157_18820719e1_R | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_txsn86088125_19030807e1 | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_oksn94058700_19011206e1 | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_txsn86090522_18990302e1 | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_gasn89053120_18960904e1 | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_sn82014139_18570519e1 | market_local | Cameron | 2026-12-18 00:23 | 2 min |
-| ML_sn85055197_18560919e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn84020750_18511220e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn84020750_18490519e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn87090028_18431110e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn83025661_18381219e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn83025661_18380516e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn85025006_18330916e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn85025006_18320615e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn85059803_18280216e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn84037834_18211113e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn85033611_18590519e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn85033637_18520615e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn89080032_18510819e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn87075001_18680521e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn85038222_18671219e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn84028822_18630319e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn84028385_18620219e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn85042591_18601123e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn84028820_18600920e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn83035216_18600915e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn84028817_18550215e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn83035172_18530817e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn84027253_18611115e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn95076623_19210721e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn86091130_19200716e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn88085101_19200416e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn88085101_19190718e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn89055211_19190717e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn96090237_19160721e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn86091218_19160118e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn92070146_19160115e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn99062018_19130717e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn93060090_19130717e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn92066973_19130116e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn93061777_19120118e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn92066973_19120118e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn99062017_19100421e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn89051210_19100121e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn83025313_19090702e1_R | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn84036276_19020718e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn94049698_19020417e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn86091111_18990420e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn87093220_18970415e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn89055091_18970121e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn86090456_18920719e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn86091341_18770415e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn88085101_19141016e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 3 min |
-| ML_sn93052117_18530319e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83016788_18410521e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83025661_18400520e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn99063812_19210119e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn92070146_19200415e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn92061524_19190719e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn86064239_19190718e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn89055261_19180115e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn97065720_19170726e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn96090237_19170420e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn94057017_19170419e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn86091111_18970421e1_R | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn88056018_18900719e1_R | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn87075001_18661221e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83035216_18620621e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83035216_18611221e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83035216_18611116e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83035595_18610621e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83035216_18610216e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn85026002_18590809e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn85026002_18590813e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn85042591_18570821e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_txsn83021337_19060302e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_oksn95076165_19040204e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_gasn88054073_19030805e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_gasn89053246_19030605e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_gasn89053207_19000907e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_oksn97064943_19000201e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_gasn89053113_18990505e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83016318_18610515e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83016318_18591115e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83035174_18690217e1_R | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83035173_18571118e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn84028880_18540221e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn87058348_18630818e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn84027096_18620920e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83025161_18620815e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn84027238_18581201e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn82014116_18530316e1 | market_local | Cameron | 2026-12-18 00:21 | 3 min |
-| ML_sn83020846_18471120e1 | market_local | Decker3 | 2026-12-18 00:17 | 7 min |
-| ML_sn85054702_18421217e1 | market_local | Decker3 | 2026-12-18 00:17 | 7 min |
-| ML_sn99063812_19160415e1 | market_local | Decker3 | 2026-12-18 00:17 | 7 min |
-| ML_sn92061524_19120104e1 | market_local | Decker3 | 2026-12-18 00:17 | 7 min |
-| ML_oksn92072442_19031203e1 | market_local | Decker3 | 2026-12-18 00:17 | 7 min |
-| ML_gasn89053221_19001228e1 | market_local | Decker3 | 2026-12-18 00:17 | 7 min |
-| ML_sn83035173_18650215e1 | market_local | Decker3 | 2026-12-18 00:17 | 7 min |
-| ML_sn84027239_18690616e1 | market_local | Decker3 | 2026-12-18 00:17 | 7 min |
-| ML_sn99062017_19070117e1 | market_local | Decker3 | 2026-12-18 00:15 | 9 min |
-| ML_sn99067984_19060720e1 | market_local | Decker3 | 2026-12-18 00:15 | 9 min |
-| ML_sn83035595_18600914e1 | market_local | Decker3 | 2026-12-18 00:15 | 9 min |
-| ML_sn84028385_18570812e1 | market_local | Decker3 | 2026-12-18 00:15 | 9 min |
-| ML_txsn84024147_19080901e1 | market_local | Decker3 | 2026-12-18 00:15 | 9 min |
-| ML_oksn97064793_19040225e1 | market_local | Decker3 | 2026-12-18 00:15 | 9 min |
-| ML_gasn89053349_19030206e1 | market_local | Decker3 | 2026-12-18 00:15 | 9 min |
-| ML_gasn89053456_19000803e1 | market_local | Decker3 | 2026-12-18 00:15 | 9 min |
-| ML_sn84028820_18580819e1 | market_local | Cameron | 2026-12-18 00:14 | 10 min |
-| ML_sn85054702_18450517e1 | market_local | Decker3 | 2026-12-18 00:13 | 11 min |
-| ML_sn88064305_19210106e1 | market_local | Decker3 | 2026-12-18 00:13 | 11 min |
-| ML_sn99063812_19170716e1 | market_local | Decker3 | 2026-12-18 00:13 | 11 min |
-| ML_sn87075001_18691119e1 | market_local | Decker3 | 2026-12-18 00:13 | 11 min |
-| ML_gasn88054135_19040505e1 | market_local | Decker3 | 2026-12-18 00:13 | 11 min |
-| ML_txsn83021348_19000802e1_R | market_local | Decker3 | 2026-12-18 00:13 | 11 min |
-| ML_oksn85042309_18991101e1 | market_local | Decker3 | 2026-12-18 00:13 | 11 min |
-| ML_sn85033637_18541219e1 | market_local | Decker3 | 2026-12-18 00:13 | 11 min |
-| ML_sn85038222_18660524e1 | market_local | Decker3 | 2026-12-18 00:08 | 17 min |
-| ML_txsn84024147_19060501e1 | market_local | Decker3 | 2026-12-18 00:05 | 19 min |
-| ML_gasn89053329_18940607e1 | market_local | Decker3 | 2026-12-18 00:05 | 19 min |
-| ML_sn83016586_19190418e1 | market_local | Trey Shaffer | 2026-12-18 00:05 | 20 min |
-| ML_sn84037834_18211218e1 | market_local | Trey Shaffer | 2026-12-17 23:53 | 31 min |
-| BB_case_gv1024_a92_1921_vol_1_n0436 | bluebook_routes | Decker3 | 2026-12-17 22:13 | 2.2 h |
-| ML_sn84028385_18580120e1_R | market_local | Trey Shaffer | 2026-12-17 19:57 | 4.5 h |
-| ML_sn90051693_19061019e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.0 h |
-| ML_sn85040614_18901018e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.0 h |
-| ML_txsn86088950_19010301e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.0 h |
-| ML_gasn89053120_18970507e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.0 h |
-| ML_adv45182_18920707e1_R | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.0 h |
-| ML_unl2016270206_19201115e1_R | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.0 h |
-| ML_txsn86088143_19121001e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.0 h |
-| ML_sn98066406_19020822e1_R | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.0 h |
-| ML_sn86088055_19131002e1 | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.1 h |
-| ML_gasn84025808_18950502e1 | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.1 h |
-| ML_gasn89053488_18900904e1_R | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.1 h |
-| ML_sn84038074_18640721e1 | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.1 h |
-| ML_sn82014116_18511029e1 | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.1 h |
-| ML_unlsn94055309_18961016e1_R | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.1 h |
-| ML_unl2016270206_19210418e1_R | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.1 h |
-| ML_txsn86089717_19151001e1_R | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.1 h |
-| ML_sn84027238_18590720e1 | market_local | Nathan Nguyen | 2026-12-17 18:14 | 6.2 h |
-| ML_sn96077142_18970529e1_R | market_local | Nathan Nguyen | 2026-12-17 18:14 | 6.2 h |
-| BB_case_gv1024_a92_1921_vol_1_n0216 | bluebook_routes | Digger Rockwell | 2026-12-17 18:11 | 6.2 h |
-| BB_case_gv1024_a92_1921_vol_1_n0155 | bluebook_routes | Digger Rockwell | 2026-12-17 18:11 | 6.2 h |
-| BB_case_gv1024_a92_1915_v_3_n0152 | bluebook_routes | Digger Rockwell | 2026-12-17 18:11 | 6.2 h |
-| ML_sn83025167_18690716e1 | market_local | Nathan Nguyen | 2026-12-17 18:11 | 6.2 h |
-| ML_sn98066392_18900715e1_R | market_local | Nathan Nguyen | 2026-12-17 18:11 | 6.2 h |
-| ML_sn98060050_18790718e1_R | market_local | Nathan Nguyen | 2026-12-17 18:08 | 6.3 h |
-| ML_sn84021912_18811015e1 | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.5 h |
-| ML_sn84027096_18571017e1 | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.5 h |
-| ML_sn86063381_19051115e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.5 h |
-| ML_sn85000631_18941215e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.5 h |
-| ML_sn96077142_18970424e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.5 h |
-| ML_sn96076817_18970327e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.5 h |
-| ML_sn95070058_19081030e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.5 h |
-| ML_sn95026701_19181018e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.5 h |
-| ML_sn87096040_19180221e1 | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.5 h |
-| ML_sn98062890_19120815e1 | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.5 h |
-| ML_sn86091109_19071216e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.5 h |
-| ML_sn86091100_18960821e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.5 h |
-| ML_sn96076641_19120328e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.5 h |
-| ML_sn94056414_18830927e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.5 h |
-| ML_sn94055463_19101103e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.5 h |
-| ML_sn88086144_19040414e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.5 h |
-| ML_sn88085488_18941019e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn88085488_18931020e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn84022150_18691015e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn83025161_18631016e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn82015387_19161118e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn82015387_19160520e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn85025570_19131216e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn98062890_19111116e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn85042400_19081215e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn85025570_19081118e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn95060905_19081115e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn84036220_19061120e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn82004649_18940816e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn82004649_18930921e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn96076998_18871020e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn96076839_19110128e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn96076817_19211119e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn96076817_18960530e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn96076817_18911003e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn96076776_19121025e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn96076641_19020612e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn95079025_18990602e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn94056415_18941005e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn93066071_19050406e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn93060416_18980129e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn93060116_18761018e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
-| ML_sn90061371_19060620e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.6 h |
+| ML_sn83021169_18550920e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn84020750_18540909e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn86053481_18540321e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn86071264_18530309e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn83016794_18510919e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn84026365_18501205e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn84020750_18460815e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn85054702_18430819e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn83020846_18420319e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn83020243_18300302e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn83020243_18300209e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn85033622_18590622e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn85033637_18511118e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn85026593_18451231e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn84028820_18610516e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn84028817_18571216e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn84028820_18571119e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn85026203_18530318e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn88078469_18450827e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn82014129_18660621e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn84038074_18650216e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn83025161_18631120e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn84027096_18580619e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn82014116_18550307e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn92070146_19210713e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn83025555_19210415e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn85058376_19190419e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn88076639_19180117e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn94057017_19160420e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn92070146_19150115e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn86091130_19130418e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn89055184_19120118e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn92066973_19110119e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn86076306_19090415e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn99067984_19080117e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn86092219_19050119e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn86081853_18910717e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn84038126_18760115e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 1 min |
+| ML_sn82005159_18571120e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84020750_18550616e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84020750_18510816e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84026536_18470528e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn85054702_18450517e1_R | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84026536_18450516e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83016785_18440221e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83025661_18410616e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83016788_18400814e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83016788_18400619e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83025661_18400318e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn87065188_18391116e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83025661_18360616e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84024689_18300219e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn85033622_18620820e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn85033611_18600920e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn85026593_18480216e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn86079037_18680227e1_R | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83035173_18650920e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83035173_18640622e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84028822_18630205e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84028820_18610221e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn85026002_18590811e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83035595_18590325e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84028385_18560521e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn88078469_18450321e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84027239_18690317e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn87058351_18680626e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84027238_18640217e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84027096_18610216e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn82006863_18560216e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn89055223_19200115e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn83003534_19190704e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn93061704_19190417e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn89055184_19170419e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn86091130_19160121e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn85052003_19120118e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn93061711_19110415e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn92070146_19080418e1_R | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn87096037_18980721e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn86064439_18980421e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn97071110_18980121e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84036276_18970417e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn87065567_18970415e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84036276_18960118e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn86091172_18890115e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn86091172_18850715e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn86091172_18820715e1 | market_local | Trey Shaffer | 2026-12-18 00:28 | 3 min |
+| ML_sn84024505_18260221e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_sn84024505_18250517e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_sn92070146_19190715e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_sn86091092_18960718e1_R | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_sn85025567_18750119e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_sn87075001_18660817e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_txsn84006908_19080807e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_gasn89053183_19031103e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_oksn97064826_19030903e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_gasn88054087_18910602e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_sn88078469_18450903e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_sn84027096_18610518e1_R | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_sn82014141_18591117e1 | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_unl2016270206_19200913e1_R | market_local | Cameron | 2026-12-18 00:27 | 4 min |
+| ML_sn96091000_18570615e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn84020750_18550818e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn85055197_18541110e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn84023881_18540519e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn83009653_18540519e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn86071264_18530308e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn84026365_18500315e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn83016348_18450315e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn95079484_18420818e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn87090028_18420527e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn83016785_18420524e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn83025661_18420216e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn84023633_18410525e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn86086342_18400318e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn87065188_18390615e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn85025006_18330515e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn85025006_18330215e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn84037834_18230924e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn85025061_18200815e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn83016318_18600516e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn85033637_18540620e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn87075163_18650817e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn87075163_18640922e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn84028820_18610307e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn84028820_18570618e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn87058351_18680207e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn84027238_18631118e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn82006863_18581218e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn86091413_18610502e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn86091188_19210121e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn96087587_19210119e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn88064055_19190717e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn87065535_19190417e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn86076306_19170418e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn85058376_19170106e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn88076639_19150716e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn88064305_19140716e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn98069043_19140116e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn92066927_19130718e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn83025313_19120419e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn92070539_19110721e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn86092219_19100119e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn86075089_19080117e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn92070543_19070411e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn90059180_19030116e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn90051300_18990720e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn85053167_18950417e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn86091218_19131017e1 | market_local | Trey Shaffer | 2026-12-18 00:26 | 4 min |
+| ML_sn87090028_18421223e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn87090028_18410916e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn87065188_18390803e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn99063812_19210121e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn99063812_19190415e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn95076626_19180117e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn94057017_19180117e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn94057017_19170118e1_R | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn85053323_18960118e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn84028385_18620917e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn85026002_18601203e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_txsn83021337_19100204e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_txsn88083636_19080305e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_txsn86088202_19070502e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_oksn83025066_19040811e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_oksn96093875_19040304e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_gasn89053811_19030901e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_gasn85034106_19030205e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_oksn94058755_19020502e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_gasn89053456_19010301e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn83035173_18600516e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn84027096_18581120e1 | market_local | Cameron | 2026-12-18 00:25 | 5 min |
+| ML_sn83021169_18530818e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn89067494_18530315e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn83009653_18510620e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn84026365_18500516e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn83016348_18420319e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn86086342_18410526e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn84023311_18400516e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn84037834_18220219e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn85025061_18210220e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn85033611_18580819e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn85033637_18520817e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn89080032_18490320e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn89080032_18490220e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn85026593_18471215e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn86079037_18680625e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn84028385_18610517e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn83035216_18601215e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn83035595_18591118e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn85025661_18431215e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn82014129_18680521e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn84038074_18641117e1_R | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn84027253_18620919e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn84027096_18571219e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn88064055_19200115e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn97060135_19180718e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn93061704_19180718e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn86091188_19180419e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn86091130_19180419e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn89055261_19170717e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn88076639_19170419e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn86091188_19160421e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn97060135_19160420e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn85058376_19140718e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn97060135_19140716e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn86064239_19140410e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn86091130_19140116e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn97060135_19130717e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn85053181_19130124e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn96087587_19130116e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn88064305_19120118e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn83025313_19090115e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn85058179_19080118e1_R | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn95060914_19000720e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn90051167_18990721e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn90051167_18980415e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn88085081_18980415e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn84038328_18770119e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn93061777_19131016e1 | market_local | Trey Shaffer | 2026-12-18 00:25 | 6 min |
+| ML_sn83016788_18401218e1 | market_local | Cameron | 2026-12-18 00:24 | 6 min |
+| ML_sn85059803_18241120e1 | market_local | Cameron | 2026-12-18 00:24 | 6 min |
+| ML_sn95076626_19160720e1 | market_local | Cameron | 2026-12-18 00:24 | 6 min |
+| ML_sn93061711_19120419e1_R | market_local | Cameron | 2026-12-18 00:24 | 6 min |
+| ML_oksn97064836_19031105e1 | market_local | Cameron | 2026-12-18 00:24 | 6 min |
+| ML_oksn96093148_19030807e1 | market_local | Cameron | 2026-12-18 00:24 | 6 min |
+| ML_sn85033622_18611218e1 | market_local | Cameron | 2026-12-18 00:24 | 6 min |
+| ML_sn84027253_18601116e1 | market_local | Cameron | 2026-12-18 00:24 | 6 min |
+| ML_sn83020846_18470619e1 | market_local | Cameron | 2026-12-18 00:23 | 7 min |
+| ML_sn85054702_18410227e1 | market_local | Cameron | 2026-12-18 00:23 | 7 min |
+| ML_sn85033611_18590519e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 9 min |
+| ML_sn84027253_18611115e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 9 min |
+| ML_sn84028820_18580819e1 | market_local | Cameron | 2026-12-18 00:14 | 16 min |
+| ML_sn83016586_19190418e1 | market_local | Trey Shaffer | 2026-12-18 00:05 | 26 min |
+| ML_sn84037834_18211218e1 | market_local | Trey Shaffer | 2026-12-17 23:53 | 37 min |
+| BB_case_gv1024_a92_1921_vol_1_n0436 | bluebook_routes | Decker3 | 2026-12-17 22:13 | 2.3 h |
+| ML_sn84028385_18580120e1_R | market_local | Trey Shaffer | 2026-12-17 19:57 | 4.6 h |
+| ML_sn90051693_19061019e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.1 h |
+| ML_sn85040614_18901018e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.1 h |
+| ML_txsn86088950_19010301e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.1 h |
+| ML_gasn89053120_18970507e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.1 h |
+| ML_adv45182_18920707e1_R | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.1 h |
+| ML_unl2016270206_19201115e1_R | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.1 h |
+| ML_txsn86088143_19121001e1 | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.1 h |
+| ML_sn98066406_19020822e1_R | market_local | Nathan Nguyen | 2026-12-17 18:26 | 6.1 h |
+| ML_sn86088055_19131002e1 | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.2 h |
+| ML_gasn84025808_18950502e1 | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.2 h |
+| ML_gasn89053488_18900904e1_R | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.2 h |
+| ML_sn84038074_18640721e1 | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.2 h |
+| ML_sn82014116_18511029e1 | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.2 h |
+| ML_unlsn94055309_18961016e1_R | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.2 h |
+| ML_unl2016270206_19210418e1_R | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.2 h |
+| ML_txsn86089717_19151001e1_R | market_local | Nathan Nguyen | 2026-12-17 18:21 | 6.2 h |
+| ML_sn84027238_18590720e1 | market_local | Nathan Nguyen | 2026-12-17 18:14 | 6.3 h |
+| ML_sn96077142_18970529e1_R | market_local | Nathan Nguyen | 2026-12-17 18:14 | 6.3 h |
+| BB_case_gv1024_a92_1921_vol_1_n0216 | bluebook_routes | Digger Rockwell | 2026-12-17 18:11 | 6.3 h |
+| BB_case_gv1024_a92_1921_vol_1_n0155 | bluebook_routes | Digger Rockwell | 2026-12-17 18:11 | 6.3 h |
+| BB_case_gv1024_a92_1915_v_3_n0152 | bluebook_routes | Digger Rockwell | 2026-12-17 18:11 | 6.3 h |
+| ML_sn83025167_18690716e1 | market_local | Nathan Nguyen | 2026-12-17 18:11 | 6.3 h |
+| ML_sn98066392_18900715e1_R | market_local | Nathan Nguyen | 2026-12-17 18:11 | 6.3 h |
+| ML_sn98060050_18790718e1_R | market_local | Nathan Nguyen | 2026-12-17 18:08 | 6.4 h |
+| ML_sn84021912_18811015e1 | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.6 h |
+| ML_sn84027096_18571017e1 | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.6 h |
+| ML_sn86063381_19051115e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.6 h |
+| ML_sn85000631_18941215e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.6 h |
+| ML_sn96077142_18970424e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.6 h |
+| ML_sn96076817_18970327e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.6 h |
+| ML_sn95070058_19081030e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.6 h |
+| ML_sn95026701_19181018e1_R | market_local | Nathan Nguyen | 2026-12-17 14:54 | 9.6 h |
+| ML_sn87096040_19180221e1 | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.6 h |
+| ML_sn98062890_19120815e1 | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.6 h |
+| ML_sn86091109_19071216e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.6 h |
+| ML_sn86091100_18960821e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.6 h |
+| ML_sn96076641_19120328e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.6 h |
+| ML_sn94056414_18830927e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.6 h |
+| ML_sn94055463_19101103e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.6 h |
+| ML_sn88086144_19040414e1_R | market_local | Nathan Nguyen | 2026-12-17 14:52 | 9.6 h |
+| ML_sn88085488_18941019e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn88085488_18931020e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn84022150_18691015e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn83025161_18631016e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn82015387_19161118e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn82015387_19160520e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn85025570_19131216e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn98062890_19111116e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn85042400_19081215e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn85025570_19081118e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn95060905_19081115e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn84036220_19061120e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn82004649_18940816e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn82004649_18930921e1 | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn96076998_18871020e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn96076839_19110128e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn96076817_19211119e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn96076817_18960530e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn96076817_18911003e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn96076776_19121025e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn96076641_19020612e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn95079025_18990602e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn94056415_18941005e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn93066071_19050406e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn93060416_18980129e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn93060116_18761018e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
+| ML_sn90061371_19060620e1_R | market_local | Nathan Nguyen | 2026-12-17 14:48 | 9.7 h |
 | ML_sn82015486_18601018e1 | market_local | Nathan Nguyen | 2026-12-17 14:40 | 9.8 h |
-| ML_gasn82014069_18600202e1 | market_local | Decker3 | 2026-12-17 05:34 | 18.8 h (stale) |
-| ML_sn86091130_19161020e1_R | market_local | Nicholas Decker | 2026-12-16 02:51 | 45.6 h |
-| ML_sn87057928_19190109e1_R | market_local | Nicholas Decker | 2026-12-16 02:35 | 45.8 h |
+| ML_gasn82014069_18600202e1 | market_local | Decker3 | 2026-12-17 05:34 | 18.9 h (stale) |
+| ML_sn86091130_19161020e1_R | market_local | Nicholas Decker | 2026-12-16 02:51 | 45.7 h |
+| ML_sn87057928_19190109e1_R | market_local | Nicholas Decker | 2026-12-16 02:35 | 45.9 h |
 | ML_sn85049554_19070417e1 | market_local | Lea | 2026-12-10 07:42 | 7.7 d (stale) |
 | ML_sn85038153_19030120e1 | market_local | Lea | 2026-12-10 07:31 | 7.7 d (stale) |
 | ML_sn88059319_19050725e1 | market_local | Lea | 2026-12-10 07:30 | 7.7 d (stale) |
@@ -360,36 +467,38 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
-| ML_sn92070542_19080715e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 1 min |  | 0 regions after the Haiku screen (6 pages screened, all pages, $0.00969): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn84028384_18550221e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.006): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn85025061_18200516e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00676): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn93061704_19170719e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00616): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn82014129_18670328e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00607): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn83016785_18430517e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00615): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn87090028_18441220e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00623): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn83025161_18660316e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00596): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn86053481_18521113e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00689): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn94051341_18980716e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.0126): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn84027239_18690519e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 2 regions; reader 0 min; width 93; feeder; path=single sonnet; usage in=15523 cache_read=2385 cache_write=0 out=2386 think=1030 calls=1 c... |
-| ML_sn83025161_18620516e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 1 regions; reader 0 min; width 93; feeder; path=single sonnet; usage in=10040 cache_read=2385 cache_write=0 out=2806 think=2031 calls=1 c... |
-| ML_sn84027237_18561121e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 1 regions; reader 0 min; width 93; feeder; path=single sonnet; usage in=1731 cache_read=2385 cache_write=0 out=780 think=0 calls=1 cost=$... |
-| ML_sn84027253_18600817e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 1 regions; reader 1 min; width 93; feeder; path=single sonnet + enlarged; usage in=14502 cache_read=7155 cache_write=0 out=5481 think=323... |
-| ML_sn86079046_18540930e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 2 regions; reader 0 min; width 93; feeder; path=single sonnet; usage in=4895 cache_read=2385 cache_write=0 out=79 think=0 calls=1 cost=$0... |
-| ML_sn82014129_18610220e1_R | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 2 regions; reader 1 min; width 93; feeder; path=lean (check reading) opus; usage in=10 cache_read=92699 cache_write=27254 out=3452 think=... |
-| ML_sn85054702_18441116e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 1 regions; reader 0 min; width 93; feeder; path=single sonnet; usage in=10041 cache_read=2385 cache_write=0 out=306 think=0 calls=1 cost=... |
-| ML_sn86071264_18530215e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 1 regions; reader 0 min; width 93; feeder; path=single sonnet; usage in=9822 cache_read=2385 cache_write=0 out=895 think=683 calls=1 cost... |
-| ML_sn83025161_18650303e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 1 regions; reader 0 min; width 93; feeder; path=single sonnet; usage in=10299 cache_read=2385 cache_write=0 out=416 think=274 calls=1 cos... |
-| ML_sn88076576_19100121e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 2 regions; reader 0 min; width 93; feeder; path=single sonnet + retry; usage in=11134 cache_read=4770 cache_write=0 out=2475 think=1195 c... |
-| ML_sn88085101_19200116e1 | market_local | Trey Shaffer | 2026-12-18 00:23 | 5 min |  | 1 regions; reader 0 min; width 93; feeder; path=single sonnet; usage in=10036 cache_read=2385 cache_write=0 out=410 think=310 calls=1 cos... |
-| ML_sn96090237_19200716e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 4 min |  | 0 regions after the Haiku screen (10 pages screened, all pages, $0.01573): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn94057002_19190404e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 4 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.01244): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn86076249_19080115e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 4 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00624): nothing to read (feeder); lanes.py claude x93 sprint |
-| ML_sn96060501_19070720e1 | market_local | Trey Shaffer | 2026-12-18 00:22 | 4 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00576): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn89080032_18510819e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00632): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn83025313_19090702e1_R | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.01247): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn85033637_18520615e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00624): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn88085101_19200416e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.01266): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn93060090_19130717e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00656): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn85025006_18330916e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00644): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn85025006_18320615e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00651): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn83025661_18381219e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00616): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn85038222_18671219e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00698): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn87090028_18431110e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (2 pages screened, all pages, $0.00296): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn83025661_18380516e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00612): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn87093220_18970415e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00652): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn89055091_18970121e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00655): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn86090456_18920719e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00628): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn85059803_18280216e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00564): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn84037834_18211113e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.00696): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn86091130_19200716e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.01192): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn92070146_19160115e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.0061): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn92066973_19130116e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (12 pages screened, all pages, $0.01928): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn89051210_19100121e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.01284): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn93061777_19120118e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.0122): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn89055211_19190717e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.01236): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn86091341_18770415e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, all pages, $0.006): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn92066973_19120118e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.01252): nothing to read (feeder); lanes.py claude x93 sprint |
+| ML_sn96090237_19160721e1 | market_local | Trey Shaffer | 2026-12-18 00:29 | 8 min |  | 0 regions after the Haiku screen (8 pages screened, all pages, $0.01208): nothing to read (feeder); lanes.py claude x93 sprint |
 
 ## Recently released (latest 10)
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-18 00:28 | AF_fillmorecountyne_488431d49d | GitHub Actions (adv_fetch) | adv_fetch: paused by another client's signal; shipped 20261218-002841_00434_488431d49d |
+| 2026-12-18 00:28 | AF_bannercounty_379e7c4e68 | GitHub Actions (adv_fetch) | adv_fetch: paused by another client's signal; shipped 20261218-002832_00434_379e7c4e68 |
 | 2026-12-18 00:24 | AF_seward_4bf8b052c2 | GitHub Actions (adv_fetch) | adv_fetch signal 200 |
 | 2026-12-18 00:21 | BB_automobilebluebo1923unse_n0165 | Decker3 | no reading: the reader wrote no routes.json |
 | 2026-12-18 00:21 | BB_case_gv1024_a92_1921_vol_1_n0610 | Decker3 | bluebook_routes images not readable here |
@@ -398,5 +507,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-18 00:20 | BB_case_gv1024_a92_1920_v_7_n0565 | Decker3 | no reading: the reader wrote no routes.json |
 | 2026-12-18 00:20 | BB_case_gv_1024_a92_1910_vol_1_n0455 | Decker3 | no reading: the reader wrote no routes.json |
 | 2026-12-18 00:18 | BB_case_gv1024_a92_1917_v_2_n0244 | Decker3 | no reading: the reader wrote no routes.json |
-| 2026-12-18 00:16 | BB_case_gv1024_a92_1918_v_2_n0410 | Decker3 | no reading: the reader wrote no routes.json |
-| 2026-12-18 00:06 | BB_automobilebluebo1923unse_n0165 | Decker3 | no reading: the reader wrote no routes.json |
