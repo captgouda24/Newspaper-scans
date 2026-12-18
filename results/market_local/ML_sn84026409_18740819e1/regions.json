@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84026409_18740819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9096,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_grange_ver01:data:sn84026409:00280776452:1874081901:0443"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11185,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_grange_ver01:data:sn84026409:00280776452:1874081901:0444"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13683,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_grange_ver01:data:sn84026409:00280776452:1874081901:0445"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7004,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_grange_ver01:data:sn84026409:00280776452:1874081901:0446"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026409_18740819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.152,
+    0.304,
+    0.27,
+    0.448
+   ],
+   "ocr_hint": "York markets in immense ouantities.\nFill v-four car-loads arrived al Jersey City\none dav oi last week. The licst bring\n?1.25 jmt 1-asket. and?1.25 tol.-'O per\nc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00708,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
