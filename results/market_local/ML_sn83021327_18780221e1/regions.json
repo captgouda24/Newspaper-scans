@@ -1,0 +1,159 @@
+{
+ "issue": "ML_sn83021327_18780221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10070,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1878022101:0032"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10975,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1878022101:0033"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11104,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1878022101:0034"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8741,
+   "ocr_real_words": 0.682,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.64,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1878022101:0035"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83021327_18780221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.759,
+    0.633,
+    0.879,
+    0.783
+   ],
+   "ocr_hint": "market as follows:\nReceipts Beeves and cows, 100:\ncalves and yearlings, 26; sheep, 199;\nbogs, 130.\nSales Beeves and cows, 186; calves\nand yearlings, 8,; sheep, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83021327_18780221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.779,
+    0.098,
+    0.86,
+    0.196
+   ],
+   "ocr_hint": "GALYESTOX MARKETS.\nsinht\n. V,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83021327_18780221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.864,
+    0.045,
+    0.984,
+    0.158
+   ],
+   "ocr_hint": "Butter, 16 to 20c Eggs, 6 1-c New\nswee potatoes, 50c.\nFruit Apples, $5.00 per barrel.\nDried peaches, 9c.\nHides, dry dint 12 to 14c Wool 25\nto 28.\nGrain. -Corn, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83021327_18780221_e1_s03",
+    "box": [
+     0.781,
+     0.223,
+     0.856,
+     0.305
+    ],
+    "ocr_hint": "LIVERPOOL MARKETS.",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00534,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
