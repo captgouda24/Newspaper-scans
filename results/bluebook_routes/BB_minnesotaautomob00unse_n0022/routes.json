@@ -1,0 +1,637 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_minnesotaautomob00unse_n0022",
+ "type": "bluebook_routes",
+ "archive_id": "minnesotaautomob00unse",
+ "title": "Minnesota Automobile Guide Book 1911",
+ "year": 1911,
+ "volume": "",
+ "region": "MN with routes to Sioux City/Sioux Falls and Chicago-Twin Cities via WI (MN, WI, IA, SD, IL)",
+ "leaves": [
+  22,
+  23,
+  24,
+  25,
+  26,
+  27
+ ],
+ "extra_leaves": [
+  28,
+  29,
+  30
+ ],
+ "none_found": false,
+ "notes": "Routes 4, 11 and 13 combine several variant routes without their own headers; figures only where printed. Route 11 Osceola/Somerset/Houlton figures are measured from Taylors Falls so mi is null. Routes 6 and 9 are round trips ending at the Court House. Route 14 header is on an extra page and is not listed.",
+ "routes": [
+  {
+   "route": "4",
+   "origin": "St. Paul",
+   "destination": "Automobile Club",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 22,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Elmo",
+     "mi": 11.8,
+     "page": 1,
+     "leaf": 22,
+     "printed_page": null
+    },
+    {
+     "name": "Afton",
+     "mi": 17.7,
+     "page": 1,
+     "leaf": 22,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeland",
+     "mi": 21.3,
+     "page": 1,
+     "leaf": 22,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "5",
+   "origin": "St. Paul",
+   "destination": "Lakeland and Hudson",
+   "total_mi": 18,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeland",
+     "mi": 17.3,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 18,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6",
+   "origin": "St. Paul",
+   "destination": "South St. Paul, Inver Grove, St. Paul Park and return",
+   "total_mi": 19,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "note": "round trip; last entry Court House at 19.2",
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "Highwood",
+     "mi": 7.1,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 9.5,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "Inver Grove",
+     "mi": 11.4,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "South St. Paul",
+     "mi": 14.2,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": 19.2,
+     "page": 2,
+     "note": "return to Court House",
+     "leaf": 23,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "7",
+   "origin": "St. Paul",
+   "destination": "New Brighton",
+   "total_mi": 12,
+   "reverse_route": "",
+   "surface": "This route is one of the finest around the city, being macadam the entire distance.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "New Brighton",
+     "mi": 12,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "8",
+   "origin": "St. Paul",
+   "destination": "White Bear and Return",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "White Bear",
+     "mi": null,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "Bald Eagle",
+     "mi": null,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "Wildwood",
+     "mi": null,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "North St. Paul",
+     "mi": null,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "9",
+   "origin": "St. Paul",
+   "destination": "Turtle Lake and Return",
+   "total_mi": 27,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "note": "round trip; last entry Court House at 26.9",
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 23,
+     "printed_page": null
+    },
+    {
+     "name": "Turtle Lake",
+     "mi": 12.8,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": 26.9,
+     "page": 3,
+     "note": "return to Court House",
+     "leaf": 24,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "10",
+   "origin": "St. Paul",
+   "destination": "Stillwater",
+   "total_mi": 18,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Elmo",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Stillwater",
+     "mi": 18,
+     "page": 3,
+     "note": "header total; no figure printed at entry",
+     "leaf": 24,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "11",
+   "origin": "Twin Cities",
+   "destination": "Taylors Falls",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "The trip to Taylors Falls, on the St. Croix River, the entrance to the State Park, offering the beautiful scenery along the Dalles of the St. Croix is one of the most interesting and enjoyable tours in Minnesota.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Twin Cities",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "White Bear",
+     "mi": null,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Hugo",
+     "mi": null,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Withrow",
+     "mi": null,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Scandia",
+     "mi": null,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Stillwater",
+     "mi": null,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Marine",
+     "mi": null,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": null,
+     "page": 3,
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Osceola",
+     "mi": null,
+     "page": 3,
+     "note": "printed 7.5 is measured from Taylors Falls",
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Somerset",
+     "mi": null,
+     "page": 3,
+     "note": "printed 22.5 is measured from Taylors Falls",
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Houlton",
+     "mi": null,
+     "page": 3,
+     "note": "printed 31.5 is measured from Taylors Falls",
+     "leaf": 24,
+     "printed_page": null
+    },
+    {
+     "name": "Centreville",
+     "mi": 14.6,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Lake",
+     "mi": 25.8,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Chisago City",
+     "mi": 34.4,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Lindstrom",
+     "mi": 38.2,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Centre City",
+     "mi": 39.9,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Taylors Falls",
+     "mi": 48.9,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "St. Croix Falls, Wis.",
+     "mi": null,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "12",
+   "origin": "Stillwater",
+   "destination": "Osceola, Wis.",
+   "total_mi": 24,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "last entry printed at 23.5; header gives 24",
+   "places": [
+    {
+     "name": "Stillwater",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Somerset, Wis.",
+     "mi": 10.0,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Osceola, Wis.",
+     "mi": 23.5,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 23.5 mi, header total 24 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "13",
+   "origin": "Twin Cities",
+   "destination": "Winona",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Twin Cities",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": null,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Langdon",
+     "mi": null,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Hastings",
+     "mi": null,
+     "page": 5,
+     "leaf": 26,
+     "printed_page": null
+    },
+    {
+     "name": "Lake City",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Wabasha",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Kellogg",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Weaver",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Minneiska",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Rollingstone",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Minnesota City",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Winona",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Zumbro Falls",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Westcott",
+     "mi": 19.9,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Empire",
+     "mi": 34,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 38.3,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Miesville",
+     "mi": 48,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Red Wing",
+     "mi": 63.7,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Frontenac",
+     "mi": 74.4,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul Park",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Highwood",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": null,
+     "page": 7,
+     "leaf": 28,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
