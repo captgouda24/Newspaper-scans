@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn87058351_18680626e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9191,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5833,
+   "ocr_real_words": 0.638,
+   "ocr_clean": 0.845,
+   "ocr_digits": 0.134,
+   "ocr_q": 0.551,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7181,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6363,
+   "ocr_real_words": 0.565,
+   "ocr_clean": 0.809,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.467,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058351_18680626_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.447,
+    0.132,
+    0.565,
+    0.244
+   ],
+   "ocr_hint": "Corn, 60 64 85 1.02\nliuttrr, .... .... IB 24\nWool .... ti 44\nntlle, .... 400 6.0'$ fi.XO\nPotatoes,.. ... 40 \u20220 J.Oj",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058351_18680626_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn87058351_18680626_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.0056,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

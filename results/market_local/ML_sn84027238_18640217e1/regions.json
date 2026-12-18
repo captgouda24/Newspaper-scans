@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn84027238_18640217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7433,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9637,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5467,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4904,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6560,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12,
+   "ocr_real_words": 0.5,
+   "ocr_clean": 0.75,
+   "ocr_digits": 0.167,
+   "ocr_q": 0.005,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027238_18640217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.723,
+    0.207,
+    0.963,
+    0.348
+   ],
+   "ocr_hint": "S3* Grain.Account of Produce weighed on\nCity Scales tor the week ending Feb. 13th, 1864:\nWheat, 23 473 10-60\nstN t,M)0 10-33 W. A. BENTON, P. If.\nBiirtee, 650 4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84027238_18640217_e1_s04",
+    "box": [
+     0.259,
+     0.118,
+     0.498,
+     0.305
+    ],
+    "ocr_hint": "PRODUCE COMMISSION MERCHANTS. CHICAGfO, 1^1,.\nNICHOLS, liRITT k CO.,\nM. B. NICHOLS,)\no. e. BR1TT, MILWAUKEE, WIS\nH. A. NICHOLS,)\nM. S. NICHOLS & C0.t\nM.S. NICHO",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0054,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

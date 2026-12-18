@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn97071110_18980121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4909,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071110:print:1898012101:0904"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4692,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071110:print:1898012101:0905"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5105,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071110:print:1898012101:0906"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5096,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071110:print:1898012101:0907"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn97071110_18980121_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.352,
+    0.419,
+    0.517,
+    0.863
+   ],
+   "ocr_hint": "Wheat Walla Walla, 70c; Val\nley and Bluestem, 72 73c per bushel\nFour Best grades, $3.75; graham,\n$3.30; superfine, $2.25 per barrel.\nOats Choice \"white, 8536c; ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn97071110_18980121_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.355,
+    0.192,
+    0.518,
+    0.351
+   ],
+   "ocr_hint": "European markets had' a depressing\neffect, European buyprs using it as a\nclub to break priceg in this country.\nOn the weak spots tbv bought liber\nally, export p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0072,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
