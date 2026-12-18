@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn89064525_18800319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7353,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.244,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_mazda_ver01:data:sn89064525:00212479214:1880031901:0360"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12755,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_mazda_ver01:data:sn89064525:00212479214:1880031901:0361"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12064,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_mazda_ver01:data:sn89064525:00212479214:1880031901:0362"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6390,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_mazda_ver01:data:sn89064525:00212479214:1880031901:0363"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89064525_18800319_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.35,
+    0.426,
+    0.461,
+    0.54
+   ],
+   "ocr_hint": "general dealer in grain add merchandise\nWheat, No. 1, $1 05.\nPotatoes, 4dcf.\nBeans, \u00a71.25.\nOnions, 40c$\nEggs, 12\u00a3al5c. per doZsft",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn89064525_18800319_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.543,
+    0.288,
+    0.739,
+    0.454
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nEAILKOAD8.\nST. PAUL MINNEAPOLIS\n& MANITOBA B, IU LITTLE PALLS, MINtf.\nFERGUS FALLS AND ST. VINCENT DI\u00ad\nFor St Cloud, Alexandria, Fergus Falls,\n",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00716,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
