@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn83032058_18790918e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11732,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1879091801:0442"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9801,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1879091801:0443"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9213,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1879091801:0444"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12522,
+   "ocr_real_words": 0.703,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_kellerman_ver01:data:sn83032058:00296028745:1879091801:0445"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032058_18790918_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.336,
+    0.372,
+    0.44,
+    0.489
+   ],
+   "ocr_hint": "03,178 bushel* wheat in bulk.\n1,095 ack wh.eat.\niy.TI sacks corn\n3D.000 bushels corn in bulk.\n5.291 barrels flour. \\\ntj 384 sack* oat*.\n1.079 sack* bran\n4.0U1 b",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83032058_18790918_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.517,
+    0.152,
+    0.636,
+    0.323
+   ],
+   "ocr_hint": "Wheat Net $1 (Si\n' Wheat No 2 96c\nKye, 46c.\nCorn, ears, perbu. new, .40c\nOats. 25c.\n11' ckv/ eat, 75c.\nClo ersced, $4 00 t.. f 4 60\nChop, per ton, f'JO.UO.\nblas",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83032058_18790918_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.543,
+    0.737,
+    0.624,
+    0.843
+   ],
+   "ocr_hint": "Produce in exchange.\nC. DINGER,\n.1 ERE V MIjILER",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00328,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

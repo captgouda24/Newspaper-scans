@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84022761_18810916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4959,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_auklet_ver01:data:sn84022761:no_reel:1881091601:2159"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5525,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_auklet_ver01:data:sn84022761:no_reel:1881091601:2160"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4916,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_auklet_ver01:data:sn84022761:no_reel:1881091601:2161"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8575,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_auklet_ver01:data:sn84022761:no_reel:1881091601:2162"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022761_18810916_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.535,
+    0.159,
+    0.677,
+    0.29
+   ],
+   "ocr_hint": "Home Produce \ufb02. rket.\nFLOl'H\u2014htumlnrd hrundu $5 nu;ronutry $3 759;},\nOATS\u2014SIO,4OI- per bushel.\nHAY\u2014ls3lllllnumhy, \u201cinc,\u201d V tun.\nM [l.l. l-\u2018l-LED\u2014 Quuuthmn: Midl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00525,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
