@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063325_18590818e1",
+ "pages_checked": [
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.15,
+    0.77,
+    0.31,
+    0.93
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS MARKET",
+   "market_place": "St. Louis",
+   "date_text": "August 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 148.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "The Glasgow \"Commercial / Glasgow Price Current\" table (about x 0.15-0.31, y 0.58-0.74 on page 2) appears only in the overview image, where the prices are unreadable. It is left out because no price rows could be transcribed. The St. Louis market report is noted only. Bboxes are estimated from the overview."
+}
