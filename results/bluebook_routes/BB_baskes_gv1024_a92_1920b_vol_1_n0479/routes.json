@@ -1,0 +1,543 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1920b_vol_1_n0479",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1920b_vol_1",
+ "title": "Official Automobile Blue Book 1920, vol. 1",
+ "year": 1920,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  479,
+  480,
+  481,
+  482,
+  483,
+  484
+ ],
+ "extra_leaves": [
+  485,
+  486,
+  487
+ ],
+ "none_found": false,
+ "notes": "Route 316: the book prints Rutland as the last entry at 96.4 m although the header says 103.1 m (printed discrepancy, no restart in directions). Route 314 resets at Pawlet (15.9 via Route 313). Route 317 continues on page 5; Route 319 continues onto pages 7-8.",
+ "routes": [
+  {
+   "route": "313",
+   "origin": "Manchester, Vt.",
+   "destination": "Glens Falls, N. Y.",
+   "total_mi": 51.5,
+   "reverse_route": "396",
+   "surface": "Via Dorset, Pawlet, Granville, Middle Granville, Comstock and Hudson Falls. First 22 miles macadam; 26 miles gravel; 3 miles graded dirt. Thru a hilly farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester Center",
+     "mi": 1.3,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "So. Dorset",
+     "mi": 5.8,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Dorset",
+     "mi": 7.5,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "East Rupert",
+     "mi": 9.5,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "No. Rupert",
+     "mi": 11.9,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Pawlet",
+     "mi": 15.9,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "No. Pawlet, Vt.",
+     "mi": 19.4,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 23.2,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Middle Granville",
+     "mi": 25.4,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Truthville",
+     "mi": 28.1,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "North Granville",
+     "mi": 28.9,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "West Granville Corners",
+     "mi": 30.1,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Comstock",
+     "mi": 34.7,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Glens Falls",
+     "mi": 51.5,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "314",
+   "origin": "Manchester",
+   "destination": "Rutland, Vt.",
+   "total_mi": 42.2,
+   "reverse_route": "460",
+   "surface": "Via Pawlet, Middletown Springs and West Rutland. Gravel road all the way, winding and narrow in places. Route runs thru a hilly farming country, following a valley nearly the entire distance.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Pawlet",
+     "mi": 15.9,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown Springs",
+     "mi": 27.2,
+     "printed_mi": 11.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "W. Rutland",
+     "mi": 38.3,
+     "printed_mi": 22.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 42.2,
+     "printed_mi": 26.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "316",
+   "origin": "Albany and Troy, N. Y.",
+   "destination": "Rutland, Vt.",
+   "total_mi": 103.1,
+   "reverse_route": "458",
+   "surface": "Via Raynerstown, Hoosick Falls, Cambridge, Salem, Middle Granville, Poultney, Fair Haven, Castleton and W. Rutland. First 60 miles macadam; 7 miles brick; 27 miles gravel and 3.5 miles gravelly dirt. Thru a hilly farming country.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Hoosick Falls",
+     "mi": 26.5,
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "No. Hoosick",
+     "mi": 28.6,
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 36.8,
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 48.1,
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Hebron",
+     "mi": 55.0,
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 65.7,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Middle Granville",
+     "mi": 67.6,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Raceville, N. Y.",
+     "mi": 70.6,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Poultney, Vt.",
+     "mi": 74.6,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 75.4,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Fair Haven",
+     "mi": 80.3,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Hydeville",
+     "mi": 82.3,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Castleton Corners",
+     "mi": 83.6,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Castleton",
+     "mi": 85.2,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "W. Rutland",
+     "mi": 92.5,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 96.4,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 96.4 mi, header total 103.1 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "317",
+   "origin": "Manchester, Vt.",
+   "destination": "Saratoga Springs, N. Y.",
+   "total_mi": 50.5,
+   "reverse_route": "406",
+   "surface": "Via Arlington, Cambridge, Greenwich and Schuylerville. Gravel with some dirt to Cambridge; balance macadam and gravel. Thru a hilly farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington, Vt.",
+     "mi": 8.1,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 24.3,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga Springs",
+     "mi": 50.5,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "318",
+   "origin": "Manchester, Vt.",
+   "destination": "Ticonderoga, Vt.",
+   "total_mi": 58.7,
+   "reverse_route": "391",
+   "surface": "Via Pawlet, N. Pawlet, Poultney, Fair Haven, Orwell and Montcalm auto ferry. Macadam to N. Pawlet; gravel to Fair Haven; then 14.6 miles graded gravelly dirt, with some clay to Montcalm ferry. A good connection from Manchester to west side of Lake Champlain.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "N. Pawlet",
+     "mi": 19.4,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Wells",
+     "mi": 21.8,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Poultney, Vt.",
+     "mi": 29.9,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton, N. Y.",
+     "mi": 31.0,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Fair Haven",
+     "mi": 35.9,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Orwell, Vt.",
+     "mi": 51.1,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Montcalm",
+     "mi": 56.7,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Ticonderoga",
+     "mi": 58.7,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "319",
+   "origin": "Troy",
+   "destination": "Glens Falls, N. Y.",
+   "total_mi": 49.4,
+   "reverse_route": "457",
+   "surface": "Via Mechanicsville, Schuylerville, Fort Edward and Hudson Falls. First 30 miles macadam and brick, then 13 miles dirt and gravel; balance state road. The 13 miles of dirt road will probably be under construction during 1920.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 4.9,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 13.2,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Stillwater",
+     "mi": 16.4,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Bemis Heights",
+     "mi": 19.0,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Quaker Springs",
+     "mi": 24.3,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Victory Mills",
+     "mi": 29.4,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Schuylerville",
+     "mi": 30.5,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Northumberland",
+     "mi": 32.6,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Miller",
+     "mi": 35.5,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Edward",
+     "mi": 43.7,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Falls",
+     "mi": 46.2,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Glens Falls",
+     "mi": 49.4,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
