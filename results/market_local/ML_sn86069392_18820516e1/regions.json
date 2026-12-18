@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn86069392_18820516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8133,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_egret_ver01:data:sn86069392:00202195088:1882051601:0756"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5825,
+   "ocr_real_words": 0.693,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.655,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_egret_ver01:data:sn86069392:00202195088:1882051601:0757"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5561,
+   "ocr_real_words": 0.732,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.71,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_egret_ver01:data:sn86069392:00202195088:1882051601:0758"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5939,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.663,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_egret_ver01:data:sn86069392:00202195088:1882051601:0759"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86069392_18820516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.728,
+    0.839,
+    0.946,
+    0.933
+   ],
+   "ocr_hint": "CITY PRODUCE EXCHANGE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86069392_18820516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.733,
+    0.381,
+    0.955,
+    0.511
+   ],
+   "ocr_hint": "PRODUCE EXCHANGE, -\nNASHVILLE. TENNESSEE. .\niwooRPonvTriD.\n. Huon Mc'JnR, President and Manager. '",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00402,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
