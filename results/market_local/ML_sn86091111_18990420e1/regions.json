@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn86091111_18990420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3085,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_baldacci_ver02:data:sn86091111:0041566686A:1899042001:0387"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3313,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_baldacci_ver02:data:sn86091111:0041566686A:1899042001:0388"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00459,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

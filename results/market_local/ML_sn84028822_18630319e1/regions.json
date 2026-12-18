@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84028822_18630319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7342,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7700,
+   "ocr_real_words": 0.565,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.505,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7324,
+   "ocr_real_words": 0.625,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.557,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7551,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028822_18630319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.313,
+    0.314,
+    0.464,
+    0.433
+   ],
+   "ocr_hint": "Oats' V -v 3Ufa-10o\nClover Seed Y'bus ftfi..V)1lu\nTimothy Seed.\nDried Apples , .-. : 1,0(1\nDiied Peaches . . . 42,50c\nButter 1Mb .. 12iye\nEf;gs, fJ do. Via\nWhit",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028822_18630319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.813,
+    0.826,
+    0.952,
+    0.997
+   ],
+   "ocr_hint": "Flouraml Produce\ncf various kluds aud a complete stock oTFamt\nGroceries & Coiifectiuuarics.\nThei w 111 be found at the oJ Awsrlcan House. Corner\nJnckson and Cla",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00543,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
