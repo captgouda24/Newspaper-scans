@@ -1,0 +1,132 @@
+{
+ "issue": "ML_txsn86089145_19100805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3688,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1008586/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2934,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1008586/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5254,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.236,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1008586/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4016,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1008586/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089145_19100805_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.734,
+    0.747,
+    0.914,
+    0.909
+   ],
+   "ocr_hint": "homefolks    Bacon................... 14c\nMiss Mary \u201c lard....... ..... 14c\nWied dance Chickens........... r 15 to 35c\nhere that Eggs .........12J to 15c\nMisses",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089145",
+  "source_title_id": "sn86089145",
+  "source_title": "The Hallettsville New Era",
+  "town": "Hallettsville",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1008586_19100805",
+  "source_shard": "20261217-230605_00139",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1008586/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089145",
+  "county": "Lavaca County",
+  "ark": "metapth1008586",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
