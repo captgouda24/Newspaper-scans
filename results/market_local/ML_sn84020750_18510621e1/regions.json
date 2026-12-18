@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84020750_18510621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5254,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6346,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6771,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5801,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18510621_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.813,
+    0.486,
+    0.981,
+    0.637
+   ],
+   "ocr_hint": "Corrected weekly for the A or h Carolinian.\nCOCXTRV I'BOIH'CE.' MKIICHA.NUIsK.\nKoUUer. cwt 1.2S m l ;:n do. English, 6 n6 1-2\ndo dry ft i ii Lead. bar 0 00 a 2.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020750_18510621_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.883,
+    0.864,
+    0.972,
+    0.97
+   ],
+   "ocr_hint": "Butter 20 a 22\nCheese\nHay 7\nSoap 4 1-2 a 5\nLard. N C 8 a 8 1-2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00314,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

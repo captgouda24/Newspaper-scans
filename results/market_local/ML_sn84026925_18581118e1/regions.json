@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn84026925_18581118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7543,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9549,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7927,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8597,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026925_18581118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.68,
+    0.482,
+    0.971,
+    0.85
+   ],
+   "ocr_hint": "happy to see you.\" BUTTER. ^ lb 124 ? 15\nThe courtesy was returned, when the Governor BEEF, -? lb 6} ? 7\nJ continued: BEESWAX. ^ lb 16 ? 17\n\"I hope you will mod",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026925_18581118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.815,
+    0.822,
+    0.971,
+    0.969
+   ],
+   "ocr_hint": "PRODUCE MARKET.\nBACON, Hams ^ lb 10 ? 15\nSides ^ lb ? 10$\nShoulders, lb 8 ? 8$\nLARD. lb ? 13\nCORN, bushel...in sacks.... 65 ? 68\nOATS, bushel 53 ? 68\nFLOUR, bar",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
