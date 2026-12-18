@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn96091000_18570815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10731,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10550,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9881,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10645,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96091000_18570815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.173,
+    0.485,
+    0.314,
+    0.638
+   ],
+   "ocr_hint": "Produce and Commission Merchants,\nC0EN, WHEAT, BACON, FL0UE,\nOATS, HAY, &.C.,\nNo. 7 Warren IJlock, Augusta, Gn.\nttf PartiwUiar atteuliou given to the sale of al",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00306,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
