@@ -1,0 +1,64 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89066489_18910819e1",
+ "pages_checked": [
+  5,
+  5,
+  5,
+  5,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.035,
+    0.636,
+    0.18,
+    0.656
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "",
+   "date_text": "Monday",
+   "source_text": null,
+   "note": "Local item: 'Wheat took a bulge on the market Monday and jumped to $1.40, then declined to a $1.04.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.04",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Butler",
+    "state": "MO",
+    "lat": 38.257943,
+    "lon": -94.343266,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market content is a one-sentence local item on wheat (Local Items column, page 5). Coal contract at 'a fraction over 8 cents per bushel' (school board item) not treated as a market report."
+}
