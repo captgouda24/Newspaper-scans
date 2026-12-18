@@ -1,0 +1,173 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85052141_18710819e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.272,
+    0.745,
+    0.381,
+    0.802
+   ],
+   "distant": true,
+   "heading": "MARKET REPORTS. New York Market.",
+   "market_place": "New York",
+   "date_text": "New York, Aug. 17.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 866.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.272,
+    0.801,
+    0.381,
+    0.838
+   ],
+   "distant": true,
+   "heading": "Cincinnati Markets.",
+   "market_place": "Cincinnati",
+   "date_text": "Cincinnati, Aug. 17.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 309.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.272,
+    0.838,
+    0.381,
+    0.882
+   ],
+   "distant": true,
+   "heading": "St. Louis Market.",
+   "market_place": "St. Louis",
+   "date_text": "St. Louis, Aug. 17.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 152.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.272,
+    0.882,
+    0.381,
+    0.909
+   ],
+   "distant": true,
+   "heading": "New Orleans Market.",
+   "market_place": "New Orleans",
+   "date_text": "New Orleans, Aug. 17.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 459.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.272,
+    0.909,
+    0.381,
+    0.932
+   ],
+   "distant": false,
+   "heading": "Memphis Market.",
+   "market_place": "Memphis",
+   "date_text": "Memphis, Aug. 17.",
+   "source_text": null,
+   "note": "Cotton demand fair and market firm; corn demand light; hay scarce.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middling",
+     "price_text": "17c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "90a61",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "Western",
+     "price_text": "$2[4] 00a28 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Memphis",
+    "state": "TN",
+    "lat": 35.1495343,
+    "lon": -90.0489801,
+    "miles": 109.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Memphis corn printed '90a61' (as read; likely 60a61 misprint, kept as printed)."
+}
