@@ -1,0 +1,457 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1921_vol_1_n0485",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1921_vol_1",
+ "title": "Official Automobile Blue Book 1921, vol. 1",
+ "year": 1921,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  485,
+  486,
+  487,
+  488,
+  489,
+  490,
+  491
+ ],
+ "extra_leaves": [
+  492,
+  493,
+  494
+ ],
+ "none_found": false,
+ "notes": "Page 5 is an advertisement with no route text, so Route 591 has no entries between 14.6 and 21.2 on the given pages. Route 585b ends at a mileage point (5.5) on Route 322, not a named place.",
+ "routes": [
+  {
+   "route": "585a",
+   "origin": "Utica, N. Y.",
+   "destination": "Herkimer, N. Y.",
+   "total_mi": 15.3,
+   "reverse_route": "",
+   "surface": "Macadam all the way along the south side of Mohawk river. An option to the regular route for tourists desiring to go thru Frankfort, Ilion and Mohawk.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 9.7,
+     "page": 1,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Ilion",
+     "mi": 12.1,
+     "page": 1,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Mohawk",
+     "mi": 13.9,
+     "page": 1,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Herkimer",
+     "mi": 15.3,
+     "page": 1,
+     "leaf": 485,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "585b",
+   "origin": "Scotia, N. Y.",
+   "destination": "Mileage",
+   "total_mi": 5.5,
+   "reverse_route": "",
+   "surface": "Macadam road. A connection to Route 322 if coming from the west.",
+   "complete": false,
+   "note": "Destination is a mileage point on Route 322 (not a place); directions run 0.0 to 5.5 with only Scotia named",
+   "places": [
+    {
+     "name": "Scotia",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 485,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 0.0 mi, header total 5.5 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "586",
+   "origin": "Amsterdam, N. Y.",
+   "destination": "Saratoga Springs, N. Y.",
+   "total_mi": 26.8,
+   "reverse_route": "",
+   "surface": "All macadam, except 3.7 miles of very poor dirt road, which will probably be under construction during 1920. A short cut from Amsterdam but not as good as Route 585 to Scotia, combined with Route 322 to Saratoga.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Amsterdam",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Manny's Corners",
+     "mi": 2.8,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Scotts Church",
+     "mi": 10.1,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Ballston Spa",
+     "mi": 20.0,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga Springs",
+     "mi": 26.8,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "587",
+   "origin": "Schenectady, N. Y.",
+   "destination": "Troy, N. Y.",
+   "total_mi": 14.6,
+   "reverse_route": "",
+   "surface": "Via Latham. Macadam all the way, thru pretty rolling farming and suburban country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Schenectady",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Niskayuna",
+     "mi": 7.0,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Colonade",
+     "mi": 8.2,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Latham",
+     "mi": 10.9,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 14.6,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "588",
+   "origin": "Herkimer, N. Y.",
+   "destination": "Speculator, N. Y.",
+   "total_mi": 66.3,
+   "reverse_route": "",
+   "surface": "Via Middleville, Newport, Poland and Noblesboro. One half macadam roads; balance sandy dirt. Road will be under construction during 1921, during which time the best way will be via Route 585 to Fonda and Route 326 to Speculator.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Herkimer",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Middleville",
+     "mi": 8.6,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 12.8,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Poland",
+     "mi": 16.7,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Cold Brook",
+     "mi": 18.3,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Noblesboro",
+     "mi": 35.3,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Morehouseville",
+     "mi": 54.9,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Piseco",
+     "mi": 55.2,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Hoffmeister",
+     "mi": 57.0,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Pleasant",
+     "mi": 63.0,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Speculator",
+     "mi": 66.3,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "589",
+   "origin": "Palatine Bridge, N. Y.",
+   "destination": "Cobleskill, N. Y.",
+   "total_mi": 23.2,
+   "reverse_route": "",
+   "surface": "All macadam and stone road, some badly worn. Thru a hilly farming country. Sharp curves and steep grades. Connects at Cobleskill with Route 350 to Oneonta.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Palatine Bridge",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Canajoharie",
+     "mi": 0.4,
+     "page": 3,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Ames",
+     "mi": 6.8,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon Springs",
+     "mi": 10.9,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon Center",
+     "mi": 12.9,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 15.9,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Lawyersville",
+     "mi": 21.1,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Cobleskill",
+     "mi": 23.2,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591",
+   "origin": "Utica, N. Y.",
+   "destination": "Oneonta, N. Y.",
+   "total_mi": 70.2,
+   "reverse_route": "",
+   "surface": "Via Ilion, Mohawk, Richfield Springs, Springfield and Cooperstown. Macadam all the way excepting between Springfield Center and Cooperstown, which is clay and bad in wet weather. This section may be under construction in 1921, necessitating the use of Note (a) between Richfield Springs and Cooperstown.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 9.7,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Ilion",
+     "mi": 12.1,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Mohawk",
+     "mi": 13.9,
+     "page": 4,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Paines Hollow",
+     "mi": 21.2,
+     "page": 6,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Jordanville",
+     "mi": 25.9,
+     "page": 6,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Cullen",
+     "mi": 28.8,
+     "page": 6,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Richfield Springs",
+     "mi": 31.2,
+     "page": 6,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield Center",
+     "mi": 37.8,
+     "page": 6,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Cooperstown",
+     "mi": 47.9,
+     "page": 7,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Index",
+     "mi": 50.9,
+     "page": 7,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 56.5,
+     "page": 7,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Portlandville",
+     "mi": 61.1,
+     "page": 7,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Colliersville",
+     "mi": 64.8,
+     "page": 7,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Oneonta",
+     "mi": 70.2,
+     "page": 7,
+     "leaf": 491,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
