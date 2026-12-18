@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn84022149_18721115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2874,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588125:1872111501:0560"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3093,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588125:1872111501:0561"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4353,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588125:1872111501:0562"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2788,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_afton_ver01:data:sn84022149:00340588125:1872111501:0563"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022149_18721115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.179,
+    0.023,
+    0.336,
+    0.192
+   ],
+   "ocr_hint": "[Corrected Friday of /Ouch H>sL-.|\nState* Corn, per 100 lb 1 20@1.25\n0$t$ 1.5U.,a.7J\nFlour, States, per sack 4 BOfJ.fi 50\nFlour. Colorado. *\u2022 5.. m '-.o.va)\nBnc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00501,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

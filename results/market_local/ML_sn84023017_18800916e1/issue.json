@@ -1,0 +1,191 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023017_18800916e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.05,
+    0.575,
+    0.071
+   ],
+   "distant": false,
+   "heading": "Cotton Quotations.",
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": "Under ADDITIONAL LOCAL",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "9 to 10¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Russellville",
+    "state": "AR",
+    "lat": 35.2781194,
+    "lon": -93.1337228,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.071,
+    0.575,
+    0.08
+   ],
+   "distant": true,
+   "heading": "Cotton Quotations.",
+   "market_place": "Liverpool",
+   "date_text": "September 13",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.083,
+    0.575,
+    0.096
+   ],
+   "distant": true,
+   "heading": "Cotton Quotations.",
+   "market_place": "New Orleans",
+   "date_text": "September 13",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 408.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.1,
+    0.575,
+    0.108
+   ],
+   "distant": false,
+   "heading": "Cotton Quotations.",
+   "market_place": "Louisville",
+   "date_text": "September 13",
+   "source_text": null,
+   "note": "Printed LOUSVILLE",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "11¼c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Louisville",
+    "state": "KY",
+    "lat": 38.2542376,
+    "lon": -85.759407,
+    "miles": 456.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.111,
+    0.575,
+    0.139
+   ],
+   "distant": true,
+   "heading": "Cotton Quotations.",
+   "market_place": "New York",
+   "date_text": "September 13",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1104.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.44,
+    0.149,
+    0.575,
+    0.162
+   ],
+   "distant": true,
+   "heading": "Cotton Quotations.",
+   "market_place": "St. Louis",
+   "date_text": "September 13",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 282.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 2 images supplied. Cotton Quotations column under ADDITIONAL LOCAL; rest of page is election returns, political articles and an implements ad. A Memphis item in Cotton Quotations (page 2, bbox about [0.44, 0.142, 0.575, 0.148], 'MEMPHIS September 13.--Cotton firm.') gives no price, so it is left out of reports."
+}
