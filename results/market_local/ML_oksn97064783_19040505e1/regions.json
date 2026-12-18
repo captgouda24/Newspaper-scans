@@ -1,0 +1,143 @@
+{
+ "issue": "ML_oksn97064783_19040505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2203,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2354448/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5406,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2354448/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 258,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.213,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2354448/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5669,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2354448/m1/4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3075,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2354448/m1/5"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn97064783_19040505_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.459,
+    0.665,
+    0.566,
+    0.802
+   ],
+   "ocr_hint": "Markets\nWednesday Apr 27 IQ04\n3 25 to 84 25\n28 to 35\n$6000",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn97064783",
+  "source_title_id": "sn97064783",
+  "source_title": "Elk City Democrat",
+  "town": "Elk City",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc2354448_19040505",
+  "source_shard": "20261217-202829_00135",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2354448/m1/1/full/max/0/default.jpg"
+  },
+  "lccn": "sn97064783",
+  "county": "Beckham County",
+  "ark": "metadc2354448",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00188,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

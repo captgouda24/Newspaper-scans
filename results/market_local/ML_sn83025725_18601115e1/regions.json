@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn83025725_18601115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8722,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13659,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11872,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10319,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025725_18601115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.501,
+    0.843,
+    0.629,
+    0.998
+   ],
+   "ocr_hint": "Produce and Commission\niU:vjrc.:ii'AaV:Tist'\ni 49 C JLLE IE' ST.2T2 AH ..B&010 1\n1 iisli V U v\" 'V n n t'ssce.' ;?\nCOUSIN HARRY. By Mrs. Gray, anthor of Gambler",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025725_18601115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.613,
+    0.28,
+    0.741,
+    0.403
+   ],
+   "ocr_hint": "weight; 20c for full weight. Tallow, summer\npressed 13c; Sperm 45a50e per lb.\nRaisins Layer $3a3 25 per box; W. R\n$2 50a2 75.\nSOAP Turpentine $2 25a2 75 per box",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025725_18601115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.615,
+    0.095,
+    0.742,
+    0.21
+   ],
+   "ocr_hint": "BACON Should -rs 10$, clear sidja 13(a\n14; bams 13 Uc per lo.\nCORN\". Wioie SO per bushel; mixed 75;\n'OATS. 4350c per bushel.\nLARD S ippiy 'iuiiied. Sales at 1SJ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn83025725_18601115_e1_s02",
+    "box": [
+     0.854,
+     0.543,
+     0.984,
+     0.676
+    ],
+    "ocr_hint": "PRODUCE COMMISSION MERCHANTS,\nA'O. 4a tTALA Vr SrKE7,\nCincinnati, Ohio.\nOFFER for sale in lots:\n1000 Barrels Flour, superfine to extra family -ZOO\nBushels Clove",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00182,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

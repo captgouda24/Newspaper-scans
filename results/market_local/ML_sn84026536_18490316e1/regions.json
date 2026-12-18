@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84026536_18490316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8968,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8091,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9387,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9752,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026536_18490316_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.292,
+    0.59,
+    0.443,
+    0.753
+   ],
+   "ocr_hint": "Quotations nominal.\nLard North Carolina descriptions area\nbundant, and sales dull. No Western Lard\non the Market.\nLime No late arrivals article much wan-1\nted.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026536_18490316_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.292,
+    0.194,
+    0.572,
+    0.489
+   ],
+   "ocr_hint": "POTATOES-lrieh, perbbl. 2 75 a\nSweet, per bushel, 45 a 50\nPOULTRY Chickens, live, 12 a 20\nTurkeys, live, 60 a 75\ndo dead, 70 a 80\nRICE Per 100 pounds, 2 624 a 2",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84026536_18490316_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.42,
+    0.085,
+    0.568,
+    0.214
+   ],
+   "ocr_hint": "The FJour market is dull sales of 1,200 bar barrels, -\nrels, barrels, common brands, at $4 75 a 4 87, which\nis a decline. Corn Meal $2 50. Sales of\n2,500 bushel",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00231,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
