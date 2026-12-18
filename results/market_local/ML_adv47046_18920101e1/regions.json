@@ -1,0 +1,192 @@
+{
+ "issue": "ML_adv47046_18920101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3545,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495309"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4225,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495310"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4155,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495311"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2307,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495312"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3820,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495313"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3899,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495314"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3543,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495315"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2426,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495316"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "lexingtonne.advantage-preservation.com",
+  "title_id": "adv47046",
+  "source_title_id": "47046",
+  "source_title": "The Lexington Gazette",
+  "town": "Lexington",
+  "state": "Nebraska",
+  "source_issue": "Padv_lexingtonne_47046_189201_18920101",
+  "source_shard": "20261218-135326_00444_50f08ef579",
+  "pages": [
+   3,
+   8
+  ],
+  "page_urls": {
+   "3": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495311",
+   "8": "https://lexingtonne.advantage-preservation.com/viewer/GetPdfFile?156495316"
+  },
+  "county": "Dawson",
+  "in_ca": 0,
+  "gapfill": "1"
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "adv47046_18920101_e1_s03",
+    "box": [
+     0.574,
+     0.67,
+     0.801,
+     0.915
+    ],
+    "ocr_hint": "Quotations from New Yorl, Chicago,\nButter\u2014Crenmery.........6 seeeee- 27 @\nButter\u2014Country Roli. clea) ad @,\nMess Pork\u2014Per bbl... 2.12 0) ir 50\nEggs\u2014lresh.......0",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00352,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
