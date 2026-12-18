@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85033386_18691217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13289,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9218,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9400,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15706,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033386_18691217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.46,
+    0.12,
+    0.576,
+    0.302
+   ],
+   "ocr_hint": "BEEF TONGUES Fresh 50c. Dried fL.\n80RN MEAL 1 00 per bushel.\nORN In demand, 80 cts. .\nCANDLES 20c per .\n. . COFFEE 24 toSOc ier ft. aud ad vadcing.\nCHEESE Fresh",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0031,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

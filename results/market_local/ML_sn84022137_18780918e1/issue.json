@@ -1,0 +1,87 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022137_18780918e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.07,
+    0.347,
+    0.18,
+    0.358
+   ],
+   "distant": false,
+   "heading": "Local Matters (wheat item)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "\"Wheat from 50 to 75 cents per bushel.\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "50 to 75 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Elk Point",
+    "state": "SD",
+    "lat": 42.686254,
+    "lon": -96.684836,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.07,
+    0.514,
+    0.18,
+    0.535
+   ],
+   "distant": false,
+   "heading": "Local Matters (Sioux City wheat item)",
+   "market_place": "Sioux City",
+   "date_text": null,
+   "source_text": null,
+   "note": "\"Sioux City wheat buyers are paying 77 cents per bushel for No. 2. Merchants here are paying about the same price.\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "77 cents",
+     "per_text": "per bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 19.4,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal_near"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "No formal market tables. Only the two short local items above, from the Local Matters column. The barley item has no prices."
+}
