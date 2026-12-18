@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn86079037_18690616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6592,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.631,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9279,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9893,
+   "ocr_real_words": 0.612,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.572,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6682,
+   "ocr_real_words": 0.679,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.632,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079037_18690616_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.426,
+    0.623,
+    0.572,
+    0.792
+   ],
+   "ocr_hint": "McArthur Market.\nFlour, per Back.., 81.75\nCorn : 75\nOats CO\nWheat 1.25\nHams 20\nSmoked Sides 18\nShoulders 17\nPickled Pork 18\nEjrgH 15\nButler 15\nLard 18\nCliitkcii",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86079037_18690616_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00604,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
