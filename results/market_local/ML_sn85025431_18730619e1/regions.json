@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85025431_18730619e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11455,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873061901:0311"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8106,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873061901:0312"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7231,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873061901:0313"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11660,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_quasar_ver01:data:sn85025431:00212479718:1873061901:0314"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025431_18730619_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.75,
+    0.859,
+    0.967,
+    0.965
+   ],
+   "ocr_hint": "Farm Produce\nTaken in Exchange\nFOR PXJMPS. mckoft Bat,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00626,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
