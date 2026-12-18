@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038518_18610315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10430,
+   "ocr_real_words": 0.704,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13521,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14050,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11807,
+   "ocr_real_words": 0.677,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.615,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038518_18610315_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.611,
+    0.596,
+    0.739,
+    0.724
+   ],
+   "ocr_hint": "Markets by Telegraph.\nNtiv OsLEA.ts. March 14. Cotton dull sales tday 5500\nFreights drooping.\nNew 105K3105K-New Yoak Sight Exchange par ,'c disco uL\nNaur York, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00186,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
