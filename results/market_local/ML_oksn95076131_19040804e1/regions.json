@@ -1,0 +1,132 @@
+{
+ "issue": "ML_oksn95076131_19040804e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1326,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106270/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 919,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106270/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 577,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.525,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106270/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 723,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.641,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106270/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn95076131_19040804_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.262,
+    0.255,
+    0.362,
+    0.343
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "oksn95076131_19040804_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.731,
+    0.548,
+    0.913,
+    0.682
+   ],
+   "ocr_hint": "PRODUCE\nI want your trade and will\npay the highest market price\n1 the choicest of\nhandle\nfresh and salt meats",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn95076131",
+  "source_title_id": "sn95076131",
+  "source_title": "Davenport Leader",
+  "town": "Davenport",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc106270_19040804",
+  "source_shard": "20261217-220345_00136",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://gateway.okhistory.org/iiif/ark:/67531/metadc106270/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn95076131",
+  "county": "Lincoln County",
+  "ark": "metadc106270",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00192,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
