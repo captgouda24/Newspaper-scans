@@ -1,0 +1,363 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0504",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  504,
+  505,
+  506,
+  507,
+  508,
+  509
+ ],
+ "extra_leaves": [
+  510,
+  511,
+  512
+ ],
+ "none_found": false,
+ "notes": "Route 448 header is on an earlier page, so only Note (a) is listed. Note (a) figures are blurry; start 8.7 deduced from 14.3 minus 5.6. Route 453 is rebased after the reset at Chambersburg (50.7).",
+ "routes": [
+  {
+   "route": "448a",
+   "origin": "Center Hall",
+   "destination": "Penn's Cave, Pa.",
+   "total_mi": 5.6,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 8.7 Center Hall",
+     "mi": 0.0,
+     "page": 4,
+     "note": "start point",
+     "printed_mi": 8.7,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Penn's Cave",
+     "mi": 5.6,
+     "page": 4,
+     "printed_mi": 14.3,
+     "note": "rebased",
+     "leaf": 507,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "451",
+   "origin": "Harrisburg, Pa.",
+   "destination": "Hagerstown, Md.",
+   "total_mi": 73.9,
+   "reverse_route": "611",
+   "surface": "Via Carlisle, Shippensburg, Chambersburg and Greencastle. Macadam and stone road all the way. Note (a) offers an option to Carlisle via Mechanicsburg.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Harrisburg",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "Lemoyne",
+     "mi": 1.3,
+     "page": 6,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "New Kingstown",
+     "mi": 11.3,
+     "page": 6,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "Balfour",
+     "mi": 14.8,
+     "page": 6,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "Carlisle",
+     "mi": 18.2,
+     "page": 6,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 27.3,
+     "page": 7,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Walnut Bottom",
+     "mi": 32.7,
+     "page": 7,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Shippensburg",
+     "mi": 39.7,
+     "page": 7,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Green Village",
+     "mi": 45.8,
+     "page": 7,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Chambersburg",
+     "mi": 50.7,
+     "page": 7,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 56.4,
+     "page": 7,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Greencastle",
+     "mi": 61.8,
+     "page": 7,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Hagerstown",
+     "mi": 73.9,
+     "page": 8,
+     "leaf": 511,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "451a",
+   "origin": "Harrisburg",
+   "destination": "Carlisle, Pa.",
+   "total_mi": 17.4,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Harrisburg",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Lemoyne",
+     "mi": 1.3,
+     "page": 8,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsburg",
+     "mi": 7.7,
+     "page": 8,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Trindle Springs",
+     "mi": 8.9,
+     "page": 8,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Carlisle",
+     "mi": 17.4,
+     "page": 8,
+     "leaf": 511,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "453",
+   "origin": "Harrisburg",
+   "destination": "Bedford, Pa.",
+   "total_mi": 106.8,
+   "reverse_route": "531",
+   "surface": "Via Carlisle, Shippensburg, Chambersburg, McConnellsburg and Everett. Macadam and stone road all the way. Several long climbs over the mountains and fine views from summits. Lincoln Highway from Chambersburg to Bedford.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Harrisburg",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Chambersburg",
+     "mi": 50.7,
+     "page": 8,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "St. Thomas",
+     "mi": 58.2,
+     "page": 8,
+     "printed_mi": 7.5,
+     "note": "reset",
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Loudon",
+     "mi": 64.3,
+     "page": 8,
+     "printed_mi": 13.6,
+     "note": "reset",
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "McConnellsburg",
+     "mi": 72.4,
+     "page": 8,
+     "printed_mi": 21.7,
+     "note": "reset",
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisonville",
+     "mi": 78.8,
+     "page": 8,
+     "printed_mi": 28.1,
+     "note": "reset",
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Saluvia",
+     "mi": 81.0,
+     "page": 8,
+     "printed_mi": 30.3,
+     "note": "reset",
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Breezewood",
+     "mi": 90.7,
+     "page": 8,
+     "printed_mi": 40.0,
+     "note": "reset",
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Everett",
+     "mi": 98.9,
+     "page": 8,
+     "printed_mi": 48.2,
+     "note": "reset",
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 106.8,
+     "page": 9,
+     "printed_mi": 56.1,
+     "note": "reset",
+     "leaf": 512,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "457",
+   "origin": "Harrisburg",
+   "destination": "Gettysburg, Pa.",
+   "total_mi": 36.2,
+   "reverse_route": "498",
+   "surface": "Via Dillsburg, Clear Spring and Heidlersburg. This is the best connection between the two points. Mostly gravel and clay, with some short stretches of State macadam. Rolling country, with some attractive scenery.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Harrisburg",
+     "mi": 0.0,
+     "page": 9,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Shepherdstown",
+     "mi": 8.7,
+     "page": 9,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Dillsburg",
+     "mi": 13.9,
+     "page": 9,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Clear Spring",
+     "mi": 18.0,
+     "page": 9,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "York Spring",
+     "mi": 22.5,
+     "page": 9,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Heidlersburg",
+     "mi": 26.7,
+     "page": 9,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Gettysburg",
+     "mi": 36.2,
+     "page": 9,
+     "leaf": 512,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
