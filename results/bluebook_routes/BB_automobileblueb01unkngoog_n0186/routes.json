@@ -1,0 +1,264 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0186",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  186,
+  187,
+  188,
+  189,
+  190,
+  191
+ ],
+ "extra_leaves": [
+  192,
+  193,
+  194
+ ],
+ "none_found": false,
+ "notes": "Route 155 continues on page 8 (46.9 to 48.8, Weehawken-West 42nd St. Ferry, the destination); the ferry terminal is not a populated place so it is not listed, and no further places appear there. Dunellen is named without its own figure, so mi is null.",
+ "routes": [
+  {
+   "route": "151",
+   "origin": "Trenton, N. J.",
+   "destination": "Easton, Pa.",
+   "total_mi": 51.6,
+   "reverse_route": "306",
+   "surface": "Via the Delaware River. Macadam first nineteen and last twelve miles; balance dirt, recently greatly improved.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Trenton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Crossing",
+     "mi": 8.2,
+     "page": 5,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Titusville",
+     "mi": 9.8,
+     "page": 5,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Lambertville",
+     "mi": 15.1,
+     "page": 5,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Stockton, N. J.",
+     "mi": 18.6,
+     "page": 5,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Point Pleasant, Pa.",
+     "mi": 24.4,
+     "page": 5,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 40.8,
+     "page": 5,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Riegelsville",
+     "mi": 42.6,
+     "page": 5,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Easton",
+     "mi": 51.6,
+     "page": 5,
+     "leaf": 190,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "153",
+   "origin": "New Brunswick",
+   "destination": "Perth Amboy, N. J.",
+   "total_mi": 15.9,
+   "reverse_route": "57",
+   "surface": "Connecting route via South River. Gravel roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Brunswick",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 191,
+     "printed_page": null
+    },
+    {
+     "name": "South River",
+     "mi": 6.9,
+     "page": 6,
+     "leaf": 191,
+     "printed_page": null
+    },
+    {
+     "name": "South Amboy",
+     "mi": 12.5,
+     "page": 6,
+     "leaf": 191,
+     "printed_page": null
+    },
+    {
+     "name": "Perth Amboy",
+     "mi": 15.9,
+     "page": 6,
+     "leaf": 191,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "155",
+   "origin": "New Brunswick, N. J.",
+   "destination": "New York City",
+   "total_mi": 48.8,
+   "reverse_route": "51",
+   "surface": "An indirect but picturesque drive via East Bound Brook, Plainfield, the Oranges, Belleville, Rutherford and the West 42nd St. Ferry. All macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "New Brunswick",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 191,
+     "printed_page": null
+    },
+    {
+     "name": "East Bound Brook",
+     "mi": 7.0,
+     "page": 6,
+     "leaf": 191,
+     "printed_page": null
+    },
+    {
+     "name": "Dunellen",
+     "mi": null,
+     "page": 6,
+     "leaf": 191,
+     "printed_page": null
+    },
+    {
+     "name": "Plainfield",
+     "mi": 13.8,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Scotch Plains",
+     "mi": 16.4,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Locust Grove",
+     "mi": 19.8,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 23.1,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "So. Orange",
+     "mi": 27.5,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Orange",
+     "mi": 30.3,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "E. Orange",
+     "mi": 32.2,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 35.2,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Belleville",
+     "mi": 36.6,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Lyndhurst",
+     "mi": 39.4,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Rutherford",
+     "mi": 40.8,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Carlstadt",
+     "mi": 41.8,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    },
+    {
+     "name": "Homestead",
+     "mi": 46.6,
+     "page": 7,
+     "leaf": 192,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 46.6 mi, header total 48.8 mi (salvaged: set incomplete)"
+  }
+ ]
+}
