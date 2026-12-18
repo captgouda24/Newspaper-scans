@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn84026365_18490316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6598,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bluebell_ver02:data:sn84026365:00222418240:1849031601:0001"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8380,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bluebell_ver02:data:sn84026365:00222418240:1849031601:0002"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8846,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bluebell_ver02:data:sn84026365:00222418240:1849031601:0003"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8320,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bluebell_ver02:data:sn84026365:00222418240:1849031601:0004"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026365_18490316_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.559,
+    0.154,
+    0.705,
+    0.349
+   ],
+   "ocr_hint": "Chickens .. ' . . . -. 0\nPotatoes, bush 38 O .. 50\nGRAIN \u2014Datv; 20 f c ad val\nWheat, hash ... 1 12\nCora 45 0t .. 44\nRye O . 63\nOats . .... *$\nBarVy . . . 80 .. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026365_18490316_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.588,
+    0.971,
+    0.726
+   ],
+   "ocr_hint": "FREE PRODUCE STORE.\nNEW GOODS just recived. General redm tinn\nhi prices.\nFine 4-4 Prints, various styles.\nNew styles of Prints of medium quality, usual width\nFi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00204,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
