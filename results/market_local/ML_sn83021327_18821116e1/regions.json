@@ -1,0 +1,151 @@
+{
+ "issue": "ML_sn83021327_18821116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9922,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:00200297131:1882111601:0379"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8841,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:00200297131:1882111601:0380"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11917,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:00200297131:1882111601:0381"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11442,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:00200297131:1882111601:0382"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83021327_18821116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.761,
+    0.84,
+    0.877,
+    0.958
+   ],
+   "ocr_hint": "Corn Texas, la (buck, 66c; abelled,\n60c\nCobst Meal Sacked, car load lots, 65c\nIPtnrm Vtr YYY\" IMU1- famllv.\n96.00; choice family, 96.60; fancy, 97.00;\npatent pr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83021327_18821116_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83021327_18821116_e1_s03",
+    "box": [
+     0.861,
+     0.121,
+     0.977,
+     0.257
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nLiverpool. Nor. 14. Cotton Arm:\nuplands 6 Wd, Orleana 6 7-16; sale 12,000\nbales; receipt 10,000 bale.\nSale 12,000 bales: speculation 2000\n",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00552,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
