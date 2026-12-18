@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85033711_18600317e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8920,
+   "ocr_real_words": 0.56,
+   "ocr_clean": 0.854,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.488,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10125,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10269,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9249,
+   "ocr_real_words": 0.633,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.565,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033711_18600317_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.13,
+    0.346,
+    0.262,
+    0.491
+   ],
+   "ocr_hint": "Corrected Weekly.\nAXEH. AmtTicau wa\nCollins A Co. ter-rotted, (St.\n(ilartlord), f 13(g) 16 IKSStiKE. IKON.\nII. Colliun aud Bur, com. i It (id 6I\nother make Qar2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0046,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
