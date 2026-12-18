@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn86088181_18801118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6458,
+   "ocr_real_words": 0.698,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_ferrari_ver02:data:sn86088181:0020029693A:1880111801:0959"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5026,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_ferrari_ver02:data:sn86088181:0020029693A:1880111801:0960"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5902,
+   "ocr_real_words": 0.689,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_ferrari_ver02:data:sn86088181:0020029693A:1880111801:0961"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5616,
+   "ocr_real_words": 0.515,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.46,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_ferrari_ver02:data:sn86088181:0020029693A:1880111801:0962"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86088181_18801118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.668,
+    0.574,
+    0.81,
+    0.754
+   ],
+   "ocr_hint": "Houston quotations wero equal\nto, and frequently higher, , than\nNew Orleans or Galveston.\nGreater facilities this season, for\nstoring and shipping Cotton, will\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00465,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
