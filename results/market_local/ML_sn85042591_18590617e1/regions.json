@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85042591_18590617e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7946,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8640,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8522,
+   "ocr_real_words": 0.667,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.627,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11929,
+   "ocr_real_words": 0.652,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.61,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042591_18590617_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.603,
+    0.758,
+    0.739,
+    0.902
+   ],
+   "ocr_hint": "Findlay Market.\nWheat.... 0 00 1 60 Egge...... 0 SO toO SO\nHye 0 00 to 0 :o Lard , 0 00 U0 10\nCorn 0 CO toO 05 feathers. . 0 0 to O\nOata 0 SS to 0 ST Haoon ....",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00432,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
