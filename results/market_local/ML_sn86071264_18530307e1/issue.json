@@ -1,0 +1,138 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86071264_18530307e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.5,
+    0.75,
+    0.65,
+    0.783
+   ],
+   "distant": false,
+   "heading": "COMMERCIAL",
+   "market_place": "Nashville",
+   "date_text": "March 7",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Tobacco",
+     "grade_text": "sales at Johnson & Horne's, 19 hhds.",
+     "price_text": "3 80 to 5 65",
+     "per_text": "hhd",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tobacco",
+     "grade_text": "sales at A. Hamilton's, 10 hhds.",
+     "price_text": "4a5 15",
+     "per_text": "hhd",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Nashville",
+    "state": "TN",
+    "lat": 36.1663493,
+    "lon": -86.7790541,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.5,
+    0.782,
+    0.65,
+    0.819
+   ],
+   "distant": true,
+   "heading": "NEW YORK, March 4",
+   "market_place": "New York",
+   "date_text": "March 4",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 758.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.5,
+    0.82,
+    0.65,
+    0.849
+   ],
+   "distant": true,
+   "heading": "CINCINNATI, March 4",
+   "market_place": "Cincinnati",
+   "date_text": "March 4",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 237.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.5,
+    0.868,
+    0.65,
+    0.884
+   ],
+   "distant": true,
+   "heading": "CINCINNATI, March 5",
+   "market_place": "Cincinnati",
+   "date_text": "March 5",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 237.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Nashville cotton note has no prices. Louisville items (March 4 and 5) have no prices, so they are skipped. Tobacco sale prices are per hhd as implied but not printed."
+}

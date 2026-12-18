@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84020750_18451227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4477,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6097,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6269,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6394,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18451227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.784,
+    0.384,
+    0.955,
+    0.666
+   ],
+   "ocr_hint": "Hides, green, lb 3 to 4 do English. 4 In 41\ndo drv. a lo 9 Lime, unslackcd, 3 00\nLard, lb. 9 Lead, bar, 6 to Cl\nOats, bush. 45 vlack'l, b. 7 5X).to 1 0 iiO\nOil,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020750_18451227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.784,
+    0.331,
+    0.95,
+    0.473
+   ],
+   "ocr_hint": "Country Produce. Merchandise. . .\nBacon, lb. g Bale rope, . 7 to 8\nBrandy, peach, none Uagxtng, aw, 17 to 20\ndo Apple, do do. Iij.hr, 14 to M\nBeeswax, lb. 25 lo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00414,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
