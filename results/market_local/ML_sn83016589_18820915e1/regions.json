@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn83016589_18820915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10386,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_fencing_ver02:data:sn83016589:00393340666:1882091501:0326"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10348,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_fencing_ver02:data:sn83016589:00393340666:1882091501:0327"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7058,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_fencing_ver02:data:sn83016589:00393340666:1882091501:0328"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9286,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_fencing_ver02:data:sn83016589:00393340666:1882091501:0329"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016589_18820915_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.255,
+    0.047,
+    0.368,
+    0.202
+   ],
+   "ocr_hint": "Eastern markets.\nR. D. Hubbard, Esq, lett last evening\nfor Montana, on a business trip.\nMrs. Miner Porter is visiting her\ndaughter, Mrs. Pfeffer, ot Blue Earth\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83016589_18820915_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.539,
+    0.448,
+    0.65,
+    0.551
+   ],
+   "ocr_hint": "Barley per bushel 40\u2014qO\nHutter per pound' .... 17\u201420\nEggs per dozen 15\nNew Potatoes per bushel 25\nLive Sheep- fat 3@3!4\nBeef, live, per VK) pounds 2.75@.'>!4\nPo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83016589_18820915_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.733,
+    0.846,
+    0.928,
+    0.949
+   ],
+   "ocr_hint": "Meat Markets CONBANTLY ON HAND.\nSAUSAGE AND",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00462,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
