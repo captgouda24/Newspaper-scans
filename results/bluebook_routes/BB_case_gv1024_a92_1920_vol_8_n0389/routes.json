@@ -1,0 +1,369 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_8_n0389",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_8",
+ "title": "Official Automobile Blue Book 1920, vol. 8",
+ "year": 1920,
+ "volume": "8",
+ "region": "CA, NV, UT, AZ",
+ "leaves": [
+  389,
+  390,
+  391,
+  392,
+  393
+ ],
+ "extra_leaves": [
+  394,
+  395,
+  396
+ ],
+ "none_found": false,
+ "notes": "Note (a) to Route 331 header prints no origin/destination names (Madera and Route 357 taken from the directions). Its last entry (26.6) is a bridge beyond Firebaugh (25.7), where the book sends the reader to Route 357; no place is printed at 26.6, so the final place is at 25.7 as printed.",
+ "routes": [
+  {
+   "route": "331",
+   "origin": "Fresno, Cal.",
+   "destination": "Modesto, Cal.",
+   "total_mi": 94.4,
+   "reverse_route": "15",
+   "surface": "Via Madera, Merced and Turlock. Concrete state highway the entire distance. The route follows closely along the RR thru a prosperous agricultural district. Thousands of acres of valuable farm lands are added yearly to the growth of this community thru large irrigation projects, the water being taken from the San Joaquin river and its tributaries.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fresno",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 389,
+     "printed_page": null
+    },
+    {
+     "name": "Herndon",
+     "mi": 10.2,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Madera",
+     "mi": 22.4,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Berenda",
+     "mi": 29.9,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Fairmead",
+     "mi": 33.4,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Chowchilla",
+     "mi": 38.3,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Merced",
+     "mi": 56.1,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Atwater",
+     "mi": 63.7,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Livingston",
+     "mi": 70.7,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Turlock",
+     "mi": 81.0,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Keyes",
+     "mi": 86.4,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Ceres",
+     "mi": 89.8,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Modesto",
+     "mi": 94.4,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "331a",
+   "origin": "Madera",
+   "destination": "Route 357",
+   "total_mi": 26.6,
+   "reverse_route": "18",
+   "surface": "Via Firebaugh. Dirt and sand road all the way. Liable to be bad in places after long dry spell.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Madera",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Firebaugh",
+     "mi": 25.7,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 25.7 mi, header total 26.6 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "332",
+   "origin": "Modesto, Cal.",
+   "destination": "San Francisco, Cal.",
+   "total_mi": 90.4,
+   "reverse_route": "14",
+   "surface": "Via Manteca, Tracy, Dublin, Hayward and Oakland. Concrete to Ripon, oiled macadam, thence to the edge of San Joaquin valley, followed by 23 miles of concrete highway to Dublin, balance macadam and asphalt. Summary: 23 miles concrete; 57 miles oiled macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Modesto",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Salida",
+     "mi": 6.6,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Ripon",
+     "mi": 9.7,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Manteca",
+     "mi": 17.4,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Banta",
+     "mi": 27.3,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Tracy",
+     "mi": 31.1,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Altamont",
+     "mi": 45.3,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Livermore",
+     "mi": 53.4,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 62.7,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Hayward",
+     "mi": 72.4,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": 87.5,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "San Francisco",
+     "mi": 90.4,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "333",
+   "origin": "Modesto, Cal.",
+   "destination": "Angels Camp, Cal.",
+   "total_mi": 66.2,
+   "reverse_route": "334",
+   "surface": "Via Oakdale, Knights Ferry and Jamestown. Concrete and asphalt highway to Oakdale; graded dirt and gravel to Jamestown, dirt and gravel in alternate stretches balance of way, with some rough winding roads over mountains before reaching Angels Camp.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Modesto",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Riverbank",
+     "mi": 12.0,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Oakdale",
+     "mi": 17.7,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Knights Ferry",
+     "mi": 29.8,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 50.7,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Tuttletown",
+     "mi": 56.1,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Angels Camp",
+     "mi": 66.2,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "334",
+   "origin": "Angels Camp, Cal.",
+   "destination": "Modesto, Cal.",
+   "total_mi": 66.2,
+   "reverse_route": "333",
+   "surface": "Via Jamestown, Knights Ferry and Oakdale. Dirt and gravel, with some rough stretches, to Oakdale; balance concrete and asphalt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Angels Camp",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Tuttletown",
+     "mi": 10.1,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 15.5,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Knights Ferry",
+     "mi": 36.4,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Oakdale",
+     "mi": 48.5,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Riverbank",
+     "mi": 54.2,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Modesto",
+     "mi": 66.2,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

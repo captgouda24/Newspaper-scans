@@ -1,0 +1,481 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1921_vol_1_n0385",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1921_vol_1",
+ "title": "Official Automobile Blue Book 1921, vol. 1",
+ "year": 1921,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  385,
+  386,
+  387,
+  388,
+  389,
+  390
+ ],
+ "extra_leaves": [
+  391,
+  392,
+  393
+ ],
+ "none_found": false,
+ "notes": "Route 441a (Note a) ends at mileage 14.6 with 'Reset odometer at 10.1, and follow Route 421 to Lake George'; the destination is a mileage point, not a place, so the last place is St. Huberts. Route 442 ends at Paul Smiths 34.5 with 'follow Route 431 from mileage 62.5 balance of way (36.0 miles) to Malone'; Malone is placed at 34.5+36.0=70.5, matching the header total.",
+ "routes": [
+  {
+   "route": "441",
+   "origin": "Plattsburg",
+   "destination": "Elizabethtown, N. Y.",
+   "total_mi": 54.9,
+   "reverse_route": "",
+   "surface": "Via Ausable Chasm, Keeseville, Upper Jay and Keene. All state macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plattsburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Ausable Chasm",
+     "mi": 13.3,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 15.2,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 21.5,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Ausable Forks",
+     "mi": 26.8,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Jay",
+     "mi": 32.8,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Jay",
+     "mi": 36.5,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 42.6,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 54.9,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "441a",
+   "origin": "Keene",
+   "destination": "mileage 10.1, Route 243",
+   "total_mi": 14.6,
+   "reverse_route": "",
+   "surface": "Via Keene Valley. This is a narrow, dirt, mountain road from Keene Valley and extreme caution should be used.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Keene",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Keene Valley",
+     "mi": 5.2,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "St. Huberts",
+     "mi": 8.4,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 8.4 mi, header total 14.6 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "442",
+   "origin": "Ausable Forks",
+   "destination": "Malone, N. Y.",
+   "total_mi": 70.5,
+   "reverse_route": "",
+   "surface": "Via Franklin Falls, Bloomingdale and Paul Smiths. First 53 miles macadam; 9 miles gravel; 7 miles narrow, stony, sandy road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ausable Forks",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Black Brook",
+     "mi": 4.3,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin Falls",
+     "mi": 18.0,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 25.0,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 33.5,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Paul Smiths",
+     "mi": 34.5,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Malone",
+     "mi": 70.5,
+     "page": 3,
+     "printed_mi": 36.0,
+     "note": "reset",
+     "leaf": 387,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "444",
+   "origin": "Plattsburg",
+   "destination": "Saranac Lake, N. Y.",
+   "total_mi": 53.6,
+   "reverse_route": "",
+   "surface": "Via Saranac, Clayburg and Bloomingdale. First 28 miles macadam, then 7 miles dirt; last 18 miles macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plattsburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "West Plattsburg",
+     "mi": 6.2,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Cadyville",
+     "mi": 9.2,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Saranac",
+     "mi": 16.8,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Moffitsville",
+     "mi": 17.7,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Redford",
+     "mi": 20.6,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Clayburg",
+     "mi": 23.0,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Riverview",
+     "mi": 26.3,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Goldsmith",
+     "mi": 31.4,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Vermontville",
+     "mi": 43.7,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 46.9,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Saranac Lake",
+     "mi": 53.6,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "446",
+   "origin": "Plattsburg",
+   "destination": "Malone, N. Y.",
+   "total_mi": 60.7,
+   "reverse_route": "",
+   "surface": "Via West Chazy, Mooers and Chateaugay. All macadam. Thru a hilly, sparsely settled farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plattsburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "East Beekmantown",
+     "mi": 4.6,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Beekmantown",
+     "mi": 6.5,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "West Chazy",
+     "mi": 10.3,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Sciota",
+     "mi": 16.1,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Mooers",
+     "mi": 21.0,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Mooers Forks",
+     "mi": 24.0,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Ellenburg Depot",
+     "mi": 33.0,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Ellenburg Center",
+     "mi": 35.7,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Chateaugay",
+     "mi": 48.4,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Burke",
+     "mi": 53.4,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Malone",
+     "mi": 60.7,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "447",
+   "origin": "Plattsburg, N. Y.",
+   "destination": "Montreal, P. Q.",
+   "total_mi": 71.9,
+   "reverse_route": "",
+   "surface": "Via Beekmantown, West Chazy, Rouses Point, Lacolle, Napiervale, Laprairie. All macadam. Thru rolling farming country, crossing St. Lawrence river via Victoria bridge.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plattsburg",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "East Beekmantown",
+     "mi": 4.7,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Beekmantown",
+     "mi": 6.6,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "West Chazy",
+     "mi": 10.3,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Chazy",
+     "mi": 16.6,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Coopersville",
+     "mi": 21.5,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Rouses Point",
+     "mi": 26.5,
+     "page": 5,
+     "leaf": 389,
+     "printed_page": null
+    },
+    {
+     "name": "Lacolle",
+     "mi": 34.4,
+     "page": 5,
+     "leaf": 389,
+     "printed_page": null
+    },
+    {
+     "name": "Napierville",
+     "mi": 42.6,
+     "page": 5,
+     "leaf": 389,
+     "printed_page": null
+    },
+    {
+     "name": "St. Phillipi",
+     "mi": 56.7,
+     "page": 6,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Laprairie",
+     "mi": 62.8,
+     "page": 6,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Montreal",
+     "mi": 71.9,
+     "page": 6,
+     "leaf": 390,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
