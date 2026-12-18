@@ -1,0 +1,411 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_8_n0567",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_8",
+ "title": "Official Automobile Blue Book 1920, vol. 8",
+ "year": 1920,
+ "volume": "8",
+ "region": "CA, NV, UT, AZ",
+ "leaves": [
+  567,
+  568,
+  569,
+  570,
+  571
+ ],
+ "extra_leaves": [
+  572,
+  573,
+  574
+ ],
+ "none_found": false,
+ "notes": "Left-column leading digits cut off on page 6; those totals rebuilt. Note (a) 541a header prints no destination; its last entry is 'End of road' at 10.4, not a place, so the last listed place is Pacific Beach at 9.4. Note (c) rebased from 72.3.",
+ "routes": [
+  {
+   "route": "541",
+   "origin": "San Diego, Cal.",
+   "destination": "Los Angeles, Cal.",
+   "total_mi": 134.5,
+   "reverse_route": "483",
+   "surface": "Via Oceanside, San Juan Capistrano, Santa Ana and Anaheim. Dirt to La Jolla; concrete to Whittier; balance macadam. Summarized: 16 miles good graded dirt; 105 miles concrete; 13 miles macadam. This is the coast route to Los Angeles, one of the most scenic highways of California.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Diego",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "La Jolla",
+     "mi": 15.1,
+     "page": 1,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Delmar",
+     "mi": 25.9,
+     "page": 1,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Cardiff",
+     "mi": 30.3,
+     "page": 1,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Encinitas",
+     "mi": 32.3,
+     "page": 1,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Oceanside",
+     "mi": 44.4,
+     "page": 1,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "San Juan Capistrano",
+     "mi": 74.9,
+     "page": 2,
+     "leaf": 568,
+     "printed_page": null
+    },
+    {
+     "name": "Irvine",
+     "mi": 89.3,
+     "page": 2,
+     "leaf": 568,
+     "printed_page": null
+    },
+    {
+     "name": "Tustin",
+     "mi": 95.4,
+     "page": 3,
+     "leaf": 569,
+     "printed_page": null
+    },
+    {
+     "name": "Santa Ana",
+     "mi": 98.5,
+     "page": 3,
+     "leaf": 569,
+     "printed_page": null
+    },
+    {
+     "name": "Anaheim",
+     "mi": 106.1,
+     "page": 3,
+     "leaf": 569,
+     "printed_page": null
+    },
+    {
+     "name": "Fullerton",
+     "mi": 108.8,
+     "page": 3,
+     "leaf": 569,
+     "printed_page": null
+    },
+    {
+     "name": "Whittier",
+     "mi": 121.3,
+     "page": 3,
+     "leaf": 569,
+     "printed_page": null
+    },
+    {
+     "name": "Montebello",
+     "mi": 125.3,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "Los Angeles",
+     "mi": 134.5,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "541a",
+   "origin": "San Diego, Cal.",
+   "destination": "End of road (Route 541)",
+   "total_mi": 10.4,
+   "reverse_route": "483",
+   "surface": "Via Rose canyon. 2½ miles of pavement, balance graded dirt.",
+   "complete": false,
+   "places": [
+    {
+     "name": "San Diego",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "Oldtown",
+     "mi": 3.9,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "Pacific Beach",
+     "mi": 9.4,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 9.4 mi, header total 10.4 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "541b",
+   "origin": "Oceanside, Cal.",
+   "destination": "Bonsall, Cal.",
+   "total_mi": 12.9,
+   "reverse_route": "470",
+   "surface": "A connection between the coast and inland routes.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oceanside",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "San Luis Rey",
+     "mi": 4.4,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "Bonsall",
+     "mi": 12.9,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "541c",
+   "origin": "Serra Sta., Cal.",
+   "destination": "Irvine, Cal.",
+   "total_mi": 19.9,
+   "reverse_route": "483",
+   "surface": "Via Laguna Beach. Dirt and gravel road along the shore to Laguna Beach, thence fine concrete paving to state highway at Irvine. This is an option to the regular route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Serra Sta.",
+     "mi": 0.0,
+     "page": 4,
+     "note": "start point",
+     "printed_mi": 72.3,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "Arch Beach",
+     "mi": 7.8,
+     "page": 4,
+     "note": "rebased",
+     "printed_mi": 80.1,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "Laguna Beach",
+     "mi": 9.8,
+     "page": 4,
+     "note": "rebased",
+     "printed_mi": 82.1,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "Irvine",
+     "mi": 19.9,
+     "page": 4,
+     "note": "rebased",
+     "printed_mi": 92.2,
+     "leaf": 570,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "541d",
+   "origin": "Fullerton, Cal.",
+   "destination": "Pomona, Cal.",
+   "total_mi": 19.4,
+   "reverse_route": "548",
+   "surface": "Via Brae. Concrete paving and oiled dirt. Los Angeles to San Diego. A good connection between the coast and valley roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fullerton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "Brae",
+     "mi": 3.9,
+     "page": 4,
+     "leaf": 570,
+     "printed_page": null
+    },
+    {
+     "name": "Spadra",
+     "mi": 15.7,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    },
+    {
+     "name": "Pomona",
+     "mi": 19.4,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "543",
+   "origin": "San Juan Capistrano, Cal.",
+   "destination": "Anaheim, Cal.",
+   "total_mi": 41.5,
+   "reverse_route": "487",
+   "surface": "Via Santiago canyon and Orange. Concrete, gravel and dirt. Some heavy grades thru the canyon, but not difficult. A very scenic trip. This is an option to Route 541.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Juan Capistrano",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    },
+    {
+     "name": "El Modeno",
+     "mi": 33.2,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    },
+    {
+     "name": "Orange",
+     "mi": 35.8,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    },
+    {
+     "name": "Anaheim",
+     "mi": 41.5,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "545",
+   "origin": "Anaheim, Cal.",
+   "destination": "Los Angeles, Cal.",
+   "total_mi": 30.3,
+   "reverse_route": "486",
+   "surface": "Via Buena Park, Norwalk and Downey. Splendid macadam and concrete pavement all the way. This is an option to Route 541.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Anaheim",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    },
+    {
+     "name": "Buena Park",
+     "mi": 6.5,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    },
+    {
+     "name": "La Mirada",
+     "mi": 9.3,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    },
+    {
+     "name": "Norwalk",
+     "mi": 12.4,
+     "page": 5,
+     "leaf": 571,
+     "printed_page": null
+    },
+    {
+     "name": "Downey",
+     "mi": 17.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 572,
+     "printed_page": null
+    },
+    {
+     "name": "Bell",
+     "mi": 23.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 572,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington Park",
+     "mi": 24.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 572,
+     "printed_page": null
+    },
+    {
+     "name": "Vernon",
+     "mi": 27.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 572,
+     "printed_page": null
+    },
+    {
+     "name": "Los Angeles",
+     "mi": 30.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 572,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

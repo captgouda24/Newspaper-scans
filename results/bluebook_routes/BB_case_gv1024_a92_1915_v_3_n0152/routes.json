@@ -1,0 +1,360 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1915_v_3_n0152",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1915_v_3",
+ "title": "Official Automobile Blue Book 1915, vol. 3",
+ "year": 1915,
+ "volume": "3",
+ "region": "NJ, PA and the South",
+ "leaves": [
+  152,
+  153,
+  154,
+  155,
+  156,
+  157
+ ],
+ "extra_leaves": [
+  158,
+  159,
+  160
+ ],
+ "none_found": false,
+ "notes": "Routes 127 and 129 are complete: their final entries are ferry landings, not named places. Route 127 ends at 'Jersey City—Desbrosses St. Ferry' 49.4, after Jersey City 47.2. Route 129 ends at 'Staten Island—Manhattan Ferry' 46.7, after St. George 46.3. The book prints no restart at 0.0 on either route.",
+ "routes": [
+  {
+   "route": "127",
+   "origin": "Somerville, N. J.",
+   "destination": "New York City",
+   "total_mi": 49.4,
+   "reverse_route": "34",
+   "surface": "Via Bernardsville, Morristown and Newark. Mostly fine macadam. Descriptive outline in Route 34.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Somerville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 152,
+     "printed_page": null
+    },
+    {
+     "name": "Pluckemin",
+     "mi": 6.1,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Bedminster",
+     "mi": 8.5,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Bernardsville",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 20.9,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 28.0,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Livingston",
+     "mi": 30.9,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Orange",
+     "mi": null,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "East Orange",
+     "mi": null,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 40.3,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Harrison",
+     "mi": null,
+     "page": 2,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 47.2,
+     "page": 3,
+     "leaf": 154,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 47.2 mi, header total 49.4 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "129",
+   "origin": "Chester, N. J.",
+   "destination": "New York City",
+   "total_mi": 46.7,
+   "reverse_route": "36",
+   "surface": "Via Bernardsville, Elizabeth and Staten Island. Descriptive outline in Route 36. All macadam. A roundabout but very interesting trip.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Chester",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 154,
+     "printed_page": null
+    },
+    {
+     "name": "Peapack",
+     "mi": 6.0,
+     "page": 3,
+     "leaf": 154,
+     "printed_page": null
+    },
+    {
+     "name": "Bernardsville",
+     "mi": 12.7,
+     "page": 3,
+     "leaf": 154,
+     "printed_page": null
+    },
+    {
+     "name": "Basking Ridge",
+     "mi": 14.4,
+     "page": 3,
+     "leaf": 154,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 19.0,
+     "page": 4,
+     "leaf": 155,
+     "printed_page": null
+    },
+    {
+     "name": "New Providence",
+     "mi": 24.4,
+     "page": 4,
+     "leaf": 155,
+     "printed_page": null
+    },
+    {
+     "name": "Summit",
+     "mi": 27.1,
+     "page": 4,
+     "leaf": 155,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 29.5,
+     "page": 4,
+     "leaf": 155,
+     "printed_page": null
+    },
+    {
+     "name": "Union",
+     "mi": 31.9,
+     "page": 4,
+     "leaf": 155,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabeth",
+     "mi": 35.3,
+     "page": 4,
+     "leaf": 155,
+     "printed_page": null
+    },
+    {
+     "name": "Graniteville, N. Y.",
+     "mi": 41.3,
+     "page": 4,
+     "leaf": 155,
+     "printed_page": null
+    },
+    {
+     "name": "Port Richmond",
+     "mi": 42.8,
+     "page": 4,
+     "leaf": 155,
+     "printed_page": null
+    },
+    {
+     "name": "St. George",
+     "mi": 46.3,
+     "page": 4,
+     "leaf": 155,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 46.3 mi, header total 46.7 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "143",
+   "origin": "New Brunswick",
+   "destination": "Lakewood, N. J.",
+   "total_mi": 38.9,
+   "reverse_route": "226",
+   "surface": "Via Dayton, Jamesburg and Freehold. Fine state road most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Brunswick",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 156,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 10.3,
+     "page": 5,
+     "leaf": 156,
+     "printed_page": null
+    },
+    {
+     "name": "Jamesburg",
+     "mi": 15.0,
+     "page": 5,
+     "leaf": 156,
+     "printed_page": null
+    },
+    {
+     "name": "Englishtown",
+     "mi": 20.7,
+     "page": 5,
+     "leaf": 156,
+     "printed_page": null
+    },
+    {
+     "name": "Freehold",
+     "mi": 26.0,
+     "page": 5,
+     "leaf": 156,
+     "printed_page": null
+    },
+    {
+     "name": "Adelphia",
+     "mi": 29.5,
+     "page": 5,
+     "leaf": 156,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 38.9,
+     "page": 5,
+     "leaf": 156,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "147",
+   "origin": "Somerville",
+   "destination": "Long Branch, N. J.",
+   "total_mi": 49.7,
+   "reverse_route": "206",
+   "surface": "Via New Brunswick and Holmdel. Improved roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Somerville",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 157,
+     "printed_page": null
+    },
+    {
+     "name": "Bound Brook",
+     "mi": 4.8,
+     "page": 6,
+     "leaf": 157,
+     "printed_page": null
+    },
+    {
+     "name": "New Brunswick",
+     "mi": 12.8,
+     "page": 6,
+     "leaf": 157,
+     "printed_page": null
+    },
+    {
+     "name": "Old Bridge",
+     "mi": 20.7,
+     "page": 6,
+     "leaf": 157,
+     "printed_page": null
+    },
+    {
+     "name": "Matawan",
+     "mi": 27.8,
+     "page": 6,
+     "leaf": 157,
+     "printed_page": null
+    },
+    {
+     "name": "Holmdel",
+     "mi": 36.4,
+     "page": 6,
+     "leaf": 157,
+     "printed_page": null
+    },
+    {
+     "name": "Tinton Falls",
+     "mi": 42.6,
+     "page": 6,
+     "leaf": 157,
+     "printed_page": null
+    },
+    {
+     "name": "Eatontown",
+     "mi": 45.1,
+     "page": 6,
+     "leaf": 157,
+     "printed_page": null
+    },
+    {
+     "name": "Long Branch",
+     "mi": 49.7,
+     "page": 6,
+     "leaf": 157,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

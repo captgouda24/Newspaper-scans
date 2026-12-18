@@ -1,0 +1,441 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_8_n0258",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_8",
+ "title": "Official Automobile Blue Book 1920, vol. 8",
+ "year": 1920,
+ "volume": "8",
+ "region": "CA, NV, UT, AZ",
+ "leaves": [
+  258,
+  259,
+  260,
+  261,
+  262,
+  263
+ ],
+ "extra_leaves": [
+  264,
+  265,
+  266
+ ],
+ "none_found": false,
+ "notes": "Page 7 left-edge mileage digits partly cut off; rebuilt for Route 193. Route 190a ends at a mileage point (4.8), not a named place. Route 194 and 195 headers are only on extra pages, so omitted.",
+ "routes": [
+  {
+   "route": "189",
+   "origin": "Susanville, Cal.",
+   "destination": "Sierraville, Cal.",
+   "total_mi": 96.6,
+   "reverse_route": "277",
+   "surface": "Via Lassen, Buntingville, Doyle and Loyalton. Good dirt and natural prairie road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Susanville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Johnstonville",
+     "mi": 4.9,
+     "page": 1,
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Lassen",
+     "mi": 12.6,
+     "page": 1,
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Buntingville",
+     "mi": 14.8,
+     "page": 1,
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 24.7,
+     "page": 1,
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Doyle",
+     "mi": 42.8,
+     "page": 1,
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Constantia",
+     "mi": 50.5,
+     "page": 2,
+     "leaf": 259,
+     "printed_page": null
+    },
+    {
+     "name": "Chilcoot",
+     "mi": 70.3,
+     "page": 2,
+     "leaf": 259,
+     "printed_page": null
+    },
+    {
+     "name": "Loyalton",
+     "mi": 83.1,
+     "page": 2,
+     "leaf": 259,
+     "printed_page": null
+    },
+    {
+     "name": "Sierraville",
+     "mi": 96.6,
+     "page": 2,
+     "leaf": 259,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "190",
+   "origin": "Susanville, Cal.",
+   "destination": "Truckee, Cal.",
+   "total_mi": 143.4,
+   "reverse_route": "278",
+   "surface": "Via Greenville, Quincy, Mohawk, Sattley and Sierraville. Dirt and gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Susanville",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 259,
+     "printed_page": null
+    },
+    {
+     "name": "Odette",
+     "mi": 5.5,
+     "page": 2,
+     "leaf": 259,
+     "printed_page": null
+    },
+    {
+     "name": "Greenville",
+     "mi": 45.7,
+     "page": 3,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Crescent Mills",
+     "mi": 50.7,
+     "page": 3,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Indian Falls",
+     "mi": 55.2,
+     "page": 3,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Keddie",
+     "mi": 60.7,
+     "page": 3,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 68.7,
+     "page": 3,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Garden",
+     "mi": 79.7,
+     "page": 3,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Mohawk",
+     "mi": 93.8,
+     "page": 3,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Sattley",
+     "mi": 113.3,
+     "page": 4,
+     "leaf": 261,
+     "printed_page": null
+    },
+    {
+     "name": "Sierraville",
+     "mi": 117.3,
+     "page": 4,
+     "leaf": 261,
+     "printed_page": null
+    },
+    {
+     "name": "Hobart Mills",
+     "mi": 136.3,
+     "page": 4,
+     "leaf": 261,
+     "printed_page": null
+    },
+    {
+     "name": "Truckee",
+     "mi": 143.4,
+     "page": 4,
+     "leaf": 261,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "190a",
+   "origin": "Sierraville, Cal.",
+   "destination": "Mileage",
+   "total_mi": 4.8,
+   "reverse_route": "278",
+   "surface": "Via Campbell Hot Springs. The following note gives an option on Route 190 from Sierraville.",
+   "complete": false,
+   "note": "Book prints this route as ending at a mileage point (3-corners at 4.8, where Route 190 comes in at mileage 121.4), not at a named place; last named place is Campbell Hot Springs at 1.8.",
+   "places": [
+    {
+     "name": "Sierraville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 261,
+     "printed_page": null
+    },
+    {
+     "name": "Campbell Hot Springs",
+     "mi": 1.8,
+     "page": 4,
+     "leaf": 261,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 1.8 mi, header total 4.8 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "191",
+   "origin": "Quincy, Cal.",
+   "destination": "Reno, Nev.",
+   "total_mi": 88.5,
+   "reverse_route": "279",
+   "surface": "Via Mohawk, Beckwith and Vinton. Fair to good gravelly dirt road with some sandy stretches between Beckwith and Vinton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Quincy",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 261,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Garden",
+     "mi": 11.0,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Mohawk",
+     "mi": 25.1,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Clio",
+     "mi": 29.7,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Portola",
+     "mi": 39.1,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Beckwith",
+     "mi": 44.6,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Vinton",
+     "mi": 56.1,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Chilcoot",
+     "mi": 58.4,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Reno, Nev.",
+     "mi": 88.5,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "192",
+   "origin": "Quincy",
+   "destination": "Marysville, Cal.",
+   "total_mi": 91.7,
+   "reverse_route": "154",
+   "surface": "Via Oroville. Winding mountain road on fairly good surface, with some heavy grades to Oroville; balance good graded gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Quincy",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Spanish Ranch",
+     "mi": 6.7,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Meadow Valley",
+     "mi": 8.7,
+     "page": 5,
+     "leaf": 262,
+     "printed_page": null
+    },
+    {
+     "name": "Buck's Ranch",
+     "mi": 16.4,
+     "page": 6,
+     "leaf": 263,
+     "printed_page": null
+    },
+    {
+     "name": "Merrimac",
+     "mi": 32.3,
+     "page": 6,
+     "leaf": 263,
+     "printed_page": null
+    },
+    {
+     "name": "Junction House",
+     "mi": 34.6,
+     "page": 6,
+     "leaf": 263,
+     "printed_page": null
+    },
+    {
+     "name": "Mountain House",
+     "mi": 38.1,
+     "page": 6,
+     "leaf": 263,
+     "printed_page": null
+    },
+    {
+     "name": "Berry Creek",
+     "mi": 46.3,
+     "page": 6,
+     "leaf": 263,
+     "printed_page": null
+    },
+    {
+     "name": "Oroville",
+     "mi": 63.8,
+     "page": 6,
+     "leaf": 263,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 91.7,
+     "page": 6,
+     "leaf": 263,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "193",
+   "origin": "Beckwith, Cal.",
+   "destination": "Reno, Nev.",
+   "total_mi": 53.5,
+   "reverse_route": "273",
+   "surface": "Via Loyalton and Verdi. Good dirt to Loyalton, excepting during wet weather, when roads across Sierra valley will be found difficult to negotiate; fairly good mountain road to Verdi; balance good gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Beckwith",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 263,
+     "printed_page": null
+    },
+    {
+     "name": "Loyalton",
+     "mi": 16.9,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 264,
+     "printed_page": null
+    },
+    {
+     "name": "Verdi",
+     "mi": 42.7,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 264,
+     "printed_page": null
+    },
+    {
+     "name": "Lawton Hot Springs",
+     "mi": 47.6,
+     "page": 7,
+     "leaf": 264,
+     "printed_page": null
+    },
+    {
+     "name": "Reno",
+     "mi": 53.5,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 264,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
