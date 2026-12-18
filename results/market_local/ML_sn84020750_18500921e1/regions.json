@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84020750_18500921e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5471,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6397,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6704,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5231,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020750_18500921_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.798,
+    0.501,
+    0.966,
+    0.804
+   ],
+   "ocr_hint": "Corrected weekly for the Jorth Carolinian,\nBacon, lb 9 to 10 Bale rope.pd 0 to J\nCotton, lb 12 to 12? Cheese, pd 10 to 12 Corrected weekly for the Jorth Carolin",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
