@@ -1,0 +1,129 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn88054098_19051101e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.48,
+    0.13,
+    0.67,
+    0.225
+   ],
+   "distant": false,
+   "heading": "NEWS OF MARKETS. Spots.",
+   "market_place": "Athens, Ga.",
+   "date_text": "October 31.",
+   "source_text": null,
+   "note": "cotton spot",
+   "rows": [
+    {
+     "section": "Spots",
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "10 5-16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Athens",
+    "state": "GA",
+    "lat": 33.960948,
+    "lon": -83.3779358,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.48,
+    0.215,
+    0.67,
+    0.29
+   ],
+   "distant": true,
+   "heading": "Spots. New York Futures.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": "New York spot cotton 10.75 and cotton futures",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 694.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.48,
+    0.29,
+    0.67,
+    0.425
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Produce.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "futures: wheat, corn, oats, lard, pork, ribs",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 592.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.48,
+    0.425,
+    0.67,
+    0.8
+   ],
+   "distant": true,
+   "heading": "COTTON LETTER.",
+   "market_place": "New Orleans",
+   "date_text": null,
+   "source_text": "Gilbert & Clay",
+   "note": "commentary, no prices",
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 480.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Athens spot line is cotton (commodity not printed, inferred from context of the cotton spots/futures table)."
+}
