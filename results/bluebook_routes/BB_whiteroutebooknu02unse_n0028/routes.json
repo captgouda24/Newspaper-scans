@@ -1,0 +1,317 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_whiteroutebooknu02unse_n0028",
+ "type": "bluebook_routes",
+ "archive_id": "whiteroutebooknu02unse",
+ "title": "White Route Book (The White Company) 1907, vol. Number Two",
+ "year": 1907,
+ "volume": "Number Two",
+ "region": "New York to Norfolk, Va. (Jamestown Exposition) via Philadelphia, Gettysburg, Harrisburg, Hagerstown, Winchester (NY, NJ",
+ "leaves": [
+  28,
+  29,
+  30,
+  31,
+  32,
+  33
+ ],
+ "extra_leaves": [
+  34,
+  35,
+  36
+ ],
+ "none_found": false,
+ "notes": "Page 6 is blank; page 7 is a map. Route 7A: mileage continues from Route 7 (no restart); Harrisburg is entered at 103.5 and the last printed entry is 104. (The square, Commonwealth Hotel), matching the 104-mile header. Route 8: Philadelphia is entered at 144.8 (Broad St.); the last printed entries are hotels/garage at 147.5, 148., 149.1 and 149.2 (Hotel Walton), matching the 149-mile header. No restart at 0.0 in either route.",
+ "routes": [
+  {
+   "route": "7A",
+   "origin": "Philadelphia",
+   "destination": "Harrisburg",
+   "total_mi": 104.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 66.6,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "McGovernville",
+     "mi": 70.4,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Bamford",
+     "mi": 72.4,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Landisville",
+     "mi": 73.7,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Salunga",
+     "mi": 74.7,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Mount Joy",
+     "mi": 79.0,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Rheems",
+     "mi": 82.8,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 85.7,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 93.8,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Highspire",
+     "mi": 97.2,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Steelton",
+     "mi": 100.2,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 103.5,
+     "page": 3,
+     "leaf": 30,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 103.5 mi, header total 104.0 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "8",
+   "origin": "Gettysburg",
+   "destination": "Philadelphia",
+   "total_mi": 149.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Gettysburg",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Heidlersburg",
+     "mi": 9.5,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "York Springs",
+     "mi": 13.9,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Dillsburg",
+     "mi": 22.2,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 36.6,
+     "page": 4,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Hummelstown",
+     "mi": 45.7,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Palmyra",
+     "mi": 52.0,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Annville",
+     "mi": 56.9,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Sunnyside",
+     "mi": 60.6,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 61.9,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Myerstown",
+     "mi": 69.6,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Stouchsburg",
+     "mi": 74.2,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Womesldorf",
+     "mi": 76.7,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Robesonia",
+     "mi": 79.5,
+     "page": 5,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Wernersville",
+     "mi": 82.3,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Sinking Springs",
+     "mi": 86.0,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Reading",
+     "mi": 90.7,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Douglassville",
+     "mi": 104.0,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Pottstown",
+     "mi": 108.5,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Limerick",
+     "mi": 115.6,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Trappe",
+     "mi": 118.9,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Collegeville",
+     "mi": 120.6,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Norristown",
+     "mi": 128.3,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Chestnut Hill",
+     "mi": 136.6,
+     "page": 8,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 144.8,
+     "page": 9,
+     "leaf": 36,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 144.8 mi, header total 149.0 mi (salvaged: set incomplete)"
+  }
+ ]
+}
