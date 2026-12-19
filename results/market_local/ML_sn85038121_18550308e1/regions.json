@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038121_18550308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6500,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6419,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6957,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6503,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18550308_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.023,
+    0.392,
+    0.183,
+    0.572
+   ],
+   "ocr_hint": "GALLIPOLIS MARKET,\nWednesday, Mar. 7, 1855.\nFlour, $8 50O9 00;Corn Meal, 65\nWheat, 1 500 OUjBaeon, 810\nCorn, 60 .Coffee, sack, 10(312\nOats, 40 5. O. Sugar, 5 to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18550308_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.436,
+    0.687,
+    0.616
+   ],
+   "ocr_hint": "C7The most liberal prices paid for\nWool at the Factory.\nGallipolis, April 24, 1851.\nB A H. K. I J. G.\nEXCHANGE BUSINESS.\nIUlE subscriber continues to receive\nde",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00652,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
