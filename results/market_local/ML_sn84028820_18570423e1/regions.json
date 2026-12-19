@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84028820_18570423e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7376,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7485,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5208,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8305,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028820_18570423_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.163,
+    0.095,
+    0.313,
+    0.296
+   ],
+   "ocr_hint": "Millersburg Market.\nMILLERSBURG, April 23, 1857.\nFlora--.. 5.50ra6.0u Crorerseed..\nBuckwheat flour $ i50 Flaxseed $1.50\nKvefloor if ewt. l,7i TimoUiyseed yr-\"\nW",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028820_18570423_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.172,
+    0.719,
+    0.316,
+    0.885
+   ],
+   "ocr_hint": "Country Produce\nTaken in exehanee fur work or goods. Mend\ninir done promptly at reasonable rates. AIL\ntherefore, who want bargains, will eoroe right\nalong. UAiA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00648,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
