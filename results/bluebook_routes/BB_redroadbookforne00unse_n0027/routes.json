@@ -1,0 +1,1774 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_redroadbookforne00unse_n0027",
+ "type": "bluebook_routes",
+ "archive_id": "redroadbookforne00unse",
+ "title": "Red Road Book (The Bullard Company) 1917",
+ "year": 1917,
+ "volume": "",
+ "region": "New England, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, West Virginia",
+ "leaves": [
+  27,
+  28,
+  29,
+  30,
+  31,
+  32
+ ],
+ "extra_leaves": [
+  33,
+  34,
+  35
+ ],
+ "none_found": false,
+ "notes": "The book prints different header totals and destination mileages for routes 27 (49 and 49.9), 227 (48 and 48.5), 28 (52 and 51.8), 228 (52 and 51.7), 29 (80 and 79.9), 229 (82 and 81.7), 31 (47 and 46.3), 231 (47 and 46.7), 32 (24 and 24.4), 232 (24 and 24.4), 33 (118 and 117.8), and 233 (118 and 117). Route 29’s heading begins at Boston, while its printed running directions begin at Plymouth. Route 233’s heading begins at Fabyans, while its running directions begin at Bretton Woods.",
+ "routes": [
+  {
+   "route": "27",
+   "origin": "Boston",
+   "destination": "Providence",
+   "total_mi": 49,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Dedham",
+     "mi": 9.9,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 14,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Walpole",
+     "mi": 18.1,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "S. Walpole",
+     "mi": 21.4,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Foxboro",
+     "mi": 24.4,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 27.6,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Norton",
+     "mi": 32.4,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Attleboro",
+     "mi": 37.8,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Pawtucket",
+     "mi": 45.8,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 49.9,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 49.9 mi, header total 49 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "227",
+   "origin": "Providence",
+   "destination": "Boston",
+   "total_mi": 48,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Providence",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Pawtucket",
+     "mi": 4.3,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Attleboro",
+     "mi": 12.2,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Norton",
+     "mi": 17.9,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 23.2,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Foxboro",
+     "mi": 26.3,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "S. Walpole",
+     "mi": 26.3,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Walpole",
+     "mi": 29.6,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 33.7,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Dedham",
+     "mi": 37.8,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "West Roxbury",
+     "mi": 41.8,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Roxbury",
+     "mi": 42.5,
+     "page": 1,
+     "leaf": 27,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 48.5,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 48.5 mi, header total 48 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "28",
+   "origin": "Boston",
+   "destination": "Plymouth",
+   "total_mi": 52,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Mattapan",
+     "mi": 7.8,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "East Milton",
+     "mi": 11.6,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 14.9,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Hingham",
+     "mi": 20.9,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Cohasset",
+     "mi": null,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Greenbush",
+     "mi": 31.8,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Marshfield",
+     "mi": 38.9,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 47.1,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 51.8,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 51.8 mi, header total 52 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "228",
+   "origin": "Plymouth",
+   "destination": "Boston",
+   "total_mi": 52,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Plymouth",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 3.3,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "South Duxbury",
+     "mi": 7.1,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Duxbury",
+     "mi": 8.7,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Marshfield",
+     "mi": 14.2,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Seaview",
+     "mi": 17.1,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Greenbush",
+     "mi": 20.9,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Scituate",
+     "mi": 22.5,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Bound Brook",
+     "mi": 24.9,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Cohasset",
+     "mi": 26.6,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Hingham",
+     "mi": 31.6,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 37.8,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "East Milton",
+     "mi": 40.1,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Mattapan",
+     "mi": 43.9,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 51.7,
+     "page": 2,
+     "leaf": 28,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 51.7 mi, header total 52 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "29",
+   "origin": "Boston",
+   "destination": "Provincetown",
+   "total_mi": 80,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Manomet",
+     "mi": null,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "South Plymouth",
+     "mi": 7.8,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Sagamore Beach",
+     "mi": null,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Sagamore",
+     "mi": 20.4,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Sandwich",
+     "mi": 22.9,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "East Sandwich",
+     "mi": 25.7,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "West Barnstable",
+     "mi": 30.4,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Barnstable",
+     "mi": 34.8,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Cummaquid",
+     "mi": 36.1,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Yarmouthport",
+     "mi": 37.5,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Yarmouth",
+     "mi": 38.8,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Dennis",
+     "mi": 42.0,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "East Dennis P. O.",
+     "mi": 44,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "West Brewster",
+     "mi": 47.2,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Brewster",
+     "mi": 48.4,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "East Brewster",
+     "mi": 50,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Orleans",
+     "mi": 55.6,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Eastham",
+     "mi": 56.9,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "North Eastham",
+     "mi": 59.1,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "S. Wellfleet",
+     "mi": null,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Wellfleet",
+     "mi": 65.8,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Truro",
+     "mi": 70.7,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "North Truro",
+     "mi": 73.9,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Provincetown",
+     "mi": 79.9,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "229",
+   "origin": "Provincetown",
+   "destination": "Falmouth",
+   "total_mi": 82,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Provincetown",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "North Truro",
+     "mi": 6.0,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Truro",
+     "mi": 9.5,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Wellfleet",
+     "mi": 14,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "So. Wellfleet",
+     "mi": null,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "North Eastham",
+     "mi": 22.8,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Eastham",
+     "mi": 24.9,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Orleans",
+     "mi": 27.9,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "South Orleans",
+     "mi": 29.9,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Chathamport",
+     "mi": 34.7,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Chatham",
+     "mi": null,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "West Chatham",
+     "mi": 39.1,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "South Chatham",
+     "mi": 41.2,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "South Harwich",
+     "mi": 42,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Harwichport",
+     "mi": 43.5,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "West Harwich",
+     "mi": 47.5,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "West Dennis",
+     "mi": 48.2,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "South Yarmouth",
+     "mi": 49,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "West Yarmouth",
+     "mi": 51.8,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Hyannis",
+     "mi": 53.7,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 58,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Wianno",
+     "mi": 61.4,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Osterville",
+     "mi": 63.3,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Marstons Mills P. O.",
+     "mi": 65.8,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Cotuit",
+     "mi": 68.5,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Santuit",
+     "mi": 69.9,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Waquoit",
+     "mi": 75.3,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "East Falmouth",
+     "mi": 77.6,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Teaticket",
+     "mi": 80,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    },
+    {
+     "name": "Falmouth",
+     "mi": 81.7,
+     "page": 3,
+     "leaf": 29,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 81.7 mi, header total 82 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "30",
+   "origin": "Falmouth",
+   "destination": "Newport",
+   "total_mi": 71,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Falmouth",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "West Falmouth",
+     "mi": 4.2,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "North Falmouth",
+     "mi": 7.5,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Pocasset",
+     "mi": 10.4,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Monument Beach",
+     "mi": 12.7,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Buzzard’s Bay",
+     "mi": 15.1,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Onset",
+     "mi": 18.3,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "East Wareham",
+     "mi": 20,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Wareham",
+     "mi": 22.1,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 27.7,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Mattapoisett",
+     "mi": 32.8,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Fairhaven",
+     "mi": 38,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "New Bedford",
+     "mi": 39.5,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "North Dartmouth",
+     "mi": 42.5,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Westport Factory",
+     "mi": 45.6,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Fall River",
+     "mi": 51.7,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Globe Village",
+     "mi": 54.1,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Tiverton",
+     "mi": 59,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth",
+     "mi": 61.8,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 71,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "230",
+   "origin": "Newport",
+   "destination": "Falmouth",
+   "total_mi": 71,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth, P. O.",
+     "mi": 8.9,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Tiverton",
+     "mi": 11.7,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Fall River",
+     "mi": 19.2,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Westport",
+     "mi": 25.1,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "North Dartmouth",
+     "mi": 28.2,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "New Bedford",
+     "mi": 31.2,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Fairhaven",
+     "mi": 32.9,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Mattapoisett",
+     "mi": 38.0,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 43.0,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Wareham",
+     "mi": 48.4,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "East Wareham",
+     "mi": 50.7,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Onset",
+     "mi": 52.5,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Monument Beach",
+     "mi": 57.6,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Pocasset P. O.",
+     "mi": 60.3,
+     "page": 4,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "North Falmouth",
+     "mi": 63.2,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "West Falmouth",
+     "mi": 66.5,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Falmouth",
+     "mi": 71,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "31",
+   "origin": "Boston",
+   "destination": "Newburyport",
+   "total_mi": 47,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": null,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Medford",
+     "mi": 4.3,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Everett",
+     "mi": null,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Chelsea",
+     "mi": 5.3,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Revere",
+     "mi": 8.3,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Lynn",
+     "mi": 14.3,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Swampscott",
+     "mi": 16.1,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 21.8,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly",
+     "mi": 24,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Wenham",
+     "mi": 28.4,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 31,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Ipswich",
+     "mi": 34.9,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Rowley",
+     "mi": null,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Newbury Old Town",
+     "mi": null,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Newburyport",
+     "mi": 46.3,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 46.3 mi, header total 47 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "231",
+   "origin": "Newburyport",
+   "destination": "Boston",
+   "total_mi": 47,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Newburyport",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Newbury Old Town",
+     "mi": 3.7,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Rowley",
+     "mi": 7.7,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Ipswich",
+     "mi": 11.4,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Wenham",
+     "mi": 17.9,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly",
+     "mi": 22.5,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 24.7,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Swampscott",
+     "mi": 30.3,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Lynn",
+     "mi": 32.1,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Revere",
+     "mi": 38.1,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Chelsea",
+     "mi": 41.1,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Medford",
+     "mi": 42.1,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 46.7,
+     "page": 5,
+     "leaf": 31,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 46.7 mi, header total 47 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "32",
+   "origin": "Newburyport",
+   "destination": "Portsmouth",
+   "total_mi": 24,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Newburyport",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Salisbury",
+     "mi": 1.8,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Seabrook",
+     "mi": null,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton Beach",
+     "mi": 8.2,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth",
+     "mi": 24.4,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 24.4 mi, header total 24 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "232",
+   "origin": "Portsmouth",
+   "destination": "Newburyport",
+   "total_mi": 24,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Rye",
+     "mi": 5.6,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Rye Beach",
+     "mi": 8.2,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 13.5,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton Falls",
+     "mi": 16.8,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Seabrook",
+     "mi": 19.2,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Salisbury",
+     "mi": 22.5,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Newburyport",
+     "mi": 24.4,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 24.4 mi, header total 24 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "33",
+   "origin": "Portsmouth",
+   "destination": "Fabyans",
+   "total_mi": 118,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Portsmouth, N. H.",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 11.4,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 22.8,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "N. Rochester, P. O.",
+     "mi": 27.9,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Union",
+     "mi": 37.1,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Sanbornville",
+     "mi": 41.6,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 42.7,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "N. Wakefield, P. O.",
+     "mi": 47.7,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Ossipee, P. O.",
+     "mi": 52.8,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Center Ossipee",
+     "mi": 58.4,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "West Ossipee",
+     "mi": 64.6,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Chocorua",
+     "mi": 67.7,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Conway",
+     "mi": 81.4,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "North Conway",
+     "mi": 86.8,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Intervale",
+     "mi": 88.7,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Glen",
+     "mi": 92.6,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Bartlett",
+     "mi": 99.6,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Bemis",
+     "mi": 105.1,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Bretton Woods",
+     "mi": 116.9,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Fabyans",
+     "mi": 117.8,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 117.8 mi, header total 118 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "233",
+   "origin": "Fabyans",
+   "destination": "Portsmouth",
+   "total_mi": 118,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Fabyans",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Bretton Woods",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Crawford House, P. O.",
+     "mi": 3.5,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Bemis",
+     "mi": 11.8,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Bartlett",
+     "mi": 17.3,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Glen",
+     "mi": 24.3,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Intervale",
+     "mi": 28.2,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "North Conway",
+     "mi": 30.1,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Conway",
+     "mi": 35.5,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Chocorua",
+     "mi": 49.2,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "West Ossipee",
+     "mi": 52.3,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Center Ossipee",
+     "mi": 58.5,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Ossipee",
+     "mi": 64.1,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "N. Wakefield",
+     "mi": 69.2,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 74.2,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Sanbornville",
+     "mi": 75.3,
+     "page": 6,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Union",
+     "mi": 79.5,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "N. Rochester",
+     "mi": 89.0,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 94.1,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 105.5,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth, N. H.",
+     "mi": 117,
+     "page": 7,
+     "leaf": 33,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 117 mi, header total 118 mi (salvaged: set incomplete)"
+  }
+ ]
+}
