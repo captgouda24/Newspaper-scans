@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn84027352_18690812e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7472,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8702,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8700,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6817,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18690812_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.754,
+    0.273,
+    0.975,
+    0.477
+   ],
+   "ocr_hint": "Live Stock Market Report:\nSales includo 96 head, roughish FIRST NATIONAL\nsteers, but fat, av l,2sG lbs. at $6,80\n37 good, fat steers, av 1,178 lbs, at\n$7,12} 84",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027352_18690812_e1_s02",
+    "box": [
+     0.754,
+     0.483,
+     0.949,
+     0.775
+    ],
+    "ocr_hint": "NEW YORK MARKET.\nFlour\u2014Closed dull and 5,j lower on\nmedium and low grados. sales of su super -\nper super western at $7 @7 45 extra do $7\n66@80.\nWheat\u2014Less activ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
