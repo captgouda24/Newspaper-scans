@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83035595_18580611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9916,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10280,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14355,
+   "ocr_real_words": 0.6,
+   "ocr_clean": 0.842,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.516,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13696,
+   "ocr_real_words": 0.602,
+   "ocr_clean": 0.842,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.518,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18580611_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.179,
+    0.199,
+    0.284,
+    0.352
+   ],
+   "ocr_hint": "THE MARKETS\nDelaware Markets.\nSETHI'\n...101\nU'lir:;. ire.1....\nt!'(:aut' .........\n. i Wait\n...... -7 tic hacic Ui.'\nIsis.,,1\n.... 4.0.J l'-a\nl Wood, iitir eord",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
