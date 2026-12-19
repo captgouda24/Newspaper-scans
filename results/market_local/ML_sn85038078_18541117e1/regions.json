@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn85038078_18541117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4531,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5226,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4968,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5484,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038078_18541117_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.811,
+    0.34,
+    0.973,
+    0.479
+   ],
+   "ocr_hint": "Hams, per sound 7. 8\nLard - 61a 0\nButter ia a 0\nCheese 10 a It\nHoney, per gallon 1 00 a 00\nBoons, white, bushal 90 a 1 00\nPotatoes 60 a 00\nBegs, per dozen 60 a ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00648,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
