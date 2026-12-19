@@ -1,0 +1,381 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_scarboroughsroad00scar_n0219",
+ "type": "bluebook_routes",
+ "archive_id": "scarboroughsroad00scar",
+ "title": "Scarborough's Road Map and Motor Guide 1914",
+ "year": 1914,
+ "volume": "",
+ "region": "IL",
+ "leaves": [
+  219,
+  220,
+  221,
+  222,
+  223,
+  224
+ ],
+ "extra_leaves": [
+  225,
+  226,
+  227
+ ],
+ "none_found": false,
+ "notes": "Trip 228 first entry printed 1.0 (misprint for 0.0). Reverse route numbers inferred from paired trips, not printed. Tioga in trip 230 has no mileage of its own; the preceding line's 23.5 was used.",
+ "routes": [
+  {
+   "route": "223",
+   "origin": "Fairfield",
+   "destination": "McLeansboro",
+   "total_mi": 29.7,
+   "reverse_route": "224",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fairfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Mill Shoals",
+     "mi": 4.2,
+     "page": 1,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Belle Prairie",
+     "mi": 18.1,
+     "page": 1,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "McLeansboro",
+     "mi": 29.7,
+     "page": 1,
+     "leaf": 219,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "224",
+   "origin": "McLeansboro",
+   "destination": "Fairfield",
+   "total_mi": 29.7,
+   "reverse_route": "223",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "McLeansboro",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Belle Prairie",
+     "mi": 11.6,
+     "page": 2,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Mill Shoals",
+     "mi": 25.5,
+     "page": 2,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 29.7,
+     "page": 2,
+     "leaf": 220,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "225",
+   "origin": "McLeansboro",
+   "destination": "Carmi",
+   "total_mi": 24.0,
+   "reverse_route": "226",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "McLeansboro",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Enfield",
+     "mi": 11.8,
+     "page": 2,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Carmi",
+     "mi": 24.0,
+     "page": 2,
+     "leaf": 220,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "226",
+   "origin": "Carmi",
+   "destination": "McLeansboro",
+   "total_mi": 24.0,
+   "reverse_route": "225",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Carmi",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 221,
+     "printed_page": null
+    },
+    {
+     "name": "Enfield",
+     "mi": 11.3,
+     "page": 3,
+     "leaf": 221,
+     "printed_page": null
+    },
+    {
+     "name": "McLeansboro",
+     "mi": 24.0,
+     "page": 3,
+     "leaf": 221,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "227",
+   "origin": "Carthage",
+   "destination": "Keokuk, Ia.",
+   "total_mi": 14.0,
+   "reverse_route": "228",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Carthage",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 221,
+     "printed_page": null
+    },
+    {
+     "name": "Elvaston",
+     "mi": 6.2,
+     "page": 3,
+     "leaf": 221,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 11.6,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Keokuk",
+     "mi": 14.0,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "228",
+   "origin": "Keokuk, Ia.",
+   "destination": "Carthage",
+   "total_mi": 14.0,
+   "reverse_route": "227",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Keokuk",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 2.4,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Elvaston",
+     "mi": 7.8,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Carthage",
+     "mi": 14.0,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "229",
+   "origin": "Keokuk, Ia.",
+   "destination": "Quincy",
+   "total_mi": 39.4,
+   "reverse_route": "230",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Keokuk",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 2.6,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Sutter",
+     "mi": 10.7,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Tioga",
+     "mi": 15.9,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 20.0,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Marcelline",
+     "mi": 24.5,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Ursa",
+     "mi": 27.6,
+     "page": 4,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 39.4,
+     "page": 5,
+     "leaf": 223,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "230",
+   "origin": "Quincy",
+   "destination": "Keokuk, Ia.",
+   "total_mi": 39.4,
+   "reverse_route": "229",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Quincy",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Ursa",
+     "mi": 11.8,
+     "page": 6,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Marcelline",
+     "mi": 14.9,
+     "page": 6,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 19.4,
+     "page": 6,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Tioga",
+     "mi": 23.5,
+     "page": 6,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Sutter",
+     "mi": 28.7,
+     "page": 6,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 36.8,
+     "page": 6,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Keokuk",
+     "mi": 39.4,
+     "page": 6,
+     "leaf": 224,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
