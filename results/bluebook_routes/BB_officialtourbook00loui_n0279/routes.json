@@ -1,0 +1,494 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_officialtourbook00loui_n0279",
+ "type": "bluebook_routes",
+ "archive_id": "officialtourbook00loui",
+ "title": "Louisville Automobile Club Kentucky Touring Information Book 1910",
+ "year": 1910,
+ "volume": "",
+ "region": "KY (routes from Louisville and across Kentucky, with extensions)",
+ "leaves": [
+  279,
+  280,
+  281,
+  282,
+  283,
+  284
+ ],
+ "extra_leaves": [
+  285,
+  286,
+  287
+ ],
+ "none_found": false,
+ "notes": "Header totals for O 21, P 2, P 4 and P 5 are rounded in print (last entries 23.8, 17.2, 45.7, 23.3). Route P 8 has only a header and surface line, with no running directions, so it is marked incomplete. Route O 24 gives only cumulative and interval columns.",
+ "routes": [
+  {
+   "route": "O 21",
+   "origin": "Owenton",
+   "destination": "Warsaw",
+   "total_mi": 24,
+   "reverse_route": "",
+   "surface": "Fair macadam road. (See map for outlet.)",
+   "complete": false,
+   "note": "header total rounded; last entry printed 23.8",
+   "places": [
+    {
+     "name": "Owenton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Sparta",
+     "mi": 13.3,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Warsaw",
+     "mi": 23.8,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 23.8 mi, header total 24 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "O 23",
+   "origin": "Olympia Springs",
+   "destination": "Owingsville",
+   "total_mi": 9,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Olympia Springs",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Olympia",
+     "mi": 3.0,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Owingsville",
+     "mi": 9.0,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "O 24",
+   "origin": "Olympia Springs",
+   "destination": "Louisville",
+   "total_mi": 138,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Olympia Springs",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Owingsville",
+     "mi": 9.0,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 24.0,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 41.0,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 59.0,
+     "page": 1,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Versailles",
+     "mi": 71.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 86.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbyville",
+     "mi": 107.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville",
+     "mi": 138.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "O 25",
+   "origin": "Oakland Sta.",
+   "destination": "Brownsville",
+   "total_mi": 18,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oakland Sta.",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Brownsville",
+     "mi": 18.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "O 26",
+   "origin": "Ottenheim",
+   "destination": "Stanford",
+   "total_mi": 11,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottenheim",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Stanford",
+     "mi": 11.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "P 1",
+   "origin": "Paris",
+   "destination": "Cynthiana",
+   "total_mi": 15,
+   "reverse_route": "",
+   "surface": "Fair macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Paris",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Lair",
+     "mi": 11.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Cynthiana",
+     "mi": 15.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "P 2",
+   "origin": "Paris",
+   "destination": "Georgetown",
+   "total_mi": 17,
+   "reverse_route": "",
+   "surface": "Fine macadam.",
+   "complete": false,
+   "note": "header total rounded; last entry printed 17.2",
+   "places": [
+    {
+     "name": "Paris",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 8.0,
+     "page": 3,
+     "leaf": 281,
+     "printed_page": null
+    },
+    {
+     "name": "Newtown",
+     "mi": 12.0,
+     "page": 3,
+     "leaf": 281,
+     "printed_page": null
+    },
+    {
+     "name": "Georgetown",
+     "mi": 17.2,
+     "page": 3,
+     "leaf": 281,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 17.2 mi, header total 17 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "P 3",
+   "origin": "Paris",
+   "destination": "Lexington",
+   "total_mi": 17.6,
+   "reverse_route": "",
+   "surface": "Extra fine macadam road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Paris",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 17.6,
+     "page": 4,
+     "leaf": 282,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "P 4",
+   "origin": "Paris",
+   "destination": "Maysville",
+   "total_mi": 46,
+   "reverse_route": "",
+   "surface": "Fine macadam road.",
+   "complete": false,
+   "note": "header total rounded; last entry printed 45.7",
+   "places": [
+    {
+     "name": "Paris",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Millersburg",
+     "mi": 8.2,
+     "page": 4,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland Mills",
+     "mi": 16.8,
+     "page": 4,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Ellisville",
+     "mi": 18.1,
+     "page": 4,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Lick Springs",
+     "mi": 21.4,
+     "page": 4,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 27.0,
+     "page": 4,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 42.0,
+     "page": 5,
+     "leaf": 283,
+     "printed_page": null
+    },
+    {
+     "name": "Maysville",
+     "mi": 45.7,
+     "page": 5,
+     "leaf": 283,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 45.7 mi, header total 46 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "P 5",
+   "origin": "Paris",
+   "destination": "Mt. Sterling",
+   "total_mi": 23,
+   "reverse_route": "",
+   "surface": "Fair macadam.",
+   "complete": false,
+   "note": "header total rounded; last entry printed 23.3",
+   "places": [
+    {
+     "name": "Paris",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 283,
+     "printed_page": null
+    },
+    {
+     "name": "North Middletown",
+     "mi": 10.5,
+     "page": 5,
+     "leaf": 283,
+     "printed_page": null
+    },
+    {
+     "name": "Sideview",
+     "mi": 15.3,
+     "page": 5,
+     "leaf": 283,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 23.3,
+     "page": 6,
+     "leaf": 284,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 23.3 mi, header total 23 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "P 6",
+   "origin": "Paris",
+   "destination": "Winchester",
+   "total_mi": 16.7,
+   "reverse_route": "",
+   "surface": "Fine macadam road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Paris",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 16.7,
+     "page": 6,
+     "leaf": 284,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "P 7",
+   "origin": "Paris",
+   "destination": "Winchester",
+   "total_mi": 17.3,
+   "reverse_route": "",
+   "surface": "Good macadam road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Paris",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 17.3,
+     "page": 6,
+     "leaf": 284,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "P 8",
+   "origin": "Paris, Tenn.",
+   "destination": "Murray",
+   "total_mi": 25,
+   "reverse_route": "",
+   "surface": "Dirt and sand.",
+   "complete": false,
+   "note": "no running directions printed after the header",
+   "places": [
+    {
+     "name": "Paris",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 284,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
