@@ -1,0 +1,102 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026241_18550329e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.77,
+    0.19,
+    0.83
+   ],
+   "distant": false,
+   "heading": "COMMERCIAL RECORD.",
+   "market_place": "St. Clairsville",
+   "date_text": "March 28",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "1[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Saint Clairsville",
+    "state": "OH",
+    "lat": 40.080494,
+    "lon": -80.90083,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.83,
+    0.19,
+    0.88
+   ],
+   "distant": true,
+   "heading": "CINCINNATI MARKET.",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 203.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.88,
+    0.19,
+    0.94
+   ],
+   "distant": true,
+   "heading": "NEW YORK MARKET.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 365.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "The St. Clairsville report is in the lower-left of the page, outside images 1-4, and is too small in the overview to read beyond the first line."
+}

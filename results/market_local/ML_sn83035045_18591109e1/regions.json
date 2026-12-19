@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn83035045_18591109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9585,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10971,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8774,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10287,
+   "ocr_real_words": 0.663,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.613,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035045_18591109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.838,
+    0.084,
+    0.973,
+    0.214
+   ],
+   "ocr_hint": "tallow 10.121 Pmr Tnm\nHoney.. I2al6c Hay... . .$10 00\nHope, i, -Saloet t --- -- rsr cert - - .. - v.\nButter.. - a!6c Woodjercord 1 ,10s\nHeal, corn, 9 ct.., 99.0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn83035045_18591109_e1_s02",
+    "box": [
+     0.614,
+     0.747,
+     0.745,
+     0.89
+    ],
+    "ocr_hint": "Produce Commission Merchants,\nNO. 6 ERIE BCIXDINCS - .\nSot Dwm Strut, NEW YORK.\n. (TUrse doors below Wasblngton-Su)\n): a. I - itttti scut '\nJ. W. Harrlnv ts Bro",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00338,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
