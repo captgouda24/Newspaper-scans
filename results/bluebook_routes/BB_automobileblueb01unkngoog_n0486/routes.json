@@ -1,0 +1,545 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0486",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  486,
+  487,
+  488,
+  489,
+  490,
+  491
+ ],
+ "extra_leaves": [
+  492,
+  493,
+  494
+ ],
+ "none_found": false,
+ "notes": "Route 440 header total looks garbled (printed ~52.9/53.9); final entry 53.9 used. Mansfield mileage 13.6 and West Burlington 37.6 read from blurred print.",
+ "routes": [
+  {
+   "route": "438",
+   "origin": "Coudersport, Pa.",
+   "destination": "Wellsville, N. Y.",
+   "total_mi": 29.8,
+   "reverse_route": "438R",
+   "surface": "Connecting route between the Upper Tier of Pennsylvania and the Lower Tier of New York. Dirt roads for the most part, with macadam and pavement at each end of route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coudersport",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Colesburg",
+     "mi": 7.2,
+     "page": 1,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Andrews",
+     "mi": 12.5,
+     "page": 1,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Ellisburg, Pa.",
+     "mi": 14.7,
+     "page": 1,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Shongo",
+     "mi": 21.4,
+     "page": 1,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsville, N. Y.",
+     "mi": 29.8,
+     "page": 1,
+     "leaf": 486,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "438R",
+   "origin": "Wellsville, N. Y.",
+   "destination": "Coudersport, Pa.",
+   "total_mi": 29.8,
+   "reverse_route": "438",
+   "surface": "Connecting route between the Lower Tier of New York and the Upper Tier of Pennsylvania. Dirt roads for the most part, with macadam and pavement at each end of route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wellsville, N. Y.",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Shongo",
+     "mi": 8.4,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Ellisburg, Pa.",
+     "mi": 15.1,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Andrews",
+     "mi": 17.3,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Colesburg",
+     "mi": 22.6,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Coudersport, Pa.",
+     "mi": 29.8,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "439",
+   "origin": "Coudersport",
+   "destination": "Ridgway, Pa.",
+   "total_mi": 60.4,
+   "reverse_route": "580A",
+   "surface": "Via Keating Summit, Emporium and St. Mary's. Good dirt roads, with 18 miles of macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coudersport",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Keating Summit",
+     "mi": 13.3,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Emporium",
+     "mi": 27.7,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "St. Marys",
+     "mi": 49.5,
+     "page": 2,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgway",
+     "mi": 60.4,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "440",
+   "origin": "Wellsboro",
+   "destination": "Towanda, Pa.",
+   "total_mi": 53.9,
+   "reverse_route": "388",
+   "surface": "Via E. Charleston, Mansfield, Sylvania, Troy and Burlington. Connecting at Mansfield with Route 434 to Elmira and 434R to Williamsport. Dirt roads for the greater part, with some macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wellsboro",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "E. Charleston",
+     "mi": 6.1,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 13.6,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Mainsburg",
+     "mi": 18.5,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Sylvania",
+     "mi": 27.2,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 31.1,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "East Troy",
+     "mi": 34.3,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "West Burlington",
+     "mi": 37.6,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 41.5,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Towanda",
+     "mi": 53.9,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "441",
+   "origin": "Olean",
+   "destination": "Buffalo, N. Y.",
+   "total_mi": 79.2,
+   "reverse_route": "441R",
+   "surface": "Via Salamanca, Springville and Hamburg. Fifty miles macadam; balance dirt and gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Olean",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Allegany",
+     "mi": 3.8,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 8.7,
+     "page": 3,
+     "leaf": 488,
+     "printed_page": null
+    },
+    {
+     "name": "Carrollton",
+     "mi": 12.7,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "Salamanca",
+     "mi": 17.2,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "Ellicottville",
+     "mi": 27.2,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "Ashford Junction",
+     "mi": 31.8,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "West Valley",
+     "mi": 38.0,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "Springville",
+     "mi": 47.3,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 57.2,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "North Boston",
+     "mi": 61.9,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "Hamburg",
+     "mi": 65.6,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "Lackawanna",
+     "mi": 73.2,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    },
+    {
+     "name": "Buffalo",
+     "mi": 79.2,
+     "page": 4,
+     "leaf": 489,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "441R",
+   "origin": "Buffalo",
+   "destination": "Olean, N. Y.",
+   "total_mi": 79.2,
+   "reverse_route": "441",
+   "surface": "Via Hamburg, Springville and Salamanca. Partly macadam, balance dirt and gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Buffalo",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Lackawanna",
+     "mi": 6.0,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Hamburg",
+     "mi": 13.6,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "North Boston",
+     "mi": 17.3,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 22.0,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Springville",
+     "mi": 31.9,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "West Valley",
+     "mi": 41.3,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Ashford Junction",
+     "mi": 47.4,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Ellicottville",
+     "mi": 52.0,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Salamanca",
+     "mi": 62.0,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Carrollton",
+     "mi": 66.2,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 70.5,
+     "page": 5,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Allegany",
+     "mi": 75.4,
+     "page": 6,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Olean",
+     "mi": 79.2,
+     "page": 6,
+     "leaf": 491,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "442",
+   "origin": "Bradford",
+   "destination": "Ridgway, Pa.",
+   "total_mi": 51.0,
+   "reverse_route": "599",
+   "surface": "A direct connection between the two points via Kane. Practically all State road—gravel and clay, winding and hilly, with numerous RR. crossings.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bradford",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Custer City",
+     "mi": 3.5,
+     "page": 6,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis Run",
+     "mi": 6.0,
+     "page": 6,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 21.0,
+     "page": 7,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Kanesholm",
+     "mi": 23.9,
+     "page": 7,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Kane",
+     "mi": 29.1,
+     "page": 7,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 37.1,
+     "page": 7,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgway",
+     "mi": 51.0,
+     "page": 7,
+     "leaf": 492,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
