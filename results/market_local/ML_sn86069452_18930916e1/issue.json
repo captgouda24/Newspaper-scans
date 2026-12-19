@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069452_18930916e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE — pages 5 and 6 could not be visually checked. Pages 1-4 had bulk OCR with 0 flagged candidate regions (regions.json regions=[]). Pages 5 and 6 (sn86069452_18930916_e1_s05 and sn86069452_18930916_e1_s06) are in pages_without_ocr and had no pre-fetched images; two consecutive zoom fetch requests for [0.0, 0.0, 1.0, 1.0] failed (attempt 1: s05 HTTP 503 Service Unavailable retries, s06 timed out after 180s; attempt 2: both s05 and s06 timed out after 180s). Re-fetch and inspect pages 5 and 6 once LoC tile service recovers."
+}
