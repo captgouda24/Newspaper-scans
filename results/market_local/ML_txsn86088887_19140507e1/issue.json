@@ -1,0 +1,131 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_txsn86088887_19140507e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.52,
+    0.168,
+    0.653,
+    0.222
+   ],
+   "distant": false,
+   "heading": "Fort Worth Livestock.",
+   "market_place": "Fort Worth, Tex.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": null,
+     "price_text": "3,000",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Fort Worth",
+    "state": "TX",
+    "lat": 32.725409,
+    "lon": -97.3208496,
+    "miles": 35.5,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.52,
+    0.224,
+    0.653,
+    0.252
+   ],
+   "distant": true,
+   "heading": "Cash Grain Quotations.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 790.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.56,
+    0.255,
+    0.653,
+    0.59
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET QUOTATIONS",
+   "market_place": "Denton, Tex.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "per 100 lbs",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "95c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Meal",
+     "grade_text": "wholesale",
+     "price_text": "68c",
+     "per_text": null,
+     "side": "selling",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Denton",
+    "state": "TX",
+    "lat": 33.2148412,
+    "lon": -97.1330683,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Images are low resolution; most price figures were illegible. Fort Worth livestock text was mostly unreadable. Cash grain report names Chicago, St. Louis and Kansas City."
+}
