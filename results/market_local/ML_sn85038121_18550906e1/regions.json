@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85038121_18550906e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6451,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6324,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5485,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5951,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18550906_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.575,
+    0.068,
+    0.714,
+    0.227
+   ],
+   "ocr_hint": "The quotations are. Western Canal 39s\nS40s; Ohio, 42s($43s; and rnuadai\nphia and Baltimore Flour 40s 4 2s\nThe prices of Wheat arc a trifle lower,\nand there is n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038121_18550906_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.691,
+    0.658,
+    0.953,
+    0.765
+   ],
+   "ocr_hint": "Flour, $7 00f37 50 Corn Meal, 75 ver\nWheat, 1 10tt0 Oil Bacon, 10(315 the\nCom, 50 Coffee, sack, 10M Its\nOats, 20 N. 0. Suear. 6 to 10 fountain-beads of the dise",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18550906_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.289,
+    0.087,
+    0.429,
+    0.194
+   ],
+   "ocr_hint": "showing goods. All kinds of produce\nreceived in exchange for goods, and\nmoney will not be refused. Highest\nmarket price paid in cash for wheat,\noats, flaxseed a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
