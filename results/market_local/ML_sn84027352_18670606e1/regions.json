@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn84027352_18670606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5984,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6309,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4949,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5174,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18670606_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.814,
+    0.07,
+    0.959,
+    0.199
+   ],
+   "ocr_hint": "Eggs\u201414|al5.:\nButter 17al8v -,\nCattle\u2014choice topritae 9 60&9 90*,\nfaiiJ to gojd, 7 38a9 ^Sf.'coinnion to\nmedium 5 75a 7 35..\nHogs\u2014choice to prime, 2\u00aea6 35^\nfair",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027352_18670606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.315,
+    0.193,
+    0.46,
+    0.378
+   ],
+   "ocr_hint": "Corrected by N. Baksr, Produce and Com\nWHEAT\u2014 Onions 70\nOATS\u2014per bush 45 Hay, timothy 8@ 10\nRYE (Ml Coal per bu 15\nFlaxseed 2,00 Hors, grqss, per\nTimothy 1,75 C",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027352_18670606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.318,
+    0.896,
+    0.462,
+    0.999
+   ],
+   "ocr_hint": "PRODUCE BOUGHT AND SOLD\nStore on Market, between Main and\nsecond Sts.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027352_18670606_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.148,
+    0.583,
+    0.31,
+    0.684
+   ],
+   "ocr_hint": "PRODUCE BOUGHT AND SOLD\nI\nsecond SU.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027352_18670606_e1_s02",
+    "box": [
+     0.695,
+     0.757,
+     0.834,
+     0.857
+    ],
+    "ocr_hint": "CHICAGO MARKETS.\nIs Chicago, June 4.\nWoi\u00a5-^qtiiet and very dull. A few",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

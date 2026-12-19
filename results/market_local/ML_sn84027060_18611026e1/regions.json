@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84027060_18611026e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11801,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84027060:00415668909:1861102601:0165"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12007,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84027060:00415668909:1861102601:0166"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12030,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84027060:00415668909:1861102601:0167"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11482,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84027060:00415668909:1861102601:0168"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027060_18611026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.253,
+    0.294,
+    0.383,
+    0.398
+   ],
+   "ocr_hint": "iana Louisiana in large quantities. Prices as follows:\u2014\nBeef, first quality, per bead, $25@8S do second\nquality, per head, $18@26 milch cows $40@60\nbogs, gross,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027060_18611026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.713,
+    0.478,
+    0.953,
+    0.618
+   ],
+   "ocr_hint": "FLOUR\u2014Wholesale |4,60 to *6,00 Soring. MmnShrm^ AnUfftm.\n$4,00@|4,60.\nWHEAT\u2014Spring, BO Winter 60.\nCORN\u2014 14@15c.\nRYE\u201420c.\nBEANS\u2014S0@7S per bush.\nPOTATOES\u201426c@S0o ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84027060_18611026_e1_s04",
+    "box": [
+     0.741,
+     0.069,
+     0.97,
+     0.202
+    ],
+    "ocr_hint": "Liverpool Bread*tuflb Market on Friday showed U N I U & E\n\u2022n advi^ncing tendency atid dosed ..steady oil\nSaturday. Flosr firm. Wbeat advanoed 2d,\np$r cental sin",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ }
+}
