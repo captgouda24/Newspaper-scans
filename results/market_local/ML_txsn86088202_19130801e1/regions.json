@@ -1,0 +1,174 @@
+{
+ "issue": "ML_txsn86088202_19130801e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2270,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth189544/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3033,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth189544/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1940,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth189544/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1271,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth189544/m1/4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1971,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth189544/m1/5"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1197,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth189544/m1/6"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86088202_19130801_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.058,
+    0.288,
+    0.264,
+    0.387
+   ],
+   "ocr_hint": "Chickens spring perlb 12c\nChickens hens per lb 1 OR\nChickens roosters each 15c ton spent",
+   "distant_hint": false
+  },
+  {
+   "page_id": "txsn86088202_19130801_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.611,
+    0.093,
+    0.837,
+    0.192
+   ],
+   "ocr_hint": "Produce Co raising corn\nSchulenburg Texas miles from",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088202",
+  "source_title_id": "sn86088202",
+  "source_title": "The Schulenburg Sticker",
+  "town": "Schulenburg",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth189544_19130801",
+  "source_shard": "20261218-180602_00149",
+  "pages": [
+   6
+  ],
+  "page_urls": {
+   "6": "https://texashistory.unt.edu/iiif/ark:/67531/metapth189544/m1/6/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088202",
+  "county": "Fayette County",
+  "ark": "metapth189544",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00195,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
