@@ -1,0 +1,333 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0276",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  276,
+  277,
+  278,
+  279,
+  280,
+  281
+ ],
+ "extra_leaves": [
+  282,
+  283,
+  284
+ ],
+ "none_found": false,
+ "notes": "Route 262 ends on page 7 at the Jersey City-Desbrosses St. Ferry, 48.9. Orange and E. Orange are named without figures. Route 264 runs past the last page given (page 9 ends at Douglassville 44.7).",
+ "routes": [
+  {
+   "route": "261",
+   "origin": "Philadelphia",
+   "destination": "Delaware Water Gap, Pa.",
+   "total_mi": 88.1,
+   "reverse_route": "326",
+   "surface": "Via Willow Grove, Hatboro, Lambertville, Flemington, Clinton, and Washington. This is the best and shortest connection between Philadelphia and the Water Gap. Macadam to Flemington, dirt to Clinton; balance macadam and dirt. When wet, however, use Route 255 from Flemington to White House, and Route 42 to Clinton, there resuming these directions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Flemington, N. J.",
+     "mi": 46.4,
+     "page": 4,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 56.9,
+     "page": 4,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Glen Gardner",
+     "mi": 61.9,
+     "page": 4,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 63.1,
+     "page": 4,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 67.3,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Oxford Furnace",
+     "mi": 70.8,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Buttzville",
+     "mi": 73.0,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeville",
+     "mi": 74.1,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware, N. J.",
+     "mi": 79.7,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Portland, Pa.",
+     "mi": 82.8,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Slateford",
+     "mi": 84.4,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware Water Gap",
+     "mi": 88.1,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "262",
+   "origin": "Somerville, N. J.",
+   "destination": "New York City",
+   "total_mi": 48.9,
+   "reverse_route": "34",
+   "surface": "Via Bernardsville, Morristown, Hanover, East Orange, Newark, and the Desbrosses St. Ferry. A pleasing option to Route 255. Practically all macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Somerville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Pluckemin",
+     "mi": 6.0,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Bedminster",
+     "mi": 8.5,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Far Hills",
+     "mi": 9.2,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Bernardsville",
+     "mi": 13.3,
+     "page": 5,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 20.7,
+     "page": 6,
+     "leaf": 281,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 27.8,
+     "page": 6,
+     "leaf": 281,
+     "printed_page": null
+    },
+    {
+     "name": "Livingston",
+     "mi": 30.7,
+     "page": 6,
+     "leaf": 281,
+     "printed_page": null
+    },
+    {
+     "name": "Orange",
+     "mi": null,
+     "page": 6,
+     "leaf": 281,
+     "printed_page": null
+    },
+    {
+     "name": "E. Orange",
+     "mi": null,
+     "page": 6,
+     "leaf": 281,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 40.9,
+     "page": 6,
+     "leaf": 281,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 46.3,
+     "page": 6,
+     "leaf": 281,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City—Desbrosses St. Ferry",
+     "mi": 48.9,
+     "page": 7,
+     "leaf": 282,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "264",
+   "origin": "Philadelphia",
+   "destination": "Reading, Pa.",
+   "total_mi": 56.7,
+   "reverse_route": "406",
+   "surface": "Via St. Martins, Chestnut Hill, Norristown, Collegeville and Pottstown. Almost all good pike. The exit from Philadelphia on this route takes one through the prettiest parts of St. Martins and Chestnut Hill.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "St. Martin's",
+     "mi": 10.2,
+     "page": 7,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Chestnut Hill",
+     "mi": 11.1,
+     "page": 7,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Barren Hill",
+     "mi": 14.7,
+     "page": 7,
+     "leaf": 282,
+     "printed_page": null
+    },
+    {
+     "name": "Norristown",
+     "mi": 21.3,
+     "page": 8,
+     "leaf": 283,
+     "printed_page": null
+    },
+    {
+     "name": "Eagleville",
+     "mi": 26.0,
+     "page": 8,
+     "leaf": 283,
+     "printed_page": null
+    },
+    {
+     "name": "Collegeville",
+     "mi": 28.8,
+     "page": 8,
+     "leaf": 283,
+     "printed_page": null
+    },
+    {
+     "name": "Trappe",
+     "mi": 30.7,
+     "page": 9,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Limerick",
+     "mi": 33.6,
+     "page": 9,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Sanatoga",
+     "mi": 37.5,
+     "page": 9,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Pottstown",
+     "mi": 40.5,
+     "page": 9,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Stowe",
+     "mi": 42.3,
+     "page": 9,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Douglassville",
+     "mi": 44.7,
+     "page": 9,
+     "leaf": 284,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

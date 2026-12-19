@@ -1,0 +1,367 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_scarboroughsroad00scar_n0105",
+ "type": "bluebook_routes",
+ "archive_id": "scarboroughsroad00scar",
+ "title": "Scarborough's Road Map and Motor Guide 1914",
+ "year": 1914,
+ "volume": "",
+ "region": "IL",
+ "leaves": [
+  105,
+  106,
+  107,
+  108,
+  109,
+  110
+ ],
+ "extra_leaves": [
+  111,
+  112,
+  113
+ ],
+ "none_found": false,
+ "notes": "Cedar Lake, Exline and Kinsman are printed as unmileaged entries between two mileage lines, so mi is null. Route 81 begins 'Follow Trip No. 78 to' Dwight 30.2 with no places printed for the followed section.",
+ "routes": [
+  {
+   "route": "79",
+   "origin": "Crown Point, Ind.",
+   "destination": "Kankakee",
+   "total_mi": 43.3,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Crown Point",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 105,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Lake",
+     "mi": null,
+     "page": 1,
+     "leaf": 105,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 11.2,
+     "page": 1,
+     "leaf": 105,
+     "printed_page": null
+    },
+    {
+     "name": "Belshaw",
+     "mi": 15.2,
+     "page": 1,
+     "leaf": 105,
+     "printed_page": null
+    },
+    {
+     "name": "Sherburnville",
+     "mi": 20.4,
+     "page": 2,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Momence",
+     "mi": 29.7,
+     "page": 2,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Exline",
+     "mi": null,
+     "page": 2,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Kankakee",
+     "mi": 43.3,
+     "page": 2,
+     "leaf": 106,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "80",
+   "origin": "Kankakee",
+   "destination": "Crown Point, Ind.",
+   "total_mi": 43.3,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kankakee",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Exline",
+     "mi": null,
+     "page": 2,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Momence",
+     "mi": 13.6,
+     "page": 3,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Sherburnville",
+     "mi": 24.5,
+     "page": 3,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Belshaw",
+     "mi": 28.1,
+     "page": 3,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 32.1,
+     "page": 3,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Lake",
+     "mi": null,
+     "page": 3,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Crown Point",
+     "mi": 43.3,
+     "page": 3,
+     "leaf": 107,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "81",
+   "origin": "Kankakee",
+   "destination": "Streator",
+   "total_mi": 53.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kankakee",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Dwight",
+     "mi": 30.2,
+     "page": 3,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Bend",
+     "mi": 32.4,
+     "page": 3,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Streator",
+     "mi": 53.0,
+     "page": 4,
+     "leaf": 108,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "82",
+   "origin": "Streator",
+   "destination": "Kankakee",
+   "total_mi": 53.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Streator",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 108,
+     "printed_page": null
+    },
+    {
+     "name": "Bend",
+     "mi": 20.6,
+     "page": 4,
+     "leaf": 108,
+     "printed_page": null
+    },
+    {
+     "name": "Dwight",
+     "mi": 22.8,
+     "page": 4,
+     "leaf": 108,
+     "printed_page": null
+    },
+    {
+     "name": "Kankakee",
+     "mi": 53.0,
+     "page": 4,
+     "leaf": 108,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "85",
+   "origin": "Ottawa",
+   "destination": "Morris",
+   "total_mi": 23.6,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 108,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": 23.6,
+     "page": 5,
+     "leaf": 109,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "86",
+   "origin": "Morris",
+   "destination": "Ottawa",
+   "total_mi": 23.6,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Morris",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 109,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 23.6,
+     "page": 5,
+     "leaf": 109,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "87",
+   "origin": "Morris",
+   "destination": "Streator",
+   "total_mi": 37.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Morris",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 109,
+     "printed_page": null
+    },
+    {
+     "name": "Verona",
+     "mi": 13.6,
+     "page": 6,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Kinsman",
+     "mi": null,
+     "page": 6,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Streator",
+     "mi": 37.0,
+     "page": 6,
+     "leaf": 110,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "88",
+   "origin": "Streator",
+   "destination": "Morris",
+   "total_mi": 37.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Streator",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Kinsman",
+     "mi": null,
+     "page": 7,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "Verona",
+     "mi": 23.4,
+     "page": 7,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": 37.0,
+     "page": 7,
+     "leaf": 111,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

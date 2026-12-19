@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn85026050_18540825e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7448,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7208,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8012,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7995,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026050_18540825_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.031,
+    0.314,
+    0.171,
+    0.47
+   ],
+   "ocr_hint": "Corn ner bushel. 4550\nOats ner bushel. .... ... . . . .2.)\nllutler ner nound 1' '\nEggs per dozen. ... 1\nCheese per pound I-'J\nlard ner nound 8\nSalt per barrell ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026050_18540825_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.299,
+    0.758,
+    0.422,
+    0.869
+   ],
+   "ocr_hint": "Best grain drill 3\nBest mowing machine 3\nBest fanning mill 3\nBest hay and straw (utter 3\nilest corn shelter 3\nBest clover hulling machine 9",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026050_18540825_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.42,
+    0.338,
+    0.549,
+    0.462
+   ],
+   "ocr_hint": "Best S acres of Wheat $j 00\nSecond do 3\nB st 1 acre of corn S\nSecoml do 3\nBest 5 acres of oats 3\nSecond do 2\nlijsl J acre potatoes with sample 3\nBest ncre of cl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026050_18540825_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.816,
+    0.593,
+    0.912,
+    0.677
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00468,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
