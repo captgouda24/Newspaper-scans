@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn93051663_18870819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4451,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051663:00295867711:1887081901:0290"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7607,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051663:00295867711:1887081901:0291"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8706,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051663:00295867711:1887081901:0292"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4212,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051663:00295867711:1887081901:0293"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93051663_18870819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.815,
+    0.341,
+    0.938,
+    0.515
+   ],
+   "ocr_hint": "MARKET REPORT.\nRoseburg Mabket.\nWheat, bu . 85c\nBurr Flour, t?sack $1.25\nRoller Flour $1.50\nBeans, Hi 4C\nButter, W lb 30c\nCheese, I? lb 20c\nEggs, doz 15c\nLard, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

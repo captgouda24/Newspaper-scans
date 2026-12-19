@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84028385_18661128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11279,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9435,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 10426,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7955,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18661128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.542,
+    0.305,
+    0.668,
+    0.674
+   ],
+   "ocr_hint": "the week at all tbe market as follows:\nBeef Cattle First quality per cwt-$16 50(917 00\nCows k Calves Extra, per head.100 QO&130 00\nVeal Calves First quauty. per",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028385_18661128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.138,
+    0.668,
+    0.358
+   ],
+   "ocr_hint": "eoiStinually fluctuating which renders prices\nnominal.\nWHEAT-Wbita,$3$3.10: Amber. $2.902,95:\nSpring, ?2.20i30.\nOATS Oats are firm at 45 50c\nCORN Corn it tellin",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
