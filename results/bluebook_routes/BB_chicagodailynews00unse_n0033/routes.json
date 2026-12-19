@@ -1,0 +1,2424 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_chicagodailynews00unse_n0033",
+ "type": "bluebook_routes",
+ "archive_id": "chicagodailynews00unse",
+ "title": "Chicago Daily News Motor Guide 1921",
+ "year": 1921,
+ "volume": "",
+ "region": "routes from Chicago into IL, IN, MI, WI (e.g. Chicago-Indianapolis, Indianapolis-French Lick-Louisville, Toledo-Clevelan",
+ "leaves": [
+  33,
+  34,
+  35,
+  36,
+  37,
+  38
+ ],
+ "extra_leaves": [
+  39,
+  40,
+  41
+ ],
+ "none_found": false,
+ "notes": "Routes 36-39 follow other routes from Chicago; Chicago is listed at 0.0 as the header origin. Route 32: Dundee, Woodstock, Harvard and Darien are printed without their own mileage (null). Route 39 resets the speedometer repeatedly; its header total (2089.4) and cumulative figures past Tecolote exceed the accepted range, so total_mi and those mi values are null with printed_mi kept. Station, siding and corner names (e.g. Harper Station, Springfield Corner, Three Corners) are omitted.",
+ "routes": [
+  {
+   "route": "31",
+   "origin": "Milwaukee",
+   "destination": "Madison",
+   "total_mi": 82.7,
+   "reverse_route": "",
+   "surface": "Wisconsin State Highway Marker No. 19.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Milwaukee",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 13.0,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Pewaukee",
+     "mi": 18.7,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Hartland",
+     "mi": 23.4,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Okachee",
+     "mi": 28.4,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Oconomowoc",
+     "mi": 31.8,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Ixonia",
+     "mi": 35.9,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Watertown",
+     "mi": 44.6,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbleton",
+     "mi": 52.9,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": 59.4,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": 63.7,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Sun Prairie",
+     "mi": 71.5,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 82.7,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "32",
+   "origin": "Chicago",
+   "destination": "Madison, Baraboo, and The Dells of Wisconsin",
+   "total_mi": 208.2,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Dundee",
+     "mi": null,
+     "page": 1,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "Algonquin",
+     "mi": 45.0,
+     "page": 2,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Crystal Lake",
+     "mi": 50.4,
+     "page": 2,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstock",
+     "mi": null,
+     "page": 2,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Harvard",
+     "mi": null,
+     "page": 2,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Big Foot Prairie",
+     "mi": 76.8,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Walworth",
+     "mi": 79.1,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Darien",
+     "mi": null,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Janesville",
+     "mi": 105.2,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Evansville",
+     "mi": 123.2,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Oregon",
+     "mi": 138.2,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 147.7,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Baraboo",
+     "mi": 197.2,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Kilbourn",
+     "mi": 208.2,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "33",
+   "origin": "Chicago",
+   "destination": "Lake Geneva",
+   "total_mi": 75.6,
+   "reverse_route": "",
+   "surface": "This route is not so good as No. 34, but is advisable for intermediate points. Last three miles before Lake Zurich rough.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Niles",
+     "mi": 14.7,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Des Plaines",
+     "mi": 20.3,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Zurich",
+     "mi": 35.6,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Corners",
+     "mi": 39.1,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Wauconda",
+     "mi": 41.2,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "McHenry",
+     "mi": 51.5,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Ringwood",
+     "mi": 55.7,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Hebron, Ill.",
+     "mi": 66.4,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Geneva, Wis.",
+     "mi": 75.6,
+     "page": 3,
+     "leaf": 35,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "34",
+   "origin": "Chicago",
+   "destination": "Lake Geneva",
+   "total_mi": 82.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Evanston",
+     "mi": 11.2,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Glen View",
+     "mi": 20.7,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Techny",
+     "mi": 24.0,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Schermerville",
+     "mi": 25.2,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 27.3,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Everett",
+     "mi": 31.8,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Melody",
+     "mi": 33.2,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Libertyville",
+     "mi": 39.9,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Gray's Lake",
+     "mi": 49.3,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Rollins",
+     "mi": 52.5,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Villa",
+     "mi": 54.9,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Antioch, Ill.",
+     "mi": 59.4,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 64.7,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "New Munster",
+     "mi": 71.4,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Slades Corner",
+     "mi": 74.9,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Geneva",
+     "mi": 82.0,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "35",
+   "origin": "Chicago",
+   "destination": "Fox Lake",
+   "total_mi": 61.7,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Evanston",
+     "mi": 11.2,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Glen View",
+     "mi": 20.7,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Techny",
+     "mi": 24.0,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Shermerville",
+     "mi": 25.2,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 27.3,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Everett",
+     "mi": 31.8,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Melody",
+     "mi": 33.2,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Libertyville",
+     "mi": 39.9,
+     "page": 4,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Grays Lake",
+     "mi": 49.3,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Rollins",
+     "mi": 52.5,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Villa",
+     "mi": 54.9,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Fox Lake",
+     "mi": 61.7,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "36",
+   "origin": "Chicago",
+   "destination": "McHenry, Ill.",
+   "total_mi": 59.5,
+   "reverse_route": "",
+   "surface": "A good alternative route is No. 33. Follow route No. 32 to ALGONQUIN.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Algonquin",
+     "mi": 45.0,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Barreville",
+     "mi": 54.6,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "McHenry",
+     "mi": 59.5,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "37",
+   "origin": "Chicago",
+   "destination": "Omaha",
+   "total_mi": 513.9,
+   "reverse_route": "",
+   "surface": "Follow Route No. 25 to Sterling, Ill., and from Sterling to Davenport continue over the Rock River Road through—",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 117.5,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Lyndon",
+     "mi": 131.8,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 141.5,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsdale",
+     "mi": 149.2,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Watertown",
+     "mi": 165.3,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "East Moline",
+     "mi": 166.5,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Moline",
+     "mi": 171.2,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Rock Island, Ill.",
+     "mi": 173.8,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 175.2,
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Grass",
+     "mi": 185.3,
+     "printed_mi": 10.1,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Prairie",
+     "mi": 191.5,
+     "printed_mi": 16.3,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Sweetland Center",
+     "mi": 197.3,
+     "printed_mi": 22.1,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Muscatine",
+     "mi": 204.3,
+     "printed_mi": 29.1,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Jct.",
+     "mi": 226.7,
+     "printed_mi": 51.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus City",
+     "mi": 228.6,
+     "printed_mi": 53.4,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 247.4,
+     "printed_mi": 72.2,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Keota",
+     "mi": 264.8,
+     "printed_mi": 89.6,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Sigourney",
+     "mi": 279.6,
+     "printed_mi": 104.4,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Delta",
+     "mi": 287.4,
+     "printed_mi": 112.2,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Rose Hill",
+     "mi": 295.6,
+     "printed_mi": 120.4,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Oskaloosa",
+     "mi": 305.7,
+     "printed_mi": 130.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Pella",
+     "mi": 322.9,
+     "printed_mi": 147.7,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Otley",
+     "mi": 330.6,
+     "printed_mi": 155.4,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 337.4,
+     "printed_mi": 162.2,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Prairie City",
+     "mi": 348.3,
+     "printed_mi": 173.1,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Ivy",
+     "mi": 357.7,
+     "printed_mi": 182.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Des Moines",
+     "mi": 368.8,
+     "printed_mi": 193.6,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Van Meter",
+     "mi": 388.9,
+     "printed_mi": 20.1,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "De Soto",
+     "mi": 392.7,
+     "printed_mi": 23.9,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Earlham",
+     "mi": 400.9,
+     "printed_mi": 32.1,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Dexter",
+     "mi": 407.0,
+     "printed_mi": 38.2,
+     "note": "reset",
+     "page": 5,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Stuart",
+     "mi": 413.0,
+     "printed_mi": 44.2,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Menlo",
+     "mi": 418.0,
+     "printed_mi": 49.2,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Casey",
+     "mi": 424.7,
+     "printed_mi": 55.9,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Adair",
+     "mi": 431.9,
+     "printed_mi": 63.1,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Anita",
+     "mi": 441.2,
+     "printed_mi": 72.4,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Wiota",
+     "mi": 448.4,
+     "printed_mi": 79.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Atlantic",
+     "mi": 456.0,
+     "printed_mi": 87.2,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis",
+     "mi": 466.1,
+     "printed_mi": 10.1,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": 482.6,
+     "printed_mi": 26.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Council Bluffs",
+     "mi": 509.4,
+     "printed_mi": 53.4,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Omaha",
+     "mi": 513.9,
+     "printed_mi": 57.9,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "38",
+   "origin": "Chicago",
+   "destination": "Omaha",
+   "total_mi": 531.8,
+   "reverse_route": "",
+   "surface": "Follow Route No. 25 to Clinton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 147.0,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Elvira",
+     "mi": 155.9,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Malone",
+     "mi": 162.1,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "De Witt",
+     "mi": 167.6,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Chelsea",
+     "mi": 180.0,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Wheatland",
+     "mi": 183.2,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Lowden",
+     "mi": 189.3,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Clarence",
+     "mi": 197.7,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 208.1,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Vernon",
+     "mi": 216.7,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 229.5,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Rapids",
+     "mi": 235.1,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Belle Plain",
+     "mi": 271.4,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Chelsea",
+     "mi": 278.1,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Tama",
+     "mi": 290.4,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Montour",
+     "mi": 297.4,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Legrand",
+     "mi": 301.9,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Marshalltown",
+     "mi": 311.5,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "State Center",
+     "mi": 326.2,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Colo",
+     "mi": 335.0,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Nevada",
+     "mi": 342.2,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Ames",
+     "mi": 350.3,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Jordan",
+     "mi": 361.0,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Boone",
+     "mi": 366.9,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Ogden",
+     "mi": 376.8,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver",
+     "mi": 383.4,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Junction",
+     "mi": 389.3,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 397.5,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Scranton",
+     "mi": 407.3,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Glidden",
+     "mi": 419.2,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Carroll",
+     "mi": 426.9,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Westside",
+     "mi": 439.8,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Vail",
+     "mi": 445.9,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Denison",
+     "mi": 455.3,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Arion",
+     "mi": 463.5,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Dow City",
+     "mi": 465.9,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Dunlap",
+     "mi": 474.4,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Woodbine",
+     "mi": 485.8,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Logan",
+     "mi": 496.2,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Missouri Valley",
+     "mi": 505.1,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Loveland",
+     "mi": 509.4,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Honey Creek",
+     "mi": 513.9,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Crescent",
+     "mi": 519.6,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Council Bluffs",
+     "mi": 527.3,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Omaha",
+     "mi": 531.8,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "39",
+   "origin": "Chicago",
+   "destination": "Los Angeles",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Follow Route No. 37 to Omaha.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Omaha",
+     "mi": 513.9,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 550.5,
+     "printed_mi": 36.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln",
+     "mi": 579.6,
+     "printed_mi": 65.7,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Emerald",
+     "mi": 586.3,
+     "printed_mi": 72.4,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 600.0,
+     "printed_mi": 86.1,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Friend",
+     "mi": 620.4,
+     "printed_mi": 106.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Exeter",
+     "mi": 629.7,
+     "printed_mi": 115.8,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Fairmont",
+     "mi": 637.2,
+     "printed_mi": 123.3,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Sutton",
+     "mi": 652.9,
+     "printed_mi": 139.0,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Sharonville",
+     "mi": 657.0,
+     "printed_mi": 143.1,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Harvard",
+     "mi": 665.4,
+     "printed_mi": 151.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Hastings",
+     "mi": 682.4,
+     "printed_mi": 168.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Juanita",
+     "mi": 688.2,
+     "printed_mi": 174.3,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Minden",
+     "mi": 717.2,
+     "printed_mi": 203.3,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Axtell",
+     "mi": 727.5,
+     "printed_mi": 213.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Funk",
+     "mi": 735.2,
+     "printed_mi": 221.3,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Holdrege",
+     "mi": 743.0,
+     "printed_mi": 229.1,
+     "note": "reset",
+     "page": 6,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Atlanta",
+     "mi": 752.8,
+     "printed_mi": 238.9,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Oxford",
+     "mi": 769.5,
+     "printed_mi": 255.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Arapahoe",
+     "mi": 786.0,
+     "printed_mi": 272.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Holbrook",
+     "mi": 792.0,
+     "printed_mi": 278.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 800.7,
+     "printed_mi": 286.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Bartley",
+     "mi": 809.7,
+     "printed_mi": 295.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Indianola",
+     "mi": 816.4,
+     "printed_mi": 302.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "McCook",
+     "mi": 828.5,
+     "printed_mi": 314.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Culbertson",
+     "mi": 842.3,
+     "printed_mi": 328.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Wauneta",
+     "mi": 876.7,
+     "printed_mi": 362.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Imperial",
+     "mi": 897.0,
+     "printed_mi": 383.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Lamar",
+     "mi": 918.1,
+     "printed_mi": 404.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Holyoke",
+     "mi": 935.5,
+     "printed_mi": 421.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Haxtum",
+     "mi": 956.5,
+     "printed_mi": 442.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 995.1,
+     "printed_mi": 481.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Atwood",
+     "mi": 1001.3,
+     "printed_mi": 487.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Merino",
+     "mi": 1007.4,
+     "printed_mi": 493.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Hillrose",
+     "mi": 1026.5,
+     "printed_mi": 512.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Morgan",
+     "mi": 1045.7,
+     "printed_mi": 531.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Bennett",
+     "mi": 1109.2,
+     "printed_mi": 595.3,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Watkins",
+     "mi": 1118.6,
+     "printed_mi": 604.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Denver",
+     "mi": 1140.7,
+     "printed_mi": 626.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton",
+     "mi": 1150.4,
+     "printed_mi": 9.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Acequine",
+     "mi": 1157.9,
+     "printed_mi": 17.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Gann",
+     "mi": 1161.5,
+     "printed_mi": 20.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Seladia",
+     "mi": 1165.0,
+     "printed_mi": 24.3,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Palmer Lake",
+     "mi": 1189.7,
+     "printed_mi": 49.0,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Monument",
+     "mi": 1193.2,
+     "printed_mi": 52.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Pring",
+     "mi": 1196.4,
+     "printed_mi": 55.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Pikes View",
+     "mi": 1208.3,
+     "printed_mi": 67.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Colorado Springs",
+     "mi": 1213.1,
+     "printed_mi": 72.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Fountain",
+     "mi": 1226.3,
+     "printed_mi": 85.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Buttes",
+     "mi": 1231.6,
+     "printed_mi": 90.9,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Pinon",
+     "mi": 1244.9,
+     "printed_mi": 104.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Bragdon",
+     "mi": 1248.5,
+     "printed_mi": 107.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Eden",
+     "mi": 1250.5,
+     "printed_mi": 109.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Pueblo",
+     "mi": 1256.9,
+     "printed_mi": 116.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Abbey",
+     "mi": 1279.3,
+     "printed_mi": 138.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Walsenburg",
+     "mi": 1309.5,
+     "printed_mi": 168.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Lester",
+     "mi": 1319.3,
+     "printed_mi": 178.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Rouse",
+     "mi": 1320.1,
+     "printed_mi": 179.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Aguilar",
+     "mi": 1328.9,
+     "printed_mi": 188.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Chicosa",
+     "mi": 1339.4,
+     "printed_mi": 198.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Trinidad, Colo.",
+     "mi": 1348.8,
+     "printed_mi": 208.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Starkville",
+     "mi": 1352.5,
+     "printed_mi": 3.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Galinas",
+     "mi": 1357.7,
+     "printed_mi": 8.9,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Morley",
+     "mi": 1359.2,
+     "printed_mi": 10.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Raton",
+     "mi": 1373.4,
+     "printed_mi": 24.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Maxwell",
+     "mi": 1400.2,
+     "printed_mi": 51.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "French",
+     "mi": 1405.2,
+     "printed_mi": 56.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Springer",
+     "mi": 1416.0,
+     "printed_mi": 67.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Colmar",
+     "mi": 1426.9,
+     "printed_mi": 78.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Wagon Mound",
+     "mi": 1443.5,
+     "printed_mi": 94.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Watrons",
+     "mi": 1466.9,
+     "printed_mi": 118.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Kroenig",
+     "mi": 1472.3,
+     "printed_mi": 123.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Onava",
+     "mi": 1476.5,
+     "printed_mi": 127.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Azul",
+     "mi": 1479.9,
+     "printed_mi": 131.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Arriba",
+     "mi": 1485.3,
+     "printed_mi": 136.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Las Vegas, N. M.",
+     "mi": 1487.2,
+     "printed_mi": 138.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Romero",
+     "mi": 1493.0,
+     "printed_mi": 144.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Tecolote",
+     "mi": 1499.0,
+     "printed_mi": 150.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Bernal",
+     "mi": null,
+     "printed_mi": 156.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Arroyo",
+     "mi": null,
+     "printed_mi": 165.9,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton",
+     "mi": null,
+     "printed_mi": 171.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Pajarita",
+     "mi": null,
+     "printed_mi": 178.3,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Rowe",
+     "mi": null,
+     "printed_mi": 180.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Pecos",
+     "mi": null,
+     "printed_mi": 187.3,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Canoncito",
+     "mi": null,
+     "printed_mi": 197.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Santa Fe, N. M.",
+     "mi": null,
+     "printed_mi": 212.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Domingo",
+     "mi": null,
+     "printed_mi": 26.3,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Albuquerque",
+     "mi": null,
+     "printed_mi": 63.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbell Spring",
+     "mi": null,
+     "printed_mi": 76.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "French Hill",
+     "mi": null,
+     "printed_mi": 123.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Socorro",
+     "mi": null,
+     "printed_mi": 146.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Magdalena",
+     "mi": null,
+     "printed_mi": 171.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Datil",
+     "mi": null,
+     "printed_mi": 35.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Quemada",
+     "mi": null,
+     "printed_mi": 80.0,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Springerville, Ariz.",
+     "mi": null,
+     "printed_mi": 131.0,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "St. John",
+     "mi": null,
+     "printed_mi": 32.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Concho",
+     "mi": null,
+     "printed_mi": 49.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Winslow",
+     "mi": null,
+     "printed_mi": 123.3,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Flagstaff",
+     "mi": null,
+     "printed_mi": 196.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Williams",
+     "mi": null,
+     "printed_mi": 232.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Ash Fork",
+     "mi": null,
+     "printed_mi": 252.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Selegman",
+     "mi": null,
+     "printed_mi": 26.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Peach Springs",
+     "mi": null,
+     "printed_mi": 68.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Truxton",
+     "mi": null,
+     "printed_mi": 79.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Hackberry",
+     "mi": null,
+     "printed_mi": 92.3,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Kingman",
+     "mi": null,
+     "printed_mi": 120.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Needles",
+     "mi": null,
+     "printed_mi": 192.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Java",
+     "mi": null,
+     "printed_mi": 7.5,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Ludlow",
+     "mi": null,
+     "printed_mi": 113.0,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Newberry Springs",
+     "mi": null,
+     "printed_mi": 145.4,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Oro Grande",
+     "mi": null,
+     "printed_mi": 200.1,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Hesperia",
+     "mi": null,
+     "printed_mi": 212.9,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "San Bernardino",
+     "mi": null,
+     "printed_mi": 243.9,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Claremont",
+     "mi": null,
+     "printed_mi": 268.3,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Glendora",
+     "mi": null,
+     "printed_mi": 10.4,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Azusa",
+     "mi": null,
+     "printed_mi": 13.1,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Duarte",
+     "mi": null,
+     "printed_mi": 17.2,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Monrovia",
+     "mi": null,
+     "printed_mi": 19.4,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Pasadena",
+     "mi": null,
+     "printed_mi": 28.9,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "So. Pasadena",
+     "mi": null,
+     "printed_mi": 29.8,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Bairdstown",
+     "mi": null,
+     "printed_mi": 33.8,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Los Angeles",
+     "mi": null,
+     "printed_mi": 40.1,
+     "note": "reset",
+     "page": 8,
+     "leaf": 40,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
