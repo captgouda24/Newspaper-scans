@@ -1,0 +1,401 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0210",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  210,
+  211,
+  212,
+  213,
+  214,
+  215
+ ],
+ "extra_leaves": [
+  216,
+  217,
+  218
+ ],
+ "none_found": false,
+ "notes": "Route 183 header is not on the core pages (its continuation starts on page 1), so it is omitted. Pluckemin mileage 36.2 is read from a blurred print (looks like 86.2).",
+ "routes": [
+  {
+   "route": "184",
+   "origin": "Trenton, N. J.",
+   "destination": "New York City",
+   "total_mi": 68.4,
+   "reverse_route": "50",
+   "surface": "Via Hightstown, Cranbury and New Brunswick. Best route for 1918. Practically all macadam and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Trenton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Bromley Place",
+     "mi": 2.9,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Mercerville",
+     "mi": 4.6,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 8.7,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Windsor",
+     "mi": 10.9,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Hightstown",
+     "mi": 14.4,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Cranbury",
+     "mi": 17.5,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 22.8,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "New Brunswick",
+     "mi": 32.6,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Weehawken",
+     "mi": 68.4,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "184a",
+   "origin": "Cranbury",
+   "destination": "Penn's Neck, N. J.",
+   "total_mi": 7.2,
+   "reverse_route": "50",
+   "surface": "Connecting there with Route 183 to Princeton, New Brunswick, and New York.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cranbury",
+     "mi": 0.0,
+     "page": 3,
+     "printed_mi": 17.8,
+     "note": "start point",
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Plainsboro",
+     "mi": 4.3,
+     "page": 3,
+     "printed_mi": 22.1,
+     "note": "rebased",
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Aqueduct",
+     "mi": 6.4,
+     "page": 3,
+     "printed_mi": 24.2,
+     "note": "rebased",
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Penn's Neck",
+     "mi": 7.2,
+     "page": 3,
+     "printed_mi": 25.0,
+     "note": "rebased",
+     "leaf": 212,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "185",
+   "origin": "Trenton, N. J.",
+   "destination": "New York City",
+   "total_mi": 62.8,
+   "reverse_route": "47A",
+   "surface": "Following the approximate line of the Lincoln Highway via Lawrenceville, Princeton, Franklin Park, New Brunswick, Elizabeth, Newark and the West 42d St. Ferry. This road is very badly worn in places and until it has been materially improved, it is advisable to follow Route 183 which avoids most of these poor stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Trenton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrenceville",
+     "mi": 5.9,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 11.0,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 14.0,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin Park",
+     "mi": 20.8,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "New Brunswick",
+     "mi": 27.0,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Weehawken",
+     "mi": 62.8,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "186",
+   "origin": "Trenton, N. J.",
+   "destination": "Port Jervis, N. Y.",
+   "total_mi": 101.2,
+   "reverse_route": "346",
+   "surface": "Via Princeton, Somerville, Chester, Budd Lake and Newton. Macadam and gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Trenton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Clarkesville",
+     "mi": 7.1,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Penn's Neck",
+     "mi": 10.3,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 11.9,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 14.6,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Rocky Hill",
+     "mi": 16.6,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Harlingen",
+     "mi": 20.8,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 30.2,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Pluckemin",
+     "mi": 36.2,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Bedminster",
+     "mi": 38.6,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Peapack",
+     "mi": 41.3,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 47.7,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Bartley",
+     "mi": 50.8,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Flanders",
+     "mi": 53.4,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Budd Lake Village",
+     "mi": 56.9,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Netcong",
+     "mi": 59.7,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Stanhope",
+     "mi": 60.2,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Cranberry Lake",
+     "mi": 64.2,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Andover",
+     "mi": 66.5,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Newton",
+     "mi": 72.2,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Papakating",
+     "mi": 81.1,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Sussex",
+     "mi": 86.1,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Colesville",
+     "mi": 92.1,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Tri-States",
+     "mi": 100.1,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Port Jervis",
+     "mi": 101.2,
+     "page": 6,
+     "leaf": 215,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

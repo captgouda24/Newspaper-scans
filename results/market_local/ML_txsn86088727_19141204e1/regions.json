@@ -1,0 +1,120 @@
+{
+ "issue": "ML_txsn86088727_19141204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2282,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1265192/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 177,
+   "ocr_real_words": 0.991,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.176,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1265192/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3432,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1265192/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3423,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1265192/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86088727_19141204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.69,
+    0.157,
+    0.915,
+    0.316
+   ],
+   "ocr_hint": "Our Prices are Right Come to See Us\nCorn Chops per 100 lbs                1 75\nMaize Chops per 100 lbs              1 50\nBran Mill Run per 100 lbs          1 40",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088727",
+  "source_title_id": "sn86088727",
+  "source_title": "The Deport Times",
+  "town": "Deport",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1265192_19141204",
+  "source_shard": "20261219-021707_00154",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1265192/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088727",
+  "county": "Lamar County",
+  "ark": "metapth1265192",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00209,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

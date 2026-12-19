@@ -1,0 +1,21 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069452_18950316e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6,
+   7
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions on pages 1-4 (OCR screen, no candidates). Pages 5-7 have no OCR and need overviews (rule 4), but Bash was denied, so no overview could be fetched; pages 5-7 NOT checked and need a re-read."
+}
