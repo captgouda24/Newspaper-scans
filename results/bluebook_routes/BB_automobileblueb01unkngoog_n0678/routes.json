@@ -1,0 +1,562 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0678",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  678,
+  679,
+  680,
+  681,
+  682,
+  683
+ ],
+ "extra_leaves": [
+  684,
+  685,
+  686
+ ],
+ "none_found": false,
+ "notes": "Route 591: Sherman's total 15.8 is followed by 15.4 (misprint).",
+ "routes": [
+  {
+   "route": "591",
+   "origin": "Westfield, N. Y.",
+   "destination": "Corry, Pa.",
+   "total_mi": 36.6,
+   "reverse_route": "591R",
+   "surface": "Via Mayville, Sherman, Clymer and Columbus. This is an option to Route 591A. Macadam to Mayville; balance dirt and gravel, winding and hilly.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Westfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Mayville",
+     "mi": 6.5,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Summerdale",
+     "mi": 10.8,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman",
+     "mi": null,
+     "printed_mi": 15.8,
+     "note": "misprint",
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Clymer",
+     "mi": 26.3,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 32.9,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Corry",
+     "mi": 36.6,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591A",
+   "origin": "Westfield, N. Y.",
+   "destination": "Corry, Pa.",
+   "total_mi": 38.3,
+   "reverse_route": "591B",
+   "surface": "An option to Route 591. Via Ripley and Findlay Lake. Gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Westfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Forsyth",
+     "mi": 4.2,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 7.8,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "State Line",
+     "mi": 11.0,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay Lake",
+     "mi": 21.5,
+     "page": 1,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Corry",
+     "mi": 38.3,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591B",
+   "origin": "Corry, Pa.",
+   "destination": "Westfield, N. Y.",
+   "total_mi": 38.3,
+   "reverse_route": "591A",
+   "surface": "An option to Route 591R. Via Findlay Lake and Ripley. Dirt and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Corry",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay Lake",
+     "mi": 16.8,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    },
+    {
+     "name": "State Line",
+     "mi": 27.3,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 30.5,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    },
+    {
+     "name": "Forsyth",
+     "mi": 34.1,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 38.3,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591R",
+   "origin": "Corry, Pa.",
+   "destination": "Westfield, N. Y.",
+   "total_mi": 36.6,
+   "reverse_route": "591",
+   "surface": "Via Columbus, Clymer, Sherman and Mayville. An option to Route 591B. Dirt and gravel, winding and hilly, to Mayville; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Corry",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 3.8,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    },
+    {
+     "name": "Clymer",
+     "mi": 10.4,
+     "page": 2,
+     "leaf": 679,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman",
+     "mi": 21.2,
+     "page": 3,
+     "leaf": 680,
+     "printed_page": null
+    },
+    {
+     "name": "Summerdale",
+     "mi": 25.9,
+     "page": 3,
+     "leaf": 680,
+     "printed_page": null
+    },
+    {
+     "name": "Mayville",
+     "mi": 30.2,
+     "page": 3,
+     "leaf": 680,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 36.6,
+     "page": 3,
+     "leaf": 680,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "592",
+   "origin": "Jamestown, N. Y.",
+   "destination": "Youngsville, Pa.",
+   "total_mi": 20.1,
+   "reverse_route": "592R",
+   "surface": "Via Busti and Sugar Grove. Gravel and dirt with some clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jamestown",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 680,
+     "printed_page": null
+    },
+    {
+     "name": "Busti",
+     "mi": 4.7,
+     "page": 3,
+     "leaf": 680,
+     "printed_page": null
+    },
+    {
+     "name": "Sugar Grove",
+     "mi": 9.7,
+     "page": 3,
+     "leaf": 680,
+     "printed_page": null
+    },
+    {
+     "name": "Youngsville",
+     "mi": 20.1,
+     "page": 3,
+     "leaf": 680,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "592R",
+   "origin": "Youngsville, Pa.",
+   "destination": "Jamestown, N. Y.",
+   "total_mi": 20.1,
+   "reverse_route": "592",
+   "surface": "Via Sugar Grove and Busti. Gravel and dirt with some clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Youngsville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Sugar Grove",
+     "mi": 10.4,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Busti",
+     "mi": 15.4,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 20.1,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "593",
+   "origin": "Westfield",
+   "destination": "Jamestown, N. Y.",
+   "total_mi": 25.3,
+   "reverse_route": "593R",
+   "surface": "Via Mayville and the east shore of Chautauqua Lake. Part of this road—Mayville to Fluvanna—was under construction in 1917. Balance concrete. A picturesque trip.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Westfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Mayville",
+     "mi": 6.3,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Hartfield",
+     "mi": 8.3,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Devittville",
+     "mi": 11.0,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Bay View",
+     "mi": 16.1,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Bemus Point",
+     "mi": 17.4,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Fluvanna",
+     "mi": 21.3,
+     "page": 4,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 25.3,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "593R",
+   "origin": "Jamestown",
+   "destination": "Westfield, N. Y.",
+   "total_mi": 25.3,
+   "reverse_route": "593",
+   "surface": "Via the east shore of Chautauqua Lake, Bemus Point and Mayville. A picturesque trip. Part of road was under construction, 1917, from Fluvanna to Mayville; balance concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jamestown",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Fluvanna",
+     "mi": 4.0,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Bemus Point",
+     "mi": 7.9,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Bay View",
+     "mi": 9.2,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Dewittville",
+     "mi": 14.3,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Hartfield",
+     "mi": 17.0,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Mayville",
+     "mi": 19.0,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 25.3,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "594",
+   "origin": "Erie, Pa.",
+   "destination": "Jamestown, N. Y.",
+   "total_mi": 67.0,
+   "reverse_route": "594R",
+   "surface": "Via Waterford, Union City, Corry and Panama. Practically all dirt and gravel, with stretches of macadam and brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Erie",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 14.9,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Union City",
+     "mi": 23.2,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Dam",
+     "mi": 28.6,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Corry",
+     "mi": 35.2,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 39.4,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Bear Lake",
+     "mi": 45.6,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Panama",
+     "mi": 53.7,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Blockville",
+     "mi": 57.6,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Ashville",
+     "mi": 59.9,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Summerdale",
+     "mi": 61.3,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 67.0,
+     "page": 6,
+     "leaf": 683,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
