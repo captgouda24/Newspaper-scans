@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85026002_18590815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8026,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_horatio_ver01:data:sn85026002:00280775228:1859081501:0425"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8415,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_horatio_ver01:data:sn85026002:00280775228:1859081501:0426"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7818,
+   "ocr_real_words": 0.654,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.591,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_horatio_ver01:data:sn85026002:00280775228:1859081501:0427"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7892,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.677,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_horatio_ver01:data:sn85026002:00280775228:1859081501:0428"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026002_18590815_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.418,
+    0,
+    0.566,
+    0.269
+   ],
+   "ocr_hint": "MARKETS.\nProduce Market.\nButter w:Ke\nLard\ni-...\nPo,\".,,,,, n.w p,, hn life\n\" applaa. per Oil a.: perlh. lie\n\" , \" 4,0 If'\nOrauberrica, \" 1'!',\nUor Meal on 1,1k)",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85026002_18590815_e1_s01",
+    "box": [
+     0.703,
+     0.744,
+     0.85,
+     0.913
+    ],
+    "ocr_hint": "GENERAL PRODUCE\nCommission Merchants,\nKo. H WALNUT ST- CINCINNATI, 0.\nWholesale- Dealer in Fish, Cheese, liuttsr,\nfiacon, Lard; Oram, flour, t lover, Iim Iim-ot",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}

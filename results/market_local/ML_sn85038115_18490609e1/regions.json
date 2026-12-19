@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn85038115_18490609e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5285,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5340,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7470,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7794,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038115_18490609_e1_s03",
+    "box": [
+     0.489,
+     0.017,
+     0.656,
+     0.302
+    ],
+    "ocr_hint": "Corn Meal bushel ; , ,. - . , 45\nApplet dried bushel.. , ;. i , - 50a 60\nPencbes dried . . .. . ' 1 25 140\nWheat \"., - .,- ;.; 76a ,. 80\nGdrft : f,. .... - 27 a",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
