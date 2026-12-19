@@ -1,0 +1,194 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88078724_18630514e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.43,
+    0.15,
+    0.52,
+    0.2
+   ],
+   "distant": true,
+   "heading": "NEW YORK MARKET.",
+   "market_place": "New York",
+   "date_text": "New York, May 12.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 458.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.53,
+    0.16,
+    0.62,
+    0.23
+   ],
+   "distant": false,
+   "heading": "Lancaster Produce Market.",
+   "market_place": "Lancaster",
+   "date_text": "Corrected weekly by H. A. Gebelein",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1 25@1 30",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$6 50@6 75",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "75@80",
+     "per_text": "per bush",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "35@40",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "$1 00@1 15",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "7@8",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "7",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "N. O. Sugar",
+     "grade_text": null,
+     "price_text": "14@15",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": null,
+     "price_text": "35@40",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "85@1 00",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beans",
+     "grade_text": null,
+     "price_text": "1 80@2 00",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": null,
+     "price_text": "2 50",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "60@65",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cloverseed",
+     "grade_text": null,
+     "price_text": "6 75@7 00",
+     "per_text": "per bus",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Lancaster",
+    "state": "OH",
+    "lat": 39.713651,
+    "lon": -82.599281,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Flaxseed line has no price printed. Bbox for the Lancaster report is approximate (about x 0.53-0.62, y 0.16-0.23 by page fractions per image 1 ticks: roughly x 0.53-0.62, y 0.16-0.23 is unreliable); the New York report bbox is also approximate."
+}
