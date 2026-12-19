@@ -1,0 +1,128 @@
+{
+ "issue": "ML_oksn96087757_19071101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3132,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1172524/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2528,
+   "ocr_real_words": 0.368,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.134,
+   "ocr_q": 0.334,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1172524/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1955,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1172524/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2357,
+   "ocr_real_words": 0.458,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.429,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1172524/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn96087757_19071101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.581,
+    0.653,
+    0.774,
+    0.753
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn96087757",
+  "source_title_id": "sn96087757",
+  "source_title": "The Billings News",
+  "town": "Billings",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc1172524_19071101",
+  "source_shard": "20261219-082429_00163",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1172524/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn96087757",
+  "county": "Noble County",
+  "ark": "metadc1172524",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00205,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

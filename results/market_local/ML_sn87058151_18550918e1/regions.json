@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn87058151_18550918e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7175,
+   "ocr_real_words": 0.732,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.671,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7020,
+   "ocr_real_words": 0.705,
+   "ocr_clean": 0.868,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.625,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8029,
+   "ocr_real_words": 0.71,
+   "ocr_clean": 0.855,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.62,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8381,
+   "ocr_real_words": 0.598,
+   "ocr_clean": 0.803,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.491,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058151_18550918_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.59,
+    0.228,
+    0.778,
+    0.343
+   ],
+   "ocr_hint": "ered. delivered. Oats scarce and held at 35. Whis Whiskey - GoKl$and\nkey Whiskey in good request, sales 2-5 bbls. at 37,'* idol\n@38.\nCanal freights firm. Oats 9",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0038,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
