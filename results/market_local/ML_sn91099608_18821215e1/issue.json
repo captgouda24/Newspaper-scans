@@ -1,0 +1,184 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn91099608_18821215e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.825,
+    0.228,
+    0.952,
+    0.27
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "NEW YORK. WALL STREET.",
+   "market_place": "New York",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1209.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.825,
+    0.271,
+    0.952,
+    0.359
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 502.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.825,
+    0.361,
+    0.952,
+    0.389
+   ],
+   "distant": true,
+   "heading": "MILWAUKEE.",
+   "market_place": "Milwaukee",
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 479.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.827,
+    0.393,
+    0.952,
+    0.432
+   ],
+   "distant": false,
+   "heading": "Yankton Prices.",
+   "market_place": "Yankton",
+   "date_text": "December 15",
+   "source_text": null,
+   "note": "Follows the MARKETS BY TELEGRAPH wire reports (New York, Chicago, Milwaukee) after a short dash rule; no unit (per bu/cwt) or buying/selling side is printed. O in Oats is obscured by an ink blot. In Barley (30@[8]0c) and Rye (50@[6]0c), ink spread makes 6 and 8 somewhat similar; 0 in 30 also has a minor print break.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 1",
+     "price_text": "77cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20@25c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "30@[8]0c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "50@[6]0c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "20@25c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flaxseed",
+     "grade_text": null,
+     "price_text": "95@98c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Live Hogs",
+     "grade_text": null,
+     "price_text": "$5.50@5.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "New Corn",
+     "grade_text": null,
+     "price_text": "25c@32",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Yankton",
+    "state": "SD",
+    "lat": 42.871064,
+    "lon": -97.390536,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Skipped retail store ads above MARKETS BY TELEGRAPH: P. Neff ('Holiday Offering', choice apples $3.50/bbl, choice russets $4.50/bbl) and Burch & Brandon's (sugar and Arbuckles coffee). Bottom edge of zoom2 shows the top of a heading 'STATEMENT OF THE CONDITION' (likely a bank statement, not a market report)."
+}
