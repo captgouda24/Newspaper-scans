@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn87076843_18690423e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11312,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7640,
+   "ocr_real_words": 0.659,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.635,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8507,
+   "ocr_real_words": 0.609,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.557,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11803,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18690423_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.019,
+    0.407,
+    0.151,
+    0.518
+   ],
+   "ocr_hint": "Hnrsas. common. $7i : Ihrco veara old. $0 :\ntwo years old, $40 i one year old, 129. Mules,\ncommon, $7 j. Fat rattle, SU cents per cwt;\noxen, per yoke, \"00 ; cow",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18690423_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.131,
+    0.655,
+    0.267,
+    0.775
+   ],
+   "ocr_hint": "PERRYSBURG, April 22, 1869. TOLEDO MARKET.\nTOLEDO, April 22,1869.\nFLOCR Fine, im M; ftnperhne 7\n7 I5t: Extra. 8 0UM8 J! Uouoie r-xtra ana\nMliitll 71. ' Kva Flou",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18690423_e1_s04",
+    "box": [
+     0.591,
+     0.54,
+     0.722,
+     0.684
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK. April 20, 1869.\nBKBCATTLralrte Prints t.M\ntiuu i.ive,. . . . A...,, v, 11,J Ut 1J.IU\nBU BKP-LlTe\":-rr-.? U\". ,... e. mi a 10.W\nUOTTON-M l",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.006,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
