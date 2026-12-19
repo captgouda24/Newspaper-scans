@@ -1,0 +1,163 @@
+{
+ "issue": "ML_txsn86089089_19130306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2699,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1113386/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3588,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1113386/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1314,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1113386/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2744,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1113386/m1/4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1637,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1113386/m1/5"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2353,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1113386/m1/6"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089089_19130306_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.756,
+    0.63,
+    0.897,
+    0.745
+   ],
+   "ocr_hint": "Scientific Quotations against\nTen minute discussion on\nSelect Reading from \u201cWhite",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089089",
+  "source_title_id": "sn86089089",
+  "source_title": "The Flatonia Argus",
+  "town": "Flatonia",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1113386_19130306",
+  "source_shard": "20261218-162053_00148",
+  "pages": [
+   6
+  ],
+  "page_urls": {
+   "6": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1113386/m1/6/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089089",
+  "county": "Fayette County",
+  "ark": "metapth1113386",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00189,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

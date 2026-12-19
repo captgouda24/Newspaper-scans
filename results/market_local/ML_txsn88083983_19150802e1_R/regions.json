@@ -1,0 +1,118 @@
+{
+ "issue": "ML_txsn88083983_19150802e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1859,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth976003/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3014,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth976003/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3001,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth976003/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1830,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth976003/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn88083983_19150802_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0,
+    0.316,
+    0.169,
+    0.407
+   ],
+   "ocr_hint": "GS PRODUCE COM Favorite office",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn88083983",
+  "source_title_id": "sn88083983",
+  "source_title": "The Bonham Daily Favorite",
+  "town": "Bonham",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth976003_19150802",
+  "source_shard": "20261219-054435_00156",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth976003/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn88083983",
+  "county": "Fannin County",
+  "ark": "metapth976003",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00167,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
