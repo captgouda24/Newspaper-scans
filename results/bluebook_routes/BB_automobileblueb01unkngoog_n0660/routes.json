@@ -1,0 +1,459 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0660",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  660,
+  661,
+  662,
+  663,
+  664,
+  665
+ ],
+ "extra_leaves": [
+  666,
+  667,
+  668
+ ],
+ "none_found": false,
+ "notes": "Route 582 restarts its mileage at Madison (0.0, after 40.8 mi from Cleveland via Route 581R), so 40.8 was added; the resulting total of 127.5 differs from the printed header of 126.8. The surface text of Route 581 appears as '38 miles' in the scan but is read as 33, matching 581R.",
+ "routes": [
+  {
+   "route": "581",
+   "origin": "Erie, Pa.",
+   "destination": "Cleveland, O.",
+   "total_mi": 102.9,
+   "reverse_route": "581R",
+   "surface": "Two miles of dirt, 33 miles of gravel, balance brick, macadam and concrete, following the general shore of Lake Erie over level country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Erie",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 17.5,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "East Springfield",
+     "mi": 23.0,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "West Springfield",
+     "mi": 26.9,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut",
+     "mi": 31.5,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Amboy",
+     "mi": 35.0,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "North Kingsville",
+     "mi": 39.2,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "East Village",
+     "mi": 44.1,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Ashtabula",
+     "mi": 45.4,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Saybrook",
+     "mi": 51.0,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 55.3,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Unionville",
+     "mi": 59.6,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 62.1,
+     "page": 3,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Painesville",
+     "mi": 73.1,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Mentor",
+     "mi": 79.8,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Willoughby",
+     "mi": 83.7,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Wyckliffe",
+     "mi": 88.5,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Euclid",
+     "mi": 92.2,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 102.9,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "581R",
+   "origin": "Cleveland, O.",
+   "destination": "Erie, Pa.",
+   "total_mi": 102.9,
+   "reverse_route": "581",
+   "surface": "Two miles of dirt, 33 miles of gravel, balance brick, macadam and concrete, following the general shore of Lake Erie over level country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Euclid",
+     "mi": 10.7,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Wyckliffe",
+     "mi": 14.4,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Willoughby",
+     "mi": 19.2,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Mentor",
+     "mi": 23.1,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Painesville",
+     "mi": 29.7,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 40.8,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Unionville",
+     "mi": 43.3,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 47.6,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Saybrook",
+     "mi": 51.9,
+     "page": 4,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Ashtabula",
+     "mi": 57.5,
+     "page": 5,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "East Village",
+     "mi": 58.8,
+     "page": 5,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "North Kingsville",
+     "mi": 63.7,
+     "page": 5,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Amboy",
+     "mi": 67.9,
+     "page": 5,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut",
+     "mi": 71.4,
+     "page": 5,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "West Springfield",
+     "mi": 76.0,
+     "page": 5,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "East Springfield",
+     "mi": 79.9,
+     "page": 5,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 85.4,
+     "page": 5,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 102.9,
+     "page": 5,
+     "leaf": 664,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "582",
+   "origin": "Cleveland, O.",
+   "destination": "Oil City, Pa.",
+   "total_mi": 126.8,
+   "reverse_route": "505",
+   "surface": "Stone and gravel to Madison; balance dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 40.8,
+     "page": 6,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Austinburg",
+     "mi": 51.9,
+     "page": 6,
+     "printed_mi": 11.1,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 57.4,
+     "page": 6,
+     "printed_mi": 16.6,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Denmark Center",
+     "mi": 63.4,
+     "page": 6,
+     "printed_mi": 22.6,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Pierpont",
+     "mi": 68.6,
+     "page": 6,
+     "printed_mi": 27.8,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Penn Line",
+     "mi": 73.2,
+     "page": 6,
+     "printed_mi": 32.4,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Linesville",
+     "mi": 79.5,
+     "page": 6,
+     "printed_mi": 38.7,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Shermansville",
+     "mi": 83.2,
+     "page": 6,
+     "printed_mi": 42.4,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut Lake",
+     "mi": 87.2,
+     "page": 6,
+     "printed_mi": 46.4,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 92.9,
+     "page": 6,
+     "printed_mi": 52.1,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Custards",
+     "mi": 97.1,
+     "page": 6,
+     "printed_mi": 56.3,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Cochranton",
+     "mi": 103.6,
+     "page": 6,
+     "printed_mi": 62.8,
+     "note": "reset",
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 119.6,
+     "page": 7,
+     "printed_mi": 78.8,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Oil City",
+     "mi": 127.5,
+     "page": 7,
+     "printed_mi": 86.7,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
