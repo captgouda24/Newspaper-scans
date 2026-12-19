@@ -1,0 +1,1043 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_minnesotaautomob00unse_n0052",
+ "type": "bluebook_routes",
+ "archive_id": "minnesotaautomob00unse",
+ "title": "Minnesota Automobile Guide Book 1911",
+ "year": 1911,
+ "volume": "",
+ "region": "MN with routes to Sioux City/Sioux Falls and Chicago-Twin Cities via WI (MN, WI, IA, SD, IL)",
+ "leaves": [
+  52,
+  53,
+  54,
+  55,
+  56,
+  57
+ ],
+ "extra_leaves": [
+  58,
+  59,
+  60
+ ],
+ "none_found": false,
+ "notes": "The book prints no mileage figures in routes 31, 32, 34 and 35, so only each origin is at 0.0 and all other places have mi null; routes 34 and 35 do reach their destinations (complete true). Page 37 of the book is missing, so routes 31 and 32 are cut off and the Route 33 header is absent.",
+ "routes": [
+  {
+   "route": "31",
+   "origin": "Twin Cities",
+   "destination": "Chicago",
+   "total_mi": 576,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "no mileages printed",
+   "places": [
+    {
+     "name": "Minneapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Owatonna",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Pratt",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Bixby",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Austin",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Rose Creek",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Adams",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Toapi",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Frank",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Le Roy",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Lime Springs",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Bonair",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Cresco",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Protovin",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Lawler",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Sumner",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "West Gate",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "32",
+   "origin": "Twin Cities",
+   "destination": "Chicago",
+   "total_mi": 490,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "no mileages printed",
+   "places": [
+    {
+     "name": "Minneapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Westcott",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Rosemount",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": null,
+     "page": 1,
+     "leaf": 52,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "34",
+   "origin": "Chicago",
+   "destination": "Twin Cities",
+   "total_mi": 507,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "no mileages printed in this route; only the origin is at 0.0",
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Milwaukee",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Pewaukee",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Hartland",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Nashotah",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Okauchee",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Gifford",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Oconomowoc",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Ixonia",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Watertown",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbleton",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Sun Prairie",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Burke",
+     "mi": null,
+     "page": 2,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Garfield Park",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Addison",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Ontarioville",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Elgin",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Harmony",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Coral",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Marengo",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Garden Prairie",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Belvidere",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Beloit",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Janesville",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Leyden",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Evansville",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Oregon",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Pheasant Branch",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Ashton",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield Corners",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Sauk City",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Prairie du Sac",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Baraboo",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Abelmans",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Reedsburg",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "La Valle",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Wonewoc",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Union Center",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Elroy",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Glendale",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Kendall",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Wilton",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Norwalk",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Sparta",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Neshonoc",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": null,
+     "page": 3,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "La Crosse",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "La Crescent",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeway",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Witoka",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Winona",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Stockton",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Lewiston",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Eyota",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Oronoco",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Island",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Zumbrota",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Hader",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Wastedo",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Cannon Falls",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Empire City",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Westcott",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Minneapolis",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 0.0 mi, header total 507 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "35",
+   "origin": "Chicago",
+   "destination": "Twin Cities",
+   "total_mi": 576,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "note": "no mileages printed in this route; only the origin is at 0.0",
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Elroy",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "South Waddam",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Nora",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Apple River",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Shillsberg",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Benton",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Hazel Green",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Dubuque",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Masonville",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Winthrop",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Independence",
+     "mi": null,
+     "page": 6,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Oelwein",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "West Gate",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Sumner",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Lawler",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Protovin",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Cresco",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Bonair",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Lime Springs",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Le Roy",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Frank",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Toapi",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Adams",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Rose Creek",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Austin",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Bixby",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Pratt",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Owatonna",
+     "mi": null,
+     "page": 7,
+     "leaf": 58,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 0.0 mi, header total 576 mi (salvaged: set incomplete)"
+  }
+ ]
+}
