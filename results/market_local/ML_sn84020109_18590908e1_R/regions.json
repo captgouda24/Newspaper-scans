@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn84020109_18590908e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6301,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_lee_ver01:data:sn84020109:00212470594:1859090801:0055"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7120,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_lee_ver01:data:sn84020109:00212470594:1859090801:0056"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8034,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_lee_ver01:data:sn84020109:00212470594:1859090801:0057"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7517,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_lee_ver01:data:sn84020109:00212470594:1859090801:0058"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18590908_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.134,
+    0.57,
+    0.302,
+    0.748
+   ],
+   "ocr_hint": "PRODUCE DEALERS,\nMERCHANTS,\nNo. 78. North Levee, St. Louis, Mo\nOrders for Groceries and Manufactured Articles accu-\nMessrs. G n Rea &- Co St. Louis italists.\nBr",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020109_18590908_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.818,
+    0.145,
+    0.924,
+    0.231
+   ],
+   "ocr_hint": "FaaJlIar Quotations. .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18590908_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.066,
+    0.559,
+    0.215,
+    0.696
+   ],
+   "ocr_hint": "PRODUCE AND COMMISSION\nnERCHAITTS,\nCorner of Second and Francis Streets,\nThe Senior partner of this notue i now below tank tanking -\ning tanking beary shipments",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00628,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
