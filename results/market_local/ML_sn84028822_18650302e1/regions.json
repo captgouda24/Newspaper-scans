@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn84028822_18650302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7773,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9208,
+   "ocr_real_words": 0.705,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.65,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8668,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5720,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028822_18650302_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.672,
+    0.002,
+    0.826,
+    0.14
+   ],
+   "ocr_hint": "(Corrected weekly by Herzer & Petry.)\nKliOtm-Prliiii', iio.uo pcrtmrri'l.\nvi.l'!il'\"V2l.',lt0J',.',\",V V'1'110. i.wi,ws.\nH K (1mhI, 81 tK) u linshct. 1\nCOltN Sl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00534,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

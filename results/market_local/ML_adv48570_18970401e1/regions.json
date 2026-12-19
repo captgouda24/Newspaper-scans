@@ -1,0 +1,125 @@
+{
+ "issue": "ML_adv48570_18970401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3787,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://garfieldcountylibrary.advantage-preservation.com/viewer/GetPdfFile?161531705"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7228,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://garfieldcountylibrary.advantage-preservation.com/viewer/GetPdfFile?161531706"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6999,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://garfieldcountylibrary.advantage-preservation.com/viewer/GetPdfFile?161531707"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4147,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://garfieldcountylibrary.advantage-preservation.com/viewer/GetPdfFile?161531708"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv48570_18970401_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.171,
+    0.126,
+    0.287,
+    0.275
+   ],
+   "ocr_hint": "BURWELL MARKET.\n9@10\n8\n18\nHogs,..... |8.00 @ 3.25\nPotatoes.. 15 & 20c*\nButter.. 8>,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "garfieldcountylibrary.advantage-preservation.com",
+  "title_id": "adv48570",
+  "source_title_id": "48570",
+  "source_title": "Eye",
+  "town": "Burwell",
+  "state": "Nebraska",
+  "source_issue": "Padv_garfieldcountylibrary_48570_189704_18970401",
+  "source_shard": "20261219-084256_00453_0ffa130f2e",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://garfieldcountylibrary.advantage-preservation.com/viewer/GetPdfFile?161531708"
+  },
+  "county": "Garfield",
+  "in_ca": 0,
+  "gapfill": "1"
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00197,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
