@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85033637_18560408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7077,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6448,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9977,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.584,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11143,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18560408_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.355,
+    0,
+    0.516,
+    0.135
+   ],
+   "ocr_hint": "MARKETS AND COMMERCIAL.\nFourhhl ' M OO llecfVewt t3 60\nWheat Tlrnh - 741 1 SO PoikVcwt 4 OOtfd 00\nCorn VealT cwt 200 Ham rih 12\nCorn Tbu ih 60 Dutter V ft IS\nPo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00628,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
