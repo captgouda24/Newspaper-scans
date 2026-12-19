@@ -1,0 +1,120 @@
+{
+ "issue": "ML_txsn86090393_19110802e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1834,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth561470/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1009,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth561470/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1161,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth561470/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1483,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth561470/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86090393_19110802_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.337,
+    0.05,
+    0.479,
+    0.137
+   ],
+   "ocr_hint": "Produce Year Round",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86090393",
+  "source_title_id": "sn86090393",
+  "source_title": "The Omaha Breeze",
+  "town": "Omaha",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth561470_19110802",
+  "source_shard": "20261218-041748_00142",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth561470/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86090393",
+  "county": "Morris County",
+  "ark": "metapth561470",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00191,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
