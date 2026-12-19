@@ -1,0 +1,292 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0804",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  804,
+  805,
+  806,
+  807,
+  808,
+  809
+ ],
+ "extra_leaves": [
+  810,
+  811,
+  812
+ ],
+ "none_found": false,
+ "notes": "Route 663R header is on a previous page, so its continuation was skipped. Route 666R ends on page 7, an extra page. The Lothian P. O. entry is an alias of Mt. Zion and is omitted.",
+ "routes": [
+  {
+   "route": "663a",
+   "origin": "Middleburg",
+   "destination": "Leesburg, Va.",
+   "total_mi": 17.8,
+   "reverse_route": "",
+   "surface": "In wet weather, the best way to go to Washington is to use this note to Leesburg and then Route 715 to Washington instead of using Route 663R direct thru Fairfax.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Middleburg",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Aldie",
+     "mi": 5.1,
+     "page": 2,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Leesburg",
+     "mi": 17.8,
+     "page": 2,
+     "leaf": 805,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "664",
+   "origin": "Culpeper",
+   "destination": "Winchester, Va.",
+   "total_mi": 61.3,
+   "reverse_route": "605",
+   "surface": "Via Amissville, Front Royal and Riverton. Macadam, stone pike, graded dirt and shale.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Culpeper",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Rixeyville",
+     "mi": 7.8,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Korea",
+     "mi": 13.9,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Amissville",
+     "mi": 15.8,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Ben Venue",
+     "mi": 21.3,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Flint Hill",
+     "mi": 27.2,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Front Royal",
+     "mi": 40.6,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Riverton",
+     "mi": 42.7,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Cedarville",
+     "mi": 45.3,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 61.3,
+     "page": 3,
+     "leaf": 806,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "665",
+   "origin": "Washington, D. C.",
+   "destination": "Baltimore, Md.",
+   "total_mi": 38.9,
+   "reverse_route": "641",
+   "surface": "Via Bladensburg, Hyattsville, Laurel and Elkridge. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Bladensburg",
+     "mi": 6.5,
+     "page": 4,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Hyattsville",
+     "mi": 7.4,
+     "page": 4,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Muirkirk",
+     "mi": 15.8,
+     "page": 4,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Laurel",
+     "mi": 19.5,
+     "page": 4,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Elkridge",
+     "mi": 29.9,
+     "page": 4,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Baltimore",
+     "mi": 38.9,
+     "page": 5,
+     "leaf": 808,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "666",
+   "origin": "Washington, D. C.",
+   "destination": "Annapolis, Md.",
+   "total_mi": 42.7,
+   "reverse_route": "666R",
+   "surface": "The most direct route via Marlboro and Mt. Zion. All but 4 miles macadam and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 808,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 18.8,
+     "page": 6,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Zion",
+     "mi": 27.7,
+     "page": 6,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Parole",
+     "mi": 40.4,
+     "page": 6,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Annapolis",
+     "mi": 42.7,
+     "page": 6,
+     "leaf": 809,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "666R",
+   "origin": "Annapolis, Md.",
+   "destination": "Washington, D. C.",
+   "total_mi": 42.7,
+   "reverse_route": "666",
+   "surface": "Via Mt. Zion and Marlboro. Connecting at Mt. Zion with Route 667 for Prince Frederick and Solomon's. All but four miles macadam and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Annapolis",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Parole",
+     "mi": 2.3,
+     "page": 6,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Zion",
+     "mi": 15.0,
+     "page": 6,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 23.9,
+     "page": 6,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 42.7,
+     "page": 7,
+     "leaf": 810,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
