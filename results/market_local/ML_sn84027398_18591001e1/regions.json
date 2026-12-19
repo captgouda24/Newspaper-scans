@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84027398_18591001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6656,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7111,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5275,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.62,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7808,
+   "ocr_real_words": 0.661,
+   "ocr_clean": 0.846,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.571,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18591001_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.554,
+    0.189,
+    0.776,
+    0.349
+   ],
+   "ocr_hint": "do*. Hide*\u2014green, \u2022*''3 dry flint, l.i V R.\nWheat\u2014New, 3 Qi 5. Kloui, V bbl\nHar'.e_\\, Oats-*-New, 'J5gS0c.\nHeiini\". Tn(^$l 00. KKKH. 1\"'\nApples\u2014(iiren,^$2.00. l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0066,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
