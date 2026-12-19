@@ -1,0 +1,2281 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_redroadbookforne00unse_n0051",
+ "type": "bluebook_routes",
+ "archive_id": "redroadbookforne00unse",
+ "title": "Red Road Book (The Bullard Company) 1917",
+ "year": 1917,
+ "volume": "",
+ "region": "New England, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, West Virginia",
+ "leaves": [
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "extra_leaves": [
+  57,
+  58,
+  59
+ ],
+ "none_found": false,
+ "notes": "The book prints destination mileages that differ from the header totals: routes 56 and 256, 99.6 versus 100; routes 58 and 258, 33.7 versus 34; route 259, 36.2 versus 36; routes 60 and 260, 50.5 versus 50; and routes 61 and 261, 46.8 versus 47. Route 265 prints 21.9 at Oneida Castle after Wampsville at 25.3; the decreasing figure is treated as a misprint.",
+ "routes": [
+  {
+   "route": "56",
+   "origin": "Burlington, Vt.",
+   "destination": "Montreal",
+   "total_mi": 100,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Burlington",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "South Hero",
+     "mi": 23.1,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Isle",
+     "mi": 29.5,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "North Hero",
+     "mi": 36.1,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Alburg",
+     "mi": 50.0,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Rouses Point, N. Y.",
+     "mi": 53.4,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Lacolle",
+     "mi": 61.4,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Napierville",
+     "mi": 69.5,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Douglas Corners",
+     "mi": 72.0,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "St. Jacques Le Mineur",
+     "mi": 77.7,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "St. Phillipe",
+     "mi": 84.1,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "La Prairie",
+     "mi": 90.0,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Montreal",
+     "mi": 99.6,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 99.6 mi, header total 100 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "256",
+   "origin": "Montreal",
+   "destination": "Burlington",
+   "total_mi": 100,
+   "reverse_route": "",
+   "surface": "",
+   "complete": false,
+   "places": [
+    {
+     "name": "Montreal",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "La Prairie",
+     "mi": 9.4,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "St. Phillipe",
+     "mi": 15.6,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "St. Jacques Le Mineur",
+     "mi": 21.9,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Douglas Corners",
+     "mi": 27.7,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Napierville",
+     "mi": 30.1,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Lacolle",
+     "mi": 38.3,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Rouses Point",
+     "mi": 46.2,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Alburg",
+     "mi": 49.7,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "North Hero",
+     "mi": 63.3,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Isle",
+     "mi": 70.2,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "South Hero",
+     "mi": 76.6,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 99.6,
+     "page": 1,
+     "leaf": 51,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 99.6 mi, header total 100 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "57",
+   "origin": "Rutland",
+   "destination": "Burlington, Vt.",
+   "total_mi": 69,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rutland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsford",
+     "mi": 8.1,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Brandon",
+     "mi": 15.8,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Dunmore",
+     "mi": 24.1,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Middlebury",
+     "mi": 33.1,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Brooksville",
+     "mi": null,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "New Haven Jct.",
+     "mi": 41.1,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Vergennes",
+     "mi": 46.0,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Ferrisburg",
+     "mi": 48.7,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "North Ferrisburg",
+     "mi": 53.6,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Shelburne",
+     "mi": 62.3,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 69.0,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "257",
+   "origin": "Burlington",
+   "destination": "Rutland, Vt.",
+   "total_mi": 69,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Burlington",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Shelburne",
+     "mi": 6.9,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "North Ferrisburg",
+     "mi": 15.8,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Ferrisburg",
+     "mi": 19.7,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Vergennes",
+     "mi": 22.4,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "New Haven Jct.",
+     "mi": 27.2,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Brooksville",
+     "mi": 31.7,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Middlebury",
+     "mi": 35.2,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Dunmore",
+     "mi": 44.3,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Brandon",
+     "mi": 53.2,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsford",
+     "mi": 60.9,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 69.0,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "58",
+   "origin": "The Rutland—Burlington Route",
+   "destination": "Elizabethtown, N. Y.",
+   "total_mi": 34,
+   "reverse_route": "",
+   "surface": "This route turns off from Vt. Route 57 or 257.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Vergennes",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Panton",
+     "mi": 4.8,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Port Henry",
+     "mi": 14.8,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Westport",
+     "mi": 24.8,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 33.7,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 33.7 mi, header total 34 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "258",
+   "origin": "Elizabethtown N. Y.",
+   "destination": "The Burlington-Rutland Route",
+   "total_mi": 34,
+   "reverse_route": "",
+   "surface": "This Route turn onto Vt. Route 57 or 257. See note at foot of Route 58.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Elizabethtown",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Westport",
+     "mi": 8.9,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Port Henry",
+     "mi": 18.9,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Panton",
+     "mi": 28.9,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Vergennes",
+     "mi": 33.7,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 33.7 mi, header total 34 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "59",
+   "origin": "North Adams",
+   "destination": "Greenfield",
+   "total_mi": 36,
+   "reverse_route": "",
+   "surface": "Mohawk Trail. (Red banded guide poles)",
+   "complete": true,
+   "places": [
+    {
+     "name": "North Adams",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Charlemont",
+     "mi": 18.5,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Shelburne Falls",
+     "mi": 26.7,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 36.0,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "259",
+   "origin": "Greenfield",
+   "destination": "North Adams",
+   "total_mi": 36,
+   "reverse_route": "",
+   "surface": "(Red banded guide poles)",
+   "complete": false,
+   "places": [
+    {
+     "name": "Greenfield",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Shelburne Falls",
+     "mi": 9.1,
+     "page": 2,
+     "leaf": 52,
+     "printed_page": null
+    },
+    {
+     "name": "Charlemont",
+     "mi": 17.3,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "North Adams",
+     "mi": 36.2,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 36.2 mi, header total 36 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "60",
+   "origin": "Greenfield",
+   "destination": "Fitchburg",
+   "total_mi": 50,
+   "reverse_route": "",
+   "surface": "(Red banded guide poles)",
+   "complete": false,
+   "places": [
+    {
+     "name": "Greenfield",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Turners Falls",
+     "mi": 3.2,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Millers Falls",
+     "mi": null,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Orange",
+     "mi": null,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Athol",
+     "mi": 23.1,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Athol Center",
+     "mi": null,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Baldwinsville",
+     "mi": 32.9,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Otter River",
+     "mi": 34.2,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Gardner",
+     "mi": null,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "South Gardner",
+     "mi": 39.4,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 43.2,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Crockerville",
+     "mi": 47.3,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "W. Fitchburg",
+     "mi": null,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Fitchburg",
+     "mi": 50.5,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 50.5 mi, header total 50 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "260",
+   "origin": "Fitchburg",
+   "destination": "Greenfield",
+   "total_mi": 50,
+   "reverse_route": "",
+   "surface": "(Red banded guide poles)",
+   "complete": false,
+   "places": [
+    {
+     "name": "Fitchburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "W. Fitchburg",
+     "mi": null,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 7.4,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "South Gardner",
+     "mi": 11.2,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Gardner",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Otter River",
+     "mi": 16.4,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Baldwinsville",
+     "mi": 17.7,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Athol Center",
+     "mi": 26.4,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Athol",
+     "mi": 27.5,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Orange",
+     "mi": 32.1,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Millers Falls",
+     "mi": 43.0,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Turners Falls",
+     "mi": 47.4,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 50.5,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 50.5 mi, header total 50 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "61",
+   "origin": "Boston",
+   "destination": "Fitchburg",
+   "total_mi": 47,
+   "reverse_route": "",
+   "surface": "(Red banded guide poles)",
+   "complete": false,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": null,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 6.2,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 11.3,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 18.1,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "North Acton",
+     "mi": 24.7,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton Common",
+     "mi": 27.6,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton Center",
+     "mi": 28.4,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Ayer",
+     "mi": 34.3,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Lunenburg",
+     "mi": 42.8,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Fitchburg",
+     "mi": 46.8,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 46.8 mi, header total 47 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "261",
+   "origin": "Fitchburg",
+   "destination": "Boston",
+   "total_mi": 47,
+   "reverse_route": "",
+   "surface": "(Red banded guide poles)",
+   "complete": false,
+   "places": [
+    {
+     "name": "Fitchburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Lunenburg",
+     "mi": 4.0,
+     "page": 3,
+     "leaf": 53,
+     "printed_page": null
+    },
+    {
+     "name": "Ayer",
+     "mi": 12.5,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton Center",
+     "mi": 18.4,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton Common",
+     "mi": 19.2,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "North Acton",
+     "mi": 22.1,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 28.7,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 35.5,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 40.6,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "N. Cambridge",
+     "mi": 42.1,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 45.1,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 46.8,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 46.8 mi, header total 47 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "62",
+   "origin": "Albany",
+   "destination": "North Adams, Mass.",
+   "total_mi": 52,
+   "reverse_route": "",
+   "surface": "(Red bands to Williamstown)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": null,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 6.8,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Averill Park",
+     "mi": 16.4,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Sand Lake",
+     "mi": 17.3,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Glass House",
+     "mi": 17.7,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "The Alps",
+     "mi": 20.9,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Stephentown Center",
+     "mi": 27.0,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Stephentown",
+     "mi": 29.3,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Hancock",
+     "mi": 32.1,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "S. Williamstown",
+     "mi": 42.1,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 46.9,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Blackinton",
+     "mi": 49.7,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "North Adams",
+     "mi": 52.0,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "262",
+   "origin": "North Adams",
+   "destination": "Albany, N. Y.",
+   "total_mi": 52,
+   "reverse_route": "",
+   "surface": "(Red bands Williamstown to North Adams)",
+   "complete": true,
+   "places": [
+    {
+     "name": "North Adams",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Blackinton",
+     "mi": 2.1,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 4.9,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "S. Williamstown",
+     "mi": 9.7,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Sherwood",
+     "mi": 10.8,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Hancock",
+     "mi": 19.7,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Stephentown",
+     "mi": 22.5,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Stephentown Center",
+     "mi": 24.8,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "The Alps",
+     "mi": 30.9,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Glass House",
+     "mi": 34.1,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Averill Park",
+     "mi": 35.4,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 45.0,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": null,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 52.0,
+     "page": 4,
+     "leaf": 54,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "63",
+   "origin": "Albany",
+   "destination": "Plattsburg",
+   "total_mi": 194,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Loudonville",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Newton",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Latham’s Corners",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Cohoes",
+     "mi": 12.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 14.1,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 22.5,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Maltaville",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Malta",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga Springs",
+     "mi": 39.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield Center, P. O.",
+     "mi": 44.2,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "South Corinth",
+     "mi": 49.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Corinth",
+     "mi": 53.1,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Luzerne",
+     "mi": 58.7,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Lake George",
+     "mi": 70.7,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Warrensburg",
+     "mi": 76.8,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Chestertown",
+     "mi": 88.8,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Pottersville",
+     "mi": 97.6,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon Lake",
+     "mi": 106.9,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon River",
+     "mi": 116.1,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Euba Mills",
+     "mi": 128.2,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "New Russia",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 138.5,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 150.7,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Jay",
+     "mi": 156.8,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Jay",
+     "mi": 160.6,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Ausable Forks",
+     "mi": 166.5,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 172.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 178.3,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 184.3,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "South Plattsburg",
+     "mi": 189.1,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Plattsburg",
+     "mi": 194.1,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "263",
+   "origin": "Plattsburg",
+   "destination": "Albany",
+   "total_mi": 194,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plattsburg",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "South Plattsburg",
+     "mi": 5.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 9.8,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 15.8,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 22.1,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Au Sable Forks",
+     "mi": 27.6,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Jay",
+     "mi": 33.5,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Jay",
+     "mi": 37.3,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 43.4,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 55.6,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "New Russia",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Euba Mills",
+     "mi": 65.9,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon River",
+     "mi": 78.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon Lake",
+     "mi": 87.2,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Pottersville",
+     "mi": 96.5,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Chestertown",
+     "mi": 105.3,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Warrensburg",
+     "mi": 117.3,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Lake George",
+     "mi": 122.4,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Luzerne",
+     "mi": 135.4,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Corinth",
+     "mi": 141.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "S. Corinth, P. O.",
+     "mi": 145.1,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield Center, P. O.",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga",
+     "mi": 155.1,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Malta",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Maltaville",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 171.5,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 180.2,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Cohoes",
+     "mi": 182.0,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Lathams Cors.",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Loudonville",
+     "mi": null,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 194.1,
+     "page": 5,
+     "leaf": 55,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "64",
+   "origin": "Plattsburg",
+   "destination": "Montreal",
+   "total_mi": 73,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plattsburg",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "East Beekmantown",
+     "mi": 4.7,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Beekmantown",
+     "mi": 6.5,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "West Chazy",
+     "mi": 10.3,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Chazy",
+     "mi": 16.6,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Coopersville",
+     "mi": 21.5,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Rouses Pt.",
+     "mi": 26.7,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Lacolle",
+     "mi": 34.7,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Napierville",
+     "mi": 42.8,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Douglas Corners",
+     "mi": 45.3,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "St. Jaques Le Mineur",
+     "mi": 51.0,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "St. Philippe",
+     "mi": 57.4,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "La Prairie",
+     "mi": 63.3,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Montreal",
+     "mi": 73.0,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "264",
+   "origin": "Montreal",
+   "destination": "Plattsburg",
+   "total_mi": 73,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Montreal",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "La Prairie",
+     "mi": 9.4,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "St. Phillipe",
+     "mi": 15.6,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "St. Jaques Le Mineur",
+     "mi": 21.9,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Douglas Corners",
+     "mi": 27.7,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Napierville",
+     "mi": 30.1,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Lacolle",
+     "mi": 38.3,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Rouses Point",
+     "mi": 46.3,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Coopersville",
+     "mi": 51.4,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Chazy",
+     "mi": 56.4,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "West Chazy",
+     "mi": 62.7,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Beekmantown",
+     "mi": 66.4,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "East Beekmantown",
+     "mi": 68.3,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Plattsburg",
+     "mi": 73.0,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "65",
+   "origin": "Albany",
+   "destination": "Syracuse",
+   "total_mi": 145,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Schenectady",
+     "mi": 15.0,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Scotia",
+     "mi": 16.6,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 31.0,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Tribes Hill",
+     "mi": 36.3,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Fonda",
+     "mi": 41.4,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Yosts",
+     "mi": 47.0,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Palatine Bridge",
+     "mi": 53.2,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Nelliston",
+     "mi": 56.0,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johnsville",
+     "mi": 62.1,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Little Falls",
+     "mi": 72.3,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Herkimer",
+     "mi": 79.3,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Mohawk",
+     "mi": 80.7,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Ilion",
+     "mi": 82.4,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 84.9,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 94.4,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "New Hartford",
+     "mi": null,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Kirkland",
+     "mi": null,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Vernon",
+     "mi": 111.1,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Oneida Castle",
+     "mi": null,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Wampsville",
+     "mi": 119.6,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Chittenango",
+     "mi": 128.7,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Mycenae",
+     "mi": 132.1,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Manlius Center",
+     "mi": 136.2,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "East Syracuse",
+     "mi": 140.1,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Syracuse",
+     "mi": 144.9,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "265",
+   "origin": "Syracuse",
+   "destination": "Albany",
+   "total_mi": 145,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Syracuse",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "East Syracuse",
+     "mi": 4.8,
+     "page": 6,
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Manlius Center",
+     "mi": 8.7,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Mycenae",
+     "mi": 12.8,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Chittenango",
+     "mi": 16.2,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Canistota",
+     "mi": 22.9,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Wampsville",
+     "mi": 25.3,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Oneida Castle",
+     "mi": null,
+     "printed_mi": 21.9,
+     "note": "misprint",
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Vernon",
+     "mi": 33.8,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Kirkland",
+     "mi": null,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "New Hartford",
+     "mi": 47.0,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 60.0,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Ilion",
+     "mi": 62.5,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Mohawk",
+     "mi": 64.2,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Herkimer",
+     "mi": 65.5,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Little Falls",
+     "mi": 72.6,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johnsville",
+     "mi": 82.9,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Nelliston",
+     "mi": 88.9,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Palatine Bridge",
+     "mi": 91.7,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Yosts",
+     "mi": 97.9,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Fonda",
+     "mi": 103.5,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Tribes Hill",
+     "mi": 108.6,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 113.9,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Scotia",
+     "mi": 128.3,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Schenectady",
+     "mi": 129.9,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 144.9,
+     "page": 7,
+     "leaf": 57,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
