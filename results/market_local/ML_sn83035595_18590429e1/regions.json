@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn83035595_18590429e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10249,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11063,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13573,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13061,
+   "ocr_real_words": 0.615,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.544,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18590429_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.817,
+    0.409,
+    0.941,
+    0.501
+   ],
+   "ocr_hint": "from '-Home, Iowa,\" gives the following prices :\nOats, S)0c. a bushel; Potatoes $1; Corn, 75c.;\nSpring wheat $1; ITour S3 60 per -art. The",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83035595_18590429_e1_s03",
+    "box": [
+     0.067,
+     0.416,
+     0.193,
+     0.514
+    ],
+    "ocr_hint": "CttiLN Wheat buoyant; Bales of 41,000 bushels Mil Mil-g -\ng Mil-g -auke cub at 1. -201.26. Corn firm; sales of 41,000\n'bushels.\nPaoviHoioj Iteef steady at 0.5C1",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ }
+}
