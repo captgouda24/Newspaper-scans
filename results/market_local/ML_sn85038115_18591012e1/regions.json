@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85038115_18591012e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6542,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6268,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7684,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6403,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18591012_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.811,
+    0.734,
+    1,
+    0.905
+   ],
+   "ocr_hint": "Corrected veeily-j.b Sindain aafjaAtr.\nWOODSFIKLD, OCT.iaLJL&l\nt c laurpar i&crei,jt,Qy.i\n5V.t'..t.i'M.Jw iUo'Caff.'eWffiL f J\nOats perbushl,:33i perbushl,:33i-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18591012_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.815,
+    0.457,
+    0.998,
+    0.642
+   ],
+   "ocr_hint": "WHEELING MARKET.\nr\nBatter In kegs 910\nCheese Western Reserve SiaS,,;--!\nCandles Tallow mould 14; dip 13; star\n23; sperm 49. t -to;na?d'iceoM\nTallow 10al 2.-\nCof",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00474,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85042591_18580205e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8077,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7612,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5336,
+   "ocr_real_words": 0.715,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9732,
+   "ocr_real_words": 0.635,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.591,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042591_18580205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85042591_18580205_e1_s03",
+    "box": [
+     0.018,
+     0.467,
+     0.17,
+     0.647
+    ],
+    "ocr_hint": "Rye, 40; Corn, 30; Oats, 20; Cloverian.l\nSeed, $5.60; Timothy , $1.75; Flax60;'in\nDressel !!., $1.02 to $1.70; Live\nHos, $3.25.\nrrom 3.00 to 4.15; w heat, lio.n",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

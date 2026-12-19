@@ -1,0 +1,301 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0180",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  180,
+  181,
+  182,
+  183,
+  184,
+  185
+ ],
+ "extra_leaves": [
+  186,
+  187,
+  188
+ ],
+ "none_found": false,
+ "notes": "Route 61 origin New York City taken from the header; the first entry is the West 42nd St.-Weehawken Ferry. Page numbers follow the order of the images supplied (1-9), where route 61 ends on image page 8.",
+ "routes": [
+  {
+   "route": "57",
+   "origin": "Perth Amboy",
+   "destination": "New Brunswick, N. J.",
+   "total_mi": 15.9,
+   "reverse_route": "153",
+   "surface": "Connecting route via South River. Gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Perth Amboy",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 180,
+     "printed_page": null
+    },
+    {
+     "name": "South Amboy",
+     "mi": 3.4,
+     "page": 1,
+     "leaf": 180,
+     "printed_page": null
+    },
+    {
+     "name": "South River",
+     "mi": 9.0,
+     "page": 1,
+     "leaf": 180,
+     "printed_page": null
+    },
+    {
+     "name": "New Brunswick",
+     "mi": 15.9,
+     "page": 1,
+     "leaf": 180,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "61",
+   "origin": "New York City",
+   "destination": "Asbury Park and Seaside Park, N. J.",
+   "total_mi": 89.8,
+   "reverse_route": "201",
+   "surface": "Via West 42nd St. Ferry, Newark, Perth Amboy, Red Bank, the Rumson Road, Seabright, Long Branch and so down the Ocean Boulevard. Macadam and gravel all the way. For option to Perth Amboy via Staten Island see Route 53.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 180,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 6.4,
+     "page": 1,
+     "leaf": 180,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 182,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabeth",
+     "mi": 17.2,
+     "page": 3,
+     "leaf": 182,
+     "printed_page": null
+    },
+    {
+     "name": "Rahway",
+     "mi": 22.7,
+     "page": 3,
+     "leaf": 182,
+     "printed_page": null
+    },
+    {
+     "name": "Perth Amboy",
+     "mi": 30.3,
+     "page": 4,
+     "leaf": 183,
+     "printed_page": null
+    },
+    {
+     "name": "So. Amboy",
+     "mi": 33.3,
+     "page": 4,
+     "leaf": 183,
+     "printed_page": null
+    },
+    {
+     "name": "Keyport",
+     "mi": 39.7,
+     "page": 4,
+     "leaf": 183,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 45.8,
+     "page": 4,
+     "leaf": 183,
+     "printed_page": null
+    },
+    {
+     "name": "Headdons",
+     "mi": 48.3,
+     "page": 4,
+     "leaf": 183,
+     "printed_page": null
+    },
+    {
+     "name": "Red Bank",
+     "mi": 50.5,
+     "page": 4,
+     "leaf": 183,
+     "printed_page": null
+    },
+    {
+     "name": "Oceanic",
+     "mi": 53.9,
+     "page": 4,
+     "leaf": 183,
+     "printed_page": null
+    },
+    {
+     "name": "Rumson",
+     "mi": 55.0,
+     "page": 4,
+     "leaf": 183,
+     "printed_page": null
+    },
+    {
+     "name": "Seabright",
+     "mi": 56.2,
+     "page": 5,
+     "leaf": 184,
+     "printed_page": null
+    },
+    {
+     "name": "Long Branch",
+     "mi": 60.6,
+     "page": 5,
+     "leaf": 184,
+     "printed_page": null
+    },
+    {
+     "name": "West End",
+     "mi": 62.1,
+     "page": 5,
+     "leaf": 184,
+     "printed_page": null
+    },
+    {
+     "name": "Deal",
+     "mi": 63.7,
+     "page": 5,
+     "leaf": 184,
+     "printed_page": null
+    },
+    {
+     "name": "Allenhurst",
+     "mi": 65.7,
+     "page": 5,
+     "leaf": 184,
+     "printed_page": null
+    },
+    {
+     "name": "Asbury Park",
+     "mi": 67.0,
+     "page": 6,
+     "leaf": 185,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean Grove",
+     "mi": 67.8,
+     "page": 7,
+     "leaf": 186,
+     "printed_page": null
+    },
+    {
+     "name": "Bradley Beach",
+     "mi": 68.5,
+     "page": 7,
+     "leaf": 186,
+     "printed_page": null
+    },
+    {
+     "name": "Avon-by-the-Sea",
+     "mi": 69.3,
+     "page": 7,
+     "leaf": 186,
+     "printed_page": null
+    },
+    {
+     "name": "Belmar",
+     "mi": 70.1,
+     "page": 7,
+     "leaf": 186,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Lake",
+     "mi": 72.0,
+     "page": 7,
+     "leaf": 186,
+     "printed_page": null
+    },
+    {
+     "name": "Sea Girt",
+     "mi": 74.4,
+     "page": 7,
+     "leaf": 186,
+     "printed_page": null
+    },
+    {
+     "name": "Manasquan",
+     "mi": 75.1,
+     "page": 8,
+     "leaf": 187,
+     "printed_page": null
+    },
+    {
+     "name": "Point Pleasant",
+     "mi": 77.6,
+     "page": 8,
+     "leaf": 187,
+     "printed_page": null
+    },
+    {
+     "name": "Bayhead",
+     "mi": 79.2,
+     "page": 8,
+     "leaf": 187,
+     "printed_page": null
+    },
+    {
+     "name": "Mantoloking",
+     "mi": 81.6,
+     "page": 8,
+     "leaf": 187,
+     "printed_page": null
+    },
+    {
+     "name": "Lavallette",
+     "mi": 86.1,
+     "page": 8,
+     "leaf": 187,
+     "printed_page": null
+    },
+    {
+     "name": "Seaside Heights",
+     "mi": 88.3,
+     "page": 8,
+     "leaf": 187,
+     "printed_page": null
+    },
+    {
+     "name": "SEASIDE PARK",
+     "mi": 89.8,
+     "page": 8,
+     "leaf": 187,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
