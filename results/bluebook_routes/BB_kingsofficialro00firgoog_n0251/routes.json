@@ -1,0 +1,549 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_kingsofficialro00firgoog_n0251",
+ "type": "bluebook_routes",
+ "archive_id": "kingsofficialro00firgoog",
+ "title": "King's Official Route Guide 1913, vol. Section 7",
+ "year": 1913,
+ "volume": "Section 7",
+ "region": "MI, Province of Ontario, NY (Niagara/western NY)",
+ "leaves": [
+  251,
+  252,
+  253,
+  254,
+  255,
+  256
+ ],
+ "extra_leaves": [
+  257,
+  258,
+  259
+ ],
+ "none_found": false,
+ "notes": "Toronto to Cooksville: the book prints its last entry (center of Cooksville) at 15.1 although the header says 15.7; kept as printed. Burlington route has a mileage misprint near Stoney Creek (6.8 then 6.7). Stacked headers: only the last header of each stack has directions. Newmarket to Orillia sub-header (27.8 onward) treated as continuation of the Toronto to Barrie mileage.",
+ "routes": [
+  {
+   "route": "",
+   "origin": "Burlington, Ont.",
+   "destination": "Stoney Creek, Ont.",
+   "total_mi": 8.5,
+   "reverse_route": "",
+   "surface": "Note—This road is very beautiful and picturesque, with a good hotel at Burlington—Hotel Brant—where accommodations may be had.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Burlington",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington Beach",
+     "mi": 2.0,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Stoney Creek",
+     "mi": null,
+     "printed_mi": 6.8,
+     "note": "misprint",
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Toronto, Ont.",
+   "destination": "Cooksville, Ont.",
+   "total_mi": 15.7,
+   "reverse_route": "",
+   "surface": "Road fine macadam",
+   "complete": false,
+   "note": "book prints the last entry (center of Cooksville) at 15.1 against a header total of 15.7",
+   "places": [
+    {
+     "name": "Toronto",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Lambton",
+     "mi": 6.4,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Islington",
+     "mi": 8.6,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Summerville",
+     "mi": 11.3,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Dixie",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Cooksville",
+     "mi": 14.3,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 14.3 mi, header total 15.7 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "",
+   "origin": "Cooksville",
+   "destination": "Brampton, Ont.",
+   "total_mi": 10.2,
+   "reverse_route": "",
+   "surface": "This is a fine gravel road with the exception of about 4.2 miles of dirt road",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cooksville",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Brittania",
+     "mi": 4.5,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Brampton",
+     "mi": 10.2,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Brampton, Ont.",
+   "destination": "Orangeville, Ont.",
+   "total_mi": 23.5,
+   "reverse_route": "",
+   "surface": "Road fine gravel",
+   "complete": true,
+   "places": [
+    {
+     "name": "Brampton",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Snellgrove",
+     "mi": 4.5,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Victoria",
+     "mi": 8.2,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Claude",
+     "mi": 10.2,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Englewood",
+     "mi": 11.4,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Caledon",
+     "mi": 16.7,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Orangeville",
+     "mi": 23.5,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Orangeville, Ont.",
+   "destination": "Shelbourne, Ont.",
+   "total_mi": 15.5,
+   "reverse_route": "",
+   "surface": "Road practically all gravel",
+   "complete": true,
+   "places": [
+    {
+     "name": "Orangeville",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Camilla",
+     "mi": 5.9,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Elba",
+     "mi": 9.0,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Primrose",
+     "mi": 12.1,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbourne",
+     "mi": 15.5,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Shelbourne, Ont.",
+   "destination": "Owen Sound, Ont.",
+   "total_mi": 52.6,
+   "reverse_route": "",
+   "surface": "A beautiful, romantic, picturesque scene, via Ingles Falls",
+   "complete": true,
+   "places": [
+    {
+     "name": "Shelbourne",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Melancthon",
+     "mi": 4.0,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Corbetton",
+     "mi": 11.5,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Dundalk",
+     "mi": 14.1,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Innestioge",
+     "mi": 15.7,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Flesherton",
+     "mi": 21.8,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Markdale",
+     "mi": 28.1,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Berkeley",
+     "mi": 34.1,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Holland Center",
+     "mi": 37.1,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Arnott",
+     "mi": 40.9,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Chatsworth",
+     "mi": 43.2,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Owen Sound",
+     "mi": 52.5,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Toronto, Ont.",
+   "destination": "Barrie, Ont.",
+   "total_mi": 56.4,
+   "reverse_route": "",
+   "surface": "Road good, little stony, but all macadam",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toronto",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Rosedale",
+     "mi": 1.5,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Davisville",
+     "mi": 3.5,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Eglinton",
+     "mi": 4.3,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 5.5,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "York Mills",
+     "mi": 6.6,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": 7.7,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Willowdale",
+     "mi": 8.3,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Thornhill",
+     "mi": 11.4,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond Hill",
+     "mi": 15.4,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Elgin Mills",
+     "mi": 16.5,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 18.6,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Oak Ridges",
+     "mi": 21.0,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 24.1,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Armitage",
+     "mi": 26.4,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Holland Landing",
+     "mi": 30.6,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Bradford",
+     "mi": 35.0,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Deerhurst",
+     "mi": 39.8,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Steele's Corners",
+     "mi": 41.0,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Fennels",
+     "mi": 41.8,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Cherry Creek",
+     "mi": 43.3,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Churchill",
+     "mi": 44.5,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Innisville",
+     "mi": 46.2,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Stroud",
+     "mi": 49.5,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Paineswick",
+     "mi": 52.4,
+     "page": 7,
+     "leaf": 257,
+     "printed_page": null
+    },
+    {
+     "name": "Allendale",
+     "mi": 55.0,
+     "page": 7,
+     "leaf": 257,
+     "printed_page": null
+    },
+    {
+     "name": "Barrie",
+     "mi": 56.4,
+     "page": 7,
+     "leaf": 257,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
