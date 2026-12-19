@@ -1,0 +1,355 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_kingsofficialro00firgoog_n0059",
+ "type": "bluebook_routes",
+ "archive_id": "kingsofficialro00firgoog",
+ "title": "King's Official Route Guide 1913, vol. Section 7",
+ "year": 1913,
+ "volume": "Section 7",
+ "region": "MI, Province of Ontario, NY (Niagara/western NY)",
+ "leaves": [
+  59,
+  60,
+  61,
+  62,
+  63,
+  64
+ ],
+ "extra_leaves": [
+  65,
+  66,
+  67
+ ],
+ "none_found": false,
+ "notes": "Paw Paw Lake to Coloma: header says 1.9 miles but the last printed entry (Cross R. R. and trolley, through Coloma) is 1.7, as printed in the book. St. Joe to South Bend route's entries restart at .0 at Arden Corners; figures kept as printed (last entry 26.3 matches header).",
+ "routes": [
+  {
+   "route": "",
+   "origin": "Benton Harbor",
+   "destination": "Coloma, Mich.",
+   "total_mi": 10.5,
+   "reverse_route": "",
+   "surface": "Road mostly gravel with some rough and sandy stretches",
+   "complete": true,
+   "places": [
+    {
+     "name": "Benton Harbor",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 59,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 5.8,
+     "page": 2,
+     "leaf": 60,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 10.5,
+     "page": 2,
+     "leaf": 60,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "St. Joe",
+   "destination": "Niles, Mich.",
+   "total_mi": 33.8,
+   "reverse_route": "",
+   "surface": "Road mostly gravel, little sand",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joe",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 60,
+     "printed_page": null
+    },
+    {
+     "name": "Scottdale",
+     "mi": 5.7,
+     "page": 2,
+     "leaf": 60,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 10.1,
+     "page": 2,
+     "leaf": 60,
+     "printed_page": null
+    },
+    {
+     "name": "Berrien Springs",
+     "mi": 14.1,
+     "page": 2,
+     "leaf": 60,
+     "printed_page": null
+    },
+    {
+     "name": "Niles",
+     "mi": 33.8,
+     "page": 2,
+     "leaf": 60,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "St. Joe, Mich.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 26.3,
+   "reverse_route": "",
+   "surface": "Follow St. Joe-South Bend Route via Berrien Springs to Arden Corners, there picking up this route",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joe",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 60,
+     "printed_page": null
+    },
+    {
+     "name": "Berrien Springs",
+     "mi": null,
+     "page": 2,
+     "leaf": 60,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 61,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend",
+     "mi": 26.3,
+     "page": 3,
+     "leaf": 61,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Coloma, Mich.",
+   "destination": "Paw Paw Lake",
+   "total_mi": 1.9,
+   "reverse_route": "",
+   "surface": "Gravel and sand",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coloma",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 61,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw Lake",
+     "mi": 1.9,
+     "page": 4,
+     "leaf": 62,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Paw Paw Lake",
+   "destination": "Coloma, Mich.",
+   "total_mi": 1.9,
+   "reverse_route": "",
+   "surface": "Road gravel and sandy stretches",
+   "complete": false,
+   "places": [
+    {
+     "name": "Paw Paw Lake",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 62,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 1.7,
+     "page": 4,
+     "leaf": 62,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 1.7 mi, header total 1.9 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "",
+   "origin": "Coloma, Mich.",
+   "destination": "Benton Harbor, Mich.",
+   "total_mi": 10.5,
+   "reverse_route": "",
+   "surface": "Road rough, but mostly all gravel",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coloma",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 62,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 4.0,
+     "page": 4,
+     "leaf": 62,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 10.5,
+     "page": 4,
+     "leaf": 62,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Benton Harbor, Mich.",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 1.6,
+   "reverse_route": "",
+   "surface": "Brick pavement",
+   "complete": true,
+   "places": [
+    {
+     "name": "Benton Harbor",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 1.6,
+     "page": 5,
+     "leaf": 63,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Coloma, Mich.",
+   "destination": "Paw Paw, Mich.",
+   "total_mi": 21.9,
+   "reverse_route": "",
+   "surface": "Road mostly gravel",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coloma",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 2.2,
+     "page": 5,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 7.2,
+     "page": 5,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 13.2,
+     "page": 5,
+     "leaf": 63,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 21.9,
+     "page": 6,
+     "leaf": 64,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Niles, Mich.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 10.9,
+   "reverse_route": "",
+   "surface": "Road mostly gravel",
+   "complete": true,
+   "places": [
+    {
+     "name": "Niles",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "University of Notre Dame",
+     "mi": 8.8,
+     "page": 6,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend",
+     "mi": 10.9,
+     "page": 6,
+     "leaf": 64,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Niles, Mich.",
+   "destination": "New Carlisle, Ind.",
+   "total_mi": 16.5,
+   "reverse_route": "",
+   "surface": "Short route to Chicago; 8.0 miles can be saved by cutting across Road good, mostly gravel and macadam",
+   "complete": true,
+   "places": [
+    {
+     "name": "Niles",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 64,
+     "printed_page": null
+    },
+    {
+     "name": "New Carlisle",
+     "mi": 16.5,
+     "page": 7,
+     "leaf": 65,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
