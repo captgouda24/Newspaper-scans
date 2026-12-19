@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83021327_18810616e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.458,
+    0.053,
+    0.562,
+    0.212
+   ],
+   "distant": false,
+   "heading": "The Wool Market.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Friday",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "prices in the city yesterday",
+     "price_text": "23@25½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "very choice clips",
+     "price_text": "26c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Austin",
+    "state": "TX",
+    "lat": 30.264979,
+    "lon": -97.746598,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.458,
+    0.053,
+    0.562,
+    0.212
+   ],
+   "distant": true,
+   "heading": "The Wool Market.",
+   "market_place": "Boston",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 1694.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Austin city wool prices are in the closing paragraph; the Boston and other-point quotations in the text are not transcribed."
+}
