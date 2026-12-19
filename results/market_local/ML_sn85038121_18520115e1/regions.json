@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038121_18520115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5764,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6763,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6516,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6744,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038121_18520115_e1_s03",
+    "box": [
+     0.429,
+     0.398,
+     0.575,
+     0.508
+    ],
+    "ocr_hint": "CINCINNATI MARKET.\nJan. 10, 1852.\nFloor 3 !0a3 13. Whiskey I5c. Clover-\nseed advanced to 5 25 active demand. Mo\nlasses declined; sales made at 36V26 1-2. Hogs",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00616,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

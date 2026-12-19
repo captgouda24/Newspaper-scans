@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84028490_18690310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10894,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9021,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11360,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7832,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028490_18690310_e1_s03",
+    "box": [
+     0.471,
+     0.046,
+     0.594,
+     0.326
+    ],
+    "ocr_hint": "RYE Quiet and steady; $1 37oI 39\nlor westeru.\nOATS Dull at 741c for western in\nstore.\nCORN Dull at 91a041c for new\nmixea western.\nPORK Very dull at $31 12a31 25",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00684,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

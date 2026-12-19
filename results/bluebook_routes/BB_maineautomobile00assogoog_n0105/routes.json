@@ -1,0 +1,56 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_maineautomobile00assogoog_n0105",
+ "type": "bluebook_routes",
+ "archive_id": "maineautomobile00assogoog",
+ "title": "Maine Automobile Road Book (Maine Automobile Association) 1914",
+ "year": 1914,
+ "volume": "",
+ "region": "ME (and NH White Mountains approaches; Pine Tree Tour)",
+ "leaves": [
+  105,
+  106,
+  107,
+  108,
+  109,
+  110
+ ],
+ "extra_leaves": [
+  111,
+  112,
+  113
+ ],
+ "none_found": false,
+ "notes": "Route 20A prints no total miles or road paragraph. Its figures continue the Portsmouth-Portland mileage (Kennebunk 29.5), so they are rebased to start at 0.0. The Portsmouth to Portland route has no header on the core pages. Route 17 (Franconia Notch to Concord) has its header on page 7, which the task lists as EXTRA, so it is left out; the page images carry core labels, which conflicts with that.",
+ "routes": [
+  {
+   "route": "20A",
+   "origin": "Kennebunk, Me.",
+   "destination": "Kennebunkport, Me.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kennebunk",
+     "mi": 0.0,
+     "page": 5,
+     "printed_mi": 29.5,
+     "note": "start point",
+     "leaf": 109,
+     "printed_page": null
+    },
+    {
+     "name": "Kennebunkport",
+     "mi": 3.9,
+     "page": 5,
+     "printed_mi": 33.4,
+     "note": "rebased",
+     "leaf": 109,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
