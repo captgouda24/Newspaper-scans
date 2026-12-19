@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn93051663_18860226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5249,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051663:00295867711:1886022601:0034"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5734,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051663:00295867711:1886022601:0035"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9247,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051663:00295867711:1886022601:0036"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4724,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051663:00295867711:1886022601:0037"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93051663_18860226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.816,
+    0.036,
+    0.948,
+    0.476
+   ],
+   "ocr_hint": "Flour. Standasd, per bbL.. $4.004,25\nBeans. Small whites, per ctl. 2.254,5o\nbutter. Per IN, choice 2S3oc\nCheese. Per lt, choice I2I5C\nEggs. rCroz . . . . ; 22C\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00328,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
