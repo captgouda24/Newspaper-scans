@@ -1,0 +1,132 @@
+{
+ "issue": "ML_oksn93066244_19090205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1378,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1751190/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3421,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1751190/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3292,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1751190/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1580,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1751190/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn93066244_19090205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.561,
+    0.309,
+    0.731,
+    0.425
+   ],
+   "ocr_hint": "Produce\nnorth of Depot",
+   "distant_hint": false
+  },
+  {
+   "page_id": "oksn93066244_19090205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.723,
+    0.041,
+    0.83,
+    0.141
+   ],
+   "ocr_hint": "Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn93066244",
+  "source_title_id": "sn93066244",
+  "source_title": "The Grove Sun",
+  "town": "Grove",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc1751190_19090205",
+  "source_shard": "20261219-201817_00172",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1751190/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn93066244",
+  "county": "Delaware County",
+  "ark": "metadc1751190",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
