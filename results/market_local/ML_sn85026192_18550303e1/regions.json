@@ -1,0 +1,166 @@
+{
+ "issue": "ML_sn85026192_18550303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2625,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3068,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2966,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3155,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2973,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3335,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3675,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3174,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026192_18550303_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.261,
+    0.127,
+    0.504,
+    0.331
+   ],
+   "ocr_hint": "Perrysburg Prices Current.\nWheat, $1.50ir1.75; Flour. .8.00(ri!).00 ; ltye.\n50MC75; Corn, 37(50 ; Oats, 25wj31 ; Flaxseed, 87\n(rfjit.(K); Timothy, 1.5W2.00; Clo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00945,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

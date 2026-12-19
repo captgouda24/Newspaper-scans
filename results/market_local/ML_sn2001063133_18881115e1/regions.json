@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn2001063133_18881115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4966,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.137,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623240:1888111501:1153"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9691,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623240:1888111501:1154"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9592,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623240:1888111501:1155"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6458,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623240:1888111501:1156"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2001063133_18881115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.017,
+    0.397,
+    0.148,
+    0.559
+   ],
+   "ocr_hint": "CORRECTED EVERY THURSDAY BY\nI.ORD A POWELL.\nWheat\u2014No. S\u201492c.\nWheat\u2014No. 3\u201485c.\nOats\u201420c.\nFlax seed\u2014$1.25.\nTimothy\u201481.20.\n\"Potatoes\u201430c.\nEj?gs\u201413s.\nButter\u20140 to I2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2001063133_18881115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.251,
+    0.8,
+    0.47,
+    0.92
+   ],
+   "ocr_hint": "Lxvb Stock\u2014Hogs., $5.30 {9 5.0\".\nCattle. 1.25 5.9!\nLambe.. 4.00 5.60 Wouldn't Drink Any.\nWbeat^-No. 2red S l.l^\nCorn\u2014No. 2 519(9\nOats\u2014Mixed \"western 29 &\nProvih",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00606,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
