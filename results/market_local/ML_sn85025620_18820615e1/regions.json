@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85025620_18820615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10286,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479329:1882061501:0501"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8737,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479329:1882061501:0502"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9025,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479329:1882061501:0503"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9392,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479329:1882061501:0504"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025620_18820615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.731,
+    0.521,
+    0.919,
+    0.711
+   ],
+   "ocr_hint": "Farm Produce for Cash,\nAnd in Exchange for Merchandise.\n10-14-ly\nR.D. BARBER,\nPhysician & Surgeon.\nGraduate of Medical Department of Harvard\nUniversity. U. S. E",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00596,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

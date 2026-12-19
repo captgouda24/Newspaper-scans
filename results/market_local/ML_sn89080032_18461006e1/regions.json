@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn89080032_18461006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5819,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6909,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6801,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6198,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89080032_18461006_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.06,
+    0.078,
+    0.221,
+    0.238
+   ],
+   "ocr_hint": "Market, within the last few days; yesterday business\nwas brisk, Wheat was sold at 61 C2J. The For For-ign -\nign For-ign news are favorable. Flour per barrel. 3 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
