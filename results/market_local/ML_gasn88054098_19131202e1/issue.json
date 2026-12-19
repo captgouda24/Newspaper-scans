@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn88054098_19131202e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.681,
+    0.068,
+    0.801,
+    0.108
+   ],
+   "distant": false,
+   "heading": "Middling Quotations:",
+   "market_place": "Athens",
+   "date_text": "Athens Spots, Middling",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Athens Spots",
+     "grade_text": "Middling",
+     "price_text": "13 3/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Athens",
+    "state": "GA",
+    "lat": 33.960948,
+    "lon": -83.3779358,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.601,
+    0.283,
+    0.674,
+    0.335
+   ],
+   "distant": true,
+   "heading": "LIVERPOOL COTTON",
+   "market_place": "Liverpool",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.601,
+    0.427,
+    0.797,
+    0.572
+   ],
+   "distant": true,
+   "heading": "CHICAGO MARKETS.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 592.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Chicago and Liverpool reports are cut off on the left edge of image 2; the Athens spot quotation is cut off on the left in image 1, but its text is fully visible."
+}
