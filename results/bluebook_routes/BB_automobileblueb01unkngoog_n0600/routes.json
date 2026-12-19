@@ -1,0 +1,494 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0600",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  600,
+  601,
+  602,
+  603,
+  604,
+  605
+ ],
+ "extra_leaves": [
+  606,
+  607,
+  608
+ ],
+ "none_found": false,
+ "notes": "Route 547R prints Lucinda at 50.5 miles after an entry at 51.0 miles. Route 549B gives no mileage specifically for Sheffield.",
+ "routes": [
+  {
+   "route": "547R",
+   "origin": "Warren",
+   "destination": "Butler, Pa.",
+   "total_mi": 104.7,
+   "reverse_route": "547",
+   "surface": "Via Sheffield and Clarion. Dirt roads for the most part with short stretches of macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Warren",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 12.6,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Jay",
+     "mi": 21.6,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Frosttown",
+     "mi": 27.2,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Marienville",
+     "mi": 33.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "McDonalds",
+     "mi": 40.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Leeper",
+     "mi": 44.9,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Snydersburg",
+     "mi": 48.7,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Lucinda",
+     "mi": null,
+     "printed_mi": 50.5,
+     "note": "misprint",
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Clarion",
+     "mi": 60.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Reidsburg",
+     "mi": 65.2,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Curllsville",
+     "mi": 70.1,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Rimersburg",
+     "mi": 75.3,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "E. Brady",
+     "mi": 83.5,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Kaylor",
+     "mi": 88.0,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Chicora",
+     "mi": 93.2,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Butler",
+     "mi": 104.7,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "548",
+   "origin": "Warren, Pa.",
+   "destination": "Jamestown, N. Y.",
+   "total_mi": 20.7,
+   "reverse_route": "548R",
+   "surface": "Via Russell, Akeley and Frewsburg. Dirt and gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Warren",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "N. Warren",
+     "mi": 2.3,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Russell",
+     "mi": 7.3,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Akeley, Pa.",
+     "mi": 7.9,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Frewsburg, N. Y.",
+     "mi": 14.7,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 20.7,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "548R",
+   "origin": "Jamestown, N. Y.",
+   "destination": "Warren, Pa.",
+   "total_mi": 20.7,
+   "reverse_route": "548",
+   "surface": "Via Frewsburg, Akeley and Russell. Dirt and gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jamestown",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Frewsburg, N. Y.",
+     "mi": 6.0,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Akeley, Pa.",
+     "mi": 12.8,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Russell",
+     "mi": 13.4,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "N. Warren",
+     "mi": 18.5,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 20.7,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "549",
+   "origin": "Butler",
+   "destination": "Oil City, Pa.",
+   "total_mi": 54.8,
+   "reverse_route": "549R",
+   "surface": "Via Karns City, Foxburg, Turkey City and Salina. Dirt and shale, with some brick. The shale is slippery when wet.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Butler",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Chicora",
+     "mi": 11.5,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Karns City",
+     "mi": 15.1,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Petrolia",
+     "mi": 16.9,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Bruin",
+     "mi": 19.8,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Foxburg",
+     "mi": 27.8,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "St. Petersburg",
+     "mi": 30.2,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Alum Rock P. O.",
+     "mi": 31.7,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Turkey City",
+     "mi": 33.4,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Lamartine P. O.",
+     "mi": 36.9,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Nickleville P. O.",
+     "mi": 41.2,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Mapleshade",
+     "mi": 46.8,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Salina",
+     "mi": 48.5,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Oil City",
+     "mi": 54.8,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "549A",
+   "origin": "Oil City",
+   "destination": "Warren, Pa.",
+   "total_mi": 72.2,
+   "reverse_route": "549B",
+   "surface": "Via the Tionesta Valley and Sheffield. Dirt and shale. A picturesque trip.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oil City",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Plummer",
+     "mi": 6.3,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Tionesta",
+     "mi": 19.0,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Nebraska",
+     "mi": 26.1,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Mayburg",
+     "mi": 40.5,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 59.6,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 72.2,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "549B",
+   "origin": "Warren",
+   "destination": "Oil City, Pa.",
+   "total_mi": 72.2,
+   "reverse_route": "549A",
+   "surface": "Via Sheffield and the Tionesta Valley. Dirt and shale. A picturesque trip.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Warren",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": null,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Mayburg",
+     "mi": 31.7,
+     "page": 7,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Nebraska",
+     "mi": 46.1,
+     "page": 7,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Tionesta",
+     "mi": 53.2,
+     "page": 7,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Plummer",
+     "mi": 65.9,
+     "page": 7,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Oil City",
+     "mi": 72.2,
+     "page": 7,
+     "leaf": 606,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
