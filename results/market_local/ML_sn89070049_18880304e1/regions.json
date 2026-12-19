@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn89070049_18880304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7648,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:fu:batch_fu_dauer_ver03:data:sn89070049:00295865490:1888030401:0218"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7373,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:fu:batch_fu_dauer_ver03:data:sn89070049:00295865490:1888030401:0219"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5367,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:fu:batch_fu_dauer_ver03:data:sn89070049:00295865490:1888030401:0220"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4475,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:fu:batch_fu_dauer_ver03:data:sn89070049:00295865490:1888030401:0221"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89070049_18880304_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.147,
+    0.631,
+    0.388,
+    0.818
+   ],
+   "ocr_hint": "Cash quotations were as follows: Flour\nsteadv and unchanged. No. 2 Spring Wheat,\n75Wa.7: No. 8 Spring Wheat, -; No. 2\nred. SIM. No. 2 Corn. 504. No. 2 Oats,\ntMm",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00616,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
