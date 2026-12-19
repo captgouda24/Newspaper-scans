@@ -1,0 +1,194 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84036012_18951115e1",
+ "pages_checked": [
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.49,
+    0.12,
+    0.67,
+    0.28
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Stocks and Bonds",
+   "market_place": "New York",
+   "date_text": "Nov. 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1969.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.48,
+    0.252,
+    0.67,
+    0.34
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Stocks and Bonds",
+   "market_place": "New York",
+   "date_text": "Nov. 14",
+   "source_text": null,
+   "note": "continuation of the table",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1969.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.48,
+    0.34,
+    0.67,
+    0.36
+   ],
+   "distant": false,
+   "heading": "Metal Market",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Silver",
+     "grade_text": null,
+     "price_text": "67⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Copper",
+     "grade_text": "broker's price",
+     "price_text": "$11.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Copper",
+     "grade_text": "exchange price",
+     "price_text": "$11.40@11.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lead",
+     "grade_text": "broker's price",
+     "price_text": "$3.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lead",
+     "grade_text": "exchange price",
+     "price_text": "$3.15@3.20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1969.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.48,
+    0.37,
+    0.67,
+    0.47
+   ],
+   "distant": true,
+   "heading": "CHICAGO MARKETS. Live Stock",
+   "market_place": "Chicago",
+   "date_text": "Nov. 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1285.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.48,
+    0.47,
+    0.67,
+    0.49
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Boston Mining Stock",
+   "market_place": "Boston",
+   "date_text": "Nov. 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 2065.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Metal Market row for pig iron has no price, only \"steady\"; the stock table spans images 1-3."
+}
