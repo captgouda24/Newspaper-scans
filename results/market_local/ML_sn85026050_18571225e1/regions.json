@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn85026050_18571225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7948,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9375,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6247,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.671,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8695,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026050_18571225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.029,
+    0.641,
+    0.187,
+    0.781
+   ],
+   "ocr_hint": "CORRECTED WEEKLY.\n\"tThbat, par bushel . TO\nFloor, per barral. ...... 1.1...... . $4,b0\n, Gorjt. per bmhel s. . .. 49\nCoJts, lo tha Ear, . 81\nRtr, per bushel ...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026050_18571225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.164,
+    0.019,
+    0.314,
+    0.204
+   ],
+   "ocr_hint": "CORRECTED WEEKLY. Fremont Journal.\nLocal and Miscellaneous Matters.\nBlanks.\nWe bare the moat beautiful forma of Peeda, Mortgagea,\nQuit Claima, and all klnda of ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026050_18571225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.297,
+    0.713,
+    0.44,
+    0.906
+   ],
+   "ocr_hint": "PRODUCE of all Jrfndu,\nand eeerj description, and what money you may har. to\npare, and we will guarantee to gtr you the highest mar market -\nket market price fo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00459,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
