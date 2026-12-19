@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn82014073_18480330e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5001,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5758,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5037,
+   "ocr_real_words": 0.665,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.619,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014073_18480330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.776,
+    0.518,
+    0.941,
+    0.715
+   ],
+   "ocr_hint": "Country produce generally.\nDivenport, Iowa, Oct. 14ih, 1847,\nWW. E. LEPFINGWF.LL,\nA TTOKJS't: 1 4c COt .YSF.LLOR A LA ft?\nAND SOLICITOR IJf CiiANCEUY,\nDI WITT, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00652,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
