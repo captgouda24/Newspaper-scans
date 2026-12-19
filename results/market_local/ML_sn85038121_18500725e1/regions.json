@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038121_18500725e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5629,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5655,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6834,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6871,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18500725_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.428,
+    0.184,
+    0.574,
+    0.46
+   ],
+   "ocr_hint": "Grain Small lots of wheat sells at\n75c. Corn 60c. Oats 40a42c.\nProvisions. The only sale heard ol\nto-day was 900 kegs prime lard at 6lc, GALLIPOLIS MARKET.\nJULY",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18500725_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.812,
+    0.521,
+    0.954,
+    0.681
+   ],
+   "ocr_hint": "For produce, paper, or even gold;\nf offre, in preat abundance too.\nFrom pound to hundred, all for you;\nAnd lea, which judges do declare\nNot only good but rery r",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00796,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
