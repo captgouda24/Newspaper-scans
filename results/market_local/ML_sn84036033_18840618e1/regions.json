@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84036033_18840618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6490,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_jewelwing_ver01:data:sn84036033:00295860595:1884061801:0542"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7145,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_jewelwing_ver01:data:sn84036033:00295860595:1884061801:0543"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8239,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_jewelwing_ver01:data:sn84036033:00295860595:1884061801:0544"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5512,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_jewelwing_ver01:data:sn84036033:00295860595:1884061801:0545"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84036033_18840618_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.839,
+    0.02,
+    0.968,
+    0.281
+   ],
+   "ocr_hint": "of the Valley, $2.80\nRuby Valley, (new process, j$3.00,\nUtah Cofhmon, $3.25\nUtah Choice, $3.60.\nGraham, $ 4.00.\nWheat per lb., 2 cts.\nOats, $1.60@1.80.\nButter, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00477,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
