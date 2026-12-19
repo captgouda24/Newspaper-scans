@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn85038145_18680123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6371,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7309,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6219,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3666,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038145_18680123_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.391,
+    0.561,
+    0.516,
+    0.648
+   ],
+   "ocr_hint": "Grain Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038145_18680123_e1_s03",
+    "box": [
+     0.481,
+     0.333,
+     0.699,
+     0.515
+    ],
+    "ocr_hint": "Cincinnati Produce Market. will receive special attention.\nFlour winter family $11,(JUII 25\nChoice brands , 12 50\nCora Meal per bbl $4 004 50\nWheatNo 1 red 2 55",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
