@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn87058348_18600301e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6190,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6804,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4815,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7294,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn87058348_18600301_e1_s03",
+    "box": [
+     0.296,
+     0.023,
+     0.442,
+     0.148
+    ],
+    "ocr_hint": "was quoted at 87@90 cents Corn, 35\nOats, 33@34 cents.\nIn Chicago, Wheat was quoted on\nMondry at $ 1,00@81,05 for No. 2 Spring.\nThere was a good demand, and hold",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
