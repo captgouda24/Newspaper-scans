@@ -1,0 +1,133 @@
+{
+ "issue": "ML_txsn83021337_19161103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2151,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914424/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4403,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914424/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3094,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914424/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3657,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914424/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn83021337_19161103_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.069,
+    0.567,
+    0.322,
+    0.729
+   ],
+   "ocr_hint": "The prices quoted\n\u25a0rices pajd by the merchants and\nbuyers in Bonham today Green hides per lb\nCotton\nCotton seed per ton ........\nWheat per bushel____ 1 65 to 1 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn83021337",
+  "source_title_id": "sn83021337",
+  "source_title": "Bonham News",
+  "town": "Bonham",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth914424_19161103",
+  "source_shard": "20261219-123332_00161",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914424/m1/1/full/max/0/default.jpg"
+  },
+  "lccn": "sn83021337",
+  "county": "Fannin County",
+  "ark": "metapth914424",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00173,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

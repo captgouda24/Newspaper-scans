@@ -1,0 +1,149 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_txsn86088887_19121101e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.404,
+    0.43,
+    0.522,
+    0.497
+   ],
+   "distant": true,
+   "heading": "TELEGRAPHIC MARKETS",
+   "market_place": "Liverpool; New York",
+   "date_text": "Denton, Nov. 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.404,
+    0.497,
+    0.522,
+    0.53
+   ],
+   "distant": false,
+   "heading": "SPOT QUOTATIONS",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Nov. 1 (Denton dateline)",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Liverpool",
+     "price_text": "6.63d",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "New York",
+     "price_text": "11.75c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "New Orleans",
+     "price_text": "11 7-16c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Galveston",
+     "price_text": "11 3-4c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Denton",
+    "state": "TX",
+    "lat": 33.2148412,
+    "lon": -97.1330683,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.404,
+    0.531,
+    0.522,
+    0.565
+   ],
+   "distant": false,
+   "heading": "LOCAL QUOTATIONS",
+   "market_place": "Denton",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "11.52 1-2c",
+     "per_text": "per lb (highest figure touched)",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton seed",
+     "grade_text": null,
+     "price_text": "4c up to 4.10c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Denton",
+    "state": "TX",
+    "lat": 33.2148412,
+    "lon": -97.1330683,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "New Orleans futures not quoted (holiday). The Liverpool, New York futures table treated as wire only."
+}

@@ -1,0 +1,202 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_kingsofficialro00firgoog_n0275",
+ "type": "bluebook_routes",
+ "archive_id": "kingsofficialro00firgoog",
+ "title": "King's Official Route Guide 1913, vol. Section 7",
+ "year": 1913,
+ "volume": "Section 7",
+ "region": "MI, Province of Ontario, NY (Niagara/western NY)",
+ "leaves": [
+  275,
+  276,
+  277,
+  278,
+  279,
+  280
+ ],
+ "extra_leaves": [
+  281,
+  282,
+  283
+ ],
+ "none_found": false,
+ "notes": "Route 1 (Picton to Sand Bank): the book prints its speedometer restart (.5 then .0) and ends at 11.2 with 'Lake Shore on right'; no other place is named, so only Picton is listed. Scans 4 and 5 repeat pages 2 and 3, so each route is listed once. The Kingston to Toronto, Cobourg, Trenton and Belleville headings have no directions under them and are omitted.",
+ "routes": [
+  {
+   "route": "",
+   "origin": "Picton, King Edward Island",
+   "destination": "Sand Bank, King Edward Island",
+   "total_mi": 11.2,
+   "reverse_route": "",
+   "surface": "Road good macadam and gravel",
+   "complete": false,
+   "places": [
+    {
+     "name": "Picton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 275,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 0.0 mi, header total 11.2 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "",
+   "origin": "Sand Bank, King Edward Island",
+   "destination": "Picton, King Edward Island, Ont.",
+   "total_mi": 11.2,
+   "reverse_route": "",
+   "surface": "Road fair gravel",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sand Bank",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Crofton",
+     "mi": 11.0,
+     "page": 2,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Picton",
+     "mi": 11.2,
+     "page": 2,
+     "leaf": 276,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Picton, King Edward Island",
+   "destination": "Belleville, Ont.",
+   "total_mi": 22.3,
+   "reverse_route": "",
+   "surface": "Road good macadam most of the way",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pictou",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Mountain View",
+     "mi": 14.3,
+     "page": 2,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Rossmore",
+     "mi": 20.5,
+     "page": 3,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Belleville",
+     "mi": 22.3,
+     "page": 3,
+     "leaf": 277,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Picton, King Edward Island",
+   "destination": "Belleville, Ont. (Via High Shore Route)",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "A good route in dry weather",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pictou",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Rossmore",
+     "mi": 20.5,
+     "page": 3,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Belleville",
+     "mi": 22.3,
+     "page": 6,
+     "leaf": 280,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Kingston, Ont.",
+   "destination": "Napanee, Ont.",
+   "total_mi": 24.5,
+   "reverse_route": "",
+   "surface": "Road fairly good gravel",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kingston",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Cataraqui",
+     "mi": 3.6,
+     "page": 6,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "West Brook",
+     "mi": 7.8,
+     "page": 6,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Odessa",
+     "mi": 12.4,
+     "page": 6,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Morven",
+     "mi": 18.1,
+     "page": 6,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Napanee",
+     "mi": 24.5,
+     "page": 7,
+     "leaf": 281,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
