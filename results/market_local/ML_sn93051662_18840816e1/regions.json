@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn93051662_18840816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6940,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051662:00295867498:1884081601:0317"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6531,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.659,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051662:00295867498:1884081601:0318"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6303,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051662:00295867498:1884081601:0319"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8024,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_larch_ver01:data:sn93051662:00295867498:1884081601:0320"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93051662_18840816_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.026,
+    0.025,
+    0.179,
+    0.595
+   ],
+   "ocr_hint": "FLOUR Fancy extra, bbl, $4.75;\ncountry, $4.004.5O; superfine. $3.(j03.25.\nWHEAT Good to choice, -V 100 lbs.,\n$1.23, good . valley; \"Walla Walla and\nEastern Oreg",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn93051662_18840816_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.032,
+    0.778,
+    0.18,
+    0.976
+   ],
+   "ocr_hint": "and bring quotations readily. Receipts\nmust necessarily enlarge in the future.\nWe quote: Surprise and milling, $1.60\n1.70; No. 1, $1.4o1.55; No. 2, $1.25fe\n1.35",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00368,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
