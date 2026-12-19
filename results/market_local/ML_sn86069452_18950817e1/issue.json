@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069452_18950817e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6,
+   7
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions (pages 1-4 had 0 OCR candidates). Pages 5, 6 and 7 have no OCR and need overviews under rule 4, but the overview fetch (fetch_page_tiles.py --overview-only) was denied permission and no pre-fetched images were in pages/. Pages 5-7 were never viewed. Re-run with fetch permission. Page 3 also has ocr_band no_ocr (143 words) but is not listed in pages_without_ocr."
+}
