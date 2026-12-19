@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn83045646_18651215e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6846,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_hypno_ver01:data:sn83045646:00279529182:1865121501:0556"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8988,
+   "ocr_real_words": 0.705,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.634,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_hypno_ver01:data:sn83045646:00279529182:1865121501:0557"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10048,
+   "ocr_real_words": 0.595,
+   "ocr_clean": 0.849,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.516,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_hypno_ver01:data:sn83045646:00279529182:1865121501:0558"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8296,
+   "ocr_real_words": 0.665,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.618,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_hypno_ver01:data:sn83045646:00279529182:1865121501:0559"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045646_18651215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.619,
+    0.826,
+    0.851,
+    0.975
+   ],
+   "ocr_hint": "General Produce Commission Merchants,\nI Seed,Dried Fmit.Ac. 6. M, 100 k 10S Randolph St,\n^OR THE SAI.K OF BUTTER, CHRRHR,\nIm Besaa, Peas. Beer Po-k Lard. Haata,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045646_18651215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.62,
+    0.435,
+    0.849,
+    0.618
+   ],
+   "ocr_hint": "Western Produce and Merchandise generally.\nCommission Merchant* GOODS!\nKns. 6?, 7(J and 72 Tchoiipiioulas .Street,\nNew Orleaaa, I .a.\nRapresented in Cincinnati ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 3,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

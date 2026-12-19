@@ -1,0 +1,128 @@
+{
+ "issue": "ML_oksn95076312_19080807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2184,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2410112/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4002,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2410112/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3966,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2410112/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2612,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2410112/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn95076312_19080807_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.493,
+    0.52,
+    0.759,
+    0.726
+   ],
+   "ocr_hint": "LOCAL MARKETS.\nBran per hundred $1.35. or exchancre fo-\nShorts pei hundred $1.45. farm.\nFlour 25 pound sack 70c.\nFlour 50 pound sack $1.35.\nGraham fiqnr per sac",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn95076312",
+  "source_title_id": "sn95076312",
+  "source_title": "The Bixby Journal",
+  "town": "Bixby",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc2410112_19080807",
+  "source_shard": "20261219-150711_00168",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc2410112/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn95076312",
+  "county": "Tulsa County",
+  "ark": "metadc2410112",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00193,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
