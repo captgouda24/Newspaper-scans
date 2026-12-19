@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84027238_18650322e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8872,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8493,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5404,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.673,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5804,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027238_18650322_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.159,
+    0.078,
+    0.289,
+    0.2
+   ],
+   "ocr_hint": "Other grains .... 68,162\nPotatoes, beans, flax Med,\ngrass seeds .... 2,000\nButter .kejts.... 1,949\nDressedhogl.. .i.......lb?.,..'.1,209,130\nLive ho^s ...I..hea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027238_18650322_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.727,
+    0.298,
+    0.937,
+    0.394
+   ],
+   "ocr_hint": "Domestic Uaw, $1 00 Hides, green,\nPiaster ParU, 6 50 Hides, flint,\nCement, 4 00\u00ae5 00' Wool. M($f0\nCattle, 6 00, Sheep Pelts, 6001 76 FANCY Alii\nWsnsl,drjr, 7 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027238_18650322_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.741,
+    0.184,
+    0.844,
+    0.274
+   ],
+   "ocr_hint": "Corrected weekly by\nBENTON BROTHERS & CO.,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00459,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
