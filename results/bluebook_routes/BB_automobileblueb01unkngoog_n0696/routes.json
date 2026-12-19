@@ -1,0 +1,424 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0696",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  696,
+  697,
+  698,
+  699,
+  700,
+  701
+ ],
+ "extra_leaves": [
+  702,
+  703,
+  704
+ ],
+ "none_found": false,
+ "notes": "Route 598R Kane total printed 21.0 (duplicate of previous total, treated as misprint). Route 603 header is on an extra page and was excluded.",
+ "routes": [
+  {
+   "route": "597Ra",
+   "origin": "Mileage 44.7",
+   "destination": "Dunkirk",
+   "total_mi": 3.2,
+   "reverse_route": "597",
+   "surface": "All brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 44.7",
+     "mi": 0.0,
+     "page": 1,
+     "note": "start point",
+     "leaf": 696,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 3.2,
+     "page": 1,
+     "printed_mi": 47.9,
+     "note": "rebased",
+     "leaf": 696,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "598",
+   "origin": "Warren",
+   "destination": "Ridgway, Pa.",
+   "total_mi": 51.0,
+   "reverse_route": "598R",
+   "surface": "Via Sheffield, Kane and Highland. Dirt roads practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Warren",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 696,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 12.5,
+     "page": 1,
+     "leaf": 696,
+     "printed_page": null
+    },
+    {
+     "name": "Ludlow",
+     "mi": 19.3,
+     "page": 1,
+     "leaf": 696,
+     "printed_page": null
+    },
+    {
+     "name": "Wetmore",
+     "mi": 23.5,
+     "page": 1,
+     "leaf": 696,
+     "printed_page": null
+    },
+    {
+     "name": "Kane",
+     "mi": 29.3,
+     "page": 1,
+     "leaf": 696,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 37.1,
+     "page": 2,
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgway",
+     "mi": 51.0,
+     "page": 2,
+     "leaf": 697,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "598R",
+   "origin": "Ridgway",
+   "destination": "Warren, Pa.",
+   "total_mi": 51.0,
+   "reverse_route": "598",
+   "surface": "Via Highland, Kane and Sheffield. Dirt roads practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ridgway",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 13.9,
+     "page": 2,
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Kane",
+     "mi": null,
+     "page": 2,
+     "printed_mi": 21.0,
+     "note": "misprint",
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Wetmore",
+     "mi": 27.7,
+     "page": 2,
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Ludlow",
+     "mi": 31.9,
+     "page": 2,
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 38.6,
+     "page": 2,
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 51.0,
+     "page": 2,
+     "leaf": 697,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "599",
+   "origin": "Ridgway",
+   "destination": "Bradford, Pa.",
+   "total_mi": 51.0,
+   "reverse_route": "442",
+   "surface": "Via Kane. A direct connection between the two points. Practically all State road—gravel and clay, winding and hilly, with numerous RR. crossings.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ridgway",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 13.9,
+     "page": 3,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Kane",
+     "mi": 21.9,
+     "page": 3,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Kanesholm",
+     "mi": 27.1,
+     "page": 3,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 30.0,
+     "page": 3,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis Run",
+     "mi": 45.0,
+     "page": 3,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Custer City",
+     "mi": 47.5,
+     "page": 3,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Bradford",
+     "mi": 51.0,
+     "page": 3,
+     "leaf": 698,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "600",
+   "origin": "Jamestown",
+   "destination": "Fredonia, N. Y.",
+   "total_mi": 26.4,
+   "reverse_route": "600R",
+   "surface": "Via Gerry, Sinclairville and Laona. Dirt, brick and concrete to Gerry, then dirt with some sand to Sinclairville, dirt and gravel to mileage 15.9, macadam and concrete to Cassadaga; balance macadam. A scenic trip over hilly and winding roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jamestown",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Gerry",
+     "mi": 7.0,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Sinclairville",
+     "mi": 12.2,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Cassadaga",
+     "mi": 18.8,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Laona",
+     "mi": 24.5,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Fredonia",
+     "mi": 26.4,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "600R",
+   "origin": "Fredonia",
+   "destination": "Jamestown, N. Y.",
+   "total_mi": 26.4,
+   "reverse_route": "600",
+   "surface": "Via Laona, Sinclairville and Gerry. Macadam and brick to Cassadaga, macadam and concrete to mileage 10.5, then dirt and gravel to Sinclairville, dirt with some sand to Gerry; balance dirt, concrete and brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fredonia",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Laona",
+     "mi": 1.9,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Cassadaga",
+     "mi": 7.6,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Sinclairville",
+     "mi": 14.2,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Gerry",
+     "mi": 19.4,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 26.4,
+     "page": 4,
+     "leaf": 699,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "601",
+   "origin": "Hagerstown",
+   "destination": "Cumberland, Md.",
+   "total_mi": 65.6,
+   "reverse_route": "620",
+   "surface": "Via Hancock. This is a section of the National Road. Macadam and brick all the way. Thru hilly country with some long ascents and descents, and many fine views.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hagerstown",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "Wilson",
+     "mi": 7.1,
+     "page": 6,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "Clear Spring",
+     "mi": 11.5,
+     "page": 6,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "Indian Springs",
+     "mi": 15.7,
+     "page": 6,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "Hancock",
+     "mi": 26.6,
+     "page": 6,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "Piney Grove",
+     "mi": 40.1,
+     "page": 7,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Gilpen",
+     "mi": 51.9,
+     "page": 7,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Flint Stone",
+     "mi": 52.9,
+     "page": 7,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Cumberland",
+     "mi": 65.6,
+     "page": 7,
+     "leaf": 702,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
