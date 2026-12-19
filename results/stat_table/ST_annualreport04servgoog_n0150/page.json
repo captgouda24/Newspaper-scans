@@ -1,0 +1,27 @@
+{
+ "task_id": "ST_annualreport04servgoog_n0150",
+ "leaf_read": 150,
+ "extra_leaves": [],
+ "printed_page": "144",
+ "rotation": 0,
+ "is_table": true,
+ "close_reason": "",
+ "tables": [
+  {
+   "table_id": "t1",
+   "title": "Surplus products shipped during 1897",
+   "period": "1897",
+   "row_dim": "commodity",
+   "group_dim": "county",
+   "columns": [
+    {
+     "col_id": "c1",
+     "heading": "quantity",
+     "unit": "",
+     "kind": "num"
+    }
+   ]
+  }
+ ],
+ "notes": "The table at the top of the leaf belongs to the county whose description starts on the previous leaf. I could not open leaf 149, so the county name is not printed on this leaf. The description here gives county seat Gainesville, population 14,000 and no railroads, so I used OZARK as row_group and flagged all rows uncertain. The table has no total value line. The Pemiscot County heading at the bottom starts a new block whose table is on the next leaf, so it is not transcribed. Sheep quantity has a damaged first digit and is read as 460."
+}

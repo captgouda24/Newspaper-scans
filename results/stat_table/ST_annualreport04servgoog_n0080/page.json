@@ -1,0 +1,27 @@
+{
+ "task_id": "ST_annualreport04servgoog_n0080",
+ "leaf_read": 80,
+ "extra_leaves": [],
+ "printed_page": "74",
+ "rotation": 0,
+ "is_table": true,
+ "close_reason": "",
+ "tables": [
+  {
+   "table_id": "t1",
+   "title": "Surplus products shipped during 1897",
+   "period": "1897",
+   "row_dim": "commodity",
+   "group_dim": "county",
+   "columns": [
+    {
+     "col_id": "c1",
+     "heading": "quantity",
+     "unit": "",
+     "kind": "num"
+    }
+   ]
+  }
+ ],
+ "notes": "The one block on this leaf sits at the top, under the description of the previous leaf's county. The county heading is not on this leaf and I could not open leaf 79. The description names Butler as county seat and lists Mo. Pac., M., K. & T. and P. & G. railroads, so row_group BATES is inferred from that and not printed here; please verify against leaf 79. The block has no total value line. Benton County heading at the bottom has no table on this leaf. Doubtful digits: Furs 4,884 (could be 4,334), Nuts 2,082 (first digit heavy)."
+}
