@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85052020_18821215e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.37,
+    0.325,
+    0.47,
+    0.363
+   ],
+   "distant": false,
+   "heading": "LEXINGTON COURT",
+   "market_place": "Lexington",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": null,
+     "price_text": "$3 to $4.90",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mules",
+     "grade_text": "broke and unbroke",
+     "price_text": "$72.50 to $111",
+     "per_text": "per head",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Horses",
+     "grade_text": "common",
+     "price_text": "$75 to $80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Lexington",
+    "state": "KY",
+    "lat": 37.9886892,
+    "lon": -84.4777153,
+    "miles": 33.3,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.37,
+    0.413,
+    0.47,
+    0.469
+   ],
+   "distant": true,
+   "heading": "In Cincinnati the cattle market",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 109.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 column of livestock news items also has single sales (G. W. Alford hogs 6 cents; Nunnelley bullocks 5 cents; Marrs & English auction of Charles E. Clarke's stock near Danville with cattle, mules, hogs, corn prices); treated as sale news, not market reports."
+}
