@@ -1,0 +1,460 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobileblueb01unkngoog_n0348",
+ "type": "bluebook_routes",
+ "archive_id": "automobileblueb01unkngoog",
+ "title": "Official Automobile Blue Book 1918, vol. 3",
+ "year": 1918,
+ "volume": "3",
+ "region": "NJ, PA, MD, DC, northern VA, WV",
+ "leaves": [
+  348,
+  349,
+  350,
+  351,
+  352,
+  353
+ ],
+ "extra_leaves": [
+  354,
+  355,
+  356
+ ],
+ "none_found": false,
+ "notes": "Route 314R: left-column totals for New Milford (3.2) read from a poorly printed '8.2'/'8.1' in scan; inferred from intermediate distances. Route 321 page 7 ends at 19.7 and page 8 resumes at 23.3.",
+ "routes": [
+  {
+   "route": "314R",
+   "origin": "Warwick, N. Y.",
+   "destination": "Easton, Pa.",
+   "total_mi": 73.2,
+   "reverse_route": "314",
+   "surface": "Via Hamburg, Sussex, Newton, Hackettstown and Washington. A cross-country road, avoiding large centers. Macadam and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Warwick",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "New Milford, N. Y.",
+     "mi": 3.2,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Vernon, N. J.",
+     "mi": 7.9,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "McAfee",
+     "mi": 11.5,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Hamburg",
+     "mi": 14.0,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Sussex",
+     "mi": 18.5,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Papakating",
+     "mi": 23.4,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Newton",
+     "mi": 32.3,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Allamuchy",
+     "mi": 43.2,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Hackettstown",
+     "mi": 48.3,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Beatyestown",
+     "mi": 51.6,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 60.2,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "New Village",
+     "mi": 66.2,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Phillipsburg, N. J.",
+     "mi": 72.9,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Easton, Pa.",
+     "mi": 73.2,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "315",
+   "origin": "Easton",
+   "destination": "Delaware Water Gap, Pa.",
+   "total_mi": 26.8,
+   "reverse_route": "330",
+   "surface": "Via Phillipsburg, Harmony, Belvidere, and Portland. An option to Route 316, tho longer and not so good. Macadam, gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Easton, Pa.",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Phillipsburg, N. J.",
+     "mi": 0.3,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Harmony",
+     "mi": 5.4,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Belvidere",
+     "mi": 13.1,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware, N. J.",
+     "mi": 18.3,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Portland, Pa.",
+     "mi": 21.4,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware Water Gap",
+     "mi": 26.8,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "316",
+   "origin": "Easton",
+   "destination": "Delaware Water Gap, Pa.",
+   "total_mi": 24.1,
+   "reverse_route": "329",
+   "surface": "Via Richmond and Portland. This is the best connection between the two points. Option in Route 315. Macadam, gravel, and dirt. Some long grades, and many fine views of the river.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Easton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Sandts Eddy",
+     "mi": 5.0,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Martins' Creek",
+     "mi": 7.5,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 12.8,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Stone Church",
+     "mi": 14.5,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Bethel",
+     "mi": 17.3,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": 18.9,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Slateford",
+     "mi": 20.6,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware Water Gap",
+     "mi": 24.1,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "318",
+   "origin": "Easton",
+   "destination": "Wilkes-Barre, Pa.",
+   "total_mi": 76.7,
+   "reverse_route": "397",
+   "surface": "Over the Pocono Mountains, via Nazareth, Wind Gap, Snydersville, Pocono Summit, and Bear Creek. A direct but not very desirable connection between the two points. Gravel and dirt roads, hilly and winding, with attractive scenery. The better way to go to Wilkes-Barre is via the Delaware Water Gap and Stroudsburg.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Easton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Seipsville",
+     "mi": 3.0,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Nazareth",
+     "mi": 7.5,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Belfast Jct.",
+     "mi": 9.9,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Belfast",
+     "mi": 12.0,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Wind Gap",
+     "mi": 16.1,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Ross Common",
+     "mi": 18.5,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Saylorsburg",
+     "mi": 20.8,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Sciota",
+     "mi": 24.0,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Snydersville",
+     "mi": 26.7,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Bartonsville",
+     "mi": 30.1,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Wilkes-Barre",
+     "mi": 76.7,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "321",
+   "origin": "Delaware Water Gap",
+   "destination": "Scranton, Pa.",
+   "total_mi": 49.7,
+   "reverse_route": "367",
+   "surface": "Via Stroudsburg, Swiftwater, Mt. Pocono, and Tobyhanna. Macadam and gravel to Mt. Pocono; balance gravel. Preferable to Route 322. Hilly roads with some steep grades entering Scranton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Delaware Water Gap",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Stroudsburg",
+     "mi": 4.6,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Bartonsville",
+     "mi": 9.7,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Tannersville",
+     "mi": 12.0,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Scotrun",
+     "mi": 14.6,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Swiftwater",
+     "mi": 16.8,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Pocono",
+     "mi": 19.1,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Tobyhanna",
+     "mi": 24.6,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Moscow",
+     "mi": 37.8,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Elmhurst",
+     "mi": 41.2,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Scranton",
+     "mi": 49.7,
+     "page": 9,
+     "leaf": 356,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

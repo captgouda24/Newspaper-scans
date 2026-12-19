@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85042591_18640603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6304,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6167,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6731,
+   "ocr_real_words": 0.645,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.592,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4875,
+   "ocr_real_words": 0.555,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.494,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042591_18640603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.22,
+    0.643,
+    0.344
+   ],
+   "ocr_hint": "Wheat 61 10 for red.\nCons new 0 to 100c.\nRve 000 cents to 0,80.\nBlttkr 00 to 20c.\nEoos 12 cents.\nLard 0 nnd 10 cent-j.\nOats G5 cents.\nTallow 9 to 10 cents.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
