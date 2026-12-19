@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn86060019_18571111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9909,
+   "ocr_real_words": 0.666,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.624,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86060019:00415668892:1857111101:0074"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11646,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86060019:00415668892:1857111101:0075"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9113,
+   "ocr_real_words": 0.73,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86060019:00415668892:1857111101:0076"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9627,
+   "ocr_real_words": 0.679,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.626,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86060019:00415668892:1857111101:0077"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86060019_18571111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.114,
+    0.526,
+    0.25,
+    0.674
+   ],
+   "ocr_hint": "until better prices are paid. We hart si'\nchaagea to note.\noats\u2014s5@so. v,\nPotatoes\u201420\u00a7M. i,s\nApples\u2014best quality, 91 00@|1\nBatter 25 ots.\nHungarian Grass Seed\u2014$",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn86060019_18571111_e1_s01",
+    "box": [
+     0.467,
+     0.317,
+     0.712,
+     0.445
+    ],
+    "ocr_hint": "Liverpool Market.\u2014Speoce k, Co.. quote I Complete returns bare been reoei red ffron\nbraadstufia quiet, flour unaltered, prime red I the subjoined counties\nwheat",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ }
+}
