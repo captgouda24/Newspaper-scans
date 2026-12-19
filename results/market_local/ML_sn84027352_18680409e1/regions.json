@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84027352_18680409e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8292,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7569,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7222,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8332,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18680409_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.335,
+    0.135,
+    0.448,
+    0.26
+   ],
+   "ocr_hint": "The live stock & tttrtisually\nChoice cattle are worth 6@7c. and\nHogs\u20146@7.\nSheep\u20143@4c. with a very few de decent - The live stock & tttrtisually\nChoice cattle ar",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027352_18680409_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.854,
+    0.796,
+    0.974,
+    0.971
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nand respectfully invithe the people or\nWamllOMid adloiaing oounties foremem forememta -\nta forememta\nKeek's Cheap\nCASH STUKE!\nOne door west at ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027352_18680409_e1_s02",
+    "box": [
+     0.546,
+     0.358,
+     0.724,
+     0.595
+    ],
+    "ocr_hint": "NEW YORK MARKETS\nFlour\u20149.86@10.37 for extra state\n9.90@13.75 for round hoop Ohio.\nWheat better 2.87 for No 1 3.40\ntor handsome white Michigan.\nCorn closed more ",
+    "distant_cities": [
+     "new york",
+     "st louis"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84027352_18680409_e1_s02",
+    "box": [
+     0.547,
+     0.593,
+     0.74,
+     0.745
+    ],
+    "ocr_hint": "CHICAGO MARKETS.\nFlour dull 10@l5 lower winter ex\ntras 1150@1400 spring extras865@\n1050 spring supers 575@800.\nWheat firmer but quiet 187@l87t\nfor No 2 spring N",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
