@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn88059762_18560828e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6400,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn88059762:00279528566:1856082801:0539"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6371,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn88059762:00279528566:1856082801:0540"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6181,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn88059762:00279528566:1856082801:0541"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6592,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn88059762:00279528566:1856082801:0542"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059762_18560828_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.538,
+    0.276,
+    0.681,
+    0.408
+   ],
+   "ocr_hint": "PRODUCE OR LIVE STOCK,\nOVED THIS ROUTE.\nFor information address D. REMICK,\ni THROUGH TICKETS\nall eastern points, to be had at the ticket\nefhee, in Burlington.\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00543,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
