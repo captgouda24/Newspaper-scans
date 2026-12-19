@@ -1,0 +1,81 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_c44_1905_n0053",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_c44_1905",
+ "title": "Photographic Automobile Map / Photographic Runs (H. Sargent Michaels) 1905, vol. Series C",
+ "year": 1905,
+ "volume": "Series C",
+ "region": "Chicago-Lake Geneva, Lake Geneva-Delavan, Delavan-Beloit, return via Antioch and Fox Lake (IL, WI)",
+ "leaves": [
+  53,
+  54,
+  55,
+  56,
+  57,
+  58
+ ],
+ "extra_leaves": [
+  59,
+  60,
+  61
+ ],
+ "none_found": false,
+ "notes": "Photographic run with no printed header total or mileage list; distances come from the strip map (6.2 + 2.4 + 1.9 + 1.9 + 22.7 = 35.1). The 'Return from Lake Geneva' header is on an EXTRA page and is excluded.",
+ "routes": [
+  {
+   "route": "",
+   "origin": "Lake Geneva, Wis.",
+   "destination": "Beloit, Wis.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lake Geneva",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Delavan",
+     "mi": 12.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 56,
+     "printed_page": null
+    },
+    {
+     "name": "Darien",
+     "mi": null,
+     "page": 6,
+     "leaf": 58,
+     "printed_page": null
+    },
+    {
+     "name": "Allens Grove",
+     "mi": null,
+     "page": 7,
+     "leaf": 59,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": null,
+     "page": 7,
+     "leaf": 59,
+     "printed_page": null
+    },
+    {
+     "name": "Beloit",
+     "mi": 35.1,
+     "page": 7,
+     "leaf": 59,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

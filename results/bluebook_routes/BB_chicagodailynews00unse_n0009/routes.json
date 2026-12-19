@@ -1,0 +1,925 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_chicagodailynews00unse_n0009",
+ "type": "bluebook_routes",
+ "archive_id": "chicagodailynews00unse",
+ "title": "Chicago Daily News Motor Guide 1921",
+ "year": 1921,
+ "volume": "",
+ "region": "routes from Chicago into IL, IN, MI, WI (e.g. Chicago-Indianapolis, Indianapolis-French Lick-Louisville, Toledo-Clevelan",
+ "leaves": [
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "extra_leaves": [
+  15,
+  16,
+  17
+ ],
+ "none_found": false,
+ "notes": "Route 4 and 5 start at Chicago following earlier routes; Chicago added as origin at 0.0. Route 7 continues after Bryan with a speedometer reset (rebased by 99.8). Edgewater Park printed without its own figure.",
+ "routes": [
+  {
+   "route": "1",
+   "origin": "Chicago",
+   "destination": "Michigan City",
+   "total_mi": 68.3,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 9,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 21.7,
+     "page": 1,
+     "leaf": 9,
+     "printed_page": null
+    },
+    {
+     "name": "Highland, Ind.",
+     "mi": 27.8,
+     "page": 1,
+     "leaf": 9,
+     "printed_page": null
+    },
+    {
+     "name": "Griffith",
+     "mi": 29.5,
+     "page": 1,
+     "leaf": 9,
+     "printed_page": null
+    },
+    {
+     "name": "South Gary",
+     "mi": 34.4,
+     "page": 1,
+     "leaf": 9,
+     "printed_page": null
+    },
+    {
+     "name": "Hobart",
+     "mi": 38.9,
+     "page": 1,
+     "leaf": 9,
+     "printed_page": null
+    },
+    {
+     "name": "Woodville",
+     "mi": 51.1,
+     "page": 1,
+     "leaf": 9,
+     "printed_page": null
+    },
+    {
+     "name": "Chesterton",
+     "mi": 54.6,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Michigan City",
+     "mi": 68.3,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "2",
+   "origin": "Michigan City",
+   "destination": "St. Joseph",
+   "total_mi": 44.6,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Michigan City",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Beach",
+     "mi": 6.5,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 9.5,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Three Oaks",
+     "mi": 16.4,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Galien",
+     "mi": 22.4,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 37.6,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 44.6,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "3",
+   "origin": "St. Joseph",
+   "destination": "Muskegon",
+   "total_mi": 99.3,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 1.6,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 7.9,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 12.1,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 13.8,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw Lake",
+     "mi": 15.4,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Covert",
+     "mi": 22.4,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "South Haven",
+     "mi": 30.5,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Glenn",
+     "mi": 39.9,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Ganges",
+     "mi": 44.8,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Douglas",
+     "mi": 49.8,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Saugatuck",
+     "mi": 51.0,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Virginia Park",
+     "mi": 60.5,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Holland",
+     "mi": 64.6,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "West Olive",
+     "mi": 74.2,
+     "page": 2,
+     "leaf": 10,
+     "printed_page": null
+    },
+    {
+     "name": "Agnew",
+     "mi": 78.0,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Haven",
+     "mi": 85.8,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Ferrysburg",
+     "mi": 87.1,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Muskegon Heights",
+     "mi": 96.3,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Muskegon",
+     "mi": 99.3,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "4",
+   "origin": "Chicago",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 208.2,
+   "reverse_route": "",
+   "surface": "Follow Routes Nos. 1, 2 and 3 to Holland, Michigan.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Holland, Michigan",
+     "mi": 177.5,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Zeeland",
+     "mi": 182.9,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Vriesland",
+     "mi": 186.6,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Grove",
+     "mi": 189.5,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Hudsonville",
+     "mi": 194.6,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Jenison",
+     "mi": 200.1,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Grandville",
+     "mi": 201.3,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 208.2,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "5",
+   "origin": "Chicago",
+   "destination": "Detroit, Mich.",
+   "total_mi": 306.9,
+   "reverse_route": "",
+   "surface": "(Michigan Trunk Line No. 17 from Watervliet to Jackson and from Ypsilanti to Detroit.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 126.7,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 131.8,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 137.9,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 146.6,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Almena",
+     "mi": 152.2,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Kalamazoo",
+     "mi": 164.8,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Comstock",
+     "mi": 168.8,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Galesburg",
+     "mi": 173.5,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Augusta",
+     "mi": 178.4,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Battle Creek",
+     "mi": 188.0,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": 200.4,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Albion",
+     "mi": 211.6,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Parma",
+     "mi": 219.9,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 230.1,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 241.3,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 252.6,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgewater",
+     "mi": 260.4,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Saline",
+     "mi": 266.7,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Ypsilanti",
+     "mi": 276.9,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Denton",
+     "mi": 281.4,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Sheldon",
+     "mi": 284.1,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Inkster",
+     "mi": 293.0,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Dearborn",
+     "mi": 296.5,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "West End",
+     "mi": 301.6,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 306.9,
+     "page": 3,
+     "leaf": 11,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6",
+   "origin": "Chicago",
+   "destination": "South Bend, Ind.",
+   "total_mi": 95.3,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 21.7,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Highland, Ind.",
+     "mi": 27.8,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Griffiths",
+     "mi": 29.5,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "South Gary",
+     "mi": 34.4,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Hobart",
+     "mi": 38.9,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Valparaiso",
+     "mi": 51.4,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Westville",
+     "mi": 61.9,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Laporte",
+     "mi": 72.6,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "New Carlisle",
+     "mi": 85.6,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend",
+     "mi": 95.3,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "7",
+   "origin": "South Bend",
+   "destination": "Toledo",
+   "total_mi": 160.7,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "South Bend",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Mishawaka",
+     "mi": 4.3,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Osceola",
+     "mi": 10.1,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Elkhart",
+     "mi": 16.6,
+     "page": 4,
+     "leaf": 12,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 27.0,
+     "page": 5,
+     "leaf": 13,
+     "printed_page": null
+    },
+    {
+     "name": "Benton",
+     "mi": 34.1,
+     "page": 5,
+     "leaf": 13,
+     "printed_page": null
+    },
+    {
+     "name": "Ligonier",
+     "mi": 44.7,
+     "page": 5,
+     "leaf": 13,
+     "printed_page": null
+    },
+    {
+     "name": "Waukaka",
+     "mi": 50.6,
+     "page": 5,
+     "leaf": 13,
+     "printed_page": null
+    },
+    {
+     "name": "Kendallville",
+     "mi": 62.6,
+     "page": 5,
+     "leaf": 13,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": 76.8,
+     "page": 5,
+     "leaf": 13,
+     "printed_page": null
+    },
+    {
+     "name": "Butler",
+     "mi": 83.5,
+     "page": 5,
+     "leaf": 13,
+     "printed_page": null
+    },
+    {
+     "name": "Edgerton",
+     "mi": 91.5,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Bryan",
+     "mi": 99.8,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Stryker",
+     "mi": 108.1,
+     "page": 6,
+     "printed_mi": 8.3,
+     "note": "reset",
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Archbold",
+     "mi": 114.5,
+     "page": 6,
+     "printed_mi": 14.7,
+     "note": "reset",
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Wauseon",
+     "mi": 124.7,
+     "page": 6,
+     "printed_mi": 24.9,
+     "note": "reset",
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Delta",
+     "mi": 133.9,
+     "page": 6,
+     "printed_mi": 34.1,
+     "note": "reset",
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Holland",
+     "mi": 150.0,
+     "page": 6,
+     "printed_mi": 50.2,
+     "note": "reset",
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 160.7,
+     "page": 6,
+     "printed_mi": 60.9,
+     "note": "reset",
+     "leaf": 14,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "8",
+   "origin": "Toledo",
+   "destination": "Cleveland",
+   "total_mi": 122.5,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Elmore",
+     "mi": 14.1,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Hessville",
+     "mi": 25.7,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 31.6,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Clyde",
+     "mi": 39.4,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 46.7,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 62.3,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Rye Beach",
+     "mi": 71.3,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Vermilion",
+     "mi": 81.9,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Lorain",
+     "mi": 102.6,
+     "page": 6,
+     "leaf": 14,
+     "printed_page": null
+    },
+    {
+     "name": "Clifton Park",
+     "mi": 114.0,
+     "page": 7,
+     "leaf": 15,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewater Park",
+     "mi": null,
+     "page": 7,
+     "leaf": 15,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 122.5,
+     "page": 7,
+     "leaf": 15,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
