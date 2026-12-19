@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn85038115_18690209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8333,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8851,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8429,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5749,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18690209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.052,
+    0.333,
+    0.176,
+    0.418
+   ],
+   "ocr_hint": "JtSTOur market reports are corrected,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18690209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.16,
+    0.712,
+    0.403,
+    0.989
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\nWheat per buhel... ,..........,..ll,80\nFlour per barrel 9,0010,00\nFlour per hundred ..: 4,505,00\nCorn per bushel 75\nOats \" .....50\nBea",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038115_18690209_e1_s03",
+    "box": [
+     0.274,
+     0.014,
+     0.516,
+     0.182
+    ],
+    "ocr_hint": "GRAIN No. 1 red, wheat 1 50; No.\n1 white. 1 '8C. Corn 70a75o, buying;\nlOaloc higher from store. Oat, 60a65c.\nRye, 1 25al 30. Barley, 1 75al 80.\n: II AY Loose ti",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
