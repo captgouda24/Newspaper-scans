@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn85025407_18750224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5833,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_easton_ver02:data:sn85025407:00279522072:1875022401:0019"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6243,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_easton_ver02:data:sn85025407:00279522072:1875022401:0020"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5565,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_easton_ver02:data:sn85025407:00279522072:1875022401:0021"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6808,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_easton_ver02:data:sn85025407:00279522072:1875022401:0022"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025407_18750224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.036,
+    0.623,
+    0.177,
+    0.779
+   ],
+   "ocr_hint": "THE MARKETS.\nFLOUR\u2014City Mills Super 4 on<7i 4 50\nLow to medium extra 4 7'i f> 5o j\nRio brands Extra C 50f 0 0o j\nBaltimore Family 8 00(? ; 0 011'\nWHEAT\u2014White, c",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0066,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
