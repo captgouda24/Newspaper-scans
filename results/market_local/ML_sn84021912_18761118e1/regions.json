@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn84021912_18761118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2402,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_fireant_ver01:data:sn84021912:00211104260:1876111801:0704"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2959,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_fireant_ver01:data:sn84021912:00211104260:1876111801:0705"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2863,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_fireant_ver01:data:sn84021912:00211104260:1876111801:0706"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3664,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_fireant_ver01:data:sn84021912:00211104260:1876111801:0707"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84021912_18761118_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.355,
+    0.742,
+    0.511,
+    0.889
+   ],
+   "ocr_hint": "Flour per 100 lbs..$4..r0'25.50\nCorn Meal. . 10.00\nBarley \" 5 00\nBeef ' pound 120.\nMutton \" \" :20c.\nPotatoes (Irish)\" \" .. 6c.\nCabbage \" \" .. 8c.\nOnions (strong",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0051,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
