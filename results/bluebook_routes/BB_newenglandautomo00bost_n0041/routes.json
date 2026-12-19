@@ -1,0 +1,687 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_newenglandautomo00bost_n0041",
+ "type": "bluebook_routes",
+ "archive_id": "newenglandautomo00bost",
+ "title": "New England Automobile Guide Book (N.E. Automobile Guide Book Co., Boston) 1905",
+ "year": 1905,
+ "volume": "",
+ "region": "New England (routes from Boston: North Shore, Gloucester, Newburyport etc.)",
+ "leaves": [
+  41,
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "extra_leaves": [
+  47,
+  48,
+  49
+ ],
+ "none_found": false,
+ "notes": "Routes 12A and 12B print interval distances in parentheses; cumulative values rebuilt from them, with the printed figure kept in printed_mi. In 12B the distance from Raymond to Auburn is not given as a cumulative figure, so later places are null. Route 10B header has no mileage in the header; places without printed figures have null. Danbury (10 miles) on 11A is printed as given.",
+ "routes": [
+  {
+   "route": "11A",
+   "origin": "Franklin Falls, N. H.",
+   "destination": "White River Junction, Vt.",
+   "total_mi": 55.0,
+   "reverse_route": "",
+   "surface": "Out Webster street along railroad to Webster lake. At lake turn left through East Andover, continue along railroad through Andover (10 miles,) continue on north side of railroad to Potter Place, through South Danbury to Danbury (10 miles), continue through East Grafton, Grafton, past Tewksbury Pond through Canaan station, turn left with railroad and follow through West Canaan, Enfield (21 miles) straight ahead, through East Lebanon, Lebanon, West Lebanon, cross Connecticut river to",
+   "complete": true,
+   "places": [
+    {
+     "name": "Franklin Falls",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "East Andover",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Andover",
+     "mi": 10.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Potter Place",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "South Danbury",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Danbury",
+     "mi": 10.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "East Grafton",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Grafton",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "West Canaan",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Enfield",
+     "mi": 21.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "East Lebanon",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "West Lebanon",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "White River Junction",
+     "mi": 55.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "11B",
+   "origin": "White River Junction, Vt.",
+   "destination": "Franklin Falls, N. H.",
+   "total_mi": 55.0,
+   "reverse_route": "",
+   "surface": "Cross Connecticut River to West Lebanon, continue along river road following railroad through Lebanon; East Lebanon to Enfield (13 m.), continue on through West Canaan to East Canaan; pass Tewksbury Pond through Grafton, East Grafton to Danbury (21 m.), continue following railroad through South Danbury, West Andover, Potter Place, Andover, East Andover to",
+   "complete": true,
+   "places": [
+    {
+     "name": "White River Junction",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "West Lebanon",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "East Lebanon",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Enfield",
+     "mi": 13.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "West Canaan",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "East Canaan",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Grafton",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "East Grafton",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Danbury",
+     "mi": 21.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "South Danbury",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "West Andover",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Potter Place",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Andover",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "East Andover",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin Falls",
+     "mi": 55.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "12A",
+   "origin": "Manchester, N. H.",
+   "destination": "Hampton Beach",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "From City Hall east on Hanover Street to Candia Road; follow trolley to Massabesic (4 miles) continue ahead through Auburn (3 m.) to Raymond (10 m.), straight ahead through Epping Corner (6m.); cross railroad direct to Little Boar's Head (5 m.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Massabesic",
+     "mi": 4.0,
+     "page": 4,
+     "printed_mi": 4.0,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 7.0,
+     "page": 4,
+     "printed_mi": 3.0,
+     "note": "rebuilt",
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Raymond",
+     "mi": 17.0,
+     "page": 4,
+     "printed_mi": 10.0,
+     "note": "rebuilt",
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Epping Corner",
+     "mi": 23.0,
+     "page": 4,
+     "printed_mi": 6.0,
+     "note": "rebuilt",
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Little Boar's Head",
+     "mi": 28.0,
+     "page": 4,
+     "printed_mi": 5.0,
+     "note": "rebuilt",
+     "leaf": 44,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "12B",
+   "origin": "Hampton Beach",
+   "destination": "Manchester, N. H.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "From the beach follow trolley to Hampton (5); continue to Hampton Falls (2 m.), bear to the right and follow main road to Exeter (10 m.); cross railroad and continue direct to Epping (8 m.), cross railroad direct to Raymond; cross railroad, continue on to Auburn (10 m.) to Massabesic and follow trolley to City Hall",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hampton Beach",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 5.0,
+     "page": 4,
+     "printed_mi": 5.0,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton Falls",
+     "mi": 7.0,
+     "page": 4,
+     "printed_mi": 2.0,
+     "note": "rebuilt",
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Exeter",
+     "mi": 17.0,
+     "page": 4,
+     "printed_mi": 10.0,
+     "note": "rebuilt",
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Epping",
+     "mi": 25.0,
+     "page": 4,
+     "printed_mi": 8.0,
+     "note": "rebuilt",
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Raymond",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": null,
+     "page": 4,
+     "printed_mi": 10.0,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Massabesic",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": null,
+     "page": 4,
+     "leaf": 44,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "10B",
+   "origin": "Mt. Washington",
+   "destination": "Boston",
+   "total_mi": 179.0,
+   "reverse_route": "",
+   "surface": "Leave Glen Station for Intervale to and through North Conway. Keep to the right and cross railroad past Chocorna Lake to Chocorna post office. Keep to right past Farnworth post office and follow main road through Moulton borough to Centre Harbor; take stage road to Meridith village; take New Road (so called) to Weirs, to Lakeport, Laconia, Winisquam; cross bridge and bear to right; East Tilton, Tilton to",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mt. Washington",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Intervale",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "North Conway",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Chocorna",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Farnworth",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Moulton borough",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Centre Harbor",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Meridith",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Weirs",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeport",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Laconia",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Winisquam",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "East Tilton",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Tilton",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin Falls",
+     "mi": 81.0,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "North Boscawen",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Boscawen",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Penacook",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "West Concord",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 101.0,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Pembroke",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Suncook",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Hookset",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "West Manchester",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 120.5,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Reed's Ferry",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Merrimack",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Thornton's Ferry",
+     "mi": null,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Nashua",
+     "mi": 138.5,
+     "page": 6,
+     "leaf": 46,
+     "printed_page": null
+    },
+    {
+     "name": "Tyngsboro",
+     "mi": null,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 152.5,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    },
+    {
+     "name": "Billerica",
+     "mi": null,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": null,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": null,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington Heights",
+     "mi": null,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": null,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 176.0,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    },
+    {
+     "name": "Boylston",
+     "mi": null,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 179.0,
+     "page": 8,
+     "leaf": 48,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
