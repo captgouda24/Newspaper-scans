@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069452_18950921e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions on pages 1-4 (OCR/haiku screen found no candidates). Pages 5 and 6 have no OCR and need overviews per rule 4, but the overview fetch (fetch_page_tiles.py --overview-only) was blocked (Bash permission denied) and no pre-fetched overviews exist, so pages 5-6 were NOT checked. Re-run this issue with image fetching allowed."
+}
