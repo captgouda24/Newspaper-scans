@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn97071028_18910320e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6476,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071028:00416152652:1891032001:0961"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7371,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071028:00416152652:1891032001:0962"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7792,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071028:00416152652:1891032001:0963"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9784,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071028:00416152652:1891032001:0964"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn97071028_18910320_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.066,
+    0.276,
+    0.305,
+    0.363
+   ],
+   "ocr_hint": "Country Produce Taken in Exchange for",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00588,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
