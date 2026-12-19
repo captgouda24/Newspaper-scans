@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn87075163_18550105e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2747,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.14,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5787,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5622,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5680,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075163_18550105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.202,
+    0.006,
+    0.364,
+    0.108
+   ],
+   "ocr_hint": "MARKETS.\nMcArthur Jan. 4.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075163_18550105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.202,
+    0.133,
+    0.364,
+    0.258
+   ],
+   "ocr_hint": "CORRECTED WEEKLY, BY\nOAKES & BUSKIRK,\nWHOLESALE GROCERS.\nNo. 1. Buckeye Block.\nPORTSMOUTH Dec. 28 1854.\nBaton Hums pel lb. It Suit, Kanawha, bu. 55",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00376,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
