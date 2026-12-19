@@ -1,0 +1,175 @@
+{
+ "issue": "ML_oksn96093878_19080306e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1603,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1743473/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4260,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1743473/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4056,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1743473/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5024,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1743473/m1/4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1440,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1743473/m1/5"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3140,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1743473/m1/6"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2404,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1743473/m1/7"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn96093878",
+  "source_title_id": "sn96093878",
+  "source_title": "Aline Chronoscope",
+  "town": "Aline",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc1743473_19080306",
+  "source_shard": "20261219-115358_00166",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1743473/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn96093878",
+  "county": "Alfalfa County",
+  "ark": "metadc1743473",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "oksn96093878_19080306_e1_s03",
+    "box": [
+     0.465,
+     0.743,
+     0.678,
+     0.865
+    ],
+    "ocr_hint": "Chicago Feb 20 \u2014 Cattle\u2014 Natives $390\n$3254(550 lambs $5004(600\nLouis\nSt Feb 20 \u2014 Itccf \u2014 Steers $370\nfi600 Stockers nnd feeders $2404' 465\nrows nnd heifers $32",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00204,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
