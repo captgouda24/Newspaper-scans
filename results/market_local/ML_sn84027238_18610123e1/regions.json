@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84027238_18610123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8752,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9609,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5980,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4156,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027238_18610123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.163,
+    0.353,
+    0.295,
+    0.464
+   ],
+   "ocr_hint": "teuberg Gutteuberg shipped 19,340 of wheat, (and flour re- 1\nduced to nhent). 2*3,500 of oats, and 2,320 of\ncorn. Clayton, 41,000 wheat, 22,000 oaU, and\n1,500 c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027238_18610123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.615,
+    0.068,
+    0.857,
+    0.215
+   ],
+   "ocr_hint": "Monday wheat was worth 62 to 04 cents Snhhath Schnol* arc held hv tlie Congrejrnltnnali-t*\nPork as high as $0,12J. On Tuesday at Union Schotil.\"\n3 o'clock, the ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027238_18610123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.736,
+    0.928,
+    0.856,
+    1
+   ],
+   "ocr_hint": "QUOTATIONS Alcohol 40c Burning Huid\n44c Campbene Sac. by the Barrel, at\n-mf",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00486,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
