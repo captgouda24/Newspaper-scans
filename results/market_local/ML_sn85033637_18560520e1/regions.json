@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn85033637_18560520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7439,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7150,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9946,
+   "ocr_real_words": 0.677,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.616,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11110,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18560520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.352,
+    0,
+    0.51,
+    0.078
+   ],
+   "ocr_hint": "MARKETS AND COMMERCIAL.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85033637_18560520_e1_s01",
+    "box": [
+     0.06,
+     0.122,
+     0.219,
+     0.27
+    ],
+    "ocr_hint": "PRODUCE & COMMISSON MERCHANT\nDealer la Salt, Water Lima, to. Particular ettcntloa frlr frlr-d -\nd frlr-d to the mIo of Produce. Agent for New York Central Kail\n",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

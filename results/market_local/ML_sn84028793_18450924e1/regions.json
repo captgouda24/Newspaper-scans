@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn84028793_18450924e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6515,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6789,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6892,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7212,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028793_18450924_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.637,
+    0.019,
+    0.959,
+    0.416
+   ],
+   "ocr_hint": "CADIZ PRICES CURRENT.\nWheat per bushel, - i - 0\nCorn 37i I\nCorn Meal, - - - - 37 i\nOats, . . - 20\nFlax-Secd, - 75\nDried Peaches, - - 2,00\nDried Apples, ... 75\nP",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028793_18450924_e1_s03",
+    "box": [
+     0.64,
+     0.459,
+     0.808,
+     0.567
+    ],
+    "ocr_hint": "Offerings, 1000 head of Beef Cattle, mosily\nfrom our own state, iucluding 205 taken to Now\nYork; 180 cows and calves: 300 srtine, nnd 1200\nsheep. Beeves dull sa",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
