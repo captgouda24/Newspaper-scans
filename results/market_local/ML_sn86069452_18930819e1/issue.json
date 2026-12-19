@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069452_18930819e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json lists no flagged regions (OCR screen dropped 2 candidate regions on pages 3-4), so pages 1-4 had nothing to read. Pages 5 and 6 are in pages_without_ocr, but their overview fetch failed: loc.gov says this issue has only 4 pages, so pages 5 and 6 do not exist. No market reports found."
+}

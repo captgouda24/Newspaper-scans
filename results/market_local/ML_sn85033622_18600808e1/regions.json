@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85033622_18600808e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5381,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5225,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3942,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4160,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033622_18600808_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.198,
+    0.368,
+    0.358,
+    0.552
+   ],
+   "ocr_hint": "- CJIIATVD HAVEN MARKETS.\nBv Messrs. Cutler, Wart & Stedomak.\nFlour, V, bbl.,'....-4 fiOC't H)\nCorn, \"fH bush., 70(j) 75\nOats, bush., 45\nBuckwheat Flour, cwt.,.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00507,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
