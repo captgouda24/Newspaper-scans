@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85042591_18660608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5746,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6808,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4937,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4909,
+   "ocr_real_words": 0.641,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.601,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042591_18660608_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.362,
+    0.662,
+    0.496,
+    0.913
+   ],
+   "ocr_hint": "Wheat 1 25 aud 1 GO for red.\nCorn 40 to 50.\nRye 50 cents to 00.\nOats 30 cents.\nBUTTJCH-i-12 tO 20u. ' ; i . '\nEoos 12 cents.\nLard 12 and 00 cent.\nTallow 8 to 1'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00522,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84028570_18561030e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6853,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6723,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5655,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6698,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028570_18561030_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.159,
+    0.473,
+    0.321,
+    0.652
+   ],
+   "ocr_hint": "Wholesale Grocers and Produce Dealers.\nFlour. Hams, 1215\nWheat, 1.00 Sides. io\n(lorn, 4C Shoulders, 7H\nOuts. 281 Lard, 8lo\nllAHLsr. . l,021.8o Eous. 10\nFlax si ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00428,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
