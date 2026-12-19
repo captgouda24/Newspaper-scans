@@ -1,0 +1,958 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_officialtourbook00loui_n0165_R",
+ "type": "bluebook_routes",
+ "archive_id": "officialtourbook00loui",
+ "title": "Louisville Automobile Club Kentucky Touring Information Book 1910",
+ "year": 1910,
+ "volume": "",
+ "region": "KY (routes from Louisville and across Kentucky, with extensions)",
+ "leaves": [
+  165,
+  166,
+  167,
+  168,
+  169,
+  170
+ ],
+ "extra_leaves": [
+  171,
+  172,
+  173
+ ],
+ "none_found": false,
+ "notes": "F12, F19, F20 and F23C print no mileage figures (general directions or cross-reference only), so intermediate places and destination have null mi. F15 lists Maysville at 17.1 (Enter Maysville) and 17.0 (MAYSVILLE); used 17.0.",
+ "routes": [
+  {
+   "route": "F11",
+   "origin": "Flemingsburg",
+   "destination": "Carlisle",
+   "total_mi": 20,
+   "reverse_route": "",
+   "surface": "macadam, good;",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Carlisle",
+     "mi": 20.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F12",
+   "origin": "Flemingsburg",
+   "destination": "Carlisle",
+   "total_mi": 22,
+   "reverse_route": "",
+   "surface": "West to Ewing and Blue Lick Springs; thence south to Carlisle.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Ewing",
+     "mi": null,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Lick Springs",
+     "mi": null,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Carlisle",
+     "mi": null,
+     "page": 1,
+     "note": "general directions only, no mileage printed",
+     "leaf": 165,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F13",
+   "origin": "Flemingsburg",
+   "destination": "Grayson",
+   "total_mi": 45,
+   "reverse_route": "",
+   "surface": "east, macadam and dirt, good;",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Grayson",
+     "mi": 45.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F14",
+   "origin": "Flemingsburg",
+   "destination": "Lexington",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethville",
+     "mi": 5.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Ewing",
+     "mi": 8.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 12.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Millersburg",
+     "mi": null,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Paris",
+     "mi": null,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": null,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F15",
+   "origin": "Flemingsburg",
+   "destination": "Maysville",
+   "total_mi": 17,
+   "reverse_route": "",
+   "surface": "Good macadam road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Millwood",
+     "mi": 5.9,
+     "page": 1,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Maysville",
+     "mi": 17.0,
+     "page": 2,
+     "leaf": 166,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F16",
+   "origin": "Flemingsburg",
+   "destination": "Morehead",
+   "total_mi": 27,
+   "reverse_route": "",
+   "surface": "southeast; 13 miles macadam, good; balance, dirt, rough;",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Morehead",
+     "mi": 27.0,
+     "page": 2,
+     "leaf": 166,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F17",
+   "origin": "Flemingsburg",
+   "destination": "Mt. Sterling",
+   "total_mi": 31,
+   "reverse_route": "",
+   "surface": "Fair macadam, except between Sharpsburg and Sherburn, poor.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Tilton",
+     "mi": 5.5,
+     "page": 2,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Balm",
+     "mi": 7.9,
+     "page": 2,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Sherburn",
+     "mi": 11.3,
+     "page": 2,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Bethel",
+     "mi": 15.5,
+     "page": 2,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Sharpsburg",
+     "mi": 20.8,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Judy",
+     "mi": 26.2,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 31.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F18",
+   "origin": "Flemingsburg",
+   "destination": "Mt. Olivet",
+   "total_mi": 24,
+   "reverse_route": "",
+   "surface": "macadam, good, hilly,",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Olivet",
+     "mi": 24.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F19",
+   "origin": "Flemingsburg",
+   "destination": "Owingsville",
+   "total_mi": 24,
+   "reverse_route": "",
+   "surface": "(Via Mt. Sterling pike.) East on Water street three blocks; turn right out Mt. Sterling Ave. and on out Mt. Sterling pike through TILTON to SHERBURNE (toll bridge: runabouts, 25c; touring cars, 50c); pass through BETHEL and, four miles beyond, turn left for OWINGSVILLE.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Tilton",
+     "mi": null,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Sherburne",
+     "mi": null,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Bethel",
+     "mi": null,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Owingsville",
+     "mi": null,
+     "page": 3,
+     "note": "general directions only, no mileage printed",
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F20",
+   "origin": "Flemingsburg",
+   "destination": "Owingsville",
+   "total_mi": 26,
+   "reverse_route": "",
+   "surface": "East on Water street and out Popular Plains pike, through POPULAR PLAINS, HILLSBORO, GRANGE CITY; ford Licking river to WYOMING, to OWINGSVILLE. Good road and a beautiful drive, but cars can ford river only in dry season.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Popular Plains",
+     "mi": null,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsboro",
+     "mi": null,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Grange City",
+     "mi": null,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Wyoming",
+     "mi": null,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Owingsville",
+     "mi": null,
+     "page": 3,
+     "note": "general directions only, no mileage printed",
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F21",
+   "origin": "Flemingsburg",
+   "destination": "Vanceburg",
+   "total_mi": 28,
+   "reverse_route": "",
+   "surface": "northeast, macadam, good;",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flemingsburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Vanceburg",
+     "mi": 28.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F22",
+   "origin": "Florence",
+   "destination": "Burlington",
+   "total_mi": 6,
+   "reverse_route": "",
+   "surface": "west, macadam, good, hilly;",
+   "complete": true,
+   "places": [
+    {
+     "name": "Florence",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 6.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F23",
+   "origin": "Florence",
+   "destination": "Union",
+   "total_mi": 5.2,
+   "reverse_route": "",
+   "surface": "west, macadam, good, hilly,",
+   "complete": true,
+   "places": [
+    {
+     "name": "Florence",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Union",
+     "mi": 5.2,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F23B",
+   "origin": "Ford",
+   "destination": "Winchester",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "See Richmond to Winchester.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ford",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": null,
+     "page": 3,
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F23C",
+   "origin": "Ford",
+   "destination": "Richmond",
+   "total_mi": 15,
+   "reverse_route": "",
+   "surface": "See Winchester to Richmond.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ford",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": null,
+     "page": 4,
+     "note": "cross-reference only, no mileage printed",
+     "leaf": 168,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F24",
+   "origin": "Fordsville",
+   "destination": "Hardinsburg",
+   "total_mi": 25,
+   "reverse_route": "",
+   "surface": "dirt, poor;",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fordsville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Glendeane",
+     "mi": 13.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Kirk",
+     "mi": 21.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Hardinsburg",
+     "mi": 25.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F25",
+   "origin": "Fordsville",
+   "destination": "Hartford",
+   "total_mi": 20,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fordsville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Dundee",
+     "mi": 8.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Sulphur Springs",
+     "mi": 10.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 20.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F26",
+   "origin": "Fordsville",
+   "destination": "Owensboro",
+   "total_mi": 23,
+   "reverse_route": "",
+   "surface": "northwest, dirt and gravel;",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fordsville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Owensboro",
+     "mi": 23.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F27",
+   "origin": "Ft. Wayne, Ind.",
+   "destination": "Richmond, Ind.",
+   "total_mi": 97.5,
+   "reverse_route": "",
+   "surface": "Good macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ft. Wayne",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Ossian",
+     "mi": 14.7,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 18.1,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Bluffton",
+     "mi": 24.4,
+     "page": 4,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Reefsburg",
+     "mi": 30.4,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Petroleum",
+     "mi": 33.4,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Fiat",
+     "mi": 37.4,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Balbec",
+     "mi": 39.0,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Pennville",
+     "mi": 41.5,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Red Key",
+     "mi": 51.5,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeville",
+     "mi": 61.8,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 72.2,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Lynn",
+     "mi": 81.6,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Fountain City",
+     "mi": 88.3,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 93.3,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 97.5,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F28",
+   "origin": "Fontaine Ferry Park and Shawnee Park",
+   "destination": "Court House",
+   "total_mi": 4.6,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fontaine Ferry Park",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville",
+     "mi": 4.6,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F29",
+   "origin": "Fontaine Ferry Park",
+   "destination": "Court House",
+   "total_mi": 5,
+   "reverse_route": "",
+   "surface": "Via Broadway and Garland Ave. See Shawnee Park to Court House.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Fontaine Ferry Park",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 0.0 mi, header total 5 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "F30",
+   "origin": "Fountain Run",
+   "destination": "Tompkinsville",
+   "total_mi": 16,
+   "reverse_route": "",
+   "surface": "dirt, fair;",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fountain Run",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Flippin",
+     "mi": 4.0,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Tompkinsville",
+     "mi": 16.0,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F31",
+   "origin": "Frankfort",
+   "destination": "Georgetown",
+   "total_mi": 18,
+   "reverse_route": "",
+   "surface": "Extra fine macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Frankfort",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Forks of Elkhorn",
+     "mi": 4.1,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "White Sulphur",
+     "mi": 9.7,
+     "page": 5,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Georgetown",
+     "mi": 18.0,
+     "page": 6,
+     "leaf": 170,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F32",
+   "origin": "Frankfort",
+   "destination": "Lawrenceburg",
+   "total_mi": 13.5,
+   "reverse_route": "",
+   "surface": "macadam, fine;",
+   "complete": true,
+   "places": [
+    {
+     "name": "Frankfort",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "Farmdale",
+     "mi": 6.5,
+     "page": 6,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 9.0,
+     "page": 6,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrenceburg",
+     "mi": 13.5,
+     "page": 6,
+     "leaf": 170,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "F33",
+   "origin": "Frankfort",
+   "destination": "Lexington",
+   "total_mi": 26,
+   "reverse_route": "",
+   "surface": "Via Frankfort pike.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Frankfort",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 26.0,
+     "page": 7,
+     "leaf": 171,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
