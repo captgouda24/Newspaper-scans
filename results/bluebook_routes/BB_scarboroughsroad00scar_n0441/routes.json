@@ -1,0 +1,554 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_scarboroughsroad00scar_n0441",
+ "type": "bluebook_routes",
+ "archive_id": "scarboroughsroad00scar",
+ "title": "Scarborough's Road Map and Motor Guide 1914",
+ "year": 1914,
+ "volume": "",
+ "region": "IL",
+ "leaves": [
+  441,
+  442,
+  443,
+  444,
+  445,
+  446
+ ],
+ "extra_leaves": [
+  447,
+  448,
+  449
+ ],
+ "none_found": false,
+ "notes": "Trip 560 Benton figure 2.9 is a misprint. Orange Prairie, Sinsinawa and East Dubuque have no figure. Trip 557: the book prints the header total as 30.8 but its entries run 12.0, 23.0, 33.0 and end at 38.0 (Toulon); kept as printed, no restart of the directions.",
+ "routes": [
+  {
+   "route": "553",
+   "origin": "Lacon",
+   "destination": "Streator",
+   "total_mi": 36.2,
+   "reverse_route": "",
+   "surface": "(Dirt road.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lacon",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Varna",
+     "mi": 9.9,
+     "page": 1,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Wenona",
+     "mi": 20.1,
+     "page": 1,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Streator",
+     "mi": 36.2,
+     "page": 1,
+     "leaf": 441,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "554",
+   "origin": "Lacon",
+   "destination": "Toulon",
+   "total_mi": 28.1,
+   "reverse_route": "",
+   "surface": "(Rough Dirt Road.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lacon",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Sparland",
+     "mi": 1.7,
+     "page": 2,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Wyoming",
+     "mi": 21.2,
+     "page": 2,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Toulon",
+     "mi": 28.1,
+     "page": 2,
+     "leaf": 442,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "555",
+   "origin": "Toulon",
+   "destination": "Lacon",
+   "total_mi": 28.1,
+   "reverse_route": "",
+   "surface": "(Rough dirt road.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toulon",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Wyoming",
+     "mi": 6.9,
+     "page": 2,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Sparland",
+     "mi": 26.4,
+     "page": 2,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Lacon",
+     "mi": 28.1,
+     "page": 2,
+     "leaf": 442,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "556",
+   "origin": "Toulon",
+   "destination": "Peoria",
+   "total_mi": 38.0,
+   "reverse_route": "",
+   "surface": "(Good roads, somewhat hilly.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toulon",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Wyoming",
+     "mi": 5.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Princeville",
+     "mi": 15.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Kickapoo",
+     "mi": 26.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Orange Prairie",
+     "mi": null,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 38.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "557",
+   "origin": "Peoria",
+   "destination": "Toulon",
+   "total_mi": 30.8,
+   "reverse_route": "",
+   "surface": "(Good roads, somewhat hilly.)",
+   "complete": false,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Orange Prairie",
+     "mi": null,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Kickapoo",
+     "mi": 12.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Princeville",
+     "mi": 23.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Wyoming",
+     "mi": 33.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Toulon",
+     "mi": 38.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    }
+   ],
+   "total_check": "last place at 38.0 mi, header total 30.8 mi (salvaged: set incomplete)"
+  },
+  {
+   "route": "560",
+   "origin": "Warren",
+   "destination": "Dubuque, Iowa",
+   "total_mi": 44.0,
+   "reverse_route": "",
+   "surface": "(Hilly, fair roads.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Warren",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Gratiot",
+     "mi": 6.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Shullsburg",
+     "mi": 19.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Benton",
+     "mi": null,
+     "printed_mi": 2.9,
+     "note": "misprint",
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Sinsinawa",
+     "mi": null,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "East Dubuque",
+     "mi": null,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Dubuque",
+     "mi": 44.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "561",
+   "origin": "Dubuque, Iowa",
+   "destination": "Warren",
+   "total_mi": 44.0,
+   "reverse_route": "",
+   "surface": "(Hilly, fair roads.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dubuque",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "East Dubuque",
+     "mi": null,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Sinsinawa",
+     "mi": null,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Benton",
+     "mi": 15.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Shullsburg",
+     "mi": 25.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Gratiot",
+     "mi": 38.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 44.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "562",
+   "origin": "Freeport",
+   "destination": "Mt. Carroll",
+   "total_mi": 34.5,
+   "reverse_route": "",
+   "surface": "(Macadam road 5 miles.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Freeport",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Florence",
+     "mi": 7.5,
+     "page": 4,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Shannon",
+     "mi": 15.8,
+     "page": 4,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Lanark",
+     "mi": 24.1,
+     "page": 4,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Carroll",
+     "mi": 34.5,
+     "page": 4,
+     "leaf": 444,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "563",
+   "origin": "Mt. Carroll",
+   "destination": "Freeport",
+   "total_mi": 34.5,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mt. Carroll",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Lanark",
+     "mi": 10.4,
+     "page": 4,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Shannon",
+     "mi": 18.7,
+     "page": 5,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Florence",
+     "mi": 27.0,
+     "page": 5,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 34.5,
+     "page": 5,
+     "leaf": 445,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "564",
+   "origin": "Mt. Carroll",
+   "destination": "Savanna",
+   "total_mi": 11.3,
+   "reverse_route": "",
+   "surface": "(Dirt road.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mt. Carroll",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Savanna",
+     "mi": 11.3,
+     "page": 6,
+     "leaf": 446,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "565",
+   "origin": "Savanna",
+   "destination": "Mt. Carroll",
+   "total_mi": 11.3,
+   "reverse_route": "",
+   "surface": "(Dirt road.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Savanna",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Carroll",
+     "mi": 11.3,
+     "page": 6,
+     "leaf": 446,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "566",
+   "origin": "Mt. Carroll",
+   "destination": "Sterling",
+   "total_mi": 33.3,
+   "reverse_route": "",
+   "surface": "(Clay road 24.9 miles.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mt. Carroll",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "Chadwick",
+     "mi": 9.7,
+     "page": 6,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "Milledgeville",
+     "mi": 18.5,
+     "page": 7,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 33.3,
+     "page": 7,
+     "leaf": 447,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
